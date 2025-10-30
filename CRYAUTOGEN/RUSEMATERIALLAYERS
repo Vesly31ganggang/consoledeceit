@@ -1,0 +1,8 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_UseMaterialLayers</b><br/>
+<pre>
+Enables material layers rendering.
+Usage: r_UseMaterialLayers [0/1/2]
+Default is 2 (optimized). Set to 1 for enabling but with optimization disabled (for debug).
+</pre></div></div>
+

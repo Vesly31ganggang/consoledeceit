@@ -1,0 +1,7 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>g_suppressHitSanityCheckWarnings</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Suppress warnings emitted by sanity checks about direction vectors of hits
+</pre></div></div>
+

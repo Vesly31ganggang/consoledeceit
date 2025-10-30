@@ -1,0 +1,13 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>s_FmodDistanceFactor</b><br/>
+<font color="#808080">REQUIRE_APP_RESTART</font></p>
+<pre>
+Sets the relative distance factor to FMOD's units.
+The distance factor is the FMOD 3D engine relative distance factor, compared to 1.0 meters.
+Another way to put it is that it equates to "how many units per meter does your engine have".
+For example, if you are using feet then "scale" would equal 3.28.
+Usage: s_FmodDistanceFactor [0/...]
+Default: 1
+
+</pre></div></div>
+

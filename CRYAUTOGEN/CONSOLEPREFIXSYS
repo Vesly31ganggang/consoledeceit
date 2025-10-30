@@ -1,0 +1,1434 @@
+h1. Console Commands and Variables with Prefix SYS_
+
+
+| *Possible Flags:* | READONLY, DEPRECATED, DUMPTODISK, REQUIRE_LEVEL_RELOAD, REQUIRE_APP_RESTART, RESTRICTEDMODE |
+
+h3. Alphabetically Sorted
+* [sys_AI|#AnchorSYSAI]
+* [sys_archive_host_xml_version|#AnchorSYSARCHIVEHOSTXMLVERSION]
+* [sys_audio_disable|#AnchorSYSAUDIODISABLE]
+* [sys_budget_frametime|#AnchorSYSBUDGETFRAMETIME]
+* [sys_budget_numdrawcalls|#AnchorSYSBUDGETNUMDRAWCALLS]
+* [sys_budget_numpolys|#AnchorSYSBUDGETNUMPOLYS]
+* [sys_budget_soundchannels|#AnchorSYSBUDGETSOUNDCHANNELS]
+* [sys_budget_soundCPU|#AnchorSYSBUDGETSOUNDCPU]
+* [sys_budget_soundmem|#AnchorSYSBUDGETSOUNDMEM]
+* [sys_budget_streamingthroughput|#AnchorSYSBUDGETSTREAMINGTHROUGHPUT]
+* [sys_budget_sysmem|#AnchorSYSBUDGETSYSMEM]
+* [sys_budget_videomem|#AnchorSYSBUDGETVIDEOMEM]
+* [sys_build_folder|#AnchorSYSBUILDFOLDER]
+* [sys_crashrpt|#AnchorSYSCRASHRPT]
+* [sys_crashrpt_appname|#AnchorSYSCRASHRPTAPPNAME]
+* [sys_crashrpt_appversion|#AnchorSYSCRASHRPTAPPVERSION]
+* [sys_crashrpt_email|#AnchorSYSCRASHRPTEMAIL]
+* [sys_crashrpt_generate|#AnchorSYSCRASHRPTGENERATE]
+* [sys_crashrpt_privacypolicy|#AnchorSYSCRASHRPTPRIVACYPOLICY]
+* [sys_crashrpt_server|#AnchorSYSCRASHRPTSERVER]
+* [sys_crashtest|#AnchorSYSCRASHTEST]
+* [sys_crashtest_thread|#AnchorSYSCRASHTESTTHREAD]
+* [sys_cvar_logging|#AnchorSYSCVARLOGGING]
+* [sys_DeactivateConsole|#AnchorSYSDEACTIVATECONSOLE]
+* [sys_debugger_adjustments|#AnchorSYSDEBUGGERADJUSTMENTS]
+* [sys_display_threads|#AnchorSYSDISPLAYTHREADS]
+* [sys_dll_ai|#AnchorSYSDLLAI]
+* [sys_dll_game|#AnchorSYSDLLGAME]
+* [sys_dll_response_system|#AnchorSYSDLLRESPONSESYSTEM]
+* [sys_dump_aux_threads|#AnchorSYSDUMPAUXTHREADS]
+* [sys_dump_cvars|#AnchorSYSDUMPCVARS]
+* [sys_dump_type|#AnchorSYSDUMPTYPE]
+* [sys_enable_budgetmonitoring|#AnchorSYSENABLEBUDGETMONITORING]
+* [sys_enable_crash_handler|#AnchorSYSENABLECRASHHANDLER]
+* [sys_entities|#AnchorSYSENTITIES]
+* [sys_error_debugbreak|#AnchorSYSERRORDEBUGBREAK]
+* [sys_filesystemCaseSensitivity|#AnchorSYSFILESYSTEMCASESENSITIVITY]
+* [sys_firstlaunch|#AnchorSYSFIRSTLAUNCH]
+* [sys_flash|#AnchorSYSFLASH]
+* [sys_flash_address_space|#AnchorSYSFLASHADDRESSSPACE]
+* [sys_flash_allow_reset_mesh_cache|#AnchorSYSFLASHALLOWRESETMESHCACHE]
+* [sys_flash_check_filemodtime|#AnchorSYSFLASHCHECKFILEMODTIME]
+* [sys_flash_curve_tess_error|#AnchorSYSFLASHCURVETESSERROR]
+* [sys_flash_debugdraw|#AnchorSYSFLASHDEBUGDRAW]
+* [sys_flash_debuglog|#AnchorSYSFLASHDEBUGLOG]
+* [sys_flash_edgeaa|#AnchorSYSFLASHEDGEAA]
+* [sys_flash_log_options|#AnchorSYSFLASHLOGOPTIONS]
+* [sys_flash_mipmaps|#AnchorSYSFLASHMIPMAPS]
+* [sys_flash_reset_mesh_cache|#AnchorSYSFLASHRESETMESHCACHE]
+* [sys_flash_static_pool_size|#AnchorSYSFLASHSTATICPOOLSIZE]
+* [sys_flash_stereo_maxparallax|#AnchorSYSFLASHSTEREOMAXPARALLAX]
+* [sys_flash_use_arenas|#AnchorSYSFLASHUSEARENAS]
+* [sys_flash_video_soundvolume|#AnchorSYSFLASHVIDEOSOUNDVOLUME]
+* [sys_flash_video_subaudiovolume|#AnchorSYSFLASHVIDEOSUBAUDIOVOLUME]
+* [sys_flash_warning_level|#AnchorSYSFLASHWARNINGLEVEL]
+* [sys_force_installtohdd_mode|#AnchorSYSFORCEINSTALLTOHDDMODE]
+* [sys_game_folder|#AnchorSYSGAMEFOLDER]
+* [sys_game_name|#AnchorSYSGAMENAME]
+* [sys_highrestimer|#AnchorSYSHIGHRESTIMER]
+* [sys_ime|#AnchorSYSIME]
+* [sys_initpreloadpacks|#AnchorSYSINITPRELOADPACKS]
+* [sys_intromoviesduringinit|#AnchorSYSINTROMOVIESDURINGINIT]
+* [sys_job_system_dump_job_list|#AnchorSYSJOBSYSTEMDUMPJOBLIST]
+* [sys_job_system_enable|#AnchorSYSJOBSYSTEMENABLE]
+* [sys_job_system_filter|#AnchorSYSJOBSYSTEMFILTER]
+* [sys_job_system_max_worker|#AnchorSYSJOBSYSTEMMAXWORKER]
+* [sys_job_system_profiler|#AnchorSYSJOBSYSTEMPROFILER]
+* [sys_job_system_worker_boost_enabled|#AnchorSYSJOBSYSTEMWORKERBOOSTENABLED]
+* [sys_keyboard|#AnchorSYSKEYBOARD]
+* [sys_keyboard_break|#AnchorSYSKEYBOARDBREAK]
+* [sys_limit_phys_thread_count|#AnchorSYSLIMITPHYSTHREADCOUNT]
+* [sys_livecreate|#AnchorSYSLIVECREATE]
+* [sys_LoadFrontendShaderCache|#AnchorSYSLOADFRONTENDSHADERCACHE]
+* [sys_localization_folder|#AnchorSYSLOCALIZATIONFOLDER]
+* [sys_localization_pak_suffix|#AnchorSYSLOCALIZATIONPAKSUFFIX]
+* [sys_logallocations|#AnchorSYSLOGALLOCATIONS]
+* [sys_LvlRes_finalstep|#AnchorSYSLVLRESFINALSTEP]
+* [sys_LvlRes_findunused|#AnchorSYSLVLRESFINDUNUSED]
+* [sys_max_step|#AnchorSYSMAXSTEP]
+* [sys_MaxFPS|#AnchorSYSMAXFPS]
+* [sys_maxTimeStepForMovieSystem|#AnchorSYSMAXTIMESTEPFORMOVIESYSTEM]
+* [sys_memory_debug|#AnchorSYSMEMORYDEBUG]
+* [sys_MemoryDeadListSize|#AnchorSYSMEMORYDEADLISTSIZE]
+* [sys_menupreloadpacks|#AnchorSYSMENUPRELOADPACKS]
+* [sys_min_step|#AnchorSYSMINSTEP]
+* [sys_no_crash_dialog|#AnchorSYSNOCRASHDIALOG]
+* [sys_NoMouse|#AnchorSYSNOMOUSE]
+* [sys_noupdate|#AnchorSYSNOUPDATE]
+* [sys_PakDisableNonLevelRelatedPaks|#AnchorSYSPAKDISABLENONLEVELRELATEDPAKS]
+* [sys_PakInMemorySizeLimit|#AnchorSYSPAKINMEMORYSIZELIMIT]
+* [sys_PakLoadCache|#AnchorSYSPAKLOADCACHE]
+* [sys_PakLoadModePaks|#AnchorSYSPAKLOADMODEPAKS]
+* [sys_PakLogInvalidFileAccess|#AnchorSYSPAKLOGINVALIDFILEACCESS]
+* [sys_PakLogMissingFiles|#AnchorSYSPAKLOGMISSINGFILES]
+* [sys_PakMessageInvalidFileAccess|#AnchorSYSPAKMESSAGEINVALIDFILEACCESS]
+* [sys_PakPriority|#AnchorSYSPAKPRIORITY]
+* [sys_PakReadSlice|#AnchorSYSPAKREADSLICE]
+* [sys_PakSaveFastLoadResourceList|#AnchorSYSPAKSAVEFASTLOADRESOURCELIST]
+* [sys_PakSaveLevelResourceList|#AnchorSYSPAKSAVELEVELRESOURCELIST]
+* [sys_PakSaveMenuCommonResourceList|#AnchorSYSPAKSAVEMENUCOMMONRESOURCELIST]
+* [sys_PakSaveTotalResourceList|#AnchorSYSPAKSAVETOTALRESOURCELIST]
+* [sys_PakStreamCache|#AnchorSYSPAKSTREAMCACHE]
+* [sys_PakTotalInMemorySizeLimit|#AnchorSYSPAKTOTALINMEMORYSIZELIMIT]
+* [sys_PakValidateFileHash|#AnchorSYSPAKVALIDATEFILEHASH]
+* [sys_physics|#AnchorSYSPHYSICS]
+* [sys_physics_enable_MT|#AnchorSYSPHYSICSENABLEMT]
+* [sys_project|#AnchorSYSPROJECT]
+* [sys_RestoreSpec|#AnchorSYSRESTORESPEC]
+* [sys_root|#AnchorSYSROOT]
+* [sys_scale3DMouseTranslation|#AnchorSYSSCALE3DMOUSETRANSLATION]
+* [sys_Scale3DMouseYPR|#AnchorSYSSCALE3DMOUSEYPR]
+* [sys_SchematycPlugin|#AnchorSYSSCHEMATYCPLUGIN]
+* [sys_screensaver_allowed|#AnchorSYSSCREENSAVERALLOWED]
+* [sys_SimulateTask|#AnchorSYSSIMULATETASK]
+* [sys_spec|#AnchorSYSSPEC]
+* [sys_spec_full|#AnchorSYSSPECFULL]
+* [sys_spec_gameeffects|#AnchorSYSSPECGAMEEFFECTS]
+* [sys_spec_light|#AnchorSYSSPECLIGHT]
+* [sys_spec_objectdetail|#AnchorSYSSPECOBJECTDETAIL]
+* [sys_spec_particles|#AnchorSYSSPECPARTICLES]
+* [sys_spec_physics|#AnchorSYSSPECPHYSICS]
+* [sys_spec_postprocessing|#AnchorSYSSPECPOSTPROCESSING]
+* [sys_spec_quality|#AnchorSYSSPECQUALITY]
+* [sys_spec_shading|#AnchorSYSSPECSHADING]
+* [sys_spec_shadows|#AnchorSYSSPECSHADOWS]
+* [sys_spec_sound|#AnchorSYSSPECSOUND]
+* [sys_spec_texture|#AnchorSYSSPECTEXTURE]
+* [sys_spec_textureresolution|#AnchorSYSSPECTEXTURERESOLUTION]
+* [sys_spec_volumetriceffects|#AnchorSYSSPECVOLUMETRICEFFECTS]
+* [sys_spec_water|#AnchorSYSSPECWATER]
+* [sys_splashscreen|#AnchorSYSSPLASHSCREEN]
+* [sys_SSInfo|#AnchorSYSSSINFO]
+* [sys_streaming_debug|#AnchorSYSSTREAMINGDEBUG]
+* [sys_streaming_debug_filter|#AnchorSYSSTREAMINGDEBUGFILTER]
+* [sys_streaming_debug_filter_file_name|#AnchorSYSSTREAMINGDEBUGFILTERFILENAME]
+* [sys_streaming_debug_filter_min_time|#AnchorSYSSTREAMINGDEBUGFILTERMINTIME]
+* [sys_streaming_in_blocks|#AnchorSYSSTREAMINGINBLOCKS]
+* [sys_streaming_max_bandwidth|#AnchorSYSSTREAMINGMAXBANDWIDTH]
+* [sys_streaming_max_finalize_per_frame|#AnchorSYSSTREAMINGMAXFINALIZEPERFRAME]
+* [sys_streaming_memory_budget|#AnchorSYSSTREAMINGMEMORYBUDGET]
+* [sys_streaming_requests_grouping_time_period|#AnchorSYSSTREAMINGREQUESTSGROUPINGTIMEPERIOD]
+* [sys_streaming_resetstats|#AnchorSYSSTREAMINGRESETSTATS]
+* [sys_streaming_use_optical_drive_thread|#AnchorSYSSTREAMINGUSEOPTICALDRIVETHREAD]
+* [sys_system_timer_resolution|#AnchorSYSSYSTEMTIMERRESOLUTION]
+* [sys_threads_dump_thread_config_list|#AnchorSYSTHREADSDUMPTHREADCONFIGLIST]
+* [sys_trackview|#AnchorSYSTRACKVIEW]
+* [sys_UncachedStreamReads|#AnchorSYSUNCACHEDSTREAMREADS]
+* [sys_update_profile_time|#AnchorSYSUPDATEPROFILETIME]
+* [sys_use_mono|#AnchorSYSUSEMONO]
+* [sys_usePlatformSavingAPI|#AnchorSYSUSEPLATFORMSAVINGAPI]
+* [sys_user_folder|#AnchorSYSUSERFOLDER]
+* [sys_vr_support|#AnchorSYSVRSUPPORT]
+* [sys_warnings|#AnchorSYSWARNINGS]
+* [sys_WER|#AnchorSYSWER]
+
+h3. Console Variables and Commands
+{anchor:AnchorSYSAI}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_AI</b><br/>
+<pre>
+Enables AI Update
+</pre></div></div>
+
+{anchor:AnchorSYSARCHIVEHOSTXMLVERSION}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_archive_host_xml_version</b><br/>
+<pre>
+Selects default CryXmlVersion
+</pre></div></div>
+
+{anchor:AnchorSYSAUDIODISABLE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_audio_disable</b><br/>
+<font color="#808080">REQUIRE_APP_RESTART</font></p>
+<pre>
+Specifies whether to use the NULLAudioSystem in place of the regular AudioSystem
+Usage: sys_audio_disable [0/1]
+0: use regular AudioSystem.
+1: use NullAudioSystem (disable all audio functionality).
+Default: 0 (enable audio functionality)
+</pre></div></div>
+
+{anchor:AnchorSYSBUDGETFRAMETIME}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_budget_frametime</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Sets the upper limit for frame time (in ms) when monitoring budget.
+</pre></div></div>
+
+{anchor:AnchorSYSBUDGETNUMDRAWCALLS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_budget_numdrawcalls</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Sets the upper limit for number of draw calls per frame.
+</pre></div></div>
+
+{anchor:AnchorSYSBUDGETNUMPOLYS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_budget_numpolys</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Sets the upper limit for number of polygons per frame.
+</pre></div></div>
+
+{anchor:AnchorSYSBUDGETSOUNDCHANNELS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_budget_soundchannels</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Sets the upper limit for sound channels playing when monitoring budget.
+</pre></div></div>
+
+{anchor:AnchorSYSBUDGETSOUNDCPU}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_budget_soundCPU</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Sets the upper limit for sound CPU (in Percent) when monitoring budget.
+</pre></div></div>
+
+{anchor:AnchorSYSBUDGETSOUNDMEM}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_budget_soundmem</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Sets the upper limit for sound memory (in MB) when monitoring budget.
+</pre></div></div>
+
+{anchor:AnchorSYSBUDGETSTREAMINGTHROUGHPUT}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_budget_streamingthroughput</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Sets the upper limit for streaming throughput(KB/s).
+</pre></div></div>
+
+{anchor:AnchorSYSBUDGETSYSMEM}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_budget_sysmem</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Sets the upper limit for system memory (in MB) when monitoring budget.
+</pre></div></div>
+
+{anchor:AnchorSYSBUDGETVIDEOMEM}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_budget_videomem</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Sets the upper limit for video memory (in MB) when monitoring budget.
+</pre></div></div>
+
+{anchor:AnchorSYSBUILDFOLDER}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_build_folder</b><br/>
+<pre>
+Optionally specifies external full path to the build folder to read pak files from. Can be a full path to an external folder or a relative path to a folder inside of the local build.
+</pre></div></div>
+
+{anchor:AnchorSYSCRASHRPT}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_crashrpt</b><br/>
+<pre>
+Enable CrashRpt crash reporting library.
+</pre></div></div>
+
+{anchor:AnchorSYSCRASHRPTAPPNAME}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_crashrpt_appname</b><br/>
+<pre>
+CrashRpt application name (ex: CRYENGINE)
+</pre></div></div>
+
+{anchor:AnchorSYSCRASHRPTAPPVERSION}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_crashrpt_appversion</b><br/>
+<pre>
+CrashRpt optional application version
+</pre></div></div>
+
+{anchor:AnchorSYSCRASHRPTEMAIL}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_crashrpt_email</b><br/>
+<pre>
+CrashRpt default submission e-mail
+</pre></div></div>
+
+{anchor:AnchorSYSCRASHRPTGENERATE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_crashrpt_generate</b><br/>
+<pre>
+Forces CrashRpt report to be generated
+</pre></div></div>
+
+{anchor:AnchorSYSCRASHRPTPRIVACYPOLICY}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_crashrpt_privacypolicy</b><br/>
+<pre>
+CrashRpt privacy policy description url
+</pre></div></div>
+
+{anchor:AnchorSYSCRASHRPTSERVER}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_crashrpt_server</b><br/>
+<pre>
+CrashRpt server url address for crash submission
+</pre></div></div>
+
+{anchor:AnchorSYSCRASHTEST}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_crashtest</b><br/>
+<pre>
+Make the game crash
+ 0=off
+ 1=null pointer exception
+ 2=floating point exception
+ 3=memory allocation exception
+ 4=cry fatal error is called
+ 5=memory allocation for small blocks
+ 6=assert
+ 7=debugbreak
+ 8=10min sleep
+ 9=invalid argument passed
+10=pure virtual function call
+</pre></div></div>
+
+{anchor:AnchorSYSCRASHTESTTHREAD}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_crashtest_thread</b><br/>
+<pre>
+Make the game crash on a thread
+ 0=off
+ 1=null pointer exception
+ 2=floating point exception
+ 3=memory allocation exception
+ 4=cry fatal error is called
+ 5=memory allocation for small blocks
+ 6=assert
+ 7=debugbreak
+ 8=10min sleep
+ 9=invalid argument passed
+10=pure virtual function call
+</pre></div></div>
+
+{anchor:AnchorSYSCVARLOGGING}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_cvar_logging</b><br/>
+<pre>
+0: Disable CVar logging
+1: Log attempts to set CVars to forbidden/out-of-range values
+2: Log all CVar changes
+</pre></div></div>
+
+{anchor:AnchorSYSDEACTIVATECONSOLE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_DeactivateConsole</b><br/>
+<font color="#808080">READONLY</font></p>
+<pre>
+0: normal console behavior
+1: hide the console
+</pre></div></div>
+
+{anchor:AnchorSYSDEBUGGERADJUSTMENTS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_debugger_adjustments</b><br/>
+<pre>
+Adjust behavior to help with debugger breakpoints
+</pre></div></div>
+
+{anchor:AnchorSYSDISPLAYTHREADS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_display_threads</b><br/>
+<pre>
+Displays Thread info
+</pre></div></div>
+
+{anchor:AnchorSYSDLLAI}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_dll_ai</b><br/>
+<pre>
+Specifies the DLL to load for the AI system
+</pre></div></div>
+
+{anchor:AnchorSYSDLLGAME}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_dll_game</b><br/>
+<font color="#808080">REQUIRE_APP_RESTART</font></p>
+<pre>
+Specifies the game DLL to load
+</pre></div></div>
+
+{anchor:AnchorSYSDLLRESPONSESYSTEM}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_dll_response_system</b><br/>
+<pre>
+Specifies the DLL to load for the dynamic response system
+</pre></div></div>
+
+{anchor:AnchorSYSDUMPAUXTHREADS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_dump_aux_threads</b><br/>
+<pre>
+Dumps callstacks of other threads in case of a crash
+</pre></div></div>
+
+{anchor:AnchorSYSDUMPCVARS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_dump_cvars</b><br/>
+<pre>
+Dump all cvars to file
+</pre></div></div>
+
+{anchor:AnchorSYSDUMPTYPE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_dump_type</b><br/>
+<pre>
+Specifies type of crash dump to create - see MINIDUMP_TYPE in dbghelp.h for full list of values
+0: Do not create a minidump (not valid if using CrashRpt)
+1: Create a small minidump (stacktrace)
+2: Create a medium minidump (+ some variables)
+3: Create a full minidump (+ all memory)
+
+</pre></div></div>
+
+{anchor:AnchorSYSENABLEBUDGETMONITORING}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_enable_budgetmonitoring</b><br/>
+<pre>
+Enables budget monitoring. Use #System.SetBudget( sysMemLimitInMB, videoMemLimitInMB,
+frameTimeLimitInMS, soundChannelsPlaying ) or sys_budget_sysmem, sys_budget_videomem
+or sys_budget_fps to set budget limits.
+</pre></div></div>
+
+{anchor:AnchorSYSENABLECRASHHANDLER}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_enable_crash_handler</b><br/>
+<pre>
+Enable/Disable crash handler (PC only)
+</pre></div></div>
+
+{anchor:AnchorSYSENTITIES}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_entities</b><br/>
+<pre>
+Enables Entities Update
+</pre></div></div>
+
+{anchor:AnchorSYSERRORDEBUGBREAK}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_error_debugbreak</b><br/>
+<pre>
+__debugbreak() if a VALIDATOR_ERROR_DBGBREAK message is hit
+</pre></div></div>
+
+{anchor:AnchorSYSFILESYSTEMCASESENSITIVITY}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_filesystemCaseSensitivity</b><br/>
+<pre>
+0 = Ignore letter casing mismatches, 1 = Show warning on mismatch, 2 = Show error on mismatch
+</pre></div></div>
+
+{anchor:AnchorSYSFIRSTLAUNCH}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_firstlaunch</b><br/>
+<pre>
+Indicates that the game was run for the first time.
+</pre></div></div>
+
+{anchor:AnchorSYSFLASH}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_flash</b><br/>
+<pre>
+Enables/disables execution of flash files.
+</pre></div></div>
+
+{anchor:AnchorSYSFLASHADDRESSSPACE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_flash_address_space</b><br/>
+<font color="#808080">REQUIRE_APP_RESTART</font></p>
+<pre>
+Specifies the size (in kilo bytes) of the address space used for flash objects.
+
+</pre></div></div>
+
+{anchor:AnchorSYSFLASHALLOWRESETMESHCACHE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_flash_allow_reset_mesh_cache</b><br/>
+<pre>
+Allow programmatic mesh cache resets.
+</pre></div></div>
+
+{anchor:AnchorSYSFLASHCHECKFILEMODTIME}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_flash_check_filemodtime</b><br/>
+<pre>
+Respect file modification time for Flash internal resource sharing.
+Cached resources with same filepath but different file modification time are treated as unique entities.
+</pre></div></div>
+
+{anchor:AnchorSYSFLASHCURVETESSERROR}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_flash_curve_tess_error</b><br/>
+<pre>
+Controls curve tessellation. Larger values result in coarser, more angular curves.
+</pre></div></div>
+
+{anchor:AnchorSYSFLASHDEBUGDRAW}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_flash_debugdraw</b><br/>
+<pre>
+Enables debug drawing of Flash assets (1). Canvas area is drawn in bright green.
+Also draw masks (2).
+</pre></div></div>
+
+{anchor:AnchorSYSFLASHDEBUGLOG}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_flash_debuglog</b><br/>
+{warning}TODO{warning}
+</div></div>
+
+{anchor:AnchorSYSFLASHEDGEAA}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_flash_edgeaa</b><br/>
+<pre>
+Enables/disables edge anti-aliased rendering of flash files.
+</pre></div></div>
+
+{anchor:AnchorSYSFLASHLOGOPTIONS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_flash_log_options</b><br/>
+<pre>
+Enables logging of several flash related aspects (add them to combine logging)...
+1) Flash loading                                                       : 1
+2) Flash actions script execution                                      : 2
+3) Flash related high-level calls inspected by the profiler (flash.log): 4
+   Please note that for (3) the following cvars apply:
+   * sys_flash_info
+   * sys_flash_info_peak_exclude
+</pre></div></div>
+
+{anchor:AnchorSYSFLASHMIPMAPS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_flash_mipmaps</b><br/>
+<pre>
+Enables/disables mipmap support for flash ui icons
+</pre></div></div>
+
+{anchor:AnchorSYSFLASHRESETMESHCACHE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_flash_reset_mesh_cache</b><br/>
+<pre>
+Reset mesh cache through console (once).
+</pre></div></div>
+
+{anchor:AnchorSYSFLASHSTATICPOOLSIZE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_flash_static_pool_size</b><br/>
+<font color="#808080">REQUIRE_APP_RESTART</font></p>
+<pre>
+Specifies the size (in kb) of the static memory pool for flash objects.
+Set to zero to turn it off and use a dynamic pool instead.
+</pre></div></div>
+
+{anchor:AnchorSYSFLASHSTEREOMAXPARALLAX}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_flash_stereo_maxparallax</b><br/>
+<pre>
+Maximum parallax when viewing Flash content in stereo 3D
+</pre></div></div>
+
+{anchor:AnchorSYSFLASHUSEARENAS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_flash_use_arenas</b><br/>
+<pre>
+Enables creation of Flash asset instances through designated memory arenas.
+</pre></div></div>
+
+{anchor:AnchorSYSFLASHVIDEOSOUNDVOLUME}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_flash_video_soundvolume</b><br/>
+<pre>
+Sets volume of video's main sound track(0..1). Has no effect if video support is not compiled in.
+</pre></div></div>
+
+{anchor:AnchorSYSFLASHVIDEOSUBAUDIOVOLUME}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_flash_video_subaudiovolume</b><br/>
+<pre>
+Sets volume of video's sub audio sound track (0..1). Has no effect if video support is not compiled in.
+</pre></div></div>
+
+{anchor:AnchorSYSFLASHWARNINGLEVEL}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_flash_warning_level</b><br/>
+<pre>
+Sets verbosity level for CryEngine related warnings...
+0) Omit warning
+1) Log warning
+2) Log warning and display message box
+</pre></div></div>
+
+{anchor:AnchorSYSFORCEINSTALLTOHDDMODE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_force_installtohdd_mode</b><br/>
+<pre>
+Forces install to HDD mode even when doing DVD emulation
+</pre></div></div>
+
+{anchor:AnchorSYSGAMEFOLDER}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_game_folder</b><br/>
+<font color="#808080">REQUIRE_APP_RESTART</font></p>
+<pre>
+Specifies the game folder to read all data from. Can be fully pathed for external folders or relative path for folders inside the root.
+</pre></div></div>
+
+{anchor:AnchorSYSGAMENAME}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_game_name</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Specifies the name to be displayed in the Launcher window title bar
+</pre></div></div>
+
+{anchor:AnchorSYSHIGHRESTIMER}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_highrestimer</b><br/>
+<font color="#808080">REQUIRE_APP_RESTART</font></p>
+<pre>
+Enables high resolution system timer.
+</pre></div></div>
+
+{anchor:AnchorSYSIME}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_ime</b><br/>
+<font color="#808080">REQUIRE_APP_RESTART</font></p>
+<pre>
+0 = IME disabled, 1 = IME enabled (if supported)
+</pre></div></div>
+
+{anchor:AnchorSYSINITPRELOADPACKS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_initpreloadpacks</b><br/>
+<pre>
+Specifies the paks for an engine initialization
+</pre></div></div>
+
+{anchor:AnchorSYSINTROMOVIESDURINGINIT}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_intromoviesduringinit</b><br/>
+<pre>
+Render the intro movies during game initialization
+</pre></div></div>
+
+{anchor:AnchorSYSJOBSYSTEMDUMPJOBLIST}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_job_system_dump_job_list</b><br/>
+<pre>
+Show a list of all registered job in the console
+</pre></div></div>
+
+{anchor:AnchorSYSJOBSYSTEMENABLE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_job_system_enable</b><br/>
+<pre>
+Enable the JobSystem.
+Usage: sys_job_system_enable 0/1
+0: The Jobsystem is disabled, each job is executed in its invoking thread.
+1: The JobSystem is enabled, each job is invoked in one of the worker threads.
+</pre></div></div>
+
+{anchor:AnchorSYSJOBSYSTEMFILTER}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_job_system_filter</b><br/>
+<pre>
+Filters a Job.
+Usage: sys_job_system_filter name1,name2,..
+Where 'name' refers to the exact name of the job, 0 disables it
+More than one job can be specified by using a comma separated list
+</pre></div></div>
+
+{anchor:AnchorSYSJOBSYSTEMMAXWORKER}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_job_system_max_worker</b><br/>
+<pre>
+Sets the number of threads to use for the job systemDefaults to 4 on consoles and 8 threads an PCSet to 0 to create as many threads as cores are available
+</pre></div></div>
+
+{anchor:AnchorSYSJOBSYSTEMPROFILER}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_job_system_profiler</b><br/>
+<pre>
+Enable the job system profiler.
+Usage: sys_job_system_profiler <value>
+0: Disable the profiler
+1: Show the full profiler
+2: Show only the execution graph
+
+</pre></div></div>
+
+{anchor:AnchorSYSJOBSYSTEMWORKERBOOSTENABLED}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_job_system_worker_boost_enabled</b><br/>
+<pre>
+Kicks off anadditional worker thread when the Main/Render-Thread have to wait on a job state
+</pre></div></div>
+
+{anchor:AnchorSYSKEYBOARD}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_keyboard</b><br/>
+<pre>
+Enables keyboard.
+Usage: sys_keyboard [0/1]
+Default is 1 (on).
+</pre></div></div>
+
+{anchor:AnchorSYSKEYBOARDBREAK}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_keyboard_break</b><br/>
+<pre>
+Enables keyboard break handler
+</pre></div></div>
+
+{anchor:AnchorSYSLIMITPHYSTHREADCOUNT}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_limit_phys_thread_count</b><br/>
+<pre>
+Limits p_num_threads to physical CPU count - 1
+</pre></div></div>
+
+{anchor:AnchorSYSLIVECREATE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_livecreate</b><br/>
+<font color="#808080">REQUIRE_APP_RESTART</font></p>
+<pre>
+Enable/disable LiveCreate. Values: 0-disabled, use Null implementation, 1-fully enabled, 2-disabled (but initialized)
+</pre></div></div>
+
+{anchor:AnchorSYSLOADFRONTENDSHADERCACHE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_LoadFrontendShaderCache</b><br/>
+<pre>
+Load frontend shader cache (on/off)
+</pre></div></div>
+
+{anchor:AnchorSYSLOCALIZATIONFOLDER}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_localization_folder</b><br/>
+<pre>
+Sets the folder where to look for localized data.
+This cvar allows for backwards compatibility so localized data under the game folder can still be found.
+Usage: sys_localization_folder <folder name>
+Default: Localization
+
+</pre></div></div>
+
+{anchor:AnchorSYSLOCALIZATIONPAKSUFFIX}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_localization_pak_suffix</b><br/>
+<pre>
+Suffix added to the language name to form the filename of the localization pak.
+Default is _xml
+</pre></div></div>
+
+{anchor:AnchorSYSLOGALLOCATIONS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_logallocations</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Save allocation call stack
+</pre></div></div>
+
+{anchor:AnchorSYSLVLRESFINALSTEP}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_LvlRes_finalstep</b><br/>
+<pre>
+to combine all recorded level resources and create final stripped build (pass directory name as parameter)
+</pre></div></div>
+
+{anchor:AnchorSYSLVLRESFINDUNUSED}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_LvlRes_findunused</b><br/>
+<pre>
+find unused level resources
+</pre></div></div>
+
+{anchor:AnchorSYSMAXSTEP}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_max_step</b><br/>
+<pre>
+Specifies the maximum physics step in a separate thread
+</pre></div></div>
+
+{anchor:AnchorSYSMAXFPS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_MaxFPS</b><br/>
+<pre>
+Limits the frame rate to specified number n (if n>0 and if vsync is disabled).
+ 0 = on PC if vsync is off auto throttles fps while in menu or game is paused (default)
+-1 = off
+</pre></div></div>
+
+{anchor:AnchorSYSMAXTIMESTEPFORMOVIESYSTEM}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_maxTimeStepForMovieSystem</b><br/>
+<pre>
+Caps the time step for the movie system so that a cut-scene won't be jumped in the case of an extreme stall.
+</pre></div></div>
+
+{anchor:AnchorSYSMEMORYDEBUG}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_memory_debug</b><br/>
+<pre>
+Enables to activate low memory situation is specific places in the code (argument defines which place), 0=off
+</pre></div></div>
+
+{anchor:AnchorSYSMEMORYDEADLISTSIZE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_MemoryDeadListSize</b><br/>
+<font color="#808080">REQUIRE_APP_RESTART</font></p>
+<pre>
+Keep upto size bytes in a "deadlist" of allocations to assist in capturing tramples
+</pre></div></div>
+
+{anchor:AnchorSYSMENUPRELOADPACKS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_menupreloadpacks</b><br/>
+<pre>
+Specifies the paks for a main menu loading
+</pre></div></div>
+
+{anchor:AnchorSYSMINSTEP}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_min_step</b><br/>
+<pre>
+Specifies the minimum physics step in a separate thread
+</pre></div></div>
+
+{anchor:AnchorSYSNOCRASHDIALOG}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_no_crash_dialog</b><br/>
+{warning}TODO{warning}
+</div></div>
+
+{anchor:AnchorSYSNOMOUSE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_NoMouse</b><br/>
+<font color="#808080">DUMPTODISK, REQUIRE_APP_RESTART</font></p>
+<pre>
+Disable the mouse (in-game, not applicable to menus) and do not confine the mouse to the window (in fullscreen)Usage: sys_MouseConfined [0/1] 0=mouse is enabled in-game and confined  1=mouse is disabled in-game and not confined
+Default is 0 [off]
+</pre></div></div>
+
+{anchor:AnchorSYSNOUPDATE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_noupdate</b><br/>
+<pre>
+Toggles updating of system with sys_script_debugger.
+Usage: sys_noupdate [0/1]
+Default is 0 (system updates during debug).
+</pre></div></div>
+
+{anchor:AnchorSYSPAKDISABLENONLEVELRELATEDPAKS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_PakDisableNonLevelRelatedPaks</b><br/>
+<pre>
+Disables all paks that are not required by specific level; This is used with per level splitted assets.
+</pre></div></div>
+
+{anchor:AnchorSYSPAKINMEMORYSIZELIMIT}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_PakInMemorySizeLimit</b><br/>
+<pre>
+Individual pak size limit for being loaded into memory (MB)
+</pre></div></div>
+
+{anchor:AnchorSYSPAKLOADCACHE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_PakLoadCache</b><br/>
+<pre>
+Load in memory paks from _LoadCache folder
+</pre></div></div>
+
+{anchor:AnchorSYSPAKLOADMODEPAKS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_PakLoadModePaks</b><br/>
+<pre>
+Load mode switching paks from modes folder
+</pre></div></div>
+
+{anchor:AnchorSYSPAKLOGINVALIDFILEACCESS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_PakLogInvalidFileAccess</b><br/>
+<pre>
+Log synchronous file access when in game
+</pre></div></div>
+
+{anchor:AnchorSYSPAKLOGMISSINGFILES}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_PakLogMissingFiles</b><br/>
+<pre>
+If non-0, missing file names go to mastercd/MissingFilesX.log.
+1) only resulting report
+2) run-time report is ON, one entry per file
+3) full run-time report
+</pre></div></div>
+
+{anchor:AnchorSYSPAKMESSAGEINVALIDFILEACCESS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_PakMessageInvalidFileAccess</b><br/>
+<pre>
+Message Box synchronous file access when in game
+</pre></div></div>
+
+{anchor:AnchorSYSPAKPRIORITY}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_PakPriority</b><br/>
+<font color="#808080">READONLY</font></p>
+<pre>
+If set to 1, tells CryPak to try to open the file in pak first, then go to file system
+</pre></div></div>
+
+{anchor:AnchorSYSPAKREADSLICE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_PakReadSlice</b><br/>
+<pre>
+If non-0, means number of kilobytes to use to read files in portions. Should only be used on Win9x kernels
+</pre></div></div>
+
+{anchor:AnchorSYSPAKSAVEFASTLOADRESOURCELIST}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_PakSaveFastLoadResourceList</b><br/>
+<pre>
+Save resource list during initial loading
+</pre></div></div>
+
+{anchor:AnchorSYSPAKSAVELEVELRESOURCELIST}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_PakSaveLevelResourceList</b><br/>
+<pre>
+Save resource list when loading level
+</pre></div></div>
+
+{anchor:AnchorSYSPAKSAVEMENUCOMMONRESOURCELIST}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_PakSaveMenuCommonResourceList</b><br/>
+<pre>
+Save resource list during front end menu flow
+</pre></div></div>
+
+{anchor:AnchorSYSPAKSAVETOTALRESOURCELIST}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_PakSaveTotalResourceList</b><br/>
+<pre>
+Save resource list
+</pre></div></div>
+
+{anchor:AnchorSYSPAKSTREAMCACHE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_PakStreamCache</b><br/>
+<pre>
+Load in memory paks for faster streaming (cgf_cache.pak,dds_cache.pak)
+</pre></div></div>
+
+{anchor:AnchorSYSPAKTOTALINMEMORYSIZELIMIT}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_PakTotalInMemorySizeLimit</b><br/>
+<pre>
+Total limit (in MB) for all in memory paks
+</pre></div></div>
+
+{anchor:AnchorSYSPAKVALIDATEFILEHASH}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_PakValidateFileHash</b><br/>
+<pre>
+Validate file hashes in pak files for collisions
+</pre></div></div>
+
+{anchor:AnchorSYSPHYSICS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_physics</b><br/>
+<pre>
+Enables Physics Update
+</pre></div></div>
+
+{anchor:AnchorSYSPHYSICSENABLEMT}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_physics_enable_MT</b><br/>
+<pre>
+Specifies if the physics thread should run in parallel to the main thread
+</pre></div></div>
+
+{anchor:AnchorSYSPROJECT}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_project</b><br/>
+<pre>
+Specifies which project to load.
+Loads from the engine root if relative path, otherwise full paths are allowed to allow out-of-engine projects
+Has no effect if -project switch is used!
+</pre></div></div>
+
+{anchor:AnchorSYSRESTORESPEC}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_RestoreSpec</b><br/>
+<pre>
+Restore or test the cvar settings of game specific spec settings,
+'test*' and 'info' log to the log file only
+Usage: sys_RestoreSpec [test|test*|apply|info]
+</pre></div></div>
+
+{anchor:AnchorSYSROOT}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_root</b><br/>
+<font color="#808080">READONLY</font></p>
+{warning}TODO{warning}
+</div></div>
+
+{anchor:AnchorSYSSCALE3DMOUSETRANSLATION}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_scale3DMouseTranslation</b><br/>
+<pre>
+Scales translation speed of supported 3DMouse devices.
+</pre></div></div>
+
+{anchor:AnchorSYSSCALE3DMOUSEYPR}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_Scale3DMouseYPR</b><br/>
+<pre>
+Scales rotation speed of supported 3DMouse devices.
+</pre></div></div>
+
+{anchor:AnchorSYSSCHEMATYCPLUGIN}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_SchematycPlugin</b><br/>
+<font color="#808080">REQUIRE_APP_RESTART</font></p>
+<pre>
+Set whether default Schematyc and/or experimental plugin is loaded
+0 = Both plugins
+1 = Loads default Schematyc plugin only
+2 = Loads experimental Schematyc plugin only
+</pre></div></div>
+
+{anchor:AnchorSYSSCREENSAVERALLOWED}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_screensaver_allowed</b><br/>
+<pre>
+Specifies if screen saver is allowed to start up while the game is running.
+</pre></div></div>
+
+{anchor:AnchorSYSSIMULATETASK}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_SimulateTask</b><br/>
+<pre>
+Simulate a task in System:Update which takes X ms
+</pre></div></div>
+
+{anchor:AnchorSYSSPEC}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_spec</b><br/>
+<pre>
+Tells the system cfg spec. (0=custom, 1=low, 2=med, 3=high, 4=very high, 5=Xbox One, 6=Xbox One X, 7=PS4)
+</pre></div></div>
+
+{anchor:AnchorSYSSPECFULL}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_spec_full</b><br/>
+<pre>
+Console variable group to apply settings to multiple variables
+
+sys_spec_full [1/2/3/4/5/6/7/8/default] [current]:
+ ... sys_spec_GameEffects = 1/2/3/4/5/6/7/8/3 [2]
+ ... sys_spec_ObjectDetail = 1/2/3/4/5/6/7/8/3 [2]
+ ... sys_spec_Particles = 1/2/3/4/5/6/7/8/3 [2]
+ ... sys_spec_Physics = 1/2/3/4/5/6/7/8/3 [2]
+ ... sys_spec_PostProcessing = 1/2/3/4/5/6/7/8/3 [2]
+ ... sys_spec_Shading = 1/2/3/4/5/6/7/8/3 [2]
+ ... sys_spec_Shadows = 1/2/3/4/5/6/7/8/3 [2]
+ ... sys_spec_Sound = 1/2/3/4/5/6/7/8/3 [2]
+ ... sys_spec_Texture = 1/2/3/4/5/6/7/8/3 [2]
+ ... sys_spec_VolumetricEffects = 1/2/3/4/5/6/7/8/3 [2]
+ ... sys_spec_Water = 1/2/3/4/5/6/7/8/3 [2]
+ ... sys_spec_light = 1/2/3/4/5/6/7/8/3 [2]
+
+</pre></div></div>
+
+{anchor:AnchorSYSSPECGAMEEFFECTS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_spec_gameeffects</b><br/>
+<pre>
+Console variable group to apply settings to multiple variables
+
+sys_spec_gameeffects [3/default] [current]:
+ ... mfx_Timeout = 0.01/0.01 [0.01]
+
+</pre></div></div>
+
+{anchor:AnchorSYSSPECLIGHT}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_spec_light</b><br/>
+<pre>
+Console variable group to apply settings to multiple variables
+
+sys_spec_light [3/default] [current]:
+
+</pre></div></div>
+
+{anchor:AnchorSYSSPECOBJECTDETAIL}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_spec_objectdetail</b><br/>
+<pre>
+Console variable group to apply settings to multiple variables
+
+sys_spec_objectdetail [1/2/3/4/5/6/7/8/default] [current]:
+ ... ca_AttachmentCullingRation = 400/1500/1500/1500/300/1500/300/1500/1500 [1500]
+ ... e_DecalsLifeTimeScale = 1/2/2/2/2/2/2/2/2 [2]
+ ... e_DecalsOverlapping = 1/1/1/1/1/1/1/1/1 [1]
+ ... e_LodMin = 0/0/0/0/0/0/0/0/0 [0]
+ ... e_LodRatio = 10/15/20/40/15/20/15/20/20 [15]
+ ... e_MaxViewDistSpecLerp = 0.5/1/1/1/1/1/1/1/1 [1]
+ ... e_MergedMeshesInstanceDist = 1.0/1.0/1.0/2.0/1.0/1.0/8.0/8.0/1.0 [1]
+ ... e_MergedMeshesPool = 8192/8192/8192/16384/8192/8192/8192/8192/8192 [8192]
+ ... e_ObjQuality = 1/2/3/4/2/3/2/3/3 [2]
+ ... e_OcclusionCullingViewDistRatio = 1/1/1/1/1/1/1/1/1 [1]
+ ... e_TerrainOcclusionCullingMaxDist = 130/200/200/200/200/200/200/200/200 [200]
+ ... e_Tessellation = 0/0/0/1/0/0/0/0/0 [0]
+ ... e_VegetationMinSize = 0.5/0/0/0/0/0/0/0/0 [0]
+ ... e_ViewDistMin = 10/10/10/10/10/10/10/10/10 [10]
+ ... e_ViewDistRatio = 50/75/100/125/75/100/75/100/100 [75]
+ ... e_ViewDistRatioCustom = 60/100/100/125/100/100/100/100/100 [100]
+ ... e_ViewDistRatioDetail = 25/35/100/125/35/100/35/100/100 [35]
+ ... e_ViewDistRatioLights = 25/50/50/75/50/50/50/50/50 [50]
+ ... e_ViewDistRatioVegetation = 50/75/100/125/75/100/75/100/100 [75]
+ ... es_DebrisLifetimeScale = 0.6/0.8/1/1/0.8/1/0.8/1/1 [0.8]
+ ... r_DisplayInfoTargetDrawCalls = 2000/2000/2000/2000/2000/2000/2000/2000/2000 [2000]
+ ... r_DisplayInfoTargetPolygons = 1500000/1500000/1500000/1500000/1500000/1500000/1500000/1500000/1500000 [1500000]
+ ... r_DrawNearZRange = 0.12/0.12/0.12/0.08/0.12/0.12/0.12/0.12/0.12 [0.12]
+ ... r_FlaresTessellationRatio = 0.25/1/1/1/1/1/1/1/1 [1]
+ ... r_SilhouettePOM = 0/0/0/1/0/0/0/0/0 [0]
+ ... sys_flash_curve_tess_error = 4/2/2/2/2/2/2/2/2 [2]
+
+</pre></div></div>
+
+{anchor:AnchorSYSSPECPARTICLES}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_spec_particles</b><br/>
+<pre>
+Console variable group to apply settings to multiple variables
+
+sys_spec_particles [1/2/3/4/5/6/7/8/default] [current]:
+ ... e_ParticlesCollisions = 2/3/3/3/3/3/3/3/3 [3]
+ ... e_ParticlesMaxScreenFill = 32/64/128/160/32/32/32/32/128 [64]
+ ... e_ParticlesMinDrawPixels = 1.5/1/1/1/1.5/1.5/1.5/1.5/1 [1]
+ ... e_ParticlesQuality = 2/3/4/4/1/1/7/7/4 [3]
+ ... r_ParticlesHalfRes = 1/0/0/0/0/0/0/0/0 [0]
+ ... r_ParticlesTessellation = 0/1/1/1/1/1/0/0/1 [1]
+
+</pre></div></div>
+
+{anchor:AnchorSYSSPECPHYSICS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_spec_physics</b><br/>
+<pre>
+Console variable group to apply settings to multiple variables
+
+sys_spec_physics [1/3/5/6/7/8/default] [current]:
+ ... e_CullVegActivation = 30/50/30/30/30/30/50 [50]
+ ... e_FoliageWindActivationDist = 10/25/10/10/10/10/25 [25]
+ ... e_PhysOceanCell = 1/0.5/1/1/1/1/0.5 [0.5]
+ ... e_PhysProxyTriLimit = 10000/10000/10000/10000/10000/10000/10000 [10000]
+ ... es_MaxPhysDist = 50/100/50/50/50/50/100 [100]
+ ... es_MaxPhysDistInvisible = 15/25/15/15/15/15/25 [25]
+ ... g_breakage_particles_limit = 80/160/80/80/80/80/160 [160]
+ ... g_tree_cut_reuse_dist = 0.35/0/0.35/0.35/0.35/0.35/0 [0]
+ ... p_max_MC_iters = 4000/6000/4000/4000/4000/4000/6000 [6000]
+ ... p_max_object_splashes = 3/3/3/3/3/3/3 [3]
+ ... p_max_substeps = 2/5/2/2/2/2/5 [5]
+ ... p_max_substeps_large_group = 5/5/5/5/5/5/5 [5]
+ ... p_num_bodies_large_group = 100/100/100/100/100/100/100 [100]
+ ... p_splash_dist0 = 7/7/7/7/7/7/7 [7]
+ ... p_splash_dist1 = 30/30/30/30/30/30/30 [30]
+ ... p_splash_force0 = 10/10/10/10/10/10/10 [10]
+ ... p_splash_force1 = 100/100/100/100/100/100/100 [100]
+ ... p_splash_vel0 = 4.5/4.5/4.5/4.5/4.5/4.5/4.5 [0.5]
+ ... p_splash_vel1 = 10/10/10/10/10/10/10 [10]
+ ... v_vehicle_quality = 4/4/4/4/4/4/4 [4]
+
+</pre></div></div>
+
+{anchor:AnchorSYSSPECPOSTPROCESSING}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_spec_postprocessing</b><br/>
+<pre>
+Console variable group to apply settings to multiple variables
+
+sys_spec_postprocessing [1/2/3/4/5/6/7/8/default] [current]:
+ ... q_ShaderHDR = 1/1/2/3/1/1/1/1/2 [1]
+ ... q_ShaderPostProcess = 1/1/2/3/1/1/1/1/2 [1]
+ ... r_ChromaticAberration = 0/0/0/0/0/0/0/0/0 [0]
+ ... r_ColorGrading = 2/2/2/2/2/2/2/2/2 [2]
+ ... r_ColorGradingChartsCache = 4/0/0/0/4/4/4/4/0 [0]
+ ... r_DepthOfField = 1/2/2/2/0/2/2/2/2 [2]
+ ... r_DepthOfFieldDilation = 0/0/0/0/0/0/0/0/0 [0]
+ ... r_Flares = 0/0/1/1/1/1/1/1/1 [0]
+ ... r_HDRBrightLevel = 1.0/1.0/1.0/1.0/1.0/1.0/1.0/1.0/1.0
+ ... r_HDRRendering = 1/1/1/1/1/1/1/1/1
+ ... r_MotionBlurMaxViewDist = 16/32/32/32/16/16/16/16/32 [32]
+ ... r_MotionBlurQuality = 0/1/1/2/0/0/0/0/1 [1]
+ ... r_MotionBlurShutterSpeed = 125/125/125/125/125/125/125/125/125 [125]
+ ... r_PostProcessHUD3DCache = 2/2/0/0/2/2/2/2/0 [2]
+ ... r_RainMaxViewDist_Deferred = 40/100/150/150/40/40/40/40/150 [100]
+ ... r_Sharpening = 0/0/0/0/0/0/0/0/0 [0]
+ ... r_SunShafts = 2/2/2/2/2/2/2/2/2 [0]
+ ... r_TranspDepthFixup = 0/1/1/1/1/1/1/1/1 [1]
+
+</pre></div></div>
+
+{anchor:AnchorSYSSPECQUALITY}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_spec_quality</b><br/>
+<pre>
+Console variable group to apply settings to multiple variables
+
+sys_spec_quality [1/2/3/4/5/6/7/8/default] [current]:
+ ... q_Renderer = 1/1/2/3/1/1/1/1/2 [1]
+ ... q_ShaderFX = 1/1/2/3/1/1/1/1/2 [1]
+ ... q_ShaderGeneral = 1/1/2/3/1/1/1/1/2 [1]
+ ... q_ShaderGlass = 1/1/2/3/1/1/1/1/2 [1]
+ ... q_ShaderIce = 1/1/2/3/1/1/1/1/2 [1]
+ ... q_ShaderMetal = 1/1/2/3/1/1/1/1/2 [1]
+ ... q_ShaderShadow = 1/1/2/3/1/1/1/3/2 [1]
+ ... q_ShaderSky = 1/1/2/3/1/1/1/1/2
+ ... q_ShaderTerrain = 1/1/2/3/1/1/1/1/2 [1]
+ ... q_ShaderVegetation = 1/1/2/3/1/1/1/1/2 [1]
+
+</pre></div></div>
+
+{anchor:AnchorSYSSPECSHADING}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_spec_shading</b><br/>
+<pre>
+Console variable group to apply settings to multiple variables
+
+sys_spec_shading [1/2/3/4/5/6/7/8/default] [current]:
+ ... e_DynamicLightsMaxEntityLights = 7/11/16/16/7/7/7/7/16 [11]
+ ... e_LightVolumes = 1/1/1/1/1/1/1/1/1 [1]
+ ... e_SkyUpdateRate = 0.5/1/1/1/1/1/1/1/1 [1]
+ ... e_Sun = 0/0/0/0/0/0/0/0/0 [0]
+ ... e_VegetationUseTerrainColor = 1/1/1/1/1/1/1/1/1 [1]
+ ... e_svoTI_PointLightsMaxDistance = 60/60/60/60/60/60/60/60/60 [60]
+ ... e_svoTI_RsmConeMaxLength = 4/6/8/12/2/2/2/2/8 [6]
+ ... e_svoTI_RsmUseColors = 0/1/1/1/0/0/0/0/1 [1]
+ ... e_svoti_LowSpecMode = 6/4/3/2/5/5/5/5/3 [4]
+ ... r_DeferredShadingSSS = 0/1/1/1/0/0/0/0/1 [1]
+ ... r_DeferredShadingTiledHairQuality = 0/1/1/2/1/1/1/1/1 [1]
+ ... r_DetailDistance = 4/8/8/8/4/4/4/4/8 [8]
+ ... r_EnvTexUpdateInterval = 0.075/0.05/0.05/0.05/0.05/0.05/0.05/0.05/0.05 [0.05]
+ ... r_HDREyeAdaptationSpeed = 3.5/3.5/3.5/3.5/3.5/3.5/3.5/3.5/3.5 [100]
+ ... r_Refraction = 1/1/1/1/1/1/1/1/1 [1]
+ ... r_SSReflHalfRes = 1/1/1/0/1/1/1/1/1 [1]
+ ... r_SSReflections = 0/0/0/0/0/0/0/0/0 [0]
+ ... r_SunShafts = 0/0/0/0/0/0/0/0/0 [0]
+ ... r_deferredShadingFilterGBuffer = 0/0/0/0/0/0/0/0/0 [0]
+ ... r_ssdo = 0/1/1/1/1/1/1/1/1 [1]
+ ... r_ssdoAmountAmbient = 1/1/1/1/1/1/1/1/1 [1]
+ ... r_ssdoAmountDirect = 1/1/1/1/1/1/1/1/1 [1]
+ ... r_ssdoHalfRes = 2/2/2/2/2/2/2/2/2 [2]
+ ... r_ssdoRadius = 3/3/3/3/3/3/3/3/3 [3]
+ ... r_ssdoRadiusMax = 0.5/0.5/0.5/0.5/0.5/0.5/0.5/0.5/0.5 [0.5]
+ ... r_ssdoRadiusMin = 0.03/0.03/0.03/0.03/0.03/0.03/0.03/0.03/0.03 [0.03]
+ ... sys_flash_edgeaa = 1/1/1/1/1/1/1/1/1 [1]
+ ... sys_spec_Quality = 1/2/3/4/3/3/3/3/3 [2]
+
+</pre></div></div>
+
+{anchor:AnchorSYSSPECSHADOWS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_spec_shadows</b><br/>
+<pre>
+Console variable group to apply settings to multiple variables
+
+sys_spec_shadows [1/2/3/4/5/6/7/8/default] [current]:
+ ... e_GsmLodsNum = 4/5/5/5/3/3/3/3/5 [5]
+ ... e_GsmRange = 3/3/3/3/3/3/3/3/3 [3]
+ ... e_ObjShadowCastSpec = 1/2/3/4/5/6/1/1/3 [2]
+ ... e_ParticlesShadows = 0/1/1/1/1/1/1/1/1 [1]
+ ... e_Shadows = 0/1/1/1/1/1/1/1/1 [1]
+ ... e_ShadowsBlendCascades = 0/1/1/1/1/1/1/1/1 [1]
+ ... e_ShadowsCastViewDistRatio = 0.8/1/1/1/0.8/0.8/0.8/0.8/1 [1]
+ ... e_ShadowsLodBiasFixed = 1/0/0/0/1/1/1/1/0 [0]
+ ... e_ShadowsMaxTexRes = 512/1024/1024/1024/512/1024/512/1024/1024 [1024]
+ ... e_ShadowsPoolSize = 4096/4096/4096/4096/1024/2048/1024/2048/4096 [4096]
+ ... e_ShadowsResScale = 4/4/4/4/4/4/4/4/4 [4]
+ ... e_ShadowsTessellateCascades = 1/1/1/1/1/1/1/1/1 [1]
+ ... e_ShadowsTessellateDLights = 0/0/0/0/0/0/0/0/0 [0]
+ ... e_ShadowsUpdateViewDistRatio = 256/256/256/256/256/256/256/256/256 [256]
+ ... r_DrawNearShadows = 1/1/1/1/1/1/1/1/1 [1]
+ ... r_FogShadows = 0/2/2/1/2/2/2/2/2 [2]
+ ... r_FogShadowsWater = 0/0/0/1/0/0/0/0/0 [0]
+ ... r_ShadowJittering = 1/1/2.5/2.5/1/1/1/1/2.5 [1]
+ ... r_ShadowPoolMaxFrames = 30/30/30/30/30/30/30/30/30 [30]
+ ... r_ShadowPoolMaxTimeslicedUpdatesPerFrame = 100/100/100/100/100/100/100/100/100 [100]
+ ... r_ShadowsCache = 4/4/4/5/4/4/4/4/4 [4]
+ ... r_ShadowsCacheResolutions = 3162,2107,1405,936,312/6324,4214,2810,1872,624/6324,4214,2810,1872,624/4214,2810,1872,624/3162,2107,1405,936,312/3162,2107,1405,936,312/3162,2107,1405,936,312/3162,2107,1405,936,312/6324,4214,2810,1872,624 [6324,4214,2810,1872,624]
+ ... r_ShadowsPCFiltering = 1/1/1/1/1/1/1/1/1 [1]
+
+</pre></div></div>
+
+{anchor:AnchorSYSSPECSOUND}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_spec_sound</b><br/>
+<pre>
+Console variable group to apply settings to multiple variables
+
+sys_spec_sound [3/default] [current]:
+ ... s_ObstructionMaxValue = 0/0
+
+</pre></div></div>
+
+{anchor:AnchorSYSSPECTEXTURE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_spec_texture</b><br/>
+<pre>
+Console variable group to apply settings to multiple variables
+
+sys_spec_texture [1/2/3/4/5/6/7/8/default] [current]:
+ ... r_DynTexAtlasCloudsMaxSize = 24/24/32/32/24/24/24/24/32
+ ... r_DynTexAtlasSpritesMaxSize = 16/16/32/32/16/16/16/16/32
+ ... r_DynTexMaxSize = 128/128/128/128/50/50/50/50/128 [128]
+ ... r_EnvCMResolution = 0/1/2/2/0/0/0/0/2 [1]
+ ... r_EnvTexResolution = 1/2/3/3/1/1/1/1/3 [2]
+ ... r_EnvTexUpdateInterval = 0.075/0.05/0.05/0.05/0.075/0.075/0.075/0.075/0.05 [0.05]
+ ... r_TexAtlasSize = 512/2048/2048/2048/512/512/512/512/2048
+ ... r_TexMaxAnisotropy = 2/8/4/16/4/4/4/4/4 [8]
+ ... r_TexMinAnisotropy = 1/4/2/8/2/2/2/2/2 [4]
+ ... r_TexNoAnisoAlphaTest = 1/0/0/0/0/0/0/0/0 [0]
+ ... r_TexturesStreamingMipBias = -1/-2/-3/-4/2/0/2/0/-3 [-2]
+
+</pre></div></div>
+
+{anchor:AnchorSYSSPECTEXTURERESOLUTION}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_spec_textureresolution</b><br/>
+<pre>
+Console variable group to apply settings to multiple variables
+
+sys_spec_textureresolution [0/1/2/3/4/5/6/7/default] [current]:
+ ... r_TexturesStreamPoolSize = 256/256/512/640/1536/2536/4536/6536/256 [2536]
+ ... r_TexturesStreamingSkipMips = 2/2/1/0/0/0/0/0/2 [0]
+ ... r_TexturesstreamingMinUsableMips = 8/8/8/8/8/8/8/8/8 [8]
+
+</pre></div></div>
+
+{anchor:AnchorSYSSPECVOLUMETRICEFFECTS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_spec_volumetriceffects</b><br/>
+<pre>
+Console variable group to apply settings to multiple variables
+
+sys_spec_volumetriceffects [1/2/3/4/default] [current]:
+ ... e_Clouds = 1/1/1/1/1 [1]
+ ... e_VolumetricFog = 1/1/1/1/1 [1]
+ ... r_Beams = 0/0/1/1/1
+ ... r_VolumetricFogTexScale = 20/10/10/10/10 [10]
+
+</pre></div></div>
+
+{anchor:AnchorSYSSPECWATER}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_spec_water</b><br/>
+<pre>
+Console variable group to apply settings to multiple variables
+
+sys_spec_water [1/2/3/4/5/6/7/8/default] [current]:
+ ... e_WaterOceanFFT = 1/1/1/1/1/1/1/1/1 [1]
+ ... e_WaterTessellationAmount = 1/10/10/10/1/1/1/1/10 [10]
+ ... e_WaterTessellationAmountX = 10/10/10/85/10/10/10/10/10 [10]
+ ... e_WaterTessellationAmountY = 10/10/10/85/10/10/10/10/10 [10]
+ ... e_WaterTessellationSwathWidth = 10/10/10/10/10/10/10/10/10 [10]
+ ... q_ShaderWater = 1/2/2/2/1/2/1/2/2 [2]
+ ... r_WaterReflectionsMinVisiblePixelsUpdate = 0.05/0.05/0.05/0.05/0.05/0.05/0.05/0.05/0.05 [0.05]
+ ... r_WaterTessellationHW = 0/0/0/1/0/0/0/0/0 [0]
+ ... r_WaterUpdateDistance = 1/1/0.2/0.2/1/1/1/1/0.2 [1]
+ ... r_WaterUpdateFactor = 0.1/0.05/0.0/0.0/0.1/0.1/0.1/0.1/0.0 [0.05]
+ ... r_WaterVolumeCaustics = 0/0/0/1/0/0/0/0/0 [0]
+ ... r_WaterVolumeCausticsDensity = 64/128/256/256/64/64/64/64/256 [128]
+ ... r_WaterVolumeCausticsMaxDist = 20/25/35/35/20/20/20/20/35 [25]
+ ... r_WaterVolumeCausticsRes = 384/512/1024/1024/384/384/384/384/1024
+ ... r_WaterVolumeCausticsSnapFactor = 1/1/1/1/1/1/1/1/1 [1]
+
+</pre></div></div>
+
+{anchor:AnchorSYSSPLASHSCREEN}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_splashscreen</b><br/>
+<pre>
+Specifies the path to the splashscreen texture to render at startup
+</pre></div></div>
+
+{anchor:AnchorSYSSSINFO}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_SSInfo</b><br/>
+<pre>
+Show SourceSafe information (Name,Comment,Date) for file errors.Usage: sys_SSInfo [0/1]
+Default is 0 (off)
+</pre></div></div>
+
+{anchor:AnchorSYSSTREAMINGDEBUG}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_streaming_debug</b><br/>
+<pre>
+Enable streaming debug information
+0=off
+1=Streaming Stats
+2=File IO
+3=Request Order
+4=Write to Log
+5=Stats per extension
+
+</pre></div></div>
+
+{anchor:AnchorSYSSTREAMINGDEBUGFILTER}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_streaming_debug_filter</b><br/>
+<pre>
+Set streaming debug information filter.
+0=all
+1=Texture
+2=Geometry
+3=Terrain
+4=Animation
+7=Sound
+8=Shader
+
+</pre></div></div>
+
+{anchor:AnchorSYSSTREAMINGDEBUGFILTERFILENAME}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_streaming_debug_filter_file_name</b><br/>
+<pre>
+Set streaming debug information filter
+</pre></div></div>
+
+{anchor:AnchorSYSSTREAMINGDEBUGFILTERMINTIME}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_streaming_debug_filter_min_time</b><br/>
+<pre>
+Show only slow items.
+</pre></div></div>
+
+{anchor:AnchorSYSSTREAMINGINBLOCKS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_streaming_in_blocks</b><br/>
+<pre>
+Streaming of large files happens in blocks
+</pre></div></div>
+
+{anchor:AnchorSYSSTREAMINGMAXBANDWIDTH}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_streaming_max_bandwidth</b><br/>
+<pre>
+Enables capping of max streaming bandwidth in MB/s
+</pre></div></div>
+
+{anchor:AnchorSYSSTREAMINGMAXFINALIZEPERFRAME}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_streaming_max_finalize_per_frame</b><br/>
+<pre>
+Maximum stream finalizing calls per frame to reduce the CPU impact on main thread (0 to disable)
+</pre></div></div>
+
+{anchor:AnchorSYSSTREAMINGMEMORYBUDGET}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_streaming_memory_budget</b><br/>
+<pre>
+Temp memory streaming system can use in KB
+</pre></div></div>
+
+{anchor:AnchorSYSSTREAMINGREQUESTSGROUPINGTIMEPERIOD}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_streaming_requests_grouping_time_period</b><br/>
+<pre>
+Streaming requests are grouped by request time and then sorted by disk offset
+</pre></div></div>
+
+{anchor:AnchorSYSSTREAMINGRESETSTATS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_streaming_resetstats</b><br/>
+<pre>
+Reset all the streaming stats
+</pre></div></div>
+
+{anchor:AnchorSYSSTREAMINGUSEOPTICALDRIVETHREAD}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_streaming_use_optical_drive_thread</b><br/>
+<pre>
+Allow usage of an extra optical drive thread for faster streaming from 2 medias
+</pre></div></div>
+
+{anchor:AnchorSYSSYSTEMTIMERRESOLUTION}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_system_timer_resolution</b><br/>
+<pre>
+(Windows only) Value of the system timer resolution in milliseconds (ms)
+</pre></div></div>
+
+{anchor:AnchorSYSTHREADSDUMPTHREADCONFIGLIST}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_threads_dump_thread_config_list</b><br/>
+<pre>
+Show a list of thread "startup" configurations loaded for this platform.
+</pre></div></div>
+
+{anchor:AnchorSYSTRACKVIEW}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_trackview</b><br/>
+<pre>
+Enables TrackView Update
+</pre></div></div>
+
+{anchor:AnchorSYSUNCACHEDSTREAMREADS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_UncachedStreamReads</b><br/>
+<pre>
+Enable stream reads via an uncached file handle
+</pre></div></div>
+
+{anchor:AnchorSYSUPDATEPROFILETIME}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_update_profile_time</b><br/>
+<pre>
+Time to keep updates timings history for.
+</pre></div></div>
+
+{anchor:AnchorSYSUSEMONO}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_use_mono</b><br/>
+<pre>
+Use Mono Framework
+0 = off
+1 = on
+</pre></div></div>
+
+{anchor:AnchorSYSUSEPLATFORMSAVINGAPI}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_usePlatformSavingAPI</b><br/>
+<font color="#808080">REQUIRE_APP_RESTART</font></p>
+<pre>
+Use the platform APIs for saving and loading (complies with TRCs, but allocates lots of memory)
+</pre></div></div>
+
+{anchor:AnchorSYSUSERFOLDER}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_user_folder</b><br/>
+<pre>
+Specifies the name of the user folder inside the 'Users/<username>/Saved Games/' folder, otherwise if left blank the User folder will be stored inside the root.
+</pre></div></div>
+
+{anchor:AnchorSYSVRSUPPORT}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_vr_support</b><br/>
+<pre>
+Specifies if virtual reality (VR) devices should be enabled.
+</pre></div></div>
+
+{anchor:AnchorSYSWARNINGS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_warnings</b><br/>
+<pre>
+Toggles printing system warnings.
+Usage: sys_warnings [0/1]
+Default is 0 (off).
+</pre></div></div>
+
+{anchor:AnchorSYSWER}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_WER</b><br/>
+<pre>
+Enables Windows Error Reporting
+</pre></div></div>
+

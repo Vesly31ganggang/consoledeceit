@@ -1,0 +1,7 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_ParticlesMinPhysicsDynamicBounds</b><br/>
+<pre>
+Min particle PhysicsType to force dynamic bounds computation:
+  0 = never force, 1 = SimpleCollision, 2 = SimplePhysics, 3 = RigidBody
+</pre></div></div>
+

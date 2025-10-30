@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>p_proxy_highlight_range</b><br/>
+<pre>
+Physics proxies with triangle counts >= p_proxy_highlight_threshold+p_proxy_highlight_range will get the maximum highlight
+</pre></div></div>
+

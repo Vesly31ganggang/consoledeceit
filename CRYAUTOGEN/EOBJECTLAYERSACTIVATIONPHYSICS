@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_ObjectLayersActivationPhysics</b><br/>
+<pre>
+Allow game to create/free physics of objects: 0: Disable; 1: All; 2: Water only.
+</pre></div></div>
+

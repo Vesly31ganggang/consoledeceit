@@ -1,0 +1,7 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>VisRegTest</b><br/>
+<pre>
+Run visual regression test.
+Usage: VisRegTest [<name>=test] [<config>=visregtest.xml] [quit=false]
+</pre></div></div>
+

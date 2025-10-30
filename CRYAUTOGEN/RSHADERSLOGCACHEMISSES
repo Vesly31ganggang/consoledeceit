@@ -1,0 +1,9 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ShadersLogCacheMisses</b><br/>
+<pre>
+Log all shader caches misses on HD (both level and global shader cache misses).
+0 = No logging to disk or TTY
+1 = Logging to disk only
+2 = Logging to disk and TTY (default)
+</pre></div></div>
+

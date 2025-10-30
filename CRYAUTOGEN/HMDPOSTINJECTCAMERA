@@ -1,0 +1,9 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>hmd_post_inject_camera</b><br/>
+<pre>
+Reduce latency by injecting updated updated camera at render thread as late as possible before submitting draw calls to GPU
+0 - Disable
+1 - Enable
+
+</pre></div></div>
+

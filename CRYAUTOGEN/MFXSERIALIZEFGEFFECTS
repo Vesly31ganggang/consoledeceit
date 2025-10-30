@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>mfx_SerializeFGEffects</b><br/>
+<pre>
+Serialize Flowgraph based effects. Default: On
+</pre></div></div>
+

@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>hud_subtitles</b><br/>
+<pre>
+Subtitle mode. 0==Off, 1=All, 2=CutscenesOnly
+</pre></div></div>
+

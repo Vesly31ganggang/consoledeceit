@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_LodFaceArea</b><br/>
+<pre>
+Use geometric mean of faces area to compute LOD
+</pre></div></div>
+

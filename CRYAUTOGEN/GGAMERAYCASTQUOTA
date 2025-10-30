@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>g_gameRayCastQuota</b><br/>
+<pre>
+Amount of deferred rays allowed to be cast per frame by Game
+</pre></div></div>
+

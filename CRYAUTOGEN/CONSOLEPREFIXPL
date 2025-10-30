@@ -1,0 +1,1206 @@
+h1. Console Commands and Variables with Prefix PL_
+
+
+| *Possible Flags:* | READONLY, DEPRECATED, DUMPTODISK, REQUIRE_LEVEL_RELOAD, REQUIRE_APP_RESTART, RESTRICTEDMODE |
+
+h3. Alphabetically Sorted
+* [pl_adjustJumpAngleWithFloorNormal|#AnchorPLADJUSTJUMPANGLEWITHFLOORNORMAL]
+* [pl_aim_acceleration_enabled|#AnchorPLAIMACCELERATIONENABLED]
+* [pl_aim_assistance_disabled_atDifficultyLevel|#AnchorPLAIMASSISTANCEDISABLEDATDIFFICULTYLEVEL]
+* [pl_aim_assistance_enabled|#AnchorPLAIMASSISTANCEENABLED]
+* [pl_aim_cloaked_multiplier|#AnchorPLAIMCLOAKEDMULTIPLIER]
+* [pl_aim_near_lookat_target_distance|#AnchorPLAIMNEARLOOKATTARGETDISTANCE]
+* [pl_autoPickupItemsWhenUseHeld|#AnchorPLAUTOPICKUPITEMSWHENUSEHELD]
+* [pl_autoPickupMinTimeBetweenPickups|#AnchorPLAUTOPICKUPMINTIMEBETWEENPICKUPS]
+* [pl_boostedMelee_allowInMP|#AnchorPLBOOSTEDMELEEALLOWINMP]
+* [pl_cameraTransitionTime|#AnchorPLCAMERATRANSITIONTIME]
+* [pl_cameraTransitionTimeLedgeGrabIn|#AnchorPLCAMERATRANSITIONTIMELEDGEGRABIN]
+* [pl_cameraTransitionTimeLedgeGrabOut|#AnchorPLCAMERATRANSITIONTIMELEDGEGRABOUT]
+* [pl_clientInertia|#AnchorPLCLIENTINERTIA]
+* [pl_clipOfAmmo|#AnchorPLCLIPOFAMMO]
+* [pl_debug_aiming|#AnchorPLDEBUGAIMING]
+* [pl_debug_energyConsumption|#AnchorPLDEBUGENERGYCONSUMPTION]
+* [pl_debug_filter|#AnchorPLDEBUGFILTER]
+* [pl_debug_hit_recoil|#AnchorPLDEBUGHITRECOIL]
+* [pl_debug_jumping|#AnchorPLDEBUGJUMPING]
+* [pl_debug_look_poses|#AnchorPLDEBUGLOOKPOSES]
+* [pl_debug_movement|#AnchorPLDEBUGMOVEMENT]
+* [pl_debug_pickable_items|#AnchorPLDEBUGPICKABLEITEMS]
+* [pl_debug_projectileAimHelper|#AnchorPLDEBUGPROJECTILEAIMHELPER]
+* [pl_debug_vistable|#AnchorPLDEBUGVISTABLE]
+* [pl_debugInterpolation|#AnchorPLDEBUGINTERPOLATION]
+* [pl_doLocalHitImpulsesMP|#AnchorPLDOLOCALHITIMPULSESMP]
+* [pl_drownDamage|#AnchorPLDROWNDAMAGE]
+* [pl_drownDamageInterval|#AnchorPLDROWNDAMAGEINTERVAL]
+* [pl_drownRecoveryTime|#AnchorPLDROWNRECOVERYTIME]
+* [pl_drownTime|#AnchorPLDROWNTIME]
+* [pl_enemy_ramming.fall_damage_threashold|#AnchorPLENEMYRAMMINGFALLDAMAGETHREASHOLD]
+* [pl_enemy_ramming.fatal_falling_speed|#AnchorPLENEMYRAMMINGFATALFALLINGSPEED]
+* [pl_enemy_ramming.max_falling_damage|#AnchorPLENEMYRAMMINGMAXFALLINGDAMAGE]
+* [pl_enemy_ramming.min_momentum_to_fall|#AnchorPLENEMYRAMMINGMINMOMENTUMTOFALL]
+* [pl_enemy_ramming.player_to_player|#AnchorPLENEMYRAMMINGPLAYERTOPLAYER]
+* [pl_enemy_ramming.ragdoll_to_player|#AnchorPLENEMYRAMMINGRAGDOLLTOPLAYER]
+* [pl_enemy_ramming.safe_falling_speed|#AnchorPLENEMYRAMMINGSAFEFALLINGSPEED]
+* [pl_fall_intensity_hit_multiplier|#AnchorPLFALLINTENSITYHITMULTIPLIER]
+* [pl_fall_intensity_max|#AnchorPLFALLINTENSITYMAX]
+* [pl_fall_intensity_multiplier|#AnchorPLFALLINTENSITYMULTIPLIER]
+* [pl_fall_time_max|#AnchorPLFALLTIMEMAX]
+* [pl_fall_time_multiplier|#AnchorPLFALLTIMEMULTIPLIER]
+* [pl_fallHeight|#AnchorPLFALLHEIGHT]
+* [pl_freeFallDeath_cameraAngle|#AnchorPLFREEFALLDEATHCAMERAANGLE]
+* [pl_freeFallDeath_fadeTimer|#AnchorPLFREEFALLDEATHFADETIMER]
+* [pl_health|#AnchorPLHEALTH]
+* [pl_health.collision_health_threshold|#AnchorPLHEALTHCOLLISIONHEALTHTHRESHOLD]
+* [pl_health.critical_health_thresholdMP|#AnchorPLHEALTHCRITICALHEALTHTHRESHOLDMP]
+* [pl_health.critical_health_thresholdSP|#AnchorPLHEALTHCRITICALHEALTHTHRESHOLDSP]
+* [pl_health.critical_health_updateTimeSP|#AnchorPLHEALTHCRITICALHEALTHUPDATETIMESP]
+* [pl_health.debug_FallDamage|#AnchorPLHEALTHDEBUGFALLDAMAGE]
+* [pl_health.enable_FallandPlay|#AnchorPLHEALTHENABLEFALLANDPLAY]
+* [pl_health.enableNewHUDEffect|#AnchorPLHEALTHENABLENEWHUDEFFECT]
+* [pl_health.fallDamage_CurveAttack|#AnchorPLHEALTHFALLDAMAGECURVEATTACK]
+* [pl_health.fallDamage_CurveAttackMP|#AnchorPLHEALTHFALLDAMAGECURVEATTACKMP]
+* [pl_health.fallDamage_health_threshold|#AnchorPLHEALTHFALLDAMAGEHEALTHTHRESHOLD]
+* [pl_health.fallDamage_SpeedFatal|#AnchorPLHEALTHFALLDAMAGESPEEDFATAL]
+* [pl_health.fallDamage_SpeedFatalArmor|#AnchorPLHEALTHFALLDAMAGESPEEDFATALARMOR]
+* [pl_health.fallDamage_SpeedFatalArmorMP|#AnchorPLHEALTHFALLDAMAGESPEEDFATALARMORMP]
+* [pl_health.fallDamage_SpeedSafe|#AnchorPLHEALTHFALLDAMAGESPEEDSAFE]
+* [pl_health.fallDamage_SpeedSafeArmorMP|#AnchorPLHEALTHFALLDAMAGESPEEDSAFEARMORMP]
+* [pl_health.fallSpeed_HeavyLand|#AnchorPLHEALTHFALLSPEEDHEAVYLAND]
+* [pl_health.fallSpeed_HeavyLandArmor|#AnchorPLHEALTHFALLSPEEDHEAVYLANDARMOR]
+* [pl_health.fallSpeed_HeavyLandArmorMP|#AnchorPLHEALTHFALLSPEEDHEAVYLANDARMORMP]
+* [pl_health.fast_regeneration_rateMP|#AnchorPLHEALTHFASTREGENERATIONRATEMP]
+* [pl_health.minimalHudEffect|#AnchorPLHEALTHMINIMALHUDEFFECT]
+* [pl_health.normal_regeneration_rateMP|#AnchorPLHEALTHNORMALREGENERATIONRATEMP]
+* [pl_health.normal_regeneration_rateSP|#AnchorPLHEALTHNORMALREGENERATIONRATESP]
+* [pl_health.normal_threshold_time_to_regenerateMP|#AnchorPLHEALTHNORMALTHRESHOLDTIMETOREGENERATEMP]
+* [pl_health.normal_threshold_time_to_regenerateSP|#AnchorPLHEALTHNORMALTHRESHOLDTIMETOREGENERATESP]
+* [pl_health.slow_regeneration_rateMP|#AnchorPLHEALTHSLOWREGENERATIONRATEMP]
+* [pl_impulseCounterFactor|#AnchorPLIMPULSECOUNTERFACTOR]
+* [pl_impulseDuration|#AnchorPLIMPULSEDURATION]
+* [pl_impulseEnabled|#AnchorPLIMPULSEENABLED]
+* [pl_impulseFullRecoilFactor|#AnchorPLIMPULSEFULLRECOILFACTOR]
+* [pl_impulseLayer|#AnchorPLIMPULSELAYER]
+* [pl_impulseMaxPitch|#AnchorPLIMPULSEMAXPITCH]
+* [pl_impulseMaxTwist|#AnchorPLIMPULSEMAXTWIST]
+* [pl_inputAccel|#AnchorPLINPUTACCEL]
+* [pl_jump_baseTimeAddedPerJump|#AnchorPLJUMPBASETIMEADDEDPERJUMP]
+* [pl_jump_control.air_control_scale|#AnchorPLJUMPCONTROLAIRCONTROLSCALE]
+* [pl_jump_control.air_inertia_scale|#AnchorPLJUMPCONTROLAIRINERTIASCALE]
+* [pl_jump_control.air_resistance_scale|#AnchorPLJUMPCONTROLAIRRESISTANCESCALE]
+* [pl_jump_currentTimeMultiplierOnJump|#AnchorPLJUMPCURRENTTIMEMULTIPLIERONJUMP]
+* [pl_jump_maxTimerValue|#AnchorPLJUMPMAXTIMERVALUE]
+* [pl_ladderControl.ladder_renderPlayerLast|#AnchorPLLADDERCONTROLLADDERRENDERPLAYERLAST]
+* [pl_ledgeClamber.cameraBlendWeight|#AnchorPLLEDGECLAMBERCAMERABLENDWEIGHT]
+* [pl_ledgeClamber.debugDraw|#AnchorPLLEDGECLAMBERDEBUGDRAW]
+* [pl_ledgeClamber.enableVaultFromStanding|#AnchorPLLEDGECLAMBERENABLEVAULTFROMSTANDING]
+* [pl_legs_colliders_dist|#AnchorPLLEGSCOLLIDERSDIST]
+* [pl_legs_colliders_scale|#AnchorPLLEGSCOLLIDERSSCALE]
+* [pl_melee.angle_limit_from_behind|#AnchorPLMELEEANGLELIMITFROMBEHIND]
+* [pl_melee.cylinder_radius|#AnchorPLMELEECYLINDERRADIUS]
+* [pl_melee.damage_multiplier_from_behind|#AnchorPLMELEEDAMAGEMULTIPLIERFROMBEHIND]
+* [pl_melee.damage_multiplier_mp|#AnchorPLMELEEDAMAGEMULTIPLIERMP]
+* [pl_melee.debug_gfx|#AnchorPLMELEEDEBUGGFX]
+* [pl_melee.impulses_enable|#AnchorPLMELEEIMPULSESENABLE]
+* [pl_melee.melee_snap_angle_limit|#AnchorPLMELEEMELEESNAPANGLELIMIT]
+* [pl_melee.melee_snap_blend_speed|#AnchorPLMELEEMELEESNAPBLENDSPEED]
+* [pl_melee.melee_snap_end_position_range|#AnchorPLMELEEMELEESNAPENDPOSITIONRANGE]
+* [pl_melee.melee_snap_move_speed_multiplier|#AnchorPLMELEEMELEESNAPMOVESPEEDMULTIPLIER]
+* [pl_melee.melee_snap_target_select_range|#AnchorPLMELEEMELEESNAPTARGETSELECTRANGE]
+* [pl_melee.mp_knockback_enabled|#AnchorPLMELEEMPKNOCKBACKENABLED]
+* [pl_melee.mp_knockback_strength_hor|#AnchorPLMELEEMPKNOCKBACKSTRENGTHHOR]
+* [pl_melee.mp_knockback_strength_vert|#AnchorPLMELEEMPKNOCKBACKSTRENGTHVERT]
+* [pl_melee.mp_melee_system|#AnchorPLMELEEMPMELEESYSTEM]
+* [pl_melee.mp_melee_system_camera_lock_and_turn|#AnchorPLMELEEMPMELEESYSTEMCAMERALOCKANDTURN]
+* [pl_melee.mp_melee_system_camera_lock_crouch_height_offset|#AnchorPLMELEEMPMELEESYSTEMCAMERALOCKCROUCHHEIGHTOFFSET]
+* [pl_melee.mp_melee_system_camera_lock_time|#AnchorPLMELEEMPMELEESYSTEMCAMERALOCKTIME]
+* [pl_melee.mp_sliding_auto_melee_enabled|#AnchorPLMELEEMPSLIDINGAUTOMELEEENABLED]
+* [pl_melee.mp_victim_screenfx_blendout_duration|#AnchorPLMELEEMPVICTIMSCREENFXBLENDOUTDURATION]
+* [pl_melee.mp_victim_screenfx_dbg_force_test_duration|#AnchorPLMELEEMPVICTIMSCREENFXDBGFORCETESTDURATION]
+* [pl_melee.mp_victim_screenfx_duration|#AnchorPLMELEEMPVICTIMSCREENFXDURATION]
+* [pl_melee.mp_victim_screenfx_intensity|#AnchorPLMELEEMPVICTIMSCREENFXINTENSITY]
+* [pl_mike_debug|#AnchorPLMIKEDEBUG]
+* [pl_mike_maxBurnPoints|#AnchorPLMIKEMAXBURNPOINTS]
+* [pl_movement.crouch_SpeedScale|#AnchorPLMOVEMENTCROUCHSPEEDSCALE]
+* [pl_movement.ground_timeInAirToFall|#AnchorPLMOVEMENTGROUNDTIMEINAIRTOFALL]
+* [pl_movement.mp_slope_speed_multiplier_downhill|#AnchorPLMOVEMENTMPSLOPESPEEDMULTIPLIERDOWNHILL]
+* [pl_movement.mp_slope_speed_multiplier_minHill|#AnchorPLMOVEMENTMPSLOPESPEEDMULTIPLIERMINHILL]
+* [pl_movement.mp_slope_speed_multiplier_uphill|#AnchorPLMOVEMENTMPSLOPESPEEDMULTIPLIERUPHILL]
+* [pl_movement.nonCombat_heavy_weapon_crouch_speed_scale|#AnchorPLMOVEMENTNONCOMBATHEAVYWEAPONCROUCHSPEEDSCALE]
+* [pl_movement.nonCombat_heavy_weapon_speed_scale|#AnchorPLMOVEMENTNONCOMBATHEAVYWEAPONSPEEDSCALE]
+* [pl_movement.nonCombat_heavy_weapon_sprint_scale|#AnchorPLMOVEMENTNONCOMBATHEAVYWEAPONSPRINTSCALE]
+* [pl_movement.nonCombat_heavy_weapon_strafe_speed_scale|#AnchorPLMOVEMENTNONCOMBATHEAVYWEAPONSTRAFESPEEDSCALE]
+* [pl_movement.power_sprint_targetFov|#AnchorPLMOVEMENTPOWERSPRINTTARGETFOV]
+* [pl_movement.speedScale|#AnchorPLMOVEMENTSPEEDSCALE]
+* [pl_movement.sprint_SpeedScale|#AnchorPLMOVEMENTSPRINTSPEEDSCALE]
+* [pl_movement.sprintNoStamina_SpeedScale|#AnchorPLMOVEMENTSPRINTNOSTAMINASPEEDSCALE]
+* [pl_movement.sprintStamina_debug|#AnchorPLMOVEMENTSPRINTSTAMINADEBUG]
+* [pl_movement.strafe_SpeedScale|#AnchorPLMOVEMENTSTRAFESPEEDSCALE]
+* [pl_nanovision_minFractionToUse|#AnchorPLNANOVISIONMINFRACTIONTOUSE]
+* [pl_nanovision_timeToDrain|#AnchorPLNANOVISIONTIMETODRAIN]
+* [pl_nanovision_timeToRecharge|#AnchorPLNANOVISIONTIMETORECHARGE]
+* [pl_netAimLerpFactor|#AnchorPLNETAIMLERPFACTOR]
+* [pl_netSerialiseMaxSpeed|#AnchorPLNETSERIALISEMAXSPEED]
+* [pl_power_sprint.foward_angle|#AnchorPLPOWERSPRINTFOWARDANGLE]
+* [pl_refillAmmoDelay|#AnchorPLREFILLAMMODELAY]
+* [pl_reload|#AnchorPLRELOAD]
+* [pl_renderInNearest|#AnchorPLRENDERINNEAREST]
+* [pl_serialisePhysVel|#AnchorPLSERIALISEPHYSVEL]
+* [pl_shotgunDamageCap|#AnchorPLSHOTGUNDAMAGECAP]
+* [pl_slealth_cloakinterference_onactionMP|#AnchorPLSLEALTHCLOAKINTERFERENCEONACTIONMP]
+* [pl_slideCameraFactor|#AnchorPLSLIDECAMERAFACTOR]
+* [pl_spawnCorpseOnDeath|#AnchorPLSPAWNCORPSEONDEATH]
+* [pl_stampTimeout|#AnchorPLSTAMPTIMEOUT]
+* [pl_stealth_shotgunDamageCap|#AnchorPLSTEALTHSHOTGUNDAMAGECAP]
+* [pl_stealthKill_aimVsSpineLerp|#AnchorPLSTEALTHKILLAIMVSSPINELERP]
+* [pl_stealthKill_allowInMP|#AnchorPLSTEALTHKILLALLOWINMP]
+* [pl_stealthKill_debug|#AnchorPLSTEALTHKILLDEBUG]
+* [pl_stealthKill_maxVelocitySquared|#AnchorPLSTEALTHKILLMAXVELOCITYSQUARED]
+* [pl_stealthKill_only_behind|#AnchorPLSTEALTHKILLONLYBEHIND]
+* [pl_stealthKill_uncloakInMP|#AnchorPLSTEALTHKILLUNCLOAKINMP]
+* [pl_stealthKill_useExtendedRange|#AnchorPLSTEALTHKILLUSEEXTENDEDRANGE]
+* [pl_stealthKill_usePhysicsCheck|#AnchorPLSTEALTHKILLUSEPHYSICSCHECK]
+* [pl_swimAlignArmsToSurface|#AnchorPLSWIMALIGNARMSTOSURFACE]
+* [pl_swimBackSpeedMul|#AnchorPLSWIMBACKSPEEDMUL]
+* [pl_swimNormalSprintSpeedMul|#AnchorPLSWIMNORMALSPRINTSPEEDMUL]
+* [pl_swimSideSpeedMul|#AnchorPLSWIMSIDESPEEDMUL]
+* [pl_swimVertSpeedMul|#AnchorPLSWIMVERTSPEEDMUL]
+* [pl_switchTPOnKill|#AnchorPLSWITCHTPONKILL]
+* [pl_TacticalScanDuration|#AnchorPLTACTICALSCANDURATION]
+* [pl_TacticalScanDurationMP|#AnchorPLTACTICALSCANDURATIONMP]
+* [pl_TacticalTaggingDuration|#AnchorPLTACTICALTAGGINGDURATION]
+* [pl_TacticalTaggingDurationMP|#AnchorPLTACTICALTAGGINGDURATIONMP]
+* [pl_targeting_debug|#AnchorPLTARGETINGDEBUG]
+* [pl_useItemHoldTime|#AnchorPLUSEITEMHOLDTIME]
+* [pl_velocityInterpAirControlScale|#AnchorPLVELOCITYINTERPAIRCONTROLSCALE]
+* [pl_velocityInterpAirDeltaFactor|#AnchorPLVELOCITYINTERPAIRDELTAFACTOR]
+* [pl_velocityInterpAlwaysSnap|#AnchorPLVELOCITYINTERPALWAYSSNAP]
+* [pl_velocityInterpPathCorrection|#AnchorPLVELOCITYINTERPPATHCORRECTION]
+* [pl_velocityInterpSynchJump|#AnchorPLVELOCITYINTERPSYNCHJUMP]
+
+h3. Console Variables and Commands
+{anchor:AnchorPLADJUSTJUMPANGLEWITHFLOORNORMAL}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_adjustJumpAngleWithFloorNormal</b><br/>
+<pre>
+Set to true to adjust the angle a player jumps relative to the floor normal they're stood on. Can make jumping on slopes frustrating.
+</pre></div></div>
+
+{anchor:AnchorPLAIMACCELERATIONENABLED}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_aim_acceleration_enabled</b><br/>
+<pre>
+Aim Acceleration: Enable/Disable aim acceleration.
+</pre></div></div>
+
+{anchor:AnchorPLAIMASSISTANCEDISABLEDATDIFFICULTYLEVEL}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_aim_assistance_disabled_atDifficultyLevel</b><br/>
+<pre>
+Aim Assistance: Force disabling at certain difficulty level
+</pre></div></div>
+
+{anchor:AnchorPLAIMASSISTANCEENABLED}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_aim_assistance_enabled</b><br/>
+<pre>
+Aim Assistance: Enable/Disable aim assistance.
+</pre></div></div>
+
+{anchor:AnchorPLAIMCLOAKEDMULTIPLIER}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_aim_cloaked_multiplier</b><br/>
+<pre>
+Multiplier for autoaim slow and follow vs cloaked targets
+</pre></div></div>
+
+{anchor:AnchorPLAIMNEARLOOKATTARGETDISTANCE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_aim_near_lookat_target_distance</b><br/>
+<pre>
+Multiplier for autoaim slow and follow vs cloaked targets
+</pre></div></div>
+
+{anchor:AnchorPLAUTOPICKUPITEMSWHENUSEHELD}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_autoPickupItemsWhenUseHeld</b><br/>
+<pre>
+When holding down the use button and moving over an item the item will be used
+</pre></div></div>
+
+{anchor:AnchorPLAUTOPICKUPMINTIMEBETWEENPICKUPS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_autoPickupMinTimeBetweenPickups</b><br/>
+<pre>
+After auto-picking an item the system will be disabled for this many seconds
+</pre></div></div>
+
+{anchor:AnchorPLBOOSTEDMELEEALLOWINMP}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_boostedMelee_allowInMP</b><br/>
+<pre>
+Define whether or not the boosted melee mechanic can be used in multiplayer
+</pre></div></div>
+
+{anchor:AnchorPLCAMERATRANSITIONTIME}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_cameraTransitionTime</b><br/>
+<pre>
+Time over which to transition the camera between modes
+</pre></div></div>
+
+{anchor:AnchorPLCAMERATRANSITIONTIMELEDGEGRABIN}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_cameraTransitionTimeLedgeGrabIn</b><br/>
+<pre>
+Time over which to transition into the animated camera mode going into ledge grab
+</pre></div></div>
+
+{anchor:AnchorPLCAMERATRANSITIONTIMELEDGEGRABOUT}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_cameraTransitionTimeLedgeGrabOut</b><br/>
+<pre>
+Time over which to transition into the animated camera mode going out of the ledge grab
+</pre></div></div>
+
+{anchor:AnchorPLCLIENTINERTIA}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_clientInertia</b><br/>
+<pre>
+Override the interia of clients
+</pre></div></div>
+
+{anchor:AnchorPLCLIPOFAMMO}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_clipOfAmmo</b><br/>
+<pre>
+A clip of ammo ammount
+</pre></div></div>
+
+{anchor:AnchorPLDEBUGAIMING}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_debug_aiming</b><br/>
+{warning}TODO{warning}
+</div></div>
+
+{anchor:AnchorPLDEBUGENERGYCONSUMPTION}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_debug_energyConsumption</b><br/>
+<pre>
+Display debug energy consumption rate info
+</pre></div></div>
+
+{anchor:AnchorPLDEBUGFILTER}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_debug_filter</b><br/>
+{warning}TODO{warning}
+</div></div>
+
+{anchor:AnchorPLDEBUGHITRECOIL}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_debug_hit_recoil</b><br/>
+{warning}TODO{warning}
+</div></div>
+
+{anchor:AnchorPLDEBUGJUMPING}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_debug_jumping</b><br/>
+{warning}TODO{warning}
+</div></div>
+
+{anchor:AnchorPLDEBUGLOOKPOSES}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_debug_look_poses</b><br/>
+{warning}TODO{warning}
+</div></div>
+
+{anchor:AnchorPLDEBUGMOVEMENT}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_debug_movement</b><br/>
+{warning}TODO{warning}
+</div></div>
+
+{anchor:AnchorPLDEBUGPICKABLEITEMS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_debug_pickable_items</b><br/>
+<pre>
+Display information about pickable item at which the player is about to interact with
+</pre></div></div>
+
+{anchor:AnchorPLDEBUGPROJECTILEAIMHELPER}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_debug_projectileAimHelper</b><br/>
+<pre>
+Enables debug info for any active projectile aim assist
+</pre></div></div>
+
+{anchor:AnchorPLDEBUGVISTABLE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_debug_vistable</b><br/>
+<pre>
+View debug information for vistable
+</pre></div></div>
+
+{anchor:AnchorPLDEBUGINTERPOLATION}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_debugInterpolation</b><br/>
+<pre>
+Debug interpolation
+</pre></div></div>
+
+{anchor:AnchorPLDOLOCALHITIMPULSESMP}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_doLocalHitImpulsesMP</b><br/>
+<pre>
+Do local hit impulses in multiplayer
+</pre></div></div>
+
+{anchor:AnchorPLDROWNDAMAGE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_drownDamage</b><br/>
+<pre>
+Damage (percentage of max health)
+</pre></div></div>
+
+{anchor:AnchorPLDROWNDAMAGEINTERVAL}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_drownDamageInterval</b><br/>
+<pre>
+Damage interval in secs
+</pre></div></div>
+
+{anchor:AnchorPLDROWNRECOVERYTIME}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_drownRecoveryTime</b><br/>
+<pre>
+Time to recover oxygen level (multiplier on drownTime, 1 = pl_drownTime)
+</pre></div></div>
+
+{anchor:AnchorPLDROWNTIME}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_drownTime</b><br/>
+<pre>
+Time until first damage interval gets applied to the actor
+</pre></div></div>
+
+{anchor:AnchorPLENEMYRAMMINGFALLDAMAGETHREASHOLD}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_enemy_ramming.fall_damage_threashold</b><br/>
+<pre>
+Damage threshold to activate fall and play
+</pre></div></div>
+
+{anchor:AnchorPLENEMYRAMMINGFATALFALLINGSPEED}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_enemy_ramming.fatal_falling_speed</b><br/>
+<pre>
+the speed at where the falling is always fatal to the enemy
+</pre></div></div>
+
+{anchor:AnchorPLENEMYRAMMINGMAXFALLINGDAMAGE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_enemy_ramming.max_falling_damage</b><br/>
+<pre>
+the maximum hit damage to the enemy can receive from being rammed from a falling player
+</pre></div></div>
+
+{anchor:AnchorPLENEMYRAMMINGMINMOMENTUMTOFALL}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_enemy_ramming.min_momentum_to_fall</b><br/>
+<pre>
+Minimum relative momentum to make an actor fall from the collision with another actor
+</pre></div></div>
+
+{anchor:AnchorPLENEMYRAMMINGPLAYERTOPLAYER}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_enemy_ramming.player_to_player</b><br/>
+<pre>
+Max damage if both actors are alive (and in movement)
+</pre></div></div>
+
+{anchor:AnchorPLENEMYRAMMINGRAGDOLLTOPLAYER}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_enemy_ramming.ragdoll_to_player</b><br/>
+<pre>
+Max ragdoll to player damage
+</pre></div></div>
+
+{anchor:AnchorPLENEMYRAMMINGSAFEFALLINGSPEED}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_enemy_ramming.safe_falling_speed</b><br/>
+<pre>
+the falling speed the player starts to hurt the enemy from falling
+</pre></div></div>
+
+{anchor:AnchorPLFALLINTENSITYHITMULTIPLIER}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_fall_intensity_hit_multiplier</b><br/>
+<pre>
+how much fall speed influences view shake intensity after a melee hit
+</pre></div></div>
+
+{anchor:AnchorPLFALLINTENSITYMAX}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_fall_intensity_max</b><br/>
+<pre>
+maximum view shake intensity
+</pre></div></div>
+
+{anchor:AnchorPLFALLINTENSITYMULTIPLIER}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_fall_intensity_multiplier</b><br/>
+<pre>
+how much fall speed influences view shake intensity
+</pre></div></div>
+
+{anchor:AnchorPLFALLTIMEMAX}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_fall_time_max</b><br/>
+<pre>
+maximum view shake time
+</pre></div></div>
+
+{anchor:AnchorPLFALLTIMEMULTIPLIER}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_fall_time_multiplier</b><br/>
+<pre>
+how much fall speed influences view shake time
+</pre></div></div>
+
+{anchor:AnchorPLFALLHEIGHT}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_fallHeight</b><br/>
+<pre>
+The height above the ground at which the player starts to fall
+</pre></div></div>
+
+{anchor:AnchorPLFREEFALLDEATHCAMERAANGLE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_freeFallDeath_cameraAngle</b><br/>
+<pre>
+Angle to aim camera when falling death begins
+</pre></div></div>
+
+{anchor:AnchorPLFREEFALLDEATHFADETIMER}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_freeFallDeath_fadeTimer</b><br/>
+<pre>
+How long to wait before fading camera to black
+</pre></div></div>
+
+{anchor:AnchorPLHEALTH}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_health</b><br/>
+<pre>
+Sets a player's health.
+</pre></div></div>
+
+{anchor:AnchorPLHEALTHCOLLISIONHEALTHTHRESHOLD}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_health.collision_health_threshold</b><br/>
+<pre>
+Collision damage will never put the player below this health
+</pre></div></div>
+
+{anchor:AnchorPLHEALTHCRITICALHEALTHTHRESHOLDMP}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_health.critical_health_thresholdMP</b><br/>
+<pre>
+If player health percentage drops below this threshold it's considered critical.
+</pre></div></div>
+
+{anchor:AnchorPLHEALTHCRITICALHEALTHTHRESHOLDSP}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_health.critical_health_thresholdSP</b><br/>
+<pre>
+If player health percentage drops below this threshold it's considered critical.
+</pre></div></div>
+
+{anchor:AnchorPLHEALTHCRITICALHEALTHUPDATETIMESP}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_health.critical_health_updateTimeSP</b><br/>
+<pre>
+Interval used to keep critical health msg shown (SP)
+</pre></div></div>
+
+{anchor:AnchorPLHEALTHDEBUGFALLDAMAGE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_health.debug_FallDamage</b><br/>
+<pre>
+Enables console output of fall damage information.
+</pre></div></div>
+
+{anchor:AnchorPLHEALTHENABLEFALLANDPLAY}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_health.enable_FallandPlay</b><br/>
+<pre>
+Enables/Disables fall&play for the player
+</pre></div></div>
+
+{anchor:AnchorPLHEALTHENABLENEWHUDEFFECT}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_health.enableNewHUDEffect</b><br/>
+<pre>
+Enables new Health/Hits HUD effect (only on level reload)
+</pre></div></div>
+
+{anchor:AnchorPLHEALTHFALLDAMAGECURVEATTACK}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_health.fallDamage_CurveAttack</b><br/>
+<pre>
+Damage curve attack for medium fall speed
+</pre></div></div>
+
+{anchor:AnchorPLHEALTHFALLDAMAGECURVEATTACKMP}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_health.fallDamage_CurveAttackMP</b><br/>
+<pre>
+MP Damage curve attack for medium fall speed
+</pre></div></div>
+
+{anchor:AnchorPLHEALTHFALLDAMAGEHEALTHTHRESHOLD}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_health.fallDamage_health_threshold</b><br/>
+<pre>
+Falling damage will never pu the player below this health, unless falling above fatal speed
+</pre></div></div>
+
+{anchor:AnchorPLHEALTHFALLDAMAGESPEEDFATAL}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_health.fallDamage_SpeedFatal</b><br/>
+<pre>
+Fatal fall
+</pre></div></div>
+
+{anchor:AnchorPLHEALTHFALLDAMAGESPEEDFATALARMOR}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_health.fallDamage_SpeedFatalArmor</b><br/>
+<pre>
+Fatal fall in armor mode
+</pre></div></div>
+
+{anchor:AnchorPLHEALTHFALLDAMAGESPEEDFATALARMORMP}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_health.fallDamage_SpeedFatalArmorMP</b><br/>
+<pre>
+Fatal fall in armor mode (in MP)
+</pre></div></div>
+
+{anchor:AnchorPLHEALTHFALLDAMAGESPEEDSAFE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_health.fallDamage_SpeedSafe</b><br/>
+<pre>
+Safe fall speed.
+</pre></div></div>
+
+{anchor:AnchorPLHEALTHFALLDAMAGESPEEDSAFEARMORMP}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_health.fallDamage_SpeedSafeArmorMP</b><br/>
+<pre>
+Safe fall speed in armor mode (in MP).
+</pre></div></div>
+
+{anchor:AnchorPLHEALTHFALLSPEEDHEAVYLAND}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_health.fallSpeed_HeavyLand</b><br/>
+<pre>
+Fall speed to play heavyLand
+</pre></div></div>
+
+{anchor:AnchorPLHEALTHFALLSPEEDHEAVYLANDARMOR}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_health.fallSpeed_HeavyLandArmor</b><br/>
+<pre>
+Fall speed to play heavyLand in armor mode
+</pre></div></div>
+
+{anchor:AnchorPLHEALTHFALLSPEEDHEAVYLANDARMORMP}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_health.fallSpeed_HeavyLandArmorMP</b><br/>
+<pre>
+Fall speed to play heavyLand in armor mode (in MP)
+</pre></div></div>
+
+{anchor:AnchorPLHEALTHFASTREGENERATIONRATEMP}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_health.fast_regeneration_rateMP</b><br/>
+<pre>
+Fast regeneration rate in points per second
+</pre></div></div>
+
+{anchor:AnchorPLHEALTHMINIMALHUDEFFECT}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_health.minimalHudEffect</b><br/>
+<pre>
+only shows a bit of blood on screen when player is hit. Use this with g_godMode on.
+</pre></div></div>
+
+{anchor:AnchorPLHEALTHNORMALREGENERATIONRATEMP}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_health.normal_regeneration_rateMP</b><br/>
+<pre>
+Regeneration rate in points per second
+</pre></div></div>
+
+{anchor:AnchorPLHEALTHNORMALREGENERATIONRATESP}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_health.normal_regeneration_rateSP</b><br/>
+<pre>
+Regeneration rate in points per second
+</pre></div></div>
+
+{anchor:AnchorPLHEALTHNORMALTHRESHOLDTIMETOREGENERATEMP}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_health.normal_threshold_time_to_regenerateMP</b><br/>
+<pre>
+Time between hits to start regeneration
+</pre></div></div>
+
+{anchor:AnchorPLHEALTHNORMALTHRESHOLDTIMETOREGENERATESP}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_health.normal_threshold_time_to_regenerateSP</b><br/>
+<pre>
+Time between hits to start regeneration
+</pre></div></div>
+
+{anchor:AnchorPLHEALTHSLOWREGENERATIONRATEMP}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_health.slow_regeneration_rateMP</b><br/>
+<pre>
+Slow regeneration rate in points per second
+</pre></div></div>
+
+{anchor:AnchorPLIMPULSECOUNTERFACTOR}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_impulseCounterFactor</b><br/>
+<pre>
+Percentage of deflection to counter by rotation of the higher joints
+</pre></div></div>
+
+{anchor:AnchorPLIMPULSEDURATION}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_impulseDuration</b><br/>
+<pre>
+Duration of impulse
+</pre></div></div>
+
+{anchor:AnchorPLIMPULSEENABLED}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_impulseEnabled</b><br/>
+<pre>
+Enable procedural impulses
+</pre></div></div>
+
+{anchor:AnchorPLIMPULSEFULLRECOILFACTOR}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_impulseFullRecoilFactor</b><br/>
+<pre>
+Tiume factor at which to apply maximum deflection (0->1)
+</pre></div></div>
+
+{anchor:AnchorPLIMPULSELAYER}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_impulseLayer</b><br/>
+<pre>
+Animation layer to apply impulse to
+</pre></div></div>
+
+{anchor:AnchorPLIMPULSEMAXPITCH}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_impulseMaxPitch</b><br/>
+<pre>
+Maximum angular pitch in rads
+</pre></div></div>
+
+{anchor:AnchorPLIMPULSEMAXTWIST}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_impulseMaxTwist</b><br/>
+<pre>
+Maximum angular twist in rads
+</pre></div></div>
+
+{anchor:AnchorPLINPUTACCEL}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_inputAccel</b><br/>
+<pre>
+Movement input acceleration
+</pre></div></div>
+
+{anchor:AnchorPLJUMPBASETIMEADDEDPERJUMP}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_jump_baseTimeAddedPerJump</b><br/>
+<pre>
+The amount of time that is added on per jump
+</pre></div></div>
+
+{anchor:AnchorPLJUMPCONTROLAIRCONTROLSCALE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_jump_control.air_control_scale</b><br/>
+<pre>
+Scales base air control while in air
+</pre></div></div>
+
+{anchor:AnchorPLJUMPCONTROLAIRINERTIASCALE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_jump_control.air_inertia_scale</b><br/>
+<pre>
+Scales inertia while in air
+</pre></div></div>
+
+{anchor:AnchorPLJUMPCONTROLAIRRESISTANCESCALE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_jump_control.air_resistance_scale</b><br/>
+<pre>
+Scales base air resitance while in air
+</pre></div></div>
+
+{anchor:AnchorPLJUMPCURRENTTIMEMULTIPLIERONJUMP}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_jump_currentTimeMultiplierOnJump</b><br/>
+<pre>
+Multiplier for the current timer per jump
+</pre></div></div>
+
+{anchor:AnchorPLJUMPMAXTIMERVALUE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_jump_maxTimerValue</b><br/>
+<pre>
+The maximum value of the timer
+</pre></div></div>
+
+{anchor:AnchorPLLADDERCONTROLLADDERRENDERPLAYERLAST}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_ladderControl.ladder_renderPlayerLast</b><br/>
+<pre>
+Render a player climbing a ladder in front of other geometry
+</pre></div></div>
+
+{anchor:AnchorPLLEDGECLAMBERCAMERABLENDWEIGHT}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_ledgeClamber.cameraBlendWeight</b><br/>
+<pre>
+FP camera blending weight when performing ledge grab action. Do NOT change this from 1.0f lightly!
+</pre></div></div>
+
+{anchor:AnchorPLLEDGECLAMBERDEBUGDRAW}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_ledgeClamber.debugDraw</b><br/>
+<pre>
+Turn on debug drawing of Ledge Clamber
+</pre></div></div>
+
+{anchor:AnchorPLLEDGECLAMBERENABLEVAULTFROMSTANDING}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_ledgeClamber.enableVaultFromStanding</b><br/>
+<pre>
+0 = No vault from standing; 1 = Vault when push towards obstacle and press jump; 2 = Vault when press jump; 3 = Vault when push towards obstacle
+</pre></div></div>
+
+{anchor:AnchorPLLEGSCOLLIDERSDIST}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_legs_colliders_dist</b><br/>
+<pre>
+Distance to camera that activates leg collider proxies on characters
+</pre></div></div>
+
+{anchor:AnchorPLLEGSCOLLIDERSSCALE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_legs_colliders_scale</b><br/>
+<pre>
+Scales leg colliders relative to skeleton bones
+</pre></div></div>
+
+{anchor:AnchorPLMELEEANGLELIMITFROMBEHIND}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_melee.angle_limit_from_behind</b><br/>
+<pre>
+Angle limit (in degrees) in which behind damage multiplier will apply (x2 for full range)
+</pre></div></div>
+
+{anchor:AnchorPLMELEECYLINDERRADIUS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_melee.cylinder_radius</b><br/>
+<pre>
+The radius of the cylinder check used to detect if we hit something
+</pre></div></div>
+
+{anchor:AnchorPLMELEEDAMAGEMULTIPLIERFROMBEHIND}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_melee.damage_multiplier_from_behind</b><br/>
+<pre>
+Damage multiplier for melee attacking somebody from behind
+</pre></div></div>
+
+{anchor:AnchorPLMELEEDAMAGEMULTIPLIERMP}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_melee.damage_multiplier_mp</b><br/>
+<pre>
+Damage multiplier for melee attacking somebody in Multiplayer (eg. the Defenders in Assault)
+</pre></div></div>
+
+{anchor:AnchorPLMELEEDEBUGGFX}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_melee.debug_gfx</b><br/>
+<pre>
+Enable/Disables debug gfx for melees
+</pre></div></div>
+
+{anchor:AnchorPLMELEEIMPULSESENABLE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_melee.impulses_enable</b><br/>
+<pre>
+Enables/Disables melee impulse handling. 0: Disabled, 1: Only impulses on alive characters, 2: Only impulses on ragdolls, 3: All impulses enabled
+</pre></div></div>
+
+{anchor:AnchorPLMELEEMELEESNAPANGLELIMIT}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_melee.melee_snap_angle_limit</b><br/>
+<pre>
+Angle limit (in degrees) in which melee snap applies (x2 for full range)
+</pre></div></div>
+
+{anchor:AnchorPLMELEEMELEESNAPBLENDSPEED}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_melee.melee_snap_blend_speed</b><br/>
+<pre>
+Smooths transition to target direction. Range[0.0 - 1.0f]. Set to 1 for instant alignment
+</pre></div></div>
+
+{anchor:AnchorPLMELEEMELEESNAPENDPOSITIONRANGE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_melee.melee_snap_end_position_range</b><br/>
+<pre>
+melee lunge target distance from player
+</pre></div></div>
+
+{anchor:AnchorPLMELEEMELEESNAPMOVESPEEDMULTIPLIER}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_melee.melee_snap_move_speed_multiplier</b><br/>
+<pre>
+Multiplier to distance to determine movement velocity
+</pre></div></div>
+
+{anchor:AnchorPLMELEEMELEESNAPTARGETSELECTRANGE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_melee.melee_snap_target_select_range</b><br/>
+<pre>
+melee lunge target selection range
+</pre></div></div>
+
+{anchor:AnchorPLMELEEMPKNOCKBACKENABLED}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_melee.mp_knockback_enabled</b><br/>
+<pre>
+Enable knockbacks on successful melee hits
+</pre></div></div>
+
+{anchor:AnchorPLMELEEMPKNOCKBACKSTRENGTHHOR}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_melee.mp_knockback_strength_hor</b><br/>
+<pre>
+Strength of melee attack knock back horizontally
+</pre></div></div>
+
+{anchor:AnchorPLMELEEMPKNOCKBACKSTRENGTHVERT}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_melee.mp_knockback_strength_vert</b><br/>
+<pre>
+Strength of melee attack knock back vertically
+</pre></div></div>
+
+{anchor:AnchorPLMELEEMPMELEESYSTEM}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_melee.mp_melee_system</b><br/>
+<pre>
+Enables the three-part melee system
+</pre></div></div>
+
+{anchor:AnchorPLMELEEMPMELEESYSTEMCAMERALOCKANDTURN}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_melee.mp_melee_system_camera_lock_and_turn</b><br/>
+<pre>
+When meleeing with the 3-part system the camera will lock and face the target during the intro phase
+</pre></div></div>
+
+{anchor:AnchorPLMELEEMPMELEESYSTEMCAMERALOCKCROUCHHEIGHTOFFSET}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_melee.mp_melee_system_camera_lock_crouch_height_offset</b><br/>
+<pre>
+When targets are crouching the camera will adjust down by this amount
+</pre></div></div>
+
+{anchor:AnchorPLMELEEMPMELEESYSTEMCAMERALOCKTIME}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_melee.mp_melee_system_camera_lock_time</b><br/>
+<pre>
+How long the camera is locked for when meleeing with 3-part system
+</pre></div></div>
+
+{anchor:AnchorPLMELEEMPSLIDINGAUTOMELEEENABLED}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_melee.mp_sliding_auto_melee_enabled</b><br/>
+<pre>
+If a sliding player moves in range of an enemy player they will attempt an automatic melee attack
+</pre></div></div>
+
+{anchor:AnchorPLMELEEMPVICTIMSCREENFXBLENDOUTDURATION}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_melee.mp_victim_screenfx_blendout_duration</b><br/>
+<pre>
+MP Only. Duration of the blend-out of the full-screen hit effects that affect the victim when hit by a melee attack
+</pre></div></div>
+
+{anchor:AnchorPLMELEEMPVICTIMSCREENFXDBGFORCETESTDURATION}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_melee.mp_victim_screenfx_dbg_force_test_duration</b><br/>
+<pre>
+MP DEBUG Only. Setting this to X will immediately trigger a full-screen melee hit effect for X secs, useful for testing the effect with just 1 player
+</pre></div></div>
+
+{anchor:AnchorPLMELEEMPVICTIMSCREENFXDURATION}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_melee.mp_victim_screenfx_duration</b><br/>
+<pre>
+MP Only. Duration of the full-screen hit effects that affect the victim when hit by a melee attack
+</pre></div></div>
+
+{anchor:AnchorPLMELEEMPVICTIMSCREENFXINTENSITY}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_melee.mp_victim_screenfx_intensity</b><br/>
+<pre>
+MP Only. Intensity of the full-screen hit effects that affect the victim when hit by a melee attack
+</pre></div></div>
+
+{anchor:AnchorPLMIKEDEBUG}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_mike_debug</b><br/>
+<pre>
+Show debug information for MIKE weapon
+</pre></div></div>
+
+{anchor:AnchorPLMIKEMAXBURNPOINTS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_mike_maxBurnPoints</b><br/>
+<pre>
+maximum number of burning points
+</pre></div></div>
+
+{anchor:AnchorPLMOVEMENTCROUCHSPEEDSCALE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_movement.crouch_SpeedScale</b><br/>
+<pre>
+Crouch speed scale
+</pre></div></div>
+
+{anchor:AnchorPLMOVEMENTGROUNDTIMEINAIRTOFALL}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_movement.ground_timeInAirToFall</b><br/>
+<pre>
+Amount of time (in seconds) the player/ai can be in the air and still be considered on ground
+</pre></div></div>
+
+{anchor:AnchorPLMOVEMENTMPSLOPESPEEDMULTIPLIERDOWNHILL}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_movement.mp_slope_speed_multiplier_downhill</b><br/>
+<pre>
+Changes how drastically slopes affect a players movement speed when moving downhill. Lower = less effect.
+</pre></div></div>
+
+{anchor:AnchorPLMOVEMENTMPSLOPESPEEDMULTIPLIERMINHILL}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_movement.mp_slope_speed_multiplier_minHill</b><br/>
+<pre>
+Minimum threshold for the slope steepness before speed is affected (in degrees).
+</pre></div></div>
+
+{anchor:AnchorPLMOVEMENTMPSLOPESPEEDMULTIPLIERUPHILL}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_movement.mp_slope_speed_multiplier_uphill</b><br/>
+<pre>
+Changes how drastically slopes affect a players movement speed when moving uphill. Lower = less effect.
+</pre></div></div>
+
+{anchor:AnchorPLMOVEMENTNONCOMBATHEAVYWEAPONCROUCHSPEEDSCALE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_movement.nonCombat_heavy_weapon_crouch_speed_scale</b><br/>
+<pre>
+Crouch speed multiplier in non combat mode while carrying a heavy (ripped-off) weapon
+</pre></div></div>
+
+{anchor:AnchorPLMOVEMENTNONCOMBATHEAVYWEAPONSPEEDSCALE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_movement.nonCombat_heavy_weapon_speed_scale</b><br/>
+<pre>
+Base speed multiplier in non combat mode while carrying a heavy (ripped-off) weapon
+</pre></div></div>
+
+{anchor:AnchorPLMOVEMENTNONCOMBATHEAVYWEAPONSPRINTSCALE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_movement.nonCombat_heavy_weapon_sprint_scale</b><br/>
+<pre>
+Sprint speed multiplier in non combat mode while carrying a heavy (ripped-off) weapon
+</pre></div></div>
+
+{anchor:AnchorPLMOVEMENTNONCOMBATHEAVYWEAPONSTRAFESPEEDSCALE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_movement.nonCombat_heavy_weapon_strafe_speed_scale</b><br/>
+<pre>
+Strafe speed multiplier in non combat mode while carrying a heavy (ripped-off) weapon
+</pre></div></div>
+
+{anchor:AnchorPLMOVEMENTPOWERSPRINTTARGETFOV}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_movement.power_sprint_targetFov</b><br/>
+<pre>
+Fov while sprinting in power mode
+</pre></div></div>
+
+{anchor:AnchorPLMOVEMENTSPEEDSCALE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_movement.speedScale</b><br/>
+<pre>
+General speed scale
+</pre></div></div>
+
+{anchor:AnchorPLMOVEMENTSPRINTSPEEDSCALE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_movement.sprint_SpeedScale</b><br/>
+<pre>
+Sprint speed scale
+</pre></div></div>
+
+{anchor:AnchorPLMOVEMENTSPRINTNOSTAMINASPEEDSCALE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_movement.sprintNoStamina_SpeedScale</b><br/>
+<pre>
+Sprint (no stamina) speed scale
+</pre></div></div>
+
+{anchor:AnchorPLMOVEMENTSPRINTSTAMINADEBUG}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_movement.sprintStamina_debug</b><br/>
+<pre>
+For MP characters (eg. Assault defenders). Display debug values for the sprint stamina
+</pre></div></div>
+
+{anchor:AnchorPLMOVEMENTSTRAFESPEEDSCALE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_movement.strafe_SpeedScale</b><br/>
+<pre>
+Strafe speed scale
+</pre></div></div>
+
+{anchor:AnchorPLNANOVISIONMINFRACTIONTOUSE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_nanovision_minFractionToUse</b><br/>
+<pre>
+The minimum fraction of nano vision energy you need to have recharged to re-engage it
+</pre></div></div>
+
+{anchor:AnchorPLNANOVISIONTIMETODRAIN}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_nanovision_timeToDrain</b><br/>
+<pre>
+Time it takes nanovision energy to drain from full to zero
+</pre></div></div>
+
+{anchor:AnchorPLNANOVISIONTIMETORECHARGE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_nanovision_timeToRecharge</b><br/>
+<pre>
+Time it takes nanovision energy to recharge to full from zero
+</pre></div></div>
+
+{anchor:AnchorPLNETAIMLERPFACTOR}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_netAimLerpFactor</b><br/>
+<pre>
+Factor to lerp the remote aim directions by
+</pre></div></div>
+
+{anchor:AnchorPLNETSERIALISEMAXSPEED}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_netSerialiseMaxSpeed</b><br/>
+<pre>
+Maximum char speed, used by interpolation
+</pre></div></div>
+
+{anchor:AnchorPLPOWERSPRINTFOWARDANGLE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_power_sprint.foward_angle</b><br/>
+<pre>
+Power sprint: Stick angle threshold for sprinting (0.0 - 90.0f
+</pre></div></div>
+
+{anchor:AnchorPLREFILLAMMODELAY}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_refillAmmoDelay</b><br/>
+<pre>
+When refilling ammo from an ammo box, the weapon will be lowered and disabled for this time
+</pre></div></div>
+
+{anchor:AnchorPLRELOAD}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_reload</b><br/>
+<pre>
+Reload player's data.
+</pre></div></div>
+
+{anchor:AnchorPLRENDERINNEAREST}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_renderInNearest</b><br/>
+<pre>
+Render player in nearest pass
+</pre></div></div>
+
+{anchor:AnchorPLSERIALISEPHYSVEL}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_serialisePhysVel</b><br/>
+<pre>
+Serialise the physics vel rathe rthan the stick
+</pre></div></div>
+
+{anchor:AnchorPLSHOTGUNDAMAGECAP}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_shotgunDamageCap</b><br/>
+<pre>
+Shotgun damage cap when firing normally, MP ONLY
+</pre></div></div>
+
+{anchor:AnchorPLSLEALTHCLOAKINTERFERENCEONACTIONMP}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_slealth_cloakinterference_onactionMP</b><br/>
+<pre>
+Enable/Disable stealth interference effect on actions
+</pre></div></div>
+
+{anchor:AnchorPLSLIDECAMERAFACTOR}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_slideCameraFactor</b><br/>
+<pre>
+Slide Camera Factor
+</pre></div></div>
+
+{anchor:AnchorPLSPAWNCORPSEONDEATH}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_spawnCorpseOnDeath</b><br/>
+<pre>
+Clone dying players to create longer-lasting corpses (in multiplayer)
+</pre></div></div>
+
+{anchor:AnchorPLSTAMPTIMEOUT}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_stampTimeout</b><br/>
+<pre>
+Timeout for bailing out of stamp. Essentially a coverall in case of emergency
+</pre></div></div>
+
+{anchor:AnchorPLSTEALTHSHOTGUNDAMAGECAP}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_stealth_shotgunDamageCap</b><br/>
+<pre>
+Shotgun damage cap when firing from cloak, MP ONLY
+</pre></div></div>
+
+{anchor:AnchorPLSTEALTHKILLAIMVSSPINELERP}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_stealthKill_aimVsSpineLerp</b><br/>
+<pre>
+Lerp factor between entity rotation and spine rotation
+</pre></div></div>
+
+{anchor:AnchorPLSTEALTHKILLALLOWINMP}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_stealthKill_allowInMP</b><br/>
+<pre>
+Enable/Disable stealth kills in multiplayer. 2 = stealth mode only
+</pre></div></div>
+
+{anchor:AnchorPLSTEALTHKILLDEBUG}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_stealthKill_debug</b><br/>
+<pre>
+Show debug lines for stealth kill angles
+</pre></div></div>
+
+{anchor:AnchorPLSTEALTHKILLMAXVELOCITYSQUARED}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_stealthKill_maxVelocitySquared</b><br/>
+<pre>
+Maximum speed of target for attempting stealth kill in multiplayer
+</pre></div></div>
+
+{anchor:AnchorPLSTEALTHKILLONLYBEHIND}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_stealthKill_only_behind</b><br/>
+<pre>
+Only allow stealth kills to occur from behind
+</pre></div></div>
+
+{anchor:AnchorPLSTEALTHKILLUNCLOAKINMP}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_stealthKill_uncloakInMP</b><br/>
+<pre>
+Enable/Disable uncloaking of the killer during stealth kills in multiplayer
+</pre></div></div>
+
+{anchor:AnchorPLSTEALTHKILLUSEEXTENDEDRANGE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_stealthKill_useExtendedRange</b><br/>
+<pre>
+Allows stealth kills to be executed from a larger range
+</pre></div></div>
+
+{anchor:AnchorPLSTEALTHKILLUSEPHYSICSCHECK}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_stealthKill_usePhysicsCheck</b><br/>
+<pre>
+Enable physics checks to make sure the player is able to do a stealth kill
+</pre></div></div>
+
+{anchor:AnchorPLSWIMALIGNARMSTOSURFACE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_swimAlignArmsToSurface</b><br/>
+<pre>
+Enable/Disable FP arms alignement to surface while swimming
+</pre></div></div>
+
+{anchor:AnchorPLSWIMBACKSPEEDMUL}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_swimBackSpeedMul</b><br/>
+<pre>
+Swimming backwards speed mul.
+</pre></div></div>
+
+{anchor:AnchorPLSWIMNORMALSPRINTSPEEDMUL}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_swimNormalSprintSpeedMul</b><br/>
+<pre>
+Swimming Non-Speed sprint speed mul.
+</pre></div></div>
+
+{anchor:AnchorPLSWIMSIDESPEEDMUL}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_swimSideSpeedMul</b><br/>
+<pre>
+Swimming sideways speed mul.
+</pre></div></div>
+
+{anchor:AnchorPLSWIMVERTSPEEDMUL}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_swimVertSpeedMul</b><br/>
+<pre>
+Swimming vertical speed mul.
+</pre></div></div>
+
+{anchor:AnchorPLSWITCHTPONKILL}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_switchTPOnKill</b><br/>
+<pre>
+Enable/Disable auto switch to third person on kill in multiplayer
+</pre></div></div>
+
+{anchor:AnchorPLTACTICALSCANDURATION}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_TacticalScanDuration</b><br/>
+<pre>
+Time in seconds it takes to scan a interest point object using the visor.
+</pre></div></div>
+
+{anchor:AnchorPLTACTICALSCANDURATIONMP}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_TacticalScanDurationMP</b><br/>
+<pre>
+Time in seconds it takes to scan a interest point object using the visor, for MP.
+</pre></div></div>
+
+{anchor:AnchorPLTACTICALTAGGINGDURATION}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_TacticalTaggingDuration</b><br/>
+<pre>
+Time in seconds it takes to tag a interest point object using the visor.
+</pre></div></div>
+
+{anchor:AnchorPLTACTICALTAGGINGDURATIONMP}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_TacticalTaggingDurationMP</b><br/>
+<pre>
+Time in seconds it takes to Tag a interest point object using the visor, for MP.
+</pre></div></div>
+
+{anchor:AnchorPLTARGETINGDEBUG}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_targeting_debug</b><br/>
+<pre>
+Targeting Assistance: Enable debugging of current target.
+</pre></div></div>
+
+{anchor:AnchorPLUSEITEMHOLDTIME}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_useItemHoldTime</b><br/>
+<pre>
+hold time to pick up an item
+</pre></div></div>
+
+{anchor:AnchorPLVELOCITYINTERPAIRCONTROLSCALE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_velocityInterpAirControlScale</b><br/>
+<pre>
+Use velocity based interpolation method with gravity adjustment
+</pre></div></div>
+
+{anchor:AnchorPLVELOCITYINTERPAIRDELTAFACTOR}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_velocityInterpAirDeltaFactor</b><br/>
+<pre>
+Interpolation air motion damping factor (0-1)
+</pre></div></div>
+
+{anchor:AnchorPLVELOCITYINTERPALWAYSSNAP}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_velocityInterpAlwaysSnap</b><br/>
+<pre>
+Set to true to continually snap the remote player to the desired position, for debug usage only
+</pre></div></div>
+
+{anchor:AnchorPLVELOCITYINTERPPATHCORRECTION}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_velocityInterpPathCorrection</b><br/>
+<pre>
+Percentage of velocity to apply tangentally to the current velocity, used to reduce oscillation
+</pre></div></div>
+
+{anchor:AnchorPLVELOCITYINTERPSYNCHJUMP}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_velocityInterpSynchJump</b><br/>
+<pre>
+Velocity interp jump velocity synching
+</pre></div></div>
+

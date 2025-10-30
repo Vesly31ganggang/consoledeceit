@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_stealthKill_aimVsSpineLerp</b><br/>
+<pre>
+Lerp factor between entity rotation and spine rotation
+</pre></div></div>
+

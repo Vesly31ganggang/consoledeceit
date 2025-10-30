@@ -1,0 +1,9 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>s_FmodPositionUpdateThresholdMultiplier</b><br/>
+<pre>
+An object's distance to the listener is multiplied by this value to determine the position update threshold.
+Usage: s_FmodPositionUpdateThresholdMultiplier [0/...]
+Default: 0.02
+
+</pre></div></div>
+

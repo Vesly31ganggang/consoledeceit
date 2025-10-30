@@ -1,0 +1,8 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoMinNodeSize</b><br/>
+<pre>
+Smallest SVO node allowed to create during level voxelization
+Smaller values helps getting more detailed lighting but may work slower and use more memory in pool
+It may be necessary to increase VoxelPoolResolution in order to prevent running out of voxel pool
+</pre></div></div>
+

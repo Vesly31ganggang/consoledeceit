@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>v_MPVTOLNetworkSnapThreshold</b><br/>
+<pre>
+If the client VTOL is more than this distance along the path away from the server vtol, it will snap to the correct position. Otherwise it will accel/decel to match.
+</pre></div></div>
+

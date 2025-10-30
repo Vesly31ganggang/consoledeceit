@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_DecalsPlacementTestMinDepth</b><br/>
+<pre>
+Avoid spawning decals on the corners or edges of entity geometry
+</pre></div></div>
+

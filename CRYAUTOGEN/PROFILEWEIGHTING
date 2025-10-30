@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>profile_weighting</b><br/>
+<pre>
+Profiler smoothing mode: 0 = legacy, 1 = average, 2 = peak weighted, 3 = peak hold
+</pre></div></div>
+

@@ -1,0 +1,183 @@
+<h1>Console Commands and Variables with Prefix NET_</h1>
+<blockquote></blockquote><br>
+<br>
+<b>Possible Flags:</b> READONLY, DEPRECATED, DUMPTODISK, REQUIRE_LEVEL_RELOAD, REQUIRE_APP_RESTART, RESTRICTEDMODE<br>
+<h3>Alphabetically Sorted</h3><ul>
+<li><a href="#AnchorNETDEBUGVERBOSELEVEL">net_debugVerboseLevel</a></li>
+<li><a href="#AnchorNETDISCONNECTONRMIERROR">net_disconnect_on_rmi_error</a></li>
+<li><a href="#AnchorNETGETONLINEMODE">net_getOnlineMode</a></li>
+<li><a href="#AnchorNETINACTIVITYTIMEOUT">net_inactivitytimeout</a></li>
+<li><a href="#AnchorNETINACTIVITYTIMEOUTDEVMODE">net_inactivitytimeoutDevmode</a></li>
+<li><a href="#AnchorNETINITLOBBYSERVICETOLAN">net_initLobbyServiceToLan</a></li>
+<li><a href="#AnchorNETLANSCANPORTFIRST">net_lan_scanport_first</a></li>
+<li><a href="#AnchorNETLANSCANPORTNUM">net_lan_scanport_num</a></li>
+<li><a href="#AnchorNETLANBROWSER">net_lanbrowser</a></li>
+<li><a href="#AnchorNETLOG">net_log</a></li>
+<li><a href="#AnchorNETLOGREMOTEMETHODS">net_log_remote_methods</a></li>
+<li><a href="#AnchorNETPBCLENABLE">net_pb_cl_enable</a></li>
+<li><a href="#AnchorNETPBSVENABLE">net_pb_sv_enable</a></li>
+<li><a href="#AnchorNETPHYSDEBUG">net_phys_debug</a></li>
+<li><a href="#AnchorNETPHYSLAGSMOOTH">net_phys_lagsmooth</a></li>
+<li><a href="#AnchorNETPHYSPINGSMOOTH">net_phys_pingsmooth</a></li>
+<li><a href="#AnchorNETRECEIVEQUEUESIZE">net_receiveQueueSize</a></li>
+<li><a href="#AnchorNETSENDQUEUESIZE">net_sendQueueSize</a></li>
+<li><a href="#AnchorNETSERVERHANDSHAKESECRET">net_serverHandshakeSecret</a></li>
+<li><a href="#AnchorNETSETCDKEY">net_set_cdkey</a></li>
+<li><a href="#AnchorNETSETONLINEMODE">net_setOnlineMode</a></li>
+<li><a href="#AnchorNETSTATSLOGIN">net_stats_login</a></li>
+<li><a href="#AnchorNETSTATSPASS">net_stats_pass</a></li>
+</ul>
+<h3>Console Variables and Commands</h3><ul>
+<a name="AnchorNETDEBUGVERBOSELEVEL"></a>
+<h3>net_debugVerboseLevel</h3><ul>
+<blockquote></b>*TODO*</b></blockquote>
+</ul>
+<hr>
+<a name="AnchorNETDISCONNECTONRMIERROR"></a>
+<h3>net_disconnect_on_rmi_error</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+Disconnect remote connections on script exceptions during RMI calls
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorNETGETONLINEMODE"></a>
+<h3>net_getOnlineMode</h3><ul>
+<blockquote><pre><verbatim><tt>
+Gets the net mode where available.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorNETINACTIVITYTIMEOUT"></a>
+<h3>net_inactivitytimeout</h3><ul>
+<blockquote><pre><verbatim><tt>
+Sets how many seconds without receiving a packet a connection will stay alive for (can only be set on server)
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorNETINACTIVITYTIMEOUTDEVMODE"></a>
+<h3>net_inactivitytimeoutDevmode</h3><ul>
+<blockquote><pre><verbatim><tt>
+Sets how many seconds without receiving a packet a connection will stay alive for while in devmode (can only be set on server)
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorNETINITLOBBYSERVICETOLAN"></a>
+<h3>net_initLobbyServiceToLan</h3><ul>
+<blockquote><pre><verbatim><tt>
+Always initialize lobby in LAN mode (NB: mode can still be changed afterwards!)
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorNETLANSCANPORTFIRST"></a>
+<h3>net_lan_scanport_first</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+Starting port for LAN games scanning
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorNETLANSCANPORTNUM"></a>
+<h3>net_lan_scanport_num</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+Num ports for LAN games scanning
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorNETLANBROWSER"></a>
+<h3>net_lanbrowser</h3><ul>
+<blockquote><pre><verbatim><tt>
+enable lan games browser
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorNETLOG"></a>
+<h3>net_log</h3><ul>
+<blockquote><pre><verbatim><tt>
+Logging level of network system
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorNETLOGREMOTEMETHODS"></a>
+<h3>net_log_remote_methods</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+Log remote method invocations
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorNETPBCLENABLE"></a>
+<h3>net_pb_cl_enable</h3><ul>
+<blockquote><pre><verbatim><tt>
+Sets PunkBuster client enabled state
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorNETPBSVENABLE"></a>
+<h3>net_pb_sv_enable</h3><ul>
+<blockquote><pre><verbatim><tt>
+Sets PunkBuster server enabled state
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorNETPHYSDEBUG"></a>
+<h3>net_phys_debug</h3><ul>
+<blockquote></b>*TODO*</b></blockquote>
+</ul>
+<hr>
+<a name="AnchorNETPHYSLAGSMOOTH"></a>
+<h3>net_phys_lagsmooth</h3><ul>
+<blockquote></b>*TODO*</b></blockquote>
+</ul>
+<hr>
+<a name="AnchorNETPHYSPINGSMOOTH"></a>
+<h3>net_phys_pingsmooth</h3><ul>
+<blockquote></b>*TODO*</b></blockquote>
+</ul>
+<hr>
+<a name="AnchorNETRECEIVEQUEUESIZE"></a>
+<h3>net_receiveQueueSize</h3><ul>
+<blockquote></b>*TODO*</b></blockquote>
+</ul>
+<hr>
+<a name="AnchorNETSENDQUEUESIZE"></a>
+<h3>net_sendQueueSize</h3><ul>
+<blockquote></b>*TODO*</b></blockquote>
+</ul>
+<hr>
+<a name="AnchorNETSERVERHANDSHAKESECRET"></a>
+<h3>net_serverHandshakeSecret</h3><ul>
+<blockquote></b>*TODO*</b></blockquote>
+</ul>
+<hr>
+<a name="AnchorNETSETCDKEY"></a>
+<h3>net_set_cdkey</h3><ul>
+DUMPTODISK<br>
+<blockquote></b>*TODO*</b></blockquote>
+</ul>
+<hr>
+<a name="AnchorNETSETONLINEMODE"></a>
+<h3>net_setOnlineMode</h3><ul>
+<blockquote><pre><verbatim><tt>
+Sets the net mode where available. Options are online or lan.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorNETSTATSLOGIN"></a>
+<h3>net_stats_login</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+Login for reporting stats on dedicated server
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorNETSTATSPASS"></a>
+<h3>net_stats_pass</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+Password for reporting stats on dedicated server
+</tt></verbatim></pre></blockquote>
+</ul>
+</ul>
+<br>

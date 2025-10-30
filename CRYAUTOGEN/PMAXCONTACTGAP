@@ -1,0 +1,8 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>p_max_contact_gap</b><br/>
+<pre>
+Sets the gap, enforced whenever possible, between
+contacting physical objects.Usage: p_max_contact_gap 0.01
+This variable is used for internal tweaking only.
+</pre></div></div>
+

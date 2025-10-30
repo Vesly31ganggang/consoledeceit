@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ai_BubblesSystemNameFilter</b><br/>
+<pre>
+Filter BubblesSystem messages by name. Do not filter, if empty.
+</pre></div></div>
+

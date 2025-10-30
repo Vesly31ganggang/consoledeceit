@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>de_trap_zRotationOffset</b><br/>
+<pre>
+The rotation z offset to apply to the trap when spawning it
+</pre></div></div>
+

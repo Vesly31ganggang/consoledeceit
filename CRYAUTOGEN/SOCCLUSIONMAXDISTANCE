@@ -1,0 +1,9 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>s_OcclusionMaxDistance</b><br/>
+<pre>
+Occlusion is not calculated for audio objects, whose distance to the listener is greater than this value. Setting this value to 0 disables obstruction/occlusion calculations.
+Usage: s_OcclusionMaxDistance [0/...]
+Default: 500 m
+
+</pre></div></div>
+

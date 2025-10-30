@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ShadowMaskStencilPrepass</b><br/>
+<pre>
+1=Run explicit stencil prepass for shadow mask generation (as opposed to merged stencil/sampling passes)
+</pre></div></div>
+

@@ -1,0 +1,8 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ai_CompleteCloakDelay</b><br/>
+<pre>
+Time it takes the AI to decide cloaked target's position is lost.
+Usage: ai_CompleteCloakDelay 2.0
+Default is 0.5.
+</pre></div></div>
+

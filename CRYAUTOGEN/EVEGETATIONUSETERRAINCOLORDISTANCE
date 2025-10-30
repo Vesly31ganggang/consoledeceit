@@ -1,0 +1,9 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_VegetationUseTerrainColorDistance</b><br/>
+<pre>
+Controls distance of fading into terrain color
+ 0 = Use 30% of maximum view distance of each vegetation instance (old default way)
+<0 = Maximum view distance value is calculated using vegetation mesh size (non scaled CGF size) and then multiplied by this cvar
+>0 = This value used directly as fading distance for all vegetations
+</pre></div></div>
+

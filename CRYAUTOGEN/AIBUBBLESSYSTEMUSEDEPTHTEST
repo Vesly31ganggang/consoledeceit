@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ai_BubblesSystemUseDepthTest</b><br/>
+<pre>
+Specifies if the BubblesSystem should use the depth test to show the messages inside the 3D world.
+</pre></div></div>
+

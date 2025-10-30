@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>g_autoAssignTeams</b><br/>
+<pre>
+1 = auto assign teams, 0 = players choose teams
+</pre></div></div>
+

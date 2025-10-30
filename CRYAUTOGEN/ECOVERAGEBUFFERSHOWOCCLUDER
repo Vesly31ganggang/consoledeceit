@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_CoverageBufferShowOccluder</b><br/>
+<pre>
+1 show only meshes used as occluder, 2 show only meshes not used as occluder
+</pre></div></div>
+

@@ -1,0 +1,7 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>g_MatchmakingBlock</b><br/>
+<font color="#808080">REQUIRE_APP_RESTART</font></p>
+<pre>
+Used to shift matchmaking version for QA and EA builds - please leave as zero
+</pre></div></div>
+

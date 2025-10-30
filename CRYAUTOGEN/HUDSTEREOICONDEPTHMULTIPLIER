@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>hud_stereo_icon_depth_multiplier</b><br/>
+<pre>
+The distance of an icon on the hud is multiplied by this value
+</pre></div></div>
+

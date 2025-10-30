@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>gl_skillChangeUpdateDelayTime</b><br/>
+<pre>
+Amount of time after detecting a change in skill ranking, before we call SessionUpdate
+</pre></div></div>
+

@@ -1,0 +1,8 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ThermalVisionViewCloakFlickerMaxIntensity</b><br/>
+<pre>
+Sets thermal vision cloaked-object flicker random max intensity.
+Usage: r_ThermalVisionViewCloakFlickerMaxIntensity [0.0+]
+When looking at a refracting (cloaked) object sets the min scaling factor at which the object displays hot in thermal vision
+</pre></div></div>
+

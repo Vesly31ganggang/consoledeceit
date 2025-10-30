@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>de_votingType</b><br/>
+<pre>
+The type of voting mechanism we're using (0 - old style, 1 -> 4 - variations of voting prototypes)
+</pre></div></div>
+

@@ -1,0 +1,8 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_DepthBits</b><br/>
+<font color="#808080">DUMPTODISK, REQUIRE_APP_RESTART</font></p>
+<pre>
+Sets the depth precision, in bits per pixel. Default is 24.
+Usage: r_DepthBits [32/24/16]
+</pre></div></div>
+

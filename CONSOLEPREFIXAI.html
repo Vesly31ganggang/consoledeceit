@@ -1,0 +1,2953 @@
+<h1>Console Commands and Variables with Prefix AI_</h1>
+<blockquote></blockquote><br>
+<br>
+<b>Possible Flags:</b> READONLY, DEPRECATED, DUMPTODISK, REQUIRE_LEVEL_RELOAD, REQUIRE_APP_RESTART, RESTRICTEDMODE<br>
+<h3>Alphabetically Sorted</h3><ul>
+<li><a href="#AnchorAIADJUSTPATHSAROUNDDYNAMICOBSTACLES">ai_AdjustPathsAroundDynamicObstacles</a></li>
+<li><a href="#AnchorAIAGENTSTATSDIST">ai_AgentStatsDist</a></li>
+<li><a href="#AnchorAIALLOWEDTOHIT">ai_AllowedToHit</a></li>
+<li><a href="#AnchorAIALLOWEDTOHITPLAYER">ai_AllowedToHitPlayer</a></li>
+<li><a href="#AnchorAIAMBIENTFIREENABLE">ai_AmbientFireEnable</a></li>
+<li><a href="#AnchorAIAMBIENTFIREQUOTA">ai_AmbientFireQuota</a></li>
+<li><a href="#AnchorAIAMBIENTFIREUPDATEINTERVAL">ai_AmbientFireUpdateInterval</a></li>
+<li><a href="#AnchorAIBANNEDNAVSOTIME">ai_BannedNavSoTime</a></li>
+<li><a href="#AnchorAIBEAUTIFYPATH">ai_BeautifyPath</a></li>
+<li><a href="#AnchorAIBUBBLESSYSTEM">ai_BubblesSystem</a></li>
+<li><a href="#AnchorAIBUBBLESSYSTEMALERTNESSFILTER">ai_BubblesSystemAlertnessFilter</a></li>
+<li><a href="#AnchorAIBUBBLESSYSTEMALLOWPROTOTYPEDIALOGBUBBLES">ai_BubblesSystemAllowPrototypeDialogBubbles</a></li>
+<li><a href="#AnchorAIBUBBLESSYSTEMDECAYTIME">ai_BubblesSystemDecayTime</a></li>
+<li><a href="#AnchorAIBUBBLESSYSTEMFONTSIZE">ai_BubblesSystemFontSize</a></li>
+<li><a href="#AnchorAIBUBBLESSYSTEMNAMEFILTER">ai_BubblesSystemNameFilter</a></li>
+<li><a href="#AnchorAIBUBBLESSYSTEMUSEDEPTHTEST">ai_BubblesSystemUseDepthTest</a></li>
+<li><a href="#AnchorAICHECKGOALPIPES">ai_CheckGoalpipes</a></li>
+<li><a href="#AnchorAICLOAKINGDELAY">ai_CloakingDelay</a></li>
+<li><a href="#AnchorAICOLLISIONAVOIDANCEAGENTEXTRAFAT">ai_CollisionAvoidanceAgentExtraFat</a></li>
+<li><a href="#AnchorAICOLLISIONAVOIDANCEAGENTTIMEHORIZON">ai_CollisionAvoidanceAgentTimeHorizon</a></li>
+<li><a href="#AnchorAICOLLISIONAVOIDANCECLAMPVELOCITIESWITHNAVIGATIONMESH">ai_CollisionAvoidanceClampVelocitiesWithNavigationMesh</a></li>
+<li><a href="#AnchorAICOLLISIONAVOIDANCEENABLERADIUSINCREMENT">ai_CollisionAvoidanceEnableRadiusIncrement</a></li>
+<li><a href="#AnchorAICOLLISIONAVOIDANCEMINSPEED">ai_CollisionAvoidanceMinSpeed</a></li>
+<li><a href="#AnchorAICOLLISIONAVOIDANCEOBSTACLETIMEHORIZON">ai_CollisionAvoidanceObstacleTimeHorizon</a></li>
+<li><a href="#AnchorAICOLLISIONAVOIDANCEPATHENDCUTOFFRANGE">ai_CollisionAvoidancePathEndCutoffRange</a></li>
+<li><a href="#AnchorAICOLLISIONAVOIDANCERADIUSINCREMENTDECREASERATE">ai_CollisionAvoidanceRadiusIncrementDecreaseRate</a></li>
+<li><a href="#AnchorAICOLLISIONAVOIDANCERADIUSINCREMENTINCREASERATE">ai_CollisionAvoidanceRadiusIncrementIncreaseRate</a></li>
+<li><a href="#AnchorAICOLLISIONAVOIDANCERANGE">ai_CollisionAvoidanceRange</a></li>
+<li><a href="#AnchorAICOLLISIONAVOIDANCESMARTOBJECTCUTOFFRANGE">ai_CollisionAvoidanceSmartObjectCutoffRange</a></li>
+<li><a href="#AnchorAICOLLISIONAVOIDANCETARGETCUTOFFRANGE">ai_CollisionAvoidanceTargetCutoffRange</a></li>
+<li><a href="#AnchorAICOLLISIONAVOIDANCETIMESTEP">ai_CollisionAvoidanceTimestep</a></li>
+<li><a href="#AnchorAICOLLISIONAVOIDANCEUPDATEVELOCITIES">ai_CollisionAvoidanceUpdateVelocities</a></li>
+<li><a href="#AnchorAICOMMTEST">ai_commTest</a></li>
+<li><a href="#AnchorAICOMMTESTSTOP">ai_commTestStop</a></li>
+<li><a href="#AnchorAICOMMUNICATIONFORCETESTVOICEPACK">ai_CommunicationForceTestVoicePack</a></li>
+<li><a href="#AnchorAICOMMUNICATIONMANAGERHEIGHTHRESHOLDFORTARGETPOSITION">ai_CommunicationManagerHeighThresholdForTargetPosition</a></li>
+<li><a href="#AnchorAICOMMUNICATIONSYSTEM">ai_CommunicationSystem</a></li>
+<li><a href="#AnchorAICOMPATIBILITYMODE">ai_CompatibilityMode</a></li>
+<li><a href="#AnchorAICOMPLETECLOAKDELAY">ai_CompleteCloakDelay</a></li>
+<li><a href="#AnchorAICOOLMISSESBOXHEIGHT">ai_CoolMissesBoxHeight</a></li>
+<li><a href="#AnchorAICOOLMISSESBOXSIZE">ai_CoolMissesBoxSize</a></li>
+<li><a href="#AnchorAICOOLMISSESCOOLDOWN">ai_CoolMissesCooldown</a></li>
+<li><a href="#AnchorAICOOLMISSESMAXLIGHTWEIGHTENTITYMASS">ai_CoolMissesMaxLightweightEntityMass</a></li>
+<li><a href="#AnchorAICOOLMISSESMINMISSDISTANCE">ai_CoolMissesMinMissDistance</a></li>
+<li><a href="#AnchorAICOOLMISSESPROBABILITY">ai_CoolMissesProbability</a></li>
+<li><a href="#AnchorAICOVEREXACTPOSITIONING">ai_CoverExactPositioning</a></li>
+<li><a href="#AnchorAICOVERPREDICTTARGET">ai_CoverPredictTarget</a></li>
+<li><a href="#AnchorAICOVERSPACING">ai_CoverSpacing</a></li>
+<li><a href="#AnchorAICOVERSYSTEM">ai_CoverSystem</a></li>
+<li><a href="#AnchorAIDEBUGAGENT">ai_DebugAgent</a></li>
+<li><a href="#AnchorAIDEBUGAGGRESSIONSYSTEM">ai_DebugAggressionSystem</a></li>
+<li><a href="#AnchorAIDEBUGBATTLEFRONT">ai_DebugBattleFront</a></li>
+<li><a href="#AnchorAIDEBUGCOLLISIONAVOIDANCEFORCESPEED">ai_DebugCollisionAvoidanceForceSpeed</a></li>
+<li><a href="#AnchorAIDEBUGDEFERREDDEATH">ai_DebugDeferredDeath</a></li>
+<li><a href="#AnchorAIDEBUGDRAW">ai_DebugDraw</a></li>
+<li><a href="#AnchorAIDEBUGDRAWADAPTIVEURGENCY">ai_DebugDrawAdaptiveUrgency</a></li>
+<li><a href="#AnchorAIDEBUGDRAWAMBIENTFIRE">ai_DebugDrawAmbientFire</a></li>
+<li><a href="#AnchorAIDEBUGDRAWARROWLABELSVISIBILITYDISTANCE">ai_DebugDrawArrowLabelsVisibilityDistance</a></li>
+<li><a href="#AnchorAIDEBUGDRAWBANNEDNAVSOS">ai_DebugDrawBannedNavsos</a></li>
+<li><a href="#AnchorAIDEBUGDRAWCOLLISIONAVOIDANCE">ai_DebugDrawCollisionAvoidance</a></li>
+<li><a href="#AnchorAIDEBUGDRAWCOLLISIONAVOIDANCEAGENTNAME">ai_DebugDrawCollisionAvoidanceAgentName</a></li>
+<li><a href="#AnchorAIDEBUGDRAWCOMMUNICATION">ai_DebugDrawCommunication</a></li>
+<li><a href="#AnchorAIDEBUGDRAWCOMMUNICATIONHISTORYDEPTH">ai_DebugDrawCommunicationHistoryDepth</a></li>
+<li><a href="#AnchorAIDEBUGDRAWCOOLMISSES">ai_DebugDrawCoolMisses</a></li>
+<li><a href="#AnchorAIDEBUGDRAWCOVER">ai_DebugDrawCover</a></li>
+<li><a href="#AnchorAIDEBUGDRAWCOVERLOCATIONS">ai_DebugDrawCoverLocations</a></li>
+<li><a href="#AnchorAIDEBUGDRAWCOVEROCCUPANCY">ai_DebugDrawCoverOccupancy</a></li>
+<li><a href="#AnchorAIDEBUGDRAWCOVERPLANES">ai_DebugDrawCoverPlanes</a></li>
+<li><a href="#AnchorAIDEBUGDRAWCOVERSAMPLER">ai_DebugDrawCoverSampler</a></li>
+<li><a href="#AnchorAIDEBUGDRAWCROWDCONTROL">ai_DebugDrawCrowdControl</a></li>
+<li><a href="#AnchorAIDEBUGDRAWDAMAGECONTROL">ai_DebugDrawDamageControl</a></li>
+<li><a href="#AnchorAIDEBUGDRAWDAMAGEPARTS">ai_DebugDrawDamageParts</a></li>
+<li><a href="#AnchorAIDEBUGDRAWDYNAMICCOVERSAMPLER">ai_DebugDrawDynamicCoverSampler</a></li>
+<li><a href="#AnchorAIDEBUGDRAWENABLEDACTORS">ai_DebugDrawEnabledActors</a></li>
+<li><a href="#AnchorAIDEBUGDRAWENABLEDPLAYERS">ai_DebugDrawEnabledPlayers</a></li>
+<li><a href="#AnchorAIDEBUGDRAWEXPENSIVEACCESSORYQUOTA">ai_DebugDrawExpensiveAccessoryQuota</a></li>
+<li><a href="#AnchorAIDEBUGDRAWFIRECOMMAND">ai_DebugDrawFireCommand</a></li>
+<li><a href="#AnchorAIDEBUGDRAWGROUPS">ai_DebugDrawGroups</a></li>
+<li><a href="#AnchorAIDEBUGDRAWLIGHTLEVEL">ai_DebugDrawLightLevel</a></li>
+<li><a href="#AnchorAIDEBUGDRAWNAVIGATION">ai_DebugDrawNavigation</a></li>
+<li><a href="#AnchorAIDEBUGDRAWNAVIGATIONQUERIESLIST">ai_DebugDrawNavigationQueriesList</a></li>
+<li><a href="#AnchorAIDEBUGDRAWNAVIGATIONQUERIESUDR">ai_DebugDrawNavigationQueriesUDR</a></li>
+<li><a href="#AnchorAIDEBUGDRAWNAVIGATIONQUERYLISTFILTERBYCALLER">ai_DebugDrawNavigationQueryListFilterByCaller</a></li>
+<li><a href="#AnchorAIDEBUGDRAWNAVIGATIONWORLDMONITOR">ai_DebugDrawNavigationWorldMonitor</a></li>
+<li><a href="#AnchorAIDEBUGDRAWPHYSICSACCESS">ai_DebugDrawPhysicsAccess</a></li>
+<li><a href="#AnchorAIDEBUGDRAWPLAYERACTIONS">ai_DebugDrawPlayerActions</a></li>
+<li><a href="#AnchorAIDEBUGDRAWREINFORCEMENTS">ai_DebugDrawReinforcements</a></li>
+<li><a href="#AnchorAIDEBUGDRAWSIGNALSHISTORY">ai_DebugDrawSignalsHistory</a></li>
+<li><a href="#AnchorAIDEBUGDRAWSTANCESIZE">ai_DebugDrawStanceSize</a></li>
+<li><a href="#AnchorAIDEBUGDRAWVEGETATIONCOLLISIONDIST">ai_DebugDrawVegetationCollisionDist</a></li>
+<li><a href="#AnchorAIDEBUGDRAWVISIONMAP">ai_DebugDrawVisionMap</a></li>
+<li><a href="#AnchorAIDEBUGDRAWVISIONMAPOBSERVABLES">ai_DebugDrawVisionMapObservables</a></li>
+<li><a href="#AnchorAIDEBUGDRAWVISIONMAPOBSERVERS">ai_DebugDrawVisionMapObservers</a></li>
+<li><a href="#AnchorAIDEBUGDRAWVISIONMAPOBSERVERSFOV">ai_DebugDrawVisionMapObserversFOV</a></li>
+<li><a href="#AnchorAIDEBUGDRAWVISIONMAPSTATS">ai_DebugDrawVisionMapStats</a></li>
+<li><a href="#AnchorAIDEBUGDRAWVISIONMAPVISIBILITYCHECKS">ai_DebugDrawVisionMapVisibilityChecks</a></li>
+<li><a href="#AnchorAIDEBUGGLOBALPERCEPTIONSCALE">ai_DebugGlobalPerceptionScale</a></li>
+<li><a href="#AnchorAIDEBUGINTERESTSYSTEM">ai_DebugInterestSystem</a></li>
+<li><a href="#AnchorAIDEBUGMNMAGENTTYPE">ai_debugMNMAgentType</a></li>
+<li><a href="#AnchorAIDEBUGMOVEMENTSYSTEM">ai_DebugMovementSystem</a></li>
+<li><a href="#AnchorAIDEBUGMOVEMENTSYSTEMACTORREQUESTS">ai_DebugMovementSystemActorRequests</a></li>
+<li><a href="#AnchorAIDEBUGPATHFINDING">ai_DebugPathfinding</a></li>
+<li><a href="#AnchorAIDEBUGPRESSURESYSTEM">ai_DebugPressureSystem</a></li>
+<li><a href="#AnchorAIDEBUGSEARCH">ai_DebugSearch</a></li>
+<li><a href="#AnchorAIDEBUGTACTICALPOINTS">ai_DebugTacticalPoints</a></li>
+<li><a href="#AnchorAIDEBUGTACTICALPOINTSBLOCKED">ai_DebugTacticalPointsBlocked</a></li>
+<li><a href="#AnchorAIDEBUGTARGETSILHOUETTE">ai_DebugTargetSilhouette</a></li>
+<li><a href="#AnchorAIDEBUGTARGETTRACKSAGENT">ai_DebugTargetTracksAgent</a></li>
+<li><a href="#AnchorAIDEBUGTARGETTRACKSCONFIG">ai_DebugTargetTracksConfig</a></li>
+<li><a href="#AnchorAIDEBUGTARGETTRACKSCONFIGFILTER">ai_DebugTargetTracksConfig_Filter</a></li>
+<li><a href="#AnchorAIDEBUGTARGETTRACKSTARGET">ai_DebugTargetTracksTarget</a></li>
+<li><a href="#AnchorAIDEBUGVISUALSCRIPTERRORS">ai_DebugVisualScriptErrors</a></li>
+<li><a href="#AnchorAIDRAWAGENTFOV">ai_DrawAgentFOV</a></li>
+<li><a href="#AnchorAIDRAWAGENTSTATS">ai_DrawAgentStats</a></li>
+<li><a href="#AnchorAIDRAWAGENTSTATSGROUPFILTER">ai_DrawAgentStatsGroupFilter</a></li>
+<li><a href="#AnchorAIDRAWAREAS">ai_DrawAreas</a></li>
+<li><a href="#AnchorAIDRAWATTENTIONTARGETPOSITIONS">ai_DrawAttentionTargetPositions</a></li>
+<li><a href="#AnchorAIDRAWFAKEDAMAGEIND">ai_DrawFakeDamageInd</a></li>
+<li><a href="#AnchorAIDRAWFIREEFFECTDECAYRANGE">ai_DrawFireEffectDecayRange</a></li>
+<li><a href="#AnchorAIDRAWFIREEFFECTENABLED">ai_DrawFireEffectEnabled</a></li>
+<li><a href="#AnchorAIDRAWFIREEFFECTMAXANGLE">ai_DrawFireEffectMaxAngle</a></li>
+<li><a href="#AnchorAIDRAWFIREEFFECTMINDISTANCE">ai_DrawFireEffectMinDistance</a></li>
+<li><a href="#AnchorAIDRAWFIREEFFECTMINTARGETFOV">ai_DrawFireEffectMinTargetFOV</a></li>
+<li><a href="#AnchorAIDRAWFIREEFFECTTIMESCALE">ai_DrawFireEffectTimeScale</a></li>
+<li><a href="#AnchorAIDRAWFORMATIONS">ai_DrawFormations</a></li>
+<li><a href="#AnchorAIDRAWGOALS">ai_DrawGoals</a></li>
+<li><a href="#AnchorAIDRAWGROUPTACTIC">ai_DrawGroupTactic</a></li>
+<li><a href="#AnchorAIDRAWMODULARBEHAVIORTREESTATISTICS">ai_DrawModularBehaviorTreeStatistics</a></li>
+<li><a href="#AnchorAIDRAWOFFSET">ai_DrawOffset</a></li>
+<li><a href="#AnchorAIDRAWPATH">ai_DrawPath</a></li>
+<li><a href="#AnchorAIDRAWPATHADJUSTMENT">ai_DrawPathAdjustment</a></li>
+<li><a href="#AnchorAIDRAWPATHFOLLOWER">ai_DrawPathFollower</a></li>
+<li><a href="#AnchorAIDRAWPERCEPTIONDEBUGGING">ai_DrawPerceptionDebugging</a></li>
+<li><a href="#AnchorAIDRAWPERCEPTIONHANDLERMODIFIERS">ai_DrawPerceptionHandlerModifiers</a></li>
+<li><a href="#AnchorAIDRAWPERCEPTIONINDICATORS">ai_DrawPerceptionIndicators</a></li>
+<li><a href="#AnchorAIDRAWPERCEPTIONMODIFIERS">ai_DrawPerceptionModifiers</a></li>
+<li><a href="#AnchorAIDRAWPLAYERRANGES">ai_DrawPlayerRanges</a></li>
+<li><a href="#AnchorAIDRAWPROBABLETARGET">ai_DrawProbableTarget</a></li>
+<li><a href="#AnchorAIDRAWRADAR">ai_DrawRadar</a></li>
+<li><a href="#AnchorAIDRAWRADARDIST">ai_DrawRadarDist</a></li>
+<li><a href="#AnchorAIDRAWREFPOINTS">ai_DrawRefPoints</a></li>
+<li><a href="#AnchorAIDRAWSELECTEDTARGETS">ai_DrawSelectedTargets</a></li>
+<li><a href="#AnchorAIDRAWSHOOTING">ai_DrawShooting</a></li>
+<li><a href="#AnchorAIDRAWSMARTOBJECTS">ai_DrawSmartObjects</a></li>
+<li><a href="#AnchorAIDRAWSTATS">ai_DrawStats</a></li>
+<li><a href="#AnchorAIDRAWTARGETS">ai_DrawTargets</a></li>
+<li><a href="#AnchorAIDRAWTRAJECTORY">ai_DrawTrajectory</a></li>
+<li><a href="#AnchorAIDRAWTYPE">ai_DrawType</a></li>
+<li><a href="#AnchorAIDRAWUPDATE">ai_DrawUpdate</a></li>
+<li><a href="#AnchorAIENABLECOOLMISSES">ai_EnableCoolMisses</a></li>
+<li><a href="#AnchorAIENABLEORCA">ai_EnableORCA</a></li>
+<li><a href="#AnchorAIENABLEPRESSURESYSTEM">ai_EnablePressureSystem</a></li>
+<li><a href="#AnchorAIENABLEWARNINGSERRORS">ai_EnableWarningsErrors</a></li>
+<li><a href="#AnchorAIENABLEWATEROCCLUSION">ai_EnableWaterOcclusion</a></li>
+<li><a href="#AnchorAIEXTRAVEHICLEAVOIDANCERADIUSBIG">ai_ExtraVehicleAvoidanceRadiusBig</a></li>
+<li><a href="#AnchorAIEXTRAVEHICLEAVOIDANCERADIUSSMALL">ai_ExtraVehicleAvoidanceRadiusSmall</a></li>
+<li><a href="#AnchorAIFILTERAGENTNAME">ai_FilterAgentName</a></li>
+<li><a href="#AnchorAIFLOWNODEALERTNESSCHECK">ai_FlowNodeAlertnessCheck</a></li>
+<li><a href="#AnchorAIFORCEAGACTION">ai_ForceAGAction</a></li>
+<li><a href="#AnchorAIFORCEAGSIGNAL">ai_ForceAGSignal</a></li>
+<li><a href="#AnchorAIFORCEALLOWSTRAFING">ai_ForceAllowStrafing</a></li>
+<li><a href="#AnchorAIFORCELOOKAIMTARGET">ai_ForceLookAimTarget</a></li>
+<li><a href="#AnchorAIFORCEPOSTURE">ai_ForcePosture</a></li>
+<li><a href="#AnchorAIFORCESERIALIZEALLOBJECTS">ai_ForceSerializeAllObjects</a></li>
+<li><a href="#AnchorAIFORCESTANCE">ai_ForceStance</a></li>
+<li><a href="#AnchorAIFORMATIONSYSTEM">ai_FormationSystem</a></li>
+<li><a href="#AnchorAIGROUPSYSTEM">ai_GroupSystem</a></li>
+<li><a href="#AnchorAIHAZARDSDEBUG">ai_HazardsDebug</a></li>
+<li><a href="#AnchorAIIGNOREBULLETRAINSTIMULUS">ai_IgnoreBulletRainStimulus</a></li>
+<li><a href="#AnchorAIIGNOREPLAYER">ai_IgnorePlayer</a></li>
+<li><a href="#AnchorAIIGNORESOUNDSTIMULUS">ai_IgnoreSoundStimulus</a></li>
+<li><a href="#AnchorAIIGNOREVISIBILITYCHECKS">ai_IgnoreVisibilityChecks</a></li>
+<li><a href="#AnchorAIIGNOREVISUALSTIMULUS">ai_IgnoreVisualStimulus</a></li>
+<li><a href="#AnchorAIINTERESTSYSTEM">ai_InterestSystem</a></li>
+<li><a href="#AnchorAIINTERSECTIONTESTERQUOTA">ai_IntersectionTesterQuota</a></li>
+<li><a href="#AnchorAILOBTHROWMINALLOWEDDISTANCEFROMFRIENDS">ai_LobThrowMinAllowedDistanceFromFriends</a></li>
+<li><a href="#AnchorAILOBTHROWPERCENTAGEOFDISTANCETOTARGETUSEDFORINACCURACYSIMULATION">ai_LobThrowPercentageOfDistanceToTargetUsedForInaccuracySimulation</a></li>
+<li><a href="#AnchorAILOBTHROWTIMEPREDICTIONFORFRIENDPOSITIONS">ai_LobThrowTimePredictionForFriendPositions</a></li>
+<li><a href="#AnchorAILOBTHROWUSERANDOMFORINACCURACYSIMULATION">ai_LobThrowUseRandomForInaccuracySimulation</a></li>
+<li><a href="#AnchorAILOCATE">ai_Locate</a></li>
+<li><a href="#AnchorAILOGCONSOLEVERBOSITY">ai_LogConsoleVerbosity</a></li>
+<li><a href="#AnchorAILOGFILEVERBOSITY">ai_LogFileVerbosity</a></li>
+<li><a href="#AnchorAILOGSIGNALS">ai_LogSignals</a></li>
+<li><a href="#AnchorAIMINACTORDYNAMICOBSTACLEAVOIDANCERADIUS">ai_MinActorDynamicObstacleAvoidanceRadius</a></li>
+<li><a href="#AnchorAIMNMALLOWDYNAMICREGENINEDITOR">ai_MNMAllowDynamicRegenInEditor</a></li>
+<li><a href="#AnchorAIMNMCALCULATEACCESSIBILITY">ai_MNMCalculateAccessibility</a></li>
+<li><a href="#AnchorAIMNMCOMPUTECONNECTEDISLANDS">ai_MNMComputeConnectedIslands</a></li>
+<li><a href="#AnchorAIMNMDEBUGACCESSIBILITY">ai_MNMDebugAccessibility</a></li>
+<li><a href="#AnchorAIMNMDEBUGDRAWFLAG">ai_MNMDebugDrawFlag</a></li>
+<li><a href="#AnchorAIMNMDEBUGDRAWTILESTATES">ai_MNMDebugDrawTileStates</a></li>
+<li><a href="#AnchorAIMNMDEBUGTRIANGLEONCURSOR">ai_MNMDebugTriangleOnCursor</a></li>
+<li><a href="#AnchorAIMNMEDITORBACKGROUNDUPDATE">ai_MNMEditorBackgroundUpdate</a></li>
+<li><a href="#AnchorAIMNMPATHFINDERCONCURRENTREQUESTS">ai_MNMPathfinderConcurrentRequests</a></li>
+<li><a href="#AnchorAIMNMPATHFINDERDEBUG">ai_MNMPathFinderDebug</a></li>
+<li><a href="#AnchorAIMNMPATHFINDERMT">ai_MNMPathfinderMT</a></li>
+<li><a href="#AnchorAIMNMPATHFINDERPOSITIONINTRIANGLEPREDICTIONTYPE">ai_MNMPathfinderPositionInTrianglePredictionType</a></li>
+<li><a href="#AnchorAIMNMPATHFINDERQUOTA">ai_MNMPathFinderQuota</a></li>
+<li><a href="#AnchorAIMNMPROFILEMEMORY">ai_MNMProfileMemory</a></li>
+<li><a href="#AnchorAIMNMRAYCASTIMPLEMENTATION">ai_MNMRaycastImplementation</a></li>
+<li><a href="#AnchorAIMNMREMOVEINACCESSIBLETRIANGLESONLOAD">ai_MNMRemoveInaccessibleTrianglesOnLoad</a></li>
+<li><a href="#AnchorAIMODULARBEHAVIORTREE">ai_ModularBehaviorTree</a></li>
+<li><a href="#AnchorAIMODULARBEHAVIORTREEDEBUGBLACKBOARD">ai_ModularBehaviorTreeDebugBlackboard</a></li>
+<li><a href="#AnchorAIMODULARBEHAVIORTREEDEBUGEVENTS">ai_ModularBehaviorTreeDebugEvents</a></li>
+<li><a href="#AnchorAIMODULARBEHAVIORTREEDEBUGEXECUTIONSTACKS">ai_ModularBehaviorTreeDebugExecutionStacks</a></li>
+<li><a href="#AnchorAIMODULARBEHAVIORTREEDEBUGLOG">ai_ModularBehaviorTreeDebugLog</a></li>
+<li><a href="#AnchorAIMODULARBEHAVIORTREEDEBUGTIMESTAMPS">ai_ModularBehaviorTreeDebugTimestamps</a></li>
+<li><a href="#AnchorAIMODULARBEHAVIORTREEDEBUGTREE">ai_ModularBehaviorTreeDebugTree</a></li>
+<li><a href="#AnchorAIMODULARBEHAVIORTREEDEBUGVARIABLES">ai_ModularBehaviorTreeDebugVariables</a></li>
+<li><a href="#AnchorAIMOVEMENTSYSTEMPATHREPLANNINGENABLED">ai_MovementSystemPathReplanningEnabled</a></li>
+<li><a href="#AnchorAINAVGENTHREADJOBS">ai_NavGenThreadJobs</a></li>
+<li><a href="#AnchorAINAVIGATIONRELOADCONFIG">ai_NavigationReloadConfig</a></li>
+<li><a href="#AnchorAINAVIGATIONSYSTEMMT">ai_NavigationSystemMT</a></li>
+<li><a href="#AnchorAINAVMESHSTABILIZATIONTIMETOUPDATE">ai_NavmeshStabilizationTimeToUpdate</a></li>
+<li><a href="#AnchorAINAVMESHTILEDISTANCEDRAW">ai_NavmeshTileDistanceDraw</a></li>
+<li><a href="#AnchorAINETWORKDEBUG">ai_NetworkDebug</a></li>
+<li><a href="#AnchorAINOUPDATE">ai_NoUpdate</a></li>
+<li><a href="#AnchorAIOBSTACLESIZETHRESHOLD">ai_ObstacleSizeThreshold</a></li>
+<li><a href="#AnchorAIOUTPUTPERSONALLOGTOCONSOLE">ai_OutputPersonalLogToConsole</a></li>
+<li><a href="#AnchorAIOVERLAYMESSAGEDURATION">ai_OverlayMessageDuration</a></li>
+<li><a href="#AnchorAIPATHFINDERAVOIDANCECOSTFORGROUPMATES">ai_PathfinderAvoidanceCostForGroupMates</a></li>
+<li><a href="#AnchorAIPATHFINDERDANGERCOSTFORATTENTIONTARGET">ai_PathfinderDangerCostForAttentionTarget</a></li>
+<li><a href="#AnchorAIPATHFINDERDANGERCOSTFOREXPLOSIVES">ai_PathfinderDangerCostForExplosives</a></li>
+<li><a href="#AnchorAIPATHFINDEREXPLOSIVEDANGERMAXTHREATDISTANCE">ai_PathfinderExplosiveDangerMaxThreatDistance</a></li>
+<li><a href="#AnchorAIPATHFINDEREXPLOSIVEDANGERRADIUS">ai_PathfinderExplosiveDangerRadius</a></li>
+<li><a href="#AnchorAIPATHFINDERGROUPMATESAVOIDANCERADIUS">ai_PathfinderGroupMatesAvoidanceRadius</a></li>
+<li><a href="#AnchorAIPATHFINDTIMELIMIT">ai_PathfindTimeLimit</a></li>
+<li><a href="#AnchorAIPATHSTRINGPULLINGITERATIONS">ai_PathStringPullingIterations</a></li>
+<li><a href="#AnchorAIPERCEPTIONLANDEDBASERADIUS">ai_perception.landed_baseRadius</a></li>
+<li><a href="#AnchorAIPERCEPTIONLANDEDSPEEDMULTIPLIER">ai_perception.landed_speedMultiplier</a></li>
+<li><a href="#AnchorAIPERCEPTIONMOVEMENTCROUCHMOVINGMULTIPLIER">ai_perception.movement_crouchMovingMultiplier</a></li>
+<li><a href="#AnchorAIPERCEPTIONMOVEMENTCROUCHRADIUSDEFAULT">ai_perception.movement_crouchRadiusDefault</a></li>
+<li><a href="#AnchorAIPERCEPTIONMOVEMENTMOVINGSURFACEDEFAULT">ai_perception.movement_movingSurfaceDefault</a></li>
+<li><a href="#AnchorAIPERCEPTIONMOVEMENTSTANDINGMOVINGMULTIPLIER">ai_perception.movement_standingMovingMultiplier</a></li>
+<li><a href="#AnchorAIPERCEPTIONMOVEMENTSTANDINGRADIUSDEFAULT">ai_perception.movement_standingRadiusDefault</a></li>
+<li><a href="#AnchorAIPERCEPTIONMOVEMENTUSESURFACETYPE">ai_perception.movement_useSurfaceType</a></li>
+<li><a href="#AnchorAIPLAYERAFFECTEDBYLIGHT">ai_PlayerAffectedByLight</a></li>
+<li><a href="#AnchorAIPREDICTIVEPATHFOLLOWING">ai_PredictivePathFollowing</a></li>
+<li><a href="#AnchorAIPROXIMITYTOHOSTILEALERTNESSINCREMENTTHRESHOLDDISTANCE">ai_ProximityToHostileAlertnessIncrementThresholdDistance</a></li>
+<li><a href="#AnchorAIRAYCASTERQUOTA">ai_RayCasterQuota</a></li>
+<li><a href="#AnchorAIRECORDCOMMUNICATIONSTATS">ai_RecordCommunicationStats</a></li>
+<li><a href="#AnchorAIRECORDER">ai_Recorder</a></li>
+<li><a href="#AnchorAIRECORDERAUTO">ai_Recorder_Auto</a></li>
+<li><a href="#AnchorAIRECORDERBUFFER">ai_Recorder_Buffer</a></li>
+<li><a href="#AnchorAIRECORDERSTART">ai_Recorder_Start</a></li>
+<li><a href="#AnchorAIRECORDERSTOP">ai_Recorder_Stop</a></li>
+<li><a href="#AnchorAIRECORDLOG">ai_RecordLog</a></li>
+<li><a href="#AnchorAIRELOAD">ai_reload</a></li>
+<li><a href="#AnchorAIRESETCOMMSTATS">ai_resetCommStats</a></li>
+<li><a href="#AnchorAIRODALIVETIME">ai_RODAliveTime</a></li>
+<li><a href="#AnchorAIRODAMBIENTFIREINC">ai_RODAmbientFireInc</a></li>
+<li><a href="#AnchorAIRODCOMBATRANGEMOD">ai_RODCombatRangeMod</a></li>
+<li><a href="#AnchorAIRODCOVERFIRETIMEMOD">ai_RODCoverFireTimeMod</a></li>
+<li><a href="#AnchorAIRODDIRINC">ai_RODDirInc</a></li>
+<li><a href="#AnchorAIRODFAKEHITCHANCE">ai_RODFakeHitChance</a></li>
+<li><a href="#AnchorAIRODKILLRANGEMOD">ai_RODKillRangeMod</a></li>
+<li><a href="#AnchorAIRODKILLZONEINC">ai_RODKillZoneInc</a></li>
+<li><a href="#AnchorAIRODLOWHEALTHMERCYTIME">ai_RODLowHealthMercyTime</a></li>
+<li><a href="#AnchorAIRODMOVEINC">ai_RODMoveInc</a></li>
+<li><a href="#AnchorAIRODREACTIONDARKILLUMINC">ai_RODReactionDarkIllumInc</a></li>
+<li><a href="#AnchorAIRODREACTIONDIRINC">ai_RODReactionDirInc</a></li>
+<li><a href="#AnchorAIRODREACTIONDISTINC">ai_RODReactionDistInc</a></li>
+<li><a href="#AnchorAIRODREACTIONLEANINC">ai_RODReactionLeanInc</a></li>
+<li><a href="#AnchorAIRODREACTIONMEDIUMILLUMINC">ai_RODReactionMediumIllumInc</a></li>
+<li><a href="#AnchorAIRODREACTIONSUPERDARKILLUMINC">ai_RODReactionSuperDarkIllumInc</a></li>
+<li><a href="#AnchorAIRODREACTIONTIME">ai_RODReactionTime</a></li>
+<li><a href="#AnchorAIRODSTANCEINC">ai_RODStanceInc</a></li>
+<li><a href="#AnchorAISCRIPTBIND">ai_ScriptBind</a></li>
+<li><a href="#AnchorAISIGHTRANGEDARKILLUMMOD">ai_SightRangeDarkIllumMod</a></li>
+<li><a href="#AnchorAISIGHTRANGEMEDIUMILLUMMOD">ai_SightRangeMediumIllumMod</a></li>
+<li><a href="#AnchorAISIGHTRANGESUPERDARKILLUMMOD">ai_SightRangeSuperDarkIllumMod</a></li>
+<li><a href="#AnchorAISMARTPATHFOLLOWERDECELERATIONHUMAN">ai_SmartPathFollower_decelerationHuman</a></li>
+<li><a href="#AnchorAISMARTPATHFOLLOWERDECELERATIONVEHICLE">ai_SmartPathFollower_decelerationVehicle</a></li>
+<li><a href="#AnchorAISMARTPATHFOLLOWERLOOKAHEADPREDICTIONTIMEFORMOVINGALONGPATHRUNANDSPRINT">ai_SmartPathFollower_LookAheadPredictionTimeForMovingAlongPathRunAndSprint</a></li>
+<li><a href="#AnchorAISMARTPATHFOLLOWERLOOKAHEADPREDICTIONTIMEFORMOVINGALONGPATHWALK">ai_SmartPathFollower_LookAheadPredictionTimeForMovingAlongPathWalk</a></li>
+<li><a href="#AnchorAISMARTPATHFOLLOWERUSEADVANCEDPATHSHORTCUTTING">ai_SmartPathFollower_useAdvancedPathShortcutting</a></li>
+<li><a href="#AnchorAISMARTPATHFOLLOWERUSEADVANCEDPATHSHORTCUTTINGDEBUG">ai_SmartPathFollower_useAdvancedPathShortcutting_debug</a></li>
+<li><a href="#AnchorAISOMCLOAKMAXTIMECOMBAT">ai_SOMCloakMaxTimeCombat</a></li>
+<li><a href="#AnchorAISOMCLOAKMAXTIMERELAXED">ai_SOMCloakMaxTimeRelaxed</a></li>
+<li><a href="#AnchorAISOMCROUCHMODIFIERCOMBAT">ai_SOMCrouchModifierCombat</a></li>
+<li><a href="#AnchorAISOMCROUCHMODIFIERRELAXED">ai_SOMCrouchModifierRelaxed</a></li>
+<li><a href="#AnchorAISOMDEBUGNAME">ai_SOMDebugName</a></li>
+<li><a href="#AnchorAISOMDECAYTIME">ai_SOMDecayTime</a></li>
+<li><a href="#AnchorAISOMIGNOREVISUALRATIO">ai_SOMIgnoreVisualRatio</a></li>
+<li><a href="#AnchorAISOMMINIMUMCOMBAT">ai_SOMMinimumCombat</a></li>
+<li><a href="#AnchorAISOMMINIMUMRELAXED">ai_SOMMinimumRelaxed</a></li>
+<li><a href="#AnchorAISOMMOVEMENTMODIFIERCOMBAT">ai_SOMMovementModifierCombat</a></li>
+<li><a href="#AnchorAISOMMOVEMENTMODIFIERRELAXED">ai_SOMMovementModifierRelaxed</a></li>
+<li><a href="#AnchorAISOMUNCLOAKMAXTIMECOMBAT">ai_SOMUncloakMaxTimeCombat</a></li>
+<li><a href="#AnchorAISOMUNCLOAKMAXTIMERELAXED">ai_SOMUncloakMaxTimeRelaxed</a></li>
+<li><a href="#AnchorAISOMUNCLOAKMINTIMECOMBAT">ai_SOMUncloakMinTimeCombat</a></li>
+<li><a href="#AnchorAISOMUNCLOAKMINTIMERELAXED">ai_SOMUncloakMinTimeRelaxed</a></li>
+<li><a href="#AnchorAISOMWEAPONFIREMODIFIERCOMBAT">ai_SOMWeaponFireModifierCombat</a></li>
+<li><a href="#AnchorAISOMWEAPONFIREMODIFIERRELAXED">ai_SOMWeaponFireModifierRelaxed</a></li>
+<li><a href="#AnchorAISQUADMANAGERDEBUGDRAW">ai_SquadManager_DebugDraw</a></li>
+<li><a href="#AnchorAISQUADMANAGERMAXDISTANCEFROMSQUADCENTER">ai_SquadManager_MaxDistanceFromSquadCenter</a></li>
+<li><a href="#AnchorAISQUADMANAGERUPDATETICK">ai_SquadManager_UpdateTick</a></li>
+<li><a href="#AnchorAISTATSDISPLAYMODE">ai_StatsDisplayMode</a></li>
+<li><a href="#AnchorAISTATSTARGET">ai_StatsTarget</a></li>
+<li><a href="#AnchorAISTEEPSLOPEACROSSVALUE">ai_SteepSlopeAcrossValue</a></li>
+<li><a href="#AnchorAISTEEPSLOPEUPVALUE">ai_SteepSlopeUpValue</a></li>
+<li><a href="#AnchorAISTORENAVIGATIONQUERIESHISTORY">ai_StoreNavigationQueriesHistory</a></li>
+<li><a href="#AnchorAISYSTEMUPDATE">ai_SystemUpdate</a></li>
+<li><a href="#AnchorAITACTICALPOINTSDEBUGDRAWMODE">ai_TacticalPointsDebugDrawMode</a></li>
+<li><a href="#AnchorAITACTICALPOINTSDEBUGFADEMODE">ai_TacticalPointsDebugFadeMode</a></li>
+<li><a href="#AnchorAITACTICALPOINTSDEBUGSCALING">ai_TacticalPointsDebugScaling</a></li>
+<li><a href="#AnchorAITACTICALPOINTSDEBUGTIME">ai_TacticalPointsDebugTime</a></li>
+<li><a href="#AnchorAITACTICALPOINTSWARNINGS">ai_TacticalPointsWarnings</a></li>
+<li><a href="#AnchorAITACTICALPOINTSYSTEM">ai_TacticalPointSystem</a></li>
+<li><a href="#AnchorAITACTICALPOINTUPDATETIME">ai_TacticalPointUpdateTime</a></li>
+<li><a href="#AnchorAITARGETTRACKING">ai_TargetTracking</a></li>
+<li><a href="#AnchorAITARGETTRACKSGLOBALTARGETLIMIT">ai_TargetTracks_GlobalTargetLimit</a></li>
+<li><a href="#AnchorAIUNCLOAKINGTIME">ai_UnCloakingTime</a></li>
+<li><a href="#AnchorAIUPDATEALLALWAYS">ai_UpdateAllAlways</a></li>
+<li><a href="#AnchorAIUPDATEINTERVAL">ai_UpdateInterval</a></li>
+<li><a href="#AnchorAIUPDATEPROXY">ai_UpdateProxy</a></li>
+<li><a href="#AnchorAIUSESMARTPATHFOLLOWER">ai_UseSmartPathFollower</a></li>
+<li><a href="#AnchorAIUSESMARTPATHFOLLOWERLOOKAHEADDISTANCE">ai_UseSmartPathFollower_LookAheadDistance</a></li>
+<li><a href="#AnchorAIVISIONMAPNUMBEROFPVSUPDATESPERFRAME">ai_VisionMapNumberOfPVSUpdatesPerFrame</a></li>
+<li><a href="#AnchorAIVISIONMAPNUMBEROFVISIBILITYUPDATESPERFRAME">ai_VisionMapNumberOfVisibilityUpdatesPerFrame</a></li>
+<li><a href="#AnchorAIWATEROCCLUSION">ai_WaterOcclusion</a></li>
+<li><a href="#AnchorAIWRITECOMMSTATS">ai_writeCommStats</a></li>
+</ul>
+<h3>Console Variables and Commands</h3><ul>
+<a name="AnchorAIADJUSTPATHSAROUNDDYNAMICOBSTACLES"></a>
+<h3>ai_AdjustPathsAroundDynamicObstacles</h3><ul>
+<blockquote><pre><verbatim><tt>
+Set to 1/0 to enable/disable AI path adjustment around dynamic obstacles
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIAGENTSTATSDIST"></a>
+<h3>ai_AgentStatsDist</h3><ul>
+<blockquote><pre><verbatim><tt>
+Sets agent statistics draw distance, such as current goalpipe, command and target.
+Only information on enabled AI objects will be displayed.
+To display more information on particular AI agent, use ai_StatsTarget.
+Yellow line represents direction where AI is trying to move;
+Red line represents direction where AI is trying to look;
+Blue line represents forward dir (entity forward);
+Usage: ai_AgentStatsDist [view distance]
+Default is 20 meters. Works with ai_DebugDraw enabled.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIALLOWEDTOHIT"></a>
+<h3>ai_AllowedToHit</h3><ul>
+<blockquote><pre><verbatim><tt>
+If turned off, all agents will miss all the time.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIALLOWEDTOHITPLAYER"></a>
+<h3>ai_AllowedToHitPlayer</h3><ul>
+<blockquote><pre><verbatim><tt>
+If turned off, all agents will miss the player all the time.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIAMBIENTFIREENABLE"></a>
+<h3>ai_AmbientFireEnable</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enable ambient fire system.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIAMBIENTFIREQUOTA"></a>
+<h3>ai_AmbientFireQuota</h3><ul>
+<blockquote><pre><verbatim><tt>
+Number of units allowed to hit the player at a time.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIAMBIENTFIREUPDATEINTERVAL"></a>
+<h3>ai_AmbientFireUpdateInterval</h3><ul>
+<blockquote><pre><verbatim><tt>
+Ambient fire update interval. Controls how often puppet's ambient fire status is updated.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIBANNEDNAVSOTIME"></a>
+<h3>ai_BannedNavSoTime</h3><ul>
+<blockquote><pre><verbatim><tt>
+Time indicating how long invalid navsos should be banned.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIBEAUTIFYPATH"></a>
+<h3>ai_BeautifyPath</h3><ul>
+<blockquote><pre><verbatim><tt>
+Toggles AI optimisation of the generated path.
+Usage: ai_BeautifyPath [0/1]
+Default is 1 (on). Optimisation is on by default. Set to 0 to
+disable path optimisation (AI uses non-optimised path).
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIBUBBLESSYSTEM"></a>
+<h3>ai_BubblesSystem</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enables/disables bubble notifier.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIBUBBLESSYSTEMALERTNESSFILTER"></a>
+<h3>ai_BubblesSystemAlertnessFilter</h3><ul>
+<blockquote><pre><verbatim><tt>
+Specifies the type of messages you want to receive:
+0 - none
+1 - Only logs in the console
+2 - Only bubbles
+3 - Logs and bubbles
+4 - Only blocking popups
+5 - Blocking popups and logs
+6 - Blocking popups and bubbles
+7 - All notifications
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIBUBBLESSYSTEMALLOWPROTOTYPEDIALOGBUBBLES"></a>
+<h3>ai_BubblesSystemAllowPrototypeDialogBubbles</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enabling the visualization of the bubbles created to prototype AI dialogs
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIBUBBLESSYSTEMDECAYTIME"></a>
+<h3>ai_BubblesSystemDecayTime</h3><ul>
+<blockquote><pre><verbatim><tt>
+Specifies the decay time for the bubbles drawn on screen.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIBUBBLESSYSTEMFONTSIZE"></a>
+<h3>ai_BubblesSystemFontSize</h3><ul>
+<blockquote><pre><verbatim><tt>
+Font size for the BubblesSystem.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIBUBBLESSYSTEMNAMEFILTER"></a>
+<h3>ai_BubblesSystemNameFilter</h3><ul>
+<blockquote><pre><verbatim><tt>
+Filter BubblesSystem messages by name. Do not filter, if empty.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIBUBBLESSYSTEMUSEDEPTHTEST"></a>
+<h3>ai_BubblesSystemUseDepthTest</h3><ul>
+<blockquote><pre><verbatim><tt>
+Specifies if the BubblesSystem should use the depth test to show the messages inside the 3D world.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAICHECKGOALPIPES"></a>
+<h3>ai_CheckGoalpipes</h3><ul>
+<blockquote><pre><verbatim><tt>
+Checks goalpipes and dumps report to console.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAICLOAKINGDELAY"></a>
+<h3>ai_CloakingDelay</h3><ul>
+<blockquote><pre><verbatim><tt>
+Time it takes for AI perception to become effected by cloak.
+Usage: ai_CloakingDelay 0.7
+Default is 1.5.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAICOLLISIONAVOIDANCEAGENTEXTRAFAT"></a>
+<h3>ai_CollisionAvoidanceAgentExtraFat</h3><ul>
+<blockquote><pre><verbatim><tt>
+Extra radius to use in Collision Avoidance calculations as a buffer.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAICOLLISIONAVOIDANCEAGENTTIMEHORIZON"></a>
+<h3>ai_CollisionAvoidanceAgentTimeHorizon</h3><ul>
+<blockquote><pre><verbatim><tt>
+Time horizon used to calculate an agent's collision free velocity against other agents.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAICOLLISIONAVOIDANCECLAMPVELOCITIESWITHNAVIGATIONMESH"></a>
+<h3>ai_CollisionAvoidanceClampVelocitiesWithNavigationMesh</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enable/Disable the clamping of the speed resulting from ORCA with the navigation mesh
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAICOLLISIONAVOIDANCEENABLERADIUSINCREMENT"></a>
+<h3>ai_CollisionAvoidanceEnableRadiusIncrement</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enable/disable agents adding an increment to their collision avoidance radius when moving.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAICOLLISIONAVOIDANCEMINSPEED"></a>
+<h3>ai_CollisionAvoidanceMinSpeed</h3><ul>
+<blockquote><pre><verbatim><tt>
+Minimum speed allowed to be used by ORCA.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAICOLLISIONAVOIDANCEOBSTACLETIMEHORIZON"></a>
+<h3>ai_CollisionAvoidanceObstacleTimeHorizon</h3><ul>
+<blockquote><pre><verbatim><tt>
+Time horizon used to calculate an agent's collision free velocity against static obstacles.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAICOLLISIONAVOIDANCEPATHENDCUTOFFRANGE"></a>
+<h3>ai_CollisionAvoidancePathEndCutoffRange</h3><ul>
+<blockquote><pre><verbatim><tt>
+Distance from it's current path end for an agent to stop avoiding obstacles. Other actors will still avoid the agent.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAICOLLISIONAVOIDANCERADIUSINCREMENTDECREASERATE"></a>
+<h3>ai_CollisionAvoidanceRadiusIncrementDecreaseRate</h3><ul>
+<blockquote><pre><verbatim><tt>
+Decrease rate of the collision avoidance radius increment.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAICOLLISIONAVOIDANCERADIUSINCREMENTINCREASERATE"></a>
+<h3>ai_CollisionAvoidanceRadiusIncrementIncreaseRate</h3><ul>
+<blockquote><pre><verbatim><tt>
+Increase rate of the collision avoidance radius increment.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAICOLLISIONAVOIDANCERANGE"></a>
+<h3>ai_CollisionAvoidanceRange</h3><ul>
+<blockquote><pre><verbatim><tt>
+Range for collision avoidance.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAICOLLISIONAVOIDANCESMARTOBJECTCUTOFFRANGE"></a>
+<h3>ai_CollisionAvoidanceSmartObjectCutoffRange</h3><ul>
+<blockquote><pre><verbatim><tt>
+Distance from it's next smart object for an agent to stop avoiding obstacles. Other actors will still avoid the agent.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAICOLLISIONAVOIDANCETARGETCUTOFFRANGE"></a>
+<h3>ai_CollisionAvoidanceTargetCutoffRange</h3><ul>
+<blockquote><pre><verbatim><tt>
+Distance from it's current target for an agent to stop avoiding obstacles. Other actors will still avoid the agent.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAICOLLISIONAVOIDANCETIMESTEP"></a>
+<h3>ai_CollisionAvoidanceTimestep</h3><ul>
+<blockquote><pre><verbatim><tt>
+TimeStep used to calculate an agent's collision free velocity.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAICOLLISIONAVOIDANCEUPDATEVELOCITIES"></a>
+<h3>ai_CollisionAvoidanceUpdateVelocities</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enable/disable agents updating their velocities after processing collision avoidance.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAICOMMTEST"></a>
+<h3>ai_commTest</h3><ul>
+<blockquote><pre><verbatim><tt>
+Tests communication for the specified AI actor.
+If no communication name is specified all communications will be played.
+Usage: ai_commTest <actorName> [commName]
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAICOMMTESTSTOP"></a>
+<h3>ai_commTestStop</h3><ul>
+<blockquote><pre><verbatim><tt>
+Stop currently playing communication for the specified AI actor.
+Usage: ai_commTestStop <actorName>
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAICOMMUNICATIONFORCETESTVOICEPACK"></a>
+<h3>ai_CommunicationForceTestVoicePack</h3><ul>
+<blockquote><pre><verbatim><tt>
+Forces all the AI agents to use a test voice pack. The test voice pack will have the specified name in the archetype or in the entity and the system will replace the _XX number with the _test string
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAICOMMUNICATIONMANAGERHEIGHTHRESHOLDFORTARGETPOSITION"></a>
+<h3>ai_CommunicationManagerHeighThresholdForTargetPosition</h3><ul>
+<blockquote><pre><verbatim><tt>
+Defines the threshold used to detect if the target is above or below the entity that wants to play a communication.
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAICOMMUNICATIONSYSTEM"></a>
+<h3>ai_CommunicationSystem</h3><ul>
+<blockquote><pre><verbatim><tt>
+[0-1] Enable/Disable the Communication subsystem.
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAICOMPATIBILITYMODE"></a>
+<h3>ai_CompatibilityMode</h3><ul>
+<blockquote><pre><verbatim><tt>
+Set AI features to behave in earlier milestones - please use sparingly
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAICOMPLETECLOAKDELAY"></a>
+<h3>ai_CompleteCloakDelay</h3><ul>
+<blockquote><pre><verbatim><tt>
+Time it takes the AI to decide cloaked target's position is lost.
+Usage: ai_CompleteCloakDelay 2.0
+Default is 0.5.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAICOOLMISSESBOXHEIGHT"></a>
+<h3>ai_CoolMissesBoxHeight</h3><ul>
+<blockquote><pre><verbatim><tt>
+Vertical size of the box to collect potential cool objects to shoot at.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAICOOLMISSESBOXSIZE"></a>
+<h3>ai_CoolMissesBoxSize</h3><ul>
+<blockquote><pre><verbatim><tt>
+Horizontal size of the box to collect potential cool objects to shoot at.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAICOOLMISSESCOOLDOWN"></a>
+<h3>ai_CoolMissesCooldown</h3><ul>
+<blockquote><pre><verbatim><tt>
+Global time between potential cool misses.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAICOOLMISSESMAXLIGHTWEIGHTENTITYMASS"></a>
+<h3>ai_CoolMissesMaxLightweightEntityMass</h3><ul>
+<blockquote><pre><verbatim><tt>
+Maximum mass of a non-destroyable, non-deformable, non-breakable rigid body entity to be considered.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAICOOLMISSESMINMISSDISTANCE"></a>
+<h3>ai_CoolMissesMinMissDistance</h3><ul>
+<blockquote><pre><verbatim><tt>
+Maximum distance to go away from the player.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAICOOLMISSESPROBABILITY"></a>
+<h3>ai_CoolMissesProbability</h3><ul>
+<blockquote><pre><verbatim><tt>
+Agents' chance to perform a cool miss!
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAICOVEREXACTPOSITIONING"></a>
+<h3>ai_CoverExactPositioning</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enables using exact positioning for arriving at cover.
+Usage: ai_CoverPredictTarget [0/1]
+Default x is 0 (off)
+0 - disable
+1 - enable
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAICOVERPREDICTTARGET"></a>
+<h3>ai_CoverPredictTarget</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enables simple cover system target location prediction.
+Usage: ai_CoverPredictTarget x
+Default x is 0.0 (off)
+x - how many seconds to look ahead
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAICOVERSPACING"></a>
+<h3>ai_CoverSpacing</h3><ul>
+<blockquote><pre><verbatim><tt>
+Minimum spacing between agents when choosing cover.
+Usage: ai_CoverPredictTarget <x>
+x - Spacing width in meters
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAICOVERSYSTEM"></a>
+<h3>ai_CoverSystem</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enables the cover system.
+Usage: ai_CoverSystem [0/1]
+Default is 1 (on)
+0 - off 
+1 - use offline cover surfaces
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIDEBUGAGENT"></a>
+<h3>ai_DebugAgent</h3><ul>
+<blockquote><pre><verbatim><tt>
+Start debugging an agent more in-depth. Pick by name, closest or in center of view.
+Example: ai_DebugAgent closest
+Example: ai_DebugAgent centerview
+Example: ai_DebugAgent name
+Call without parameters to stop the in-depth debugging.
+Example: ai_DebugAgent
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIDEBUGAGGRESSIONSYSTEM"></a>
+<h3>ai_DebugAggressionSystem</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+Toggles AI's aggression system debug mode.
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIDEBUGBATTLEFRONT"></a>
+<h3>ai_DebugBattleFront</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+Toggles AI's battlefront system debug mode.
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIDEBUGCOLLISIONAVOIDANCEFORCESPEED"></a>
+<h3>ai_DebugCollisionAvoidanceForceSpeed</h3><ul>
+<blockquote><pre><verbatim><tt>
+Force agents velocity to it's current direction times the specified value.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIDEBUGDEFERREDDEATH"></a>
+<h3>ai_DebugDeferredDeath</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+Toggles debugging of deferred death on/off.
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIDEBUGDRAW"></a>
+<h3>ai_DebugDraw</h3><ul>
+<blockquote><pre><verbatim><tt>
+Toggles the AI debugging view.
+Usage: ai_DebugDraw [-1/0/1]
+Default is 0 (minimal), value -1 will draw nothing, value 1 displays AI rays and targets 
+and enables the view for other AI debugging tools.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIDEBUGDRAWADAPTIVEURGENCY"></a>
+<h3>ai_DebugDrawAdaptiveUrgency</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enables drawing the adaptive movement urgency.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIDEBUGDRAWAMBIENTFIRE"></a>
+<h3>ai_DebugDrawAmbientFire</h3><ul>
+<blockquote><pre><verbatim><tt>
+Displays fire quota on puppets.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIDEBUGDRAWARROWLABELSVISIBILITYDISTANCE"></a>
+<h3>ai_DebugDrawArrowLabelsVisibilityDistance</h3><ul>
+<blockquote><pre><verbatim><tt>
+Provided ai_DebugDraw > 0, if the camera is closer to an agent than this distance,
+agent arrows for look/fire/move arrows will have labels.
+Usage: ai_DebugDrawArrowLabelsVisibilityDistance [distance]
+Default is 50. 
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIDEBUGDRAWBANNEDNAVSOS"></a>
+<h3>ai_DebugDrawBannedNavsos</h3><ul>
+<blockquote><pre><verbatim><tt>
+Toggles drawing banned navsos [default 0 is off]
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIDEBUGDRAWCOLLISIONAVOIDANCE"></a>
+<h3>ai_DebugDrawCollisionAvoidance</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enable debugging obstacle avoidance system.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIDEBUGDRAWCOLLISIONAVOIDANCEAGENTNAME"></a>
+<h3>ai_DebugDrawCollisionAvoidanceAgentName</h3><ul>
+<blockquote><pre><verbatim><tt>
+Name of the agent to draw collision avoidance data for.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIDEBUGDRAWCOMMUNICATION"></a>
+<h3>ai_DebugDrawCommunication</h3><ul>
+<blockquote><pre><verbatim><tt>
+Displays communication debug information.
+Usage: ai_DebugDrawCommunication [0/1/2]
+ 0 - disabled. (default).
+ 1 - draw playing and queued comms.
+ 2 - draw debug history for each entity.
+ 5 - extended debugging (to log) 6 - outputs info about each line played
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIDEBUGDRAWCOMMUNICATIONHISTORYDEPTH"></a>
+<h3>ai_DebugDrawCommunicationHistoryDepth</h3><ul>
+<blockquote><pre><verbatim><tt>
+Tweaks how many historical entries are displayed per entity.
+Usage: ai_DebugDrawCommunicationHistoryDepth [depth]
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIDEBUGDRAWCOOLMISSES"></a>
+<h3>ai_DebugDrawCoolMisses</h3><ul>
+<blockquote><pre><verbatim><tt>
+Toggles displaying the cool miss locations around the player.
+Usage: ai_DebugDrawCoolMisses [0/1]
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIDEBUGDRAWCOVER"></a>
+<h3>ai_DebugDrawCover</h3><ul>
+<blockquote><pre><verbatim><tt>
+Displays cover debug information.
+Usage: ai_DebugDrawCover [0/1/2]
+Default is 0 (off)
+0 - off
+1 - currently being used
+2 - all in 50m range (slow)
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIDEBUGDRAWCOVERLOCATIONS"></a>
+<h3>ai_DebugDrawCoverLocations</h3><ul>
+<blockquote><pre><verbatim><tt>
+Displays cover locations.
+Usage: ai_DebugDrawCoverLocations [0/1]
+Default is 0 (off)
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIDEBUGDRAWCOVEROCCUPANCY"></a>
+<h3>ai_DebugDrawCoverOccupancy</h3><ul>
+<blockquote><pre><verbatim><tt>
+Renders red balls at the location of occupied cover.
+Usage: ai_DebugDrawCoverOccupancy [0/1]
+Default is 0 (off)
+0 - off
+1 - render red balls at the location of occupied cover
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIDEBUGDRAWCOVERPLANES"></a>
+<h3>ai_DebugDrawCoverPlanes</h3><ul>
+<blockquote><pre><verbatim><tt>
+Displays cover planes.
+Usage: ai_DebugDrawCoverPlanes [0/1]
+Default is 0 (off)
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIDEBUGDRAWCOVERSAMPLER"></a>
+<h3>ai_DebugDrawCoverSampler</h3><ul>
+<blockquote><pre><verbatim><tt>
+Displays cover sampler debug rendering.
+Usage: ai_DebugDrawCoverSampler [0/1/2/3]
+Default is 0 (off)
+0 - off
+1 - display floor sampling
+2 - display surface sampling
+3 - display both
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIDEBUGDRAWCROWDCONTROL"></a>
+<h3>ai_DebugDrawCrowdControl</h3><ul>
+<blockquote><pre><verbatim><tt>
+Draws crowd control debug information. 0=off, 1=on
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIDEBUGDRAWDAMAGECONTROL"></a>
+<h3>ai_DebugDrawDamageControl</h3><ul>
+<blockquote><pre><verbatim><tt>
+Debugs the damage control system 0=disabled, 1=collect, 2=collect&draw.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIDEBUGDRAWDAMAGEPARTS"></a>
+<h3>ai_DebugDrawDamageParts</h3><ul>
+<blockquote><pre><verbatim><tt>
+Draws the damage parts of puppets and vehicles.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIDEBUGDRAWDYNAMICCOVERSAMPLER"></a>
+<h3>ai_DebugDrawDynamicCoverSampler</h3><ul>
+<blockquote><pre><verbatim><tt>
+Displays dynamic cover sampler debug rendering.
+Usage: ai_DebugDrawDynamicCoverSampler [0/1]
+Default is 0 (off)
+0 - off
+1 - on
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIDEBUGDRAWENABLEDACTORS"></a>
+<h3>ai_DebugDrawEnabledActors</h3><ul>
+<blockquote><pre><verbatim><tt>
+list of AI Actors that are enabled and metadata
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIDEBUGDRAWENABLEDPLAYERS"></a>
+<h3>ai_DebugDrawEnabledPlayers</h3><ul>
+<blockquote><pre><verbatim><tt>
+list of AI players that are enabled and metadata
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIDEBUGDRAWEXPENSIVEACCESSORYQUOTA"></a>
+<h3>ai_DebugDrawExpensiveAccessoryQuota</h3><ul>
+<blockquote><pre><verbatim><tt>
+Displays expensive accessory usage quota on puppets.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIDEBUGDRAWFIRECOMMAND"></a>
+<h3>ai_DebugDrawFireCommand</h3><ul>
+<blockquote><pre><verbatim><tt>
+Toggles displaying the fire command targets and modifications.
+Usage: ai_DebugDrawFireCommand [0/1]
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIDEBUGDRAWGROUPS"></a>
+<h3>ai_DebugDrawGroups</h3><ul>
+<blockquote><pre><verbatim><tt>
+Toggles the AI Groups debugging view.
+Usage: ai_DebugDrawGroups [0/1]
+Default is 0 (off). ai_DebugDrawGroups displays groups' leaders, members and their desired positions.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIDEBUGDRAWLIGHTLEVEL"></a>
+<h3>ai_DebugDrawLightLevel</h3><ul>
+<blockquote><pre><verbatim><tt>
+Debug AI light level manager
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIDEBUGDRAWNAVIGATION"></a>
+<h3>ai_DebugDrawNavigation</h3><ul>
+<blockquote><pre><verbatim><tt>
+Displays the navigation debug information.
+Usage: ai_DebugDrawNavigation [0/1]
+Default is 0 (off)
+0 - off
+1 - triangles and contour
+2 - triangles, mesh and contours
+3 - triangles, mesh contours and external links
+4 - triangles, mesh contours, external links and triangle IDs
+5 - triangles, mesh contours, external links and island IDs
+6 - triangles with backfaces, mesh contours and external links
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIDEBUGDRAWNAVIGATIONQUERIESLIST"></a>
+<h3>ai_DebugDrawNavigationQueriesList</h3><ul>
+<blockquote><pre><verbatim><tt>
+Displays a navigation queries list in the screen with all batches and elapsed times.
+Requires ai_debugDraw, ai_debugDrawNavigation and ai_storeNavigationQueriesHistory to be enabled.
+Note that, by their nature, instant queries won't be listed here.
+Usage: ai_DebugDrawNavigationQueriesList [0/1]
+Default is 0 (off)
+0 - off
+1 - on
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIDEBUGDRAWNAVIGATIONQUERIESUDR"></a>
+<h3>ai_DebugDrawNavigationQueriesUDR</h3><ul>
+<blockquote><pre><verbatim><tt>
+Displays the navigation queries debug information using UDR.
+Requires ai_debugDraw, ai_debugDrawNavigation and ai_storeNavigationQueriesHistory to be enabled.
+Usage: ai_DebugDrawNavigationQueriesUDR [0/1]
+Default is 0 (off)
+0 - off
+1 - Displays the query config, triangles by batches and invalidations
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIDEBUGDRAWNAVIGATIONQUERYLISTFILTERBYCALLER"></a>
+<h3>ai_DebugDrawNavigationQueryListFilterByCaller</h3><ul>
+<blockquote><pre><verbatim><tt>
+Navigation Queries list only displays those queries that contain the given filter string. 
+By default value is set to None (no filter is applied). 
+Requires ai_debugDraw, ai_debugDrawNavigation and ai_DebugDrawNavigationQueriesList to be enabled.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIDEBUGDRAWNAVIGATIONWORLDMONITOR"></a>
+<h3>ai_DebugDrawNavigationWorldMonitor</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enables displaying bounding boxes for world changes.
+Usage: ai_DebugDrawNavigationWorldMonitor [0/1]
+Default is 0 (off)
+0 - off
+1 - on
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIDEBUGDRAWPHYSICSACCESS"></a>
+<h3>ai_DebugDrawPhysicsAccess</h3><ul>
+<blockquote><pre><verbatim><tt>
+Displays current physics access statistics for the AI module.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIDEBUGDRAWPLAYERACTIONS"></a>
+<h3>ai_DebugDrawPlayerActions</h3><ul>
+<blockquote><pre><verbatim><tt>
+Debug draw special player actions.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIDEBUGDRAWREINFORCEMENTS"></a>
+<h3>ai_DebugDrawReinforcements</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enables debug draw for reinforcement logic for specified group.
+Usage: ai_DebugDrawReinforcements <groupid>, or -1 to disable.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIDEBUGDRAWSIGNALSHISTORY"></a>
+<h3>ai_DebugDrawSignalsHistory</h3><ul>
+<blockquote><pre><verbatim><tt>
+Displays a history of the 20 most recent signals sent by AI. 
+Most recent signals are displayed at the top of the list. As time passes, old signals will turn gray.
+Usage: ai_DebugDrawSignalsList [0/1]
+Default is 0 (off)
+0 - off
+1 - on
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIDEBUGDRAWSTANCESIZE"></a>
+<h3>ai_DebugDrawStanceSize</h3><ul>
+<blockquote><pre><verbatim><tt>
+Draws the game logic representation of the stance size of the AI agents.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIDEBUGDRAWVEGETATIONCOLLISIONDIST"></a>
+<h3>ai_DebugDrawVegetationCollisionDist</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enables drawing vegetation collision closer than a distance projected onto the terrain.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIDEBUGDRAWVISIONMAP"></a>
+<h3>ai_DebugDrawVisionMap</h3><ul>
+<blockquote><pre><verbatim><tt>
+Toggles the debug drawing of the AI VisionMap.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIDEBUGDRAWVISIONMAPOBSERVABLES"></a>
+<h3>ai_DebugDrawVisionMapObservables</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enables the debug drawing of the AI VisionMap to show the location/stats of the observables.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIDEBUGDRAWVISIONMAPOBSERVERS"></a>
+<h3>ai_DebugDrawVisionMapObservers</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enables the debug drawing of the AI VisionMap to show the location/stats of the observers.
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIDEBUGDRAWVISIONMAPOBSERVERSFOV"></a>
+<h3>ai_DebugDrawVisionMapObserversFOV</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enables the debug drawing of the AI VisionMap to draw representations of the observers FOV.
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIDEBUGDRAWVISIONMAPSTATS"></a>
+<h3>ai_DebugDrawVisionMapStats</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enables the debug drawing of the AI VisionMap to show stats information.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIDEBUGDRAWVISIONMAPVISIBILITYCHECKS"></a>
+<h3>ai_DebugDrawVisionMapVisibilityChecks</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enables the debug drawing of the AI VisionMap to show the status of the visibility checks.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIDEBUGGLOBALPERCEPTIONSCALE"></a>
+<h3>ai_DebugGlobalPerceptionScale</h3><ul>
+<blockquote><pre><verbatim><tt>
+Draws global perception scale multipliers on screen
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIDEBUGINTERESTSYSTEM"></a>
+<h3>ai_DebugInterestSystem</h3><ul>
+<blockquote><pre><verbatim><tt>
+Display debugging information on interest system
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIDEBUGMNMAGENTTYPE"></a>
+<h3>ai_debugMNMAgentType</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enabled MNM debug draw for an specific agent type.
+Usage: ai_debugMNMAgentType [AgentTypeName]
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIDEBUGMOVEMENTSYSTEM"></a>
+<h3>ai_DebugMovementSystem</h3><ul>
+<blockquote><pre><verbatim><tt>
+Draw debug information to the screen regarding character movement.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIDEBUGMOVEMENTSYSTEMACTORREQUESTS"></a>
+<h3>ai_DebugMovementSystemActorRequests</h3><ul>
+<blockquote><pre><verbatim><tt>
+Draw queued movement requests of actors in the world as text above their head.
+0 - Off
+1 - Draw request queue of only the currently selected agent
+2 - Draw request queue of all agents
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIDEBUGPATHFINDING"></a>
+<h3>ai_DebugPathfinding</h3><ul>
+<blockquote><pre><verbatim><tt>
+Toggles output of pathfinding information [default 0 is off]
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIDEBUGPRESSURESYSTEM"></a>
+<h3>ai_DebugPressureSystem</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+Toggles AI's pressure system debug mode.
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIDEBUGSEARCH"></a>
+<h3>ai_DebugSearch</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+Toggles AI's search module debug mode.
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIDEBUGTACTICALPOINTS"></a>
+<h3>ai_DebugTacticalPoints</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+Display debugging information on tactical point selection system
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIDEBUGTACTICALPOINTSBLOCKED"></a>
+<h3>ai_DebugTacticalPointsBlocked</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+Highlight with red spheres any points blocked by generation phase, e.g. occupied points
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIDEBUGTARGETSILHOUETTE"></a>
+<h3>ai_DebugTargetSilhouette</h3><ul>
+<blockquote><pre><verbatim><tt>
+Draws the silhouette used for missing the target while shooting.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIDEBUGTARGETTRACKSAGENT"></a>
+<h3>ai_DebugTargetTracksAgent</h3><ul>
+<blockquote><pre><verbatim><tt>
+Draws the target tracks for the given agent
+Usage: ai_DebugTargetTracksAgent AIName
+Default is 'none'. AIName is the name of the AI agent to debug
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIDEBUGTARGETTRACKSCONFIG"></a>
+<h3>ai_DebugTargetTracksConfig</h3><ul>
+<blockquote><pre><verbatim><tt>
+Draws the information contained in the loaded target track configurations to the screen
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIDEBUGTARGETTRACKSCONFIGFILTER"></a>
+<h3>ai_DebugTargetTracksConfig_Filter</h3><ul>
+<blockquote><pre><verbatim><tt>
+Filter what configurations are drawn when debugging target tracks
+Usage: ai_DebugTargetTracks_Filter Filter
+Default is 'none'. Filter is a substring that must be in the configuration name
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIDEBUGTARGETTRACKSTARGET"></a>
+<h3>ai_DebugTargetTracksTarget</h3><ul>
+<blockquote><pre><verbatim><tt>
+Draws lines to illustrate where each agent's target is
+Usage: ai_DebugTargetTracking 0/1/2
+0 = Off. 1 = Show best target. 2 = Show all possible targets.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIDEBUGVISUALSCRIPTERRORS"></a>
+<h3>ai_DebugVisualScriptErrors</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+Toggles the visual signal when something goes wrong in the AI scripts.
+Usage: ai_DebugVisualScriptErrors [0/1]
+Default is 0 (off).when an error occurs. When that happens there should be an error description in the log.
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIDRAWAGENTFOV"></a>
+<h3>ai_DrawAgentFOV</h3><ul>
+<blockquote><pre><verbatim><tt>
+Toggles the vision cone of the AI agent.
+Usage: ai_DrawagentFOV [0..1]
+Default is 0 (off), value 1 will draw the cone all the way to
+the sight range, value 0.1 will draw the cone to distance of 10%
+of the sight range, etc. ai_DebugDraw must be enabled before
+this tool can be used.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIDRAWAGENTSTATS"></a>
+<h3>ai_DrawAgentStats</h3><ul>
+<blockquote><pre><verbatim><tt>
+Flag field specifying which of the overhead agent stats to display:
+N - name
+k - groupID
+d - distances
+c - cover info
+B - currently selected behavior node
+b - current behavior
+t - target info
+G - goal pipe
+g - goal op
+S - stance
+f - fire
+w - territory/wave
+p - pathfinding status
+l - light level (perception) status
+D - various direction arrows (aim target, move target, ...) status
+L - personal log
+a - alertness
+
+Default is NkcBbtGgSfdDL
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIDRAWAGENTSTATSGROUPFILTER"></a>
+<h3>ai_DrawAgentStatsGroupFilter</h3><ul>
+<blockquote><pre><verbatim><tt>
+Filters Debug Draw Agent Stats displays to the specified groupIDs separated by spaces
+usage: ai_DrawAgentStatsGroupFilter 1011 1012
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIDRAWAREAS"></a>
+<h3>ai_DrawAreas</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enables/Disables drawing behavior related areas.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIDRAWATTENTIONTARGETPOSITIONS"></a>
+<h3>ai_DrawAttentionTargetPositions</h3><ul>
+<blockquote><pre><verbatim><tt>
+Displays markers for the AI's current attention target position. 
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIDRAWFAKEDAMAGEIND"></a>
+<h3>ai_DrawFakeDamageInd</h3><ul>
+<blockquote><pre><verbatim><tt>
+Draws fake damage indicators on the player.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIDRAWFIREEFFECTDECAYRANGE"></a>
+<h3>ai_DrawFireEffectDecayRange</h3><ul>
+<blockquote><pre><verbatim><tt>
+Distance under which the draw fire duration starts decaying linearly.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIDRAWFIREEFFECTENABLED"></a>
+<h3>ai_DrawFireEffectEnabled</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enabled AI to sweep fire when starting to shoot after a break.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIDRAWFIREEFFECTMAXANGLE"></a>
+<h3>ai_DrawFireEffectMaxAngle</h3><ul>
+<blockquote><pre><verbatim><tt>
+Maximum angle actors actors are allowed to go away from their aiming direction during draw fire.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIDRAWFIREEFFECTMINDISTANCE"></a>
+<h3>ai_DrawFireEffectMinDistance</h3><ul>
+<blockquote><pre><verbatim><tt>
+Distance under which the draw fire will be disabled.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIDRAWFIREEFFECTMINTARGETFOV"></a>
+<h3>ai_DrawFireEffectMinTargetFOV</h3><ul>
+<blockquote><pre><verbatim><tt>
+FOV under which the draw fire will be disabled.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIDRAWFIREEFFECTTIMESCALE"></a>
+<h3>ai_DrawFireEffectTimeScale</h3><ul>
+<blockquote><pre><verbatim><tt>
+Scale for the weapon's draw fire time setting.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIDRAWFORMATIONS"></a>
+<h3>ai_DrawFormations</h3><ul>
+<blockquote><pre><verbatim><tt>
+Draws all the currently active formations of the AI agents.
+Usage: ai_DrawFormations [0/1]
+Default is 0 (off). Set to 1 to draw the AI formations.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIDRAWGOALS"></a>
+<h3>ai_DrawGoals</h3><ul>
+<blockquote><pre><verbatim><tt>
+Draws all the active goal ops debug info.
+Usage: ai_DrawGoals [0/1]
+Default is 0 (off). Set to 1 to draw the AI goal op debug info.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIDRAWGROUPTACTIC"></a>
+<h3>ai_DrawGroupTactic</h3><ul>
+<blockquote><pre><verbatim><tt>
+draw group tactic: 0 = disabled, 1 = draw simple, 2 = draw complex.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIDRAWMODULARBEHAVIORTREESTATISTICS"></a>
+<h3>ai_DrawModularBehaviorTreeStatistics</h3><ul>
+<blockquote><pre><verbatim><tt>
+Draw modular behavior statistics to the screen.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIDRAWOFFSET"></a>
+<h3>ai_DrawOffset</h3><ul>
+<blockquote><pre><verbatim><tt>
+vertical offset during debug drawing (graph nodes, navigation paths, ...)
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIDRAWPATH"></a>
+<h3>ai_DrawPath</h3><ul>
+<blockquote><pre><verbatim><tt>
+Draws the generated paths of the AI agents. ai_drawoffset is used.
+Usage: ai_DrawPath [name]
+ none - off (default)
+ squad - squadmates
+ enemy - all the enemies
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIDRAWPATHADJUSTMENT"></a>
+<h3>ai_DrawPathAdjustment</h3><ul>
+<blockquote><pre><verbatim><tt>
+Draws the path adjustment for the AI agents.
+Usage: ai_DrawPathAdjustment [name]
+Default is none (nobody).
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIDRAWPATHFOLLOWER"></a>
+<h3>ai_DrawPathFollower</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enables PathFollower debug drawing displaying agent paths and safe follow target.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIDRAWPERCEPTIONDEBUGGING"></a>
+<h3>ai_DrawPerceptionDebugging</h3><ul>
+<blockquote><pre><verbatim><tt>
+Draws indicators showing enemy view intersection with perception modifiers
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIDRAWPERCEPTIONHANDLERMODIFIERS"></a>
+<h3>ai_DrawPerceptionHandlerModifiers</h3><ul>
+<blockquote><pre><verbatim><tt>
+Draws perception handler modifiers on a specific AI
+Usage: ai_DrawPerceptionHandlerModifiers AIName
+Default is 'none'. AIName is the name of the AI
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIDRAWPERCEPTIONINDICATORS"></a>
+<h3>ai_DrawPerceptionIndicators</h3><ul>
+<blockquote><pre><verbatim><tt>
+Draws indicators showing enemy current perception level of player
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIDRAWPERCEPTIONMODIFIERS"></a>
+<h3>ai_DrawPerceptionModifiers</h3><ul>
+<blockquote><pre><verbatim><tt>
+Draws perception modifier areas in game mode
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIDRAWPLAYERRANGES"></a>
+<h3>ai_DrawPlayerRanges</h3><ul>
+<blockquote><pre><verbatim><tt>
+Draws rings around player to assist in gauging target distance
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIDRAWPROBABLETARGET"></a>
+<h3>ai_DrawProbableTarget</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enables/Disables drawing the position of probable target.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIDRAWRADAR"></a>
+<h3>ai_DrawRadar</h3><ul>
+<blockquote><pre><verbatim><tt>
+Draws AI radar: 0=no radar, >0 = size of the radar on screen
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIDRAWRADARDIST"></a>
+<h3>ai_DrawRadarDist</h3><ul>
+<blockquote><pre><verbatim><tt>
+AI radar draw distance in meters, default=20m.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIDRAWREFPOINTS"></a>
+<h3>ai_DrawRefPoints</h3><ul>
+<blockquote><pre><verbatim><tt>
+Toggles reference points and beacon view for debugging AI.
+Usage: ai_DrawRefPoints "all", agent name, group id 
+Default is the empty string (off). Indicates the AI reference points by drawing
+balls at their positions.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIDRAWSELECTEDTARGETS"></a>
+<h3>ai_DrawSelectedTargets</h3><ul>
+<blockquote><pre><verbatim><tt>
+[0-1] Enable/Disable the debug helpers showing the AI's selected targets.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIDRAWSHOOTING"></a>
+<h3>ai_DrawShooting</h3><ul>
+<blockquote><pre><verbatim><tt>
+Name of puppet to show fire stats
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIDRAWSMARTOBJECTS"></a>
+<h3>ai_DrawSmartObjects</h3><ul>
+<blockquote><pre><verbatim><tt>
+Draws smart object debug information.
+Usage: ai_DrawSmartObjects [0/1]
+Default is 0 (off). Set to 1 to draw the smart objects.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIDRAWSTATS"></a>
+<h3>ai_DrawStats</h3><ul>
+<blockquote><pre><verbatim><tt>
+Toggles drawing stats (in a table on top left of screen) for AI objects within specified range.
+Will display attention target, goal pipe and current goal.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIDRAWTARGETS"></a>
+<h3>ai_DrawTargets</h3><ul>
+<blockquote><pre><verbatim><tt>
+Distance to display the perception events of all enabled puppets.
+Displays target type and priority
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIDRAWTRAJECTORY"></a>
+<h3>ai_DrawTrajectory</h3><ul>
+<blockquote><pre><verbatim><tt>
+Record and draw the actual path taken by the agent specified in ai_StatsTarget.
+Path is displayed in aqua, and only a certain length will be displayed, after which
+old path gradually disappears as new path is drawn.
+0=do not record, 1=record.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIDRAWTYPE"></a>
+<h3>ai_DrawType</h3><ul>
+<blockquote><pre><verbatim><tt>
+Display all AI object of specified type. If object is enabled it will be displayed.
+with blue ball, otherwise with red ball. Yellow line will represent forward direction of the object.
+ <0 - off
+ 0 - display all the dummy objects
+ >0 - type of AI objects to display
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIDRAWUPDATE"></a>
+<h3>ai_DrawUpdate</h3><ul>
+<blockquote><pre><verbatim><tt>
+list of AI forceUpdated entities
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIENABLECOOLMISSES"></a>
+<h3>ai_EnableCoolMisses</h3><ul>
+<blockquote><pre><verbatim><tt>
+If turned on, when agents miss the player, they will pick cool objects to shoot at.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIENABLEORCA"></a>
+<h3>ai_EnableORCA</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enable obstacle avoidance system.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIENABLEPRESSURESYSTEM"></a>
+<h3>ai_EnablePressureSystem</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+Toggles AI's pressure system.
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIENABLEWARNINGSERRORS"></a>
+<h3>ai_EnableWarningsErrors</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enable AI warnings and errors: 1 or 0
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIENABLEWATEROCCLUSION"></a>
+<h3>ai_EnableWaterOcclusion</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enables applying water occlusion to AI target visibility checks
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIEXTRAVEHICLEAVOIDANCERADIUSBIG"></a>
+<h3>ai_ExtraVehicleAvoidanceRadiusBig</h3><ul>
+<blockquote><pre><verbatim><tt>
+Value in meters to be added to a big obstacle's own size while computing obstacle
+size for purposes of vehicle steering. See also ai_ObstacleSizeThreshold.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIEXTRAVEHICLEAVOIDANCERADIUSSMALL"></a>
+<h3>ai_ExtraVehicleAvoidanceRadiusSmall</h3><ul>
+<blockquote><pre><verbatim><tt>
+Value in meters to be added to a big obstacle's own size while computing obstacle
+size for purposes of vehicle steering. See also ai_ObstacleSizeThreshold.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIFILTERAGENTNAME"></a>
+<h3>ai_FilterAgentName</h3><ul>
+<blockquote><pre><verbatim><tt>
+Only draws the AI info of the agent with the given name.
+Usage: ai_FilterAgentName name
+Default is none (draws all of them if ai_debugdraw is on)
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIFLOWNODEALERTNESSCHECK"></a>
+<h3>ai_FlowNodeAlertnessCheck</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enable the alertness check in AI flownodes
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIFORCEAGACTION"></a>
+<h3>ai_ForceAGAction</h3><ul>
+<blockquote><pre><verbatim><tt>
+Forces all AI characters to specified AG action input. 0 to disable.
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIFORCEAGSIGNAL"></a>
+<h3>ai_ForceAGSignal</h3><ul>
+<blockquote><pre><verbatim><tt>
+Forces all AI characters to specified AG signal input. 0 to disable.
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIFORCEALLOWSTRAFING"></a>
+<h3>ai_ForceAllowStrafing</h3><ul>
+<blockquote><pre><verbatim><tt>
+Forces all AI characters to use/not use strafing (-1 disables)
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIFORCELOOKAIMTARGET"></a>
+<h3>ai_ForceLookAimTarget</h3><ul>
+<blockquote><pre><verbatim><tt>
+Forces all AI characters to use/not use a fixed look/aim target
+none disables
+x, y, xz or yz sets it to the appropriate direction
+otherwise it forces looking/aiming at the entity with this name (no name -> (0, 0, 0))
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIFORCEPOSTURE"></a>
+<h3>ai_ForcePosture</h3><ul>
+<blockquote><pre><verbatim><tt>
+Forces all AI characters to specified posture. 0 to disable.
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIFORCESERIALIZEALLOBJECTS"></a>
+<h3>ai_ForceSerializeAllObjects</h3><ul>
+<blockquote><pre><verbatim><tt>
+Serialize all AI objects (ignore NO_SAVE flag).
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIFORCESTANCE"></a>
+<h3>ai_ForceStance</h3><ul>
+<blockquote><pre><verbatim><tt>
+Forces all AI characters to specified stance:
+Disable = -1, Stand = 0, Crouch = 1, Prone = 2, Relaxed = 3, Stealth = 4, Cover = 5, Swim = 6, Zero-G = 7
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIFORMATIONSYSTEM"></a>
+<h3>ai_FormationSystem</h3><ul>
+<blockquote><pre><verbatim><tt>
+[0-1] Enables/Dsiable the Formation System.
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIGROUPSYSTEM"></a>
+<h3>ai_GroupSystem</h3><ul>
+<blockquote><pre><verbatim><tt>
+[0-1] Enable/Disable the Group System.
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIHAZARDSDEBUG"></a>
+<h3>ai_HazardsDebug</h3><ul>
+<blockquote><pre><verbatim><tt>
+[0-1] Enable/disable debug visualization of the hazard system.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIIGNOREBULLETRAINSTIMULUS"></a>
+<h3>ai_IgnoreBulletRainStimulus</h3><ul>
+<blockquote><pre><verbatim><tt>
+Have the Perception Handler ignore all bullet rain stimulus always
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIIGNOREPLAYER"></a>
+<h3>ai_IgnorePlayer</h3><ul>
+<blockquote><pre><verbatim><tt>
+Makes AI ignore the player.
+Usage: ai_IgnorePlayer [0/1]
+Default is 0 (off). Set to 1 to make AI ignore the player.
+Used with ai_DebugDraw enabled.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIIGNORESOUNDSTIMULUS"></a>
+<h3>ai_IgnoreSoundStimulus</h3><ul>
+<blockquote><pre><verbatim><tt>
+Have the Perception Handler ignore all sound stimulus always
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIIGNOREVISIBILITYCHECKS"></a>
+<h3>ai_IgnoreVisibilityChecks</h3><ul>
+<blockquote><pre><verbatim><tt>
+Makes certain visibility checks (for teleporting etc) return false.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIIGNOREVISUALSTIMULUS"></a>
+<h3>ai_IgnoreVisualStimulus</h3><ul>
+<blockquote><pre><verbatim><tt>
+Have the Perception Handler ignore all visual stimulus always
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIINTERESTSYSTEM"></a>
+<h3>ai_InterestSystem</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enable interest system
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIINTERSECTIONTESTERQUOTA"></a>
+<h3>ai_IntersectionTesterQuota</h3><ul>
+<blockquote><pre><verbatim><tt>
+Amount of deferred intersection tests allowed to be cast per frame!
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAILOBTHROWMINALLOWEDDISTANCEFROMFRIENDS"></a>
+<h3>ai_LobThrowMinAllowedDistanceFromFriends</h3><ul>
+<blockquote><pre><verbatim><tt>
+Minimum distance a grenade (or any object thrown using a lob) should land from mates to accept the throw trajectory.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAILOBTHROWPERCENTAGEOFDISTANCETOTARGETUSEDFORINACCURACYSIMULATION"></a>
+<h3>ai_LobThrowPercentageOfDistanceToTargetUsedForInaccuracySimulation</h3><ul>
+<blockquote><pre><verbatim><tt>
+This value identifies percentage of the distance to the target that will be used to simulate human inaccuracy with parabolic throws.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAILOBTHROWTIMEPREDICTIONFORFRIENDPOSITIONS"></a>
+<h3>ai_LobThrowTimePredictionForFriendPositions</h3><ul>
+<blockquote><pre><verbatim><tt>
+Time frame used to predict the next position of moving mates to score the landing position of the lob throw
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAILOBTHROWUSERANDOMFORINACCURACYSIMULATION"></a>
+<h3>ai_LobThrowUseRandomForInaccuracySimulation</h3><ul>
+<blockquote><pre><verbatim><tt>
+Uses random variation for simulating inaccuracy in the lob throw.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAILOCATE"></a>
+<h3>ai_Locate</h3><ul>
+<blockquote><pre><verbatim><tt>
+Indicates position and some base states of specified objects.
+It will pinpoint position of the agents; it's name; it's attention target;
+draw red cone if the agent is allowed to fire; draw purple cone if agent is pressing trigger.
+ none - off
+ squad - squadmates
+ enemy - all the enemies
+ groupID - members of specified group
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAILOGCONSOLEVERBOSITY"></a>
+<h3>ai_LogConsoleVerbosity</h3><ul>
+<blockquote><pre><verbatim><tt>
+None = 0, progress/errors/warnings = 1, event = 2, comment = 3
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAILOGFILEVERBOSITY"></a>
+<h3>ai_LogFileVerbosity</h3><ul>
+<blockquote><pre><verbatim><tt>
+None = 0, progress/errors/warnings = 1, event = 2, comment = 3
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAILOGSIGNALS"></a>
+<h3>ai_LogSignals</h3><ul>
+<blockquote><pre><verbatim><tt>
+Logs all the signals received in CAIActor::NotifySignalReceived.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIMINACTORDYNAMICOBSTACLEAVOIDANCERADIUS"></a>
+<h3>ai_MinActorDynamicObstacleAvoidanceRadius</h3><ul>
+<blockquote><pre><verbatim><tt>
+Minimum value in meters to be added to the obstacle's own size for actors
+(pathRadius property can override it if bigger)
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIMNMALLOWDYNAMICREGENINEDITOR"></a>
+<h3>ai_MNMAllowDynamicRegenInEditor</h3><ul>
+<blockquote><pre><verbatim><tt>
+[0-1] Allow dynamic regeneration of MNM when in the editor, when in game mode. Put this CVar in your configuration file rather than changing it during execution.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIMNMCALCULATEACCESSIBILITY"></a>
+<h3>ai_MNMCalculateAccessibility</h3><ul>
+<blockquote><pre><verbatim><tt>
+Calculate mesh reachability starting from designers placed MNM Seeds.
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIMNMCOMPUTECONNECTEDISLANDS"></a>
+<h3>ai_MNMComputeConnectedIslands</h3><ul>
+<blockquote><pre><verbatim><tt>
+Computes connected islands on the mnm mesh.
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIMNMDEBUGACCESSIBILITY"></a>
+<h3>ai_MNMDebugAccessibility</h3><ul>
+<blockquote><pre><verbatim><tt>
+[0-1] Display navigation unreachable areas in gray color.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIMNMDEBUGDRAWFLAG"></a>
+<h3>ai_MNMDebugDrawFlag</h3><ul>
+<blockquote><pre><verbatim><tt>
+Color the MNM triangles is overriden by the specified annotation flag color.
+Usage: ai_MNMDebugDrawFlag 'flagName'
+Default is 'empty'
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIMNMDEBUGDRAWTILESTATES"></a>
+<h3>ai_MNMDebugDrawTileStates</h3><ul>
+<blockquote><pre><verbatim><tt>
+[0-1] Display tiles' borders based on their update state. 
+orange - in active updates queue
+yellow - update after stabilization
+blue - changed during disabled regeneration 
+gray - changed during level load
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIMNMDEBUGTRIANGLEONCURSOR"></a>
+<h3>ai_MNMDebugTriangleOnCursor</h3><ul>
+<blockquote><pre><verbatim><tt>
+Displays the basic information about the MNM Triangle where the cursor is pointing.
+Usage: ai_MNMDebugTriangleOnCursor [0/1]
+Default is 0 (off)
+0 - off
+1 - show triangle information
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIMNMEDITORBACKGROUNDUPDATE"></a>
+<h3>ai_MNMEditorBackgroundUpdate</h3><ul>
+<blockquote><pre><verbatim><tt>
+[0-1] Enable/Disable editor background update of the Navigation Meshes
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIMNMPATHFINDERCONCURRENTREQUESTS"></a>
+<h3>ai_MNMPathfinderConcurrentRequests</h3><ul>
+<blockquote><pre><verbatim><tt>
+Defines the amount of concurrent pathfinder requests that can be served at the same time.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIMNMPATHFINDERDEBUG"></a>
+<h3>ai_MNMPathFinderDebug</h3><ul>
+<blockquote><pre><verbatim><tt>
+[0-1] Enable/Disable debug draw statistics on pathfinder load. Note that construction and beautify times are only calculated once this CVAR is enabled.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIMNMPATHFINDERMT"></a>
+<h3>ai_MNMPathfinderMT</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enable/Disable Multi Threading for the pathfinder.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIMNMPATHFINDERPOSITIONINTRIANGLEPREDICTIONTYPE"></a>
+<h3>ai_MNMPathfinderPositionInTrianglePredictionType</h3><ul>
+<blockquote><pre><verbatim><tt>
+Defines which type of prediction for the point inside each triangle used by the pathfinder heuristic to search for the path with minimal cost.
+0 - Triangle center.
+1 - Advanced prediction.
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIMNMPATHFINDERQUOTA"></a>
+<h3>ai_MNMPathFinderQuota</h3><ul>
+<blockquote><pre><verbatim><tt>
+Set path finding frame time quota in seconds (Set to 0 for no limit)
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIMNMPROFILEMEMORY"></a>
+<h3>ai_MNMProfileMemory</h3><ul>
+<blockquote><pre><verbatim><tt>
+[0-1] Display navigation system memory statistics
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIMNMRAYCASTIMPLEMENTATION"></a>
+<h3>ai_MNMRaycastImplementation</h3><ul>
+<blockquote><pre><verbatim><tt>
+Defines which type of raycast implementation to use on the MNM meshes.0 - Version 1. This version will be deprecated as it sometimes does not handle correctly the cases where the ray coincides with triangle egdes, which has been fixed in the new version.
+1 - Version 2. This version also fails in some cases when the ray goes exactly through triangle corners and then hitting the wall. 
+2 - Version 3. The newest version that should be working in all special cases. This version is around 40% faster then the previous one. 
+Any other value is used for the biggest version.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIMNMREMOVEINACCESSIBLETRIANGLESONLOAD"></a>
+<h3>ai_MNMRemoveInaccessibleTrianglesOnLoad</h3><ul>
+<blockquote><pre><verbatim><tt>
+Defines whether inaccessible triangles can be removed from NavMeshes after they are loaded (Note: the triangles are never removed in Editor).
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIMODULARBEHAVIORTREE"></a>
+<h3>ai_ModularBehaviorTree</h3><ul>
+<blockquote><pre><verbatim><tt>
+[0-1] Enable/Disable the usage of the modular behavior tree system.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIMODULARBEHAVIORTREEDEBUGBLACKBOARD"></a>
+<h3>ai_ModularBehaviorTreeDebugBlackboard</h3><ul>
+<blockquote><pre><verbatim><tt>
+[0-1] Enable/Disable the debug text of the behavior tree's blackboards.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIMODULARBEHAVIORTREEDEBUGEVENTS"></a>
+<h3>ai_ModularBehaviorTreeDebugEvents</h3><ul>
+<blockquote><pre><verbatim><tt>
+[0-1] Enable/Disable the debug text of the behavior tree's events.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIMODULARBEHAVIORTREEDEBUGEXECUTIONSTACKS"></a>
+<h3>ai_ModularBehaviorTreeDebugExecutionStacks</h3><ul>
+<blockquote><pre><verbatim><tt>
+[0-2] Enable/Disable logging of the execution stacks of modular behavior trees to individual files in the MBT_Logs directory.
+0 - Off
+1 - Log execution stacks of only the currently selected agent
+2 - Log execution stacks of all currently active agents
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIMODULARBEHAVIORTREEDEBUGLOG"></a>
+<h3>ai_ModularBehaviorTreeDebugLog</h3><ul>
+<blockquote><pre><verbatim><tt>
+[0-1] Enable/Disable the debug text of the behavior tree's log.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIMODULARBEHAVIORTREEDEBUGTIMESTAMPS"></a>
+<h3>ai_ModularBehaviorTreeDebugTimestamps</h3><ul>
+<blockquote><pre><verbatim><tt>
+[0-1] Enable/Disable the debug text of the modular behavior tree's timestamps.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIMODULARBEHAVIORTREEDEBUGTREE"></a>
+<h3>ai_ModularBehaviorTreeDebugTree</h3><ul>
+<blockquote><pre><verbatim><tt>
+[0-1] Enable/Disable the debug text of the behavior tree execution.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIMODULARBEHAVIORTREEDEBUGVARIABLES"></a>
+<h3>ai_ModularBehaviorTreeDebugVariables</h3><ul>
+<blockquote><pre><verbatim><tt>
+[0-1] Enable/Disable the debug text of the behavior tree's variables.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIMOVEMENTSYSTEMPATHREPLANNINGENABLED"></a>
+<h3>ai_MovementSystemPathReplanningEnabled</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enable/disable path-replanning of moving actors in the MovementSystem every time
+a navigation-mesh change at runtime affects their current path.
+Ignores designer-placed paths.
+0 - disabled (default)
+1 - enabled
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAINAVGENTHREADJOBS"></a>
+<h3>ai_NavGenThreadJobs</h3><ul>
+<blockquote><pre><verbatim><tt>
+Number of tile generation jobs per thread per frame.
+Usage: ai_NavGenThreadJobs [1+]
+Default is 1. The more you have, the faster it will go but the frame rate will drop while it works.
+Recommendations:
+ Fast machine [10]
+ Slow machine [4]
+ Smooth [1]
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAINAVIGATIONRELOADCONFIG"></a>
+<h3>ai_NavigationReloadConfig</h3><ul>
+<blockquote><pre><verbatim><tt>
+Usage: ai_NavigationReloadConfig
+Reloads navigation config file. May lead to broken subsystems and weird bugs. For DEBUG purposes ONLY!
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAINAVIGATIONSYSTEMMT"></a>
+<h3>ai_NavigationSystemMT</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enables navigation information updates on a separate thread.
+Usage: ai_NavigationSystemMT [0/1]
+Default is 1 (on)
+0 - off
+1 - on
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAINAVMESHSTABILIZATIONTIMETOUPDATE"></a>
+<h3>ai_NavmeshStabilizationTimeToUpdate</h3><ul>
+<blockquote><pre><verbatim><tt>
+Time that navmesh needs to be without any new updates to apply the latest changes.
+Usage: ai_NavmeshStabilizationTimeToUpdate [0.0-...]
+Default is 0.3
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAINAVMESHTILEDISTANCEDRAW"></a>
+<h3>ai_NavmeshTileDistanceDraw</h3><ul>
+<blockquote><pre><verbatim><tt>
+Maximum distance from the camera for tile to be drawn.
+Usage: ai_NavmeshTileDistanceDraw [0.0-...]
+Default is 200.0
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAINETWORKDEBUG"></a>
+<h3>ai_NetworkDebug</h3><ul>
+<blockquote><pre><verbatim><tt>
+Toggles the AI network debug.
+Usage: ai_NetworkDebug [0/1]
+Default is 0 (off). ai_NetworkDebug is used to direct DebugDraw information 
+from the server to the client.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAINOUPDATE"></a>
+<h3>ai_NoUpdate</h3><ul>
+<blockquote><pre><verbatim><tt>
+Disables AI system update when 1
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIOBSTACLESIZETHRESHOLD"></a>
+<h3>ai_ObstacleSizeThreshold</h3><ul>
+<blockquote><pre><verbatim><tt>
+Obstacle size in meters that differentiates small obstacles from big ones so that vehicles can ignore the small ones
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIOUTPUTPERSONALLOGTOCONSOLE"></a>
+<h3>ai_OutputPersonalLogToConsole</h3><ul>
+<blockquote><pre><verbatim><tt>
+Output the personal log messages to the console.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIOVERLAYMESSAGEDURATION"></a>
+<h3>ai_OverlayMessageDuration</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+How long (seconds) to overlay AI warnings/errors
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIPATHFINDERAVOIDANCECOSTFORGROUPMATES"></a>
+<h3>ai_PathfinderAvoidanceCostForGroupMates</h3><ul>
+<blockquote><pre><verbatim><tt>
+Cost used in the heuristic calculation for the avoidance of the group mates's positions.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIPATHFINDERDANGERCOSTFORATTENTIONTARGET"></a>
+<h3>ai_PathfinderDangerCostForAttentionTarget</h3><ul>
+<blockquote><pre><verbatim><tt>
+Cost used in the heuristic calculation for the danger created by the attention target position.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIPATHFINDERDANGERCOSTFOREXPLOSIVES"></a>
+<h3>ai_PathfinderDangerCostForExplosives</h3><ul>
+<blockquote><pre><verbatim><tt>
+Cost used in the heuristic calculation for the danger created by the position of explosive objects.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIPATHFINDEREXPLOSIVEDANGERMAXTHREATDISTANCE"></a>
+<h3>ai_PathfinderExplosiveDangerMaxThreatDistance</h3><ul>
+<blockquote><pre><verbatim><tt>
+Range used to decide if evaluate an explosive danger as an actual threat.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIPATHFINDEREXPLOSIVEDANGERRADIUS"></a>
+<h3>ai_PathfinderExplosiveDangerRadius</h3><ul>
+<blockquote><pre><verbatim><tt>
+Range used to evaluate the explosive threats in the path calculation. Outside this range a location is considered safe.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIPATHFINDERGROUPMATESAVOIDANCERADIUS"></a>
+<h3>ai_PathfinderGroupMatesAvoidanceRadius</h3><ul>
+<blockquote><pre><verbatim><tt>
+Range used to evaluate the group mates avoidance in the path calculation.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIPATHFINDTIMELIMIT"></a>
+<h3>ai_PathfindTimeLimit</h3><ul>
+<blockquote><pre><verbatim><tt>
+Specifies how many seconds an individual AI can hold the pathfinder blocked
+Usage: ai_PathfindTimeLimit 0.15
+Default is 0.08. A lower value will result in more path requests that end in NOPATH -
+although the path may actually exist.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIPATHSTRINGPULLINGITERATIONS"></a>
+<h3>ai_PathStringPullingIterations</h3><ul>
+<blockquote><pre><verbatim><tt>
+Defines the number of iteration used for the string pulling operation to simplify the path
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIPERCEPTIONLANDEDBASERADIUS"></a>
+<h3>ai_perception.landed_baseRadius</h3><ul>
+<blockquote><pre><verbatim><tt>
+Base radius for the AI sound generated when player lands
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIPERCEPTIONLANDEDSPEEDMULTIPLIER"></a>
+<h3>ai_perception.landed_speedMultiplier</h3><ul>
+<blockquote><pre><verbatim><tt>
+Multiplier applied to fall speed which is added on to the radius for the AI sound generated when player lands
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIPERCEPTIONMOVEMENTCROUCHMOVINGMULTIPLIER"></a>
+<h3>ai_perception.movement_crouchMovingMultiplier</h3><ul>
+<blockquote><pre><verbatim><tt>
+Multiplier for crouched movement speed effect on footstep sound radius
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIPERCEPTIONMOVEMENTCROUCHRADIUSDEFAULT"></a>
+<h3>ai_perception.movement_crouchRadiusDefault</h3><ul>
+<blockquote><pre><verbatim><tt>
+Default value for crouching footstep sound radius multiplier (overridden by surface type)
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIPERCEPTIONMOVEMENTMOVINGSURFACEDEFAULT"></a>
+<h3>ai_perception.movement_movingSurfaceDefault</h3><ul>
+<blockquote><pre><verbatim><tt>
+Default value for movement speed effect on footstep radius (overridden by surface type)
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIPERCEPTIONMOVEMENTSTANDINGMOVINGMULTIPLIER"></a>
+<h3>ai_perception.movement_standingMovingMultiplier</h3><ul>
+<blockquote><pre><verbatim><tt>
+Multiplier for standing movement speed effect on footstep sound radius
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIPERCEPTIONMOVEMENTSTANDINGRADIUSDEFAULT"></a>
+<h3>ai_perception.movement_standingRadiusDefault</h3><ul>
+<blockquote><pre><verbatim><tt>
+Default value for standing footstep sound radius (overridden by surface type)
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIPERCEPTIONMOVEMENTUSESURFACETYPE"></a>
+<h3>ai_perception.movement_useSurfaceType</h3><ul>
+<blockquote><pre><verbatim><tt>
+Toggle if surface type should be used to get the base radius instead of cvars
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIPLAYERAFFECTEDBYLIGHT"></a>
+<h3>ai_PlayerAffectedByLight</h3><ul>
+<blockquote><pre><verbatim><tt>
+Sets if player is affected by light from observable perception checks
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIPREDICTIVEPATHFOLLOWING"></a>
+<h3>ai_PredictivePathFollowing</h3><ul>
+<blockquote><pre><verbatim><tt>
+Sets if AI should use the predictive path following if allowed by the type's config.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIPROXIMITYTOHOSTILEALERTNESSINCREMENTTHRESHOLDDISTANCE"></a>
+<h3>ai_ProximityToHostileAlertnessIncrementThresholdDistance</h3><ul>
+<blockquote><pre><verbatim><tt>
+Threshold distance used to calculate the proximity to hostile target alertness increment.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIRAYCASTERQUOTA"></a>
+<h3>ai_RayCasterQuota</h3><ul>
+<blockquote><pre><verbatim><tt>
+Amount of deferred rays allowed to be cast per frame!
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIRECORDCOMMUNICATIONSTATS"></a>
+<h3>ai_RecordCommunicationStats</h3><ul>
+<blockquote><pre><verbatim><tt>
+Turns on/off recording of communication stats to a log.
+Usage: ai_RecordCommunicationStats [0/1]
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIRECORDER"></a>
+<h3>ai_Recorder</h3><ul>
+<blockquote><pre><verbatim><tt>
+Sets AI Recorder mode. Default is 0 - off.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIRECORDERAUTO"></a>
+<h3>ai_Recorder_Auto</h3><ul>
+<blockquote><pre><verbatim><tt>
+Auto record the AI when in Editor mode game
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIRECORDERBUFFER"></a>
+<h3>ai_Recorder_Buffer</h3><ul>
+<blockquote><pre><verbatim><tt>
+Set the size of the AI debug recording buffer
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIRECORDERSTART"></a>
+<h3>ai_Recorder_Start</h3><ul>
+<blockquote><pre><verbatim><tt>
+Reset and start the AI Recorder on demand
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIRECORDERSTOP"></a>
+<h3>ai_Recorder_Stop</h3><ul>
+<blockquote><pre><verbatim><tt>
+Stop the AI Recorder. If logging in memory, saves it to disk.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIRECORDLOG"></a>
+<h3>ai_RecordLog</h3><ul>
+<blockquote><pre><verbatim><tt>
+log all the AI state changes on stats_target
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIRELOAD"></a>
+<h3>ai_reload</h3><ul>
+<blockquote><pre><verbatim><tt>
+Reload AI system scripts and data
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIRESETCOMMSTATS"></a>
+<h3>ai_resetCommStats</h3><ul>
+<blockquote><pre><verbatim><tt>
+Resets current communication statistics.
+Usage: ai_resetCommStats
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIRODALIVETIME"></a>
+<h3>ai_RODAliveTime</h3><ul>
+<blockquote><pre><verbatim><tt>
+The base level time the player can survive under fire.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIRODAMBIENTFIREINC"></a>
+<h3>ai_RODAmbientFireInc</h3><ul>
+<blockquote><pre><verbatim><tt>
+Increment for the alive time when the target is within the kill-zone of the target.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIRODCOMBATRANGEMOD"></a>
+<h3>ai_RODCombatRangeMod</h3><ul>
+<blockquote><pre><verbatim><tt>
+Combat-zone distance = attackRange * combatRangeMod.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIRODCOVERFIRETIMEMOD"></a>
+<h3>ai_RODCoverFireTimeMod</h3><ul>
+<blockquote><pre><verbatim><tt>
+Multiplier for cover fire times set in weapon descriptor.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIRODDIRINC"></a>
+<h3>ai_RODDirInc</h3><ul>
+<blockquote><pre><verbatim><tt>
+Increment how the orientation of the target affects the alive time. 0=disable
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIRODFAKEHITCHANCE"></a>
+<h3>ai_RODFakeHitChance</h3><ul>
+<blockquote><pre><verbatim><tt>
+Percentage of the missed hits that will instead be hits dealing very little damage.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIRODKILLRANGEMOD"></a>
+<h3>ai_RODKillRangeMod</h3><ul>
+<blockquote><pre><verbatim><tt>
+Kill-zone distance = attackRange * killRangeMod.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIRODKILLZONEINC"></a>
+<h3>ai_RODKillZoneInc</h3><ul>
+<blockquote><pre><verbatim><tt>
+Increment how the target is within the kill-zone of the target.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIRODLOWHEALTHMERCYTIME"></a>
+<h3>ai_RODLowHealthMercyTime</h3><ul>
+<blockquote><pre><verbatim><tt>
+The amount of time the AI will not hit the target when the target crosses the low health threshold.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIRODMOVEINC"></a>
+<h3>ai_RODMoveInc</h3><ul>
+<blockquote><pre><verbatim><tt>
+Increment how the speed of the target affects the alive time (the value is doubled for supersprint). 0=disable
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIRODREACTIONDARKILLUMINC"></a>
+<h3>ai_RODReactionDarkIllumInc</h3><ul>
+<blockquote><pre><verbatim><tt>
+Increase for reaction time when the target is in dark light condition.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIRODREACTIONDIRINC"></a>
+<h3>ai_RODReactionDirInc</h3><ul>
+<blockquote><pre><verbatim><tt>
+Increase for the reaction time when the enemy is outside the players FOV or near the edge of the FOV.
+The increment is doubled when the target is behind the player.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIRODREACTIONDISTINC"></a>
+<h3>ai_RODReactionDistInc</h3><ul>
+<blockquote><pre><verbatim><tt>
+Increase for the reaction time when the target is in combat-far-zone or warn-zone.
+In warn-zone the increase is doubled.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIRODREACTIONLEANINC"></a>
+<h3>ai_RODReactionLeanInc</h3><ul>
+<blockquote><pre><verbatim><tt>
+Increase to the reaction to when the target is leaning.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIRODREACTIONMEDIUMILLUMINC"></a>
+<h3>ai_RODReactionMediumIllumInc</h3><ul>
+<blockquote><pre><verbatim><tt>
+Increase for reaction time when the target is in medium light condition.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIRODREACTIONSUPERDARKILLUMINC"></a>
+<h3>ai_RODReactionSuperDarkIllumInc</h3><ul>
+<blockquote><pre><verbatim><tt>
+Increase for reaction time when the target is in super dark light condition.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIRODREACTIONTIME"></a>
+<h3>ai_RODReactionTime</h3><ul>
+<blockquote><pre><verbatim><tt>
+Uses rate of death as damage control method.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIRODSTANCEINC"></a>
+<h3>ai_RODStanceInc</h3><ul>
+<blockquote><pre><verbatim><tt>
+Increment how the stance of the target affects the alive time, 0=disable.
+The base value is for crouch, and it is doubled for prone.
+The crouch inc is disable in kill-zone and prone in kill and combat-near -zones
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAISCRIPTBIND"></a>
+<h3>ai_ScriptBind</h3><ul>
+<blockquote><pre><verbatim><tt>
+[0-1] Enable/Disable the Script Bind AI subsystem.
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAISIGHTRANGEDARKILLUMMOD"></a>
+<h3>ai_SightRangeDarkIllumMod</h3><ul>
+<blockquote><pre><verbatim><tt>
+Multiplier for sightrange when the target is in dark light condition.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAISIGHTRANGEMEDIUMILLUMMOD"></a>
+<h3>ai_SightRangeMediumIllumMod</h3><ul>
+<blockquote><pre><verbatim><tt>
+Multiplier for sightrange when the target is in medium light condition.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAISIGHTRANGESUPERDARKILLUMMOD"></a>
+<h3>ai_SightRangeSuperDarkIllumMod</h3><ul>
+<blockquote><pre><verbatim><tt>
+Multiplier for sightrange when the target is in super dark light condition.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAISMARTPATHFOLLOWERDECELERATIONHUMAN"></a>
+<h3>ai_SmartPathFollower_decelerationHuman</h3><ul>
+<blockquote><pre><verbatim><tt>
+Deceleration multiplier for non-vehicles
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAISMARTPATHFOLLOWERDECELERATIONVEHICLE"></a>
+<h3>ai_SmartPathFollower_decelerationVehicle</h3><ul>
+<blockquote><pre><verbatim><tt>
+Deceleration multiplier for vehicles
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAISMARTPATHFOLLOWERLOOKAHEADPREDICTIONTIMEFORMOVINGALONGPATHRUNANDSPRINT"></a>
+<h3>ai_SmartPathFollower_LookAheadPredictionTimeForMovingAlongPathRunAndSprint</h3><ul>
+<blockquote><pre><verbatim><tt>
+Defines the time frame the AI is allowed to look ahead while moving strictly along a path to decide whether to cut towards the next point. (Run and Sprint only)
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAISMARTPATHFOLLOWERLOOKAHEADPREDICTIONTIMEFORMOVINGALONGPATHWALK"></a>
+<h3>ai_SmartPathFollower_LookAheadPredictionTimeForMovingAlongPathWalk</h3><ul>
+<blockquote><pre><verbatim><tt>
+Defines the time frame the AI is allowed to look ahead while moving strictly along a path to decide whether to cut towards the next point. (Walk only)
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAISMARTPATHFOLLOWERUSEADVANCEDPATHSHORTCUTTING"></a>
+<h3>ai_SmartPathFollower_useAdvancedPathShortcutting</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enables a more failsafe way of preventing the AI to shortcut through obstacles (0 = disable, any other value = enable)
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAISMARTPATHFOLLOWERUSEADVANCEDPATHSHORTCUTTINGDEBUG"></a>
+<h3>ai_SmartPathFollower_useAdvancedPathShortcutting_debug</h3><ul>
+<blockquote><pre><verbatim><tt>
+Show debug lines for when CVar ai_SmartPathFollower_useAdvancedPathShortcutting_debug is enabled
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAISOMCLOAKMAXTIMECOMBAT"></a>
+<h3>ai_SOMCloakMaxTimeCombat</h3><ul>
+<blockquote><pre><verbatim><tt>
+Time the AI cannot react to a cloaked target when the target is close enough to be seen while alarmed.
+Usage: ai_SOMCloakMaxTimeCombat 5.0
+Default is 5.0. A lower value will cause the AI to see the enemy sooner when cloaked relative to how close the enemy is.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAISOMCLOAKMAXTIMERELAXED"></a>
+<h3>ai_SOMCloakMaxTimeRelaxed</h3><ul>
+<blockquote><pre><verbatim><tt>
+Time the AI cannot react to a cloaked target when the target is close enough to be seen while relaxed.
+Usage: ai_SOMCloakMaxTimeRelaxed 5.0
+Default is 5.0. A lower value will cause the AI to see the enemy sooner when cloaked relative to how close the enemy is.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAISOMCROUCHMODIFIERCOMBAT"></a>
+<h3>ai_SOMCrouchModifierCombat</h3><ul>
+<blockquote><pre><verbatim><tt>
+Modifier applied to time before the AI will see the enemy if the enemy is crouched while alarmed.
+Usage: ai_SOMCrouchModifierCombat 1.0
+Default is 1.0. A higher value will cause the AI to not see the enemy for a longer period of time while the enemy is crouched.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAISOMCROUCHMODIFIERRELAXED"></a>
+<h3>ai_SOMCrouchModifierRelaxed</h3><ul>
+<blockquote><pre><verbatim><tt>
+Modifier applied to time before the AI will see the enemy if the enemy is crouched while relaxed.
+Usage: ai_SOMCrouchModifierRelaxed 1.0
+Default is 1.0. A higher value will cause the AI to not see the enemy for a longer period of time while the enemy is crouched.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAISOMDEBUGNAME"></a>
+<h3>ai_SOMDebugName</h3><ul>
+<blockquote><pre><verbatim><tt>
+Debug the threat modifier for the given AI
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAISOMDECAYTIME"></a>
+<h3>ai_SOMDecayTime</h3><ul>
+<blockquote><pre><verbatim><tt>
+How long it takes to decay one bar when visual sighting is lost on the target
+Usage: ai_SOMDecayTime 1
+Default is 1 second. A higher value means the AI will take longer to go aggressive if they see the target again
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAISOMIGNOREVISUALRATIO"></a>
+<h3>ai_SOMIgnoreVisualRatio</h3><ul>
+<blockquote><pre><verbatim><tt>
+Ratio from [0,1] where the AI will ignore seeing an enemy (keep the threat at none).
+Usage: ai_SOMIgnoreVisualRatio 0.35
+Default is 35%. Putting this at a higher value will result in the AI first considering a visual target to be non-threatening for a percentage of the SOM time period
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAISOMMINIMUMCOMBAT"></a>
+<h3>ai_SOMMinimumCombat</h3><ul>
+<blockquote><pre><verbatim><tt>
+Minimum time that must pass before AI will see the enemy while alarmed, regardless of distance.
+Usage: ai_SOMMinimumCombat 0.5
+Default is 0.5 seconds. A lower value causes the AI to potentially react to the enemy sooner.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAISOMMINIMUMRELAXED"></a>
+<h3>ai_SOMMinimumRelaxed</h3><ul>
+<blockquote><pre><verbatim><tt>
+Minimum time that must pass before AI will see the enemy while relaxed, regardless of distance.
+Usage: ai_SOMMinimumRelaxed 2.0
+Default is 2.0 seconds. A lower value causes the AI to potentially react to the enemy sooner.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAISOMMOVEMENTMODIFIERCOMBAT"></a>
+<h3>ai_SOMMovementModifierCombat</h3><ul>
+<blockquote><pre><verbatim><tt>
+Modifier applied to time before the AI will see the enemy based on the enemy's movement speed while alarmed.
+Usage: ai_SOMMovementModifierCombat 1.0
+Default is 1.0. A lower value will cause the AI to see the enemy sooner relative to how fast the enemy is moving - the faster, the sooner.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAISOMMOVEMENTMODIFIERRELAXED"></a>
+<h3>ai_SOMMovementModifierRelaxed</h3><ul>
+<blockquote><pre><verbatim><tt>
+Modifier applied to time before the AI will see the enemy based on the enemy's movement speed while relaxed.
+Usage: ai_SOMMovementModifierRelaxed 1.0
+Default is 1.0. A lower value will cause the AI to see the enemy sooner relative to how fast the enemy is moving - the faster, the sooner.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAISOMUNCLOAKMAXTIMECOMBAT"></a>
+<h3>ai_SOMUncloakMaxTimeCombat</h3><ul>
+<blockquote><pre><verbatim><tt>
+Time the AI cannot react to a target uncloaking when the target is at their max sight range while alarmed.
+Usage: ai_SOMUncloakMaxTimeCombat 5.0
+Default is 5.0. A lower value will cause the AI to see the enemy sooner when uncloaking relative to how close the enemy is.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAISOMUNCLOAKMAXTIMERELAXED"></a>
+<h3>ai_SOMUncloakMaxTimeRelaxed</h3><ul>
+<blockquote><pre><verbatim><tt>
+Time the AI cannot react to a target uncloaking when the target is at their max sight range while relaxed.
+Usage: ai_SOMUncloakMaxTimeRelaxed 5.0
+Default is 5.0. A lower value will cause the AI to see the enemy sooner when uncloaking relative to how close the enemy is.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAISOMUNCLOAKMINTIMECOMBAT"></a>
+<h3>ai_SOMUncloakMinTimeCombat</h3><ul>
+<blockquote><pre><verbatim><tt>
+Minimum time the AI cannot react to a target uncloaking while alarmed.
+Usage: ai_SOMUncloakMinTimeCombat 1.0
+Default is 1.0. A lower value will cause the AI to see the enemy sooner when uncloaking.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAISOMUNCLOAKMINTIMERELAXED"></a>
+<h3>ai_SOMUncloakMinTimeRelaxed</h3><ul>
+<blockquote><pre><verbatim><tt>
+Minimum time the AI cannot react to a target uncloaking while relaxed.
+Usage: ai_SOMUncloakMinTimeRelaxed 1.0
+Default is 1.0. A lower value will cause the AI to see the enemy sooner when uncloaking.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAISOMWEAPONFIREMODIFIERCOMBAT"></a>
+<h3>ai_SOMWeaponFireModifierCombat</h3><ul>
+<blockquote><pre><verbatim><tt>
+Modifier applied to time before the AI will see the enemy based on if the enemy is firing their weapon.
+Usage: ai_SOMWeaponFireModifierCombat 0.1
+Default is 0.1. A lower value will cause the AI to see the enemy sooner if the enemy is firing their weapon.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAISOMWEAPONFIREMODIFIERRELAXED"></a>
+<h3>ai_SOMWeaponFireModifierRelaxed</h3><ul>
+<blockquote><pre><verbatim><tt>
+Modifier applied to time before the AI will see the enemy based on if the enemy is firing their weapon.
+Usage: ai_SOMWeaponFireModifierRelaxed 0.1
+Default is 0.1. A lower value will cause the AI to see the enemy sooner if the enemy is firing their weapon.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAISQUADMANAGERDEBUGDRAW"></a>
+<h3>ai_SquadManager_DebugDraw</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+1 = Toggles debugging of the Squad Manager [1=on - 0=off]
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAISQUADMANAGERMAXDISTANCEFROMSQUADCENTER"></a>
+<h3>ai_SquadManager_MaxDistanceFromSquadCenter</h3><ul>
+<blockquote><pre><verbatim><tt>
+Max distance to be considered into a Squad.
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAISQUADMANAGERUPDATETICK"></a>
+<h3>ai_SquadManager_UpdateTick</h3><ul>
+<blockquote><pre><verbatim><tt>
+Tick time to request a new update or the squads calculation.
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAISTATSDISPLAYMODE"></a>
+<h3>ai_StatsDisplayMode</h3><ul>
+<blockquote><pre><verbatim><tt>
+Select display mode for the AI stats manager
+Usage: 0 - Hidden, 1 - Show
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAISTATSTARGET"></a>
+<h3>ai_StatsTarget</h3><ul>
+<blockquote><pre><verbatim><tt>
+Focus debugging information on a specific AI
+Display current goal pipe, current goal, subpipes and agentstats information for the selected AI agent.
+Long green line will represent the AI forward direction (game forward).
+Long red/blue (if AI firing on/off) line will represent the AI view direction.
+Usage: ai_StatsTarget AIName
+Default is 'none'. AIName is the name of the AI
+on which to focus.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAISTEEPSLOPEACROSSVALUE"></a>
+<h3>ai_SteepSlopeAcrossValue</h3><ul>
+<blockquote><pre><verbatim><tt>
+Indicates slope value that is borderline-walkable across.
+Usage: ai_SteepSlopeAcrossValue 0.8
+Default is 0.6 Zero means flat. Infinity means vertical. Set it greater than ai_SteepSlopeUpValue
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAISTEEPSLOPEUPVALUE"></a>
+<h3>ai_SteepSlopeUpValue</h3><ul>
+<blockquote><pre><verbatim><tt>
+Indicates slope value that is borderline-walkable up.
+Usage: ai_SteepSlopeUpValue 0.5
+Default is 1.0 Zero means flat. Infinity means vertical. Set it smaller than ai_SteepSlopeAcrossValue
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAISTORENAVIGATIONQUERIESHISTORY"></a>
+<h3>ai_StoreNavigationQueriesHistory</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enables the storage of navigation queries in a history. History can be displayed enabling the cvar ai_DebugDrawNavigationQueries.
+Requires ai_debugDraw and ai_debugDrawNavigation to be enabled.
+Usage: ai_StoreNavigationQueriesHistory [0/1]
+Default is 0 (off)
+0 - off
+1 - on
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAISYSTEMUPDATE"></a>
+<h3>ai_SystemUpdate</h3><ul>
+<blockquote><pre><verbatim><tt>
+Toggles the regular AI system update.
+Usage: ai_SystemUpdate [0/1]
+Default is 1 (on). Set to 0 to disable ai system updating.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAITACTICALPOINTSDEBUGDRAWMODE"></a>
+<h3>ai_TacticalPointsDebugDrawMode</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+Debugging draw mode: 1=sphere transparency, 2=sphere size
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAITACTICALPOINTSDEBUGFADEMODE"></a>
+<h3>ai_TacticalPointsDebugFadeMode</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+Debugging fade mode: 1=vanish, 2=alpha fade, 3=blink
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAITACTICALPOINTSDEBUGSCALING"></a>
+<h3>ai_TacticalPointsDebugScaling</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+Scale the size of debugging spheres for visibility
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAITACTICALPOINTSDEBUGTIME"></a>
+<h3>ai_TacticalPointsDebugTime</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+Time to display debugging spheres for (if not 'persistent'
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAITACTICALPOINTSWARNINGS"></a>
+<h3>ai_TacticalPointsWarnings</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+Toggles TPS Warnings on and off
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAITACTICALPOINTSYSTEM"></a>
+<h3>ai_TacticalPointSystem</h3><ul>
+<blockquote><pre><verbatim><tt>
+[0-1] Enable/Disable the Tactical Point System.
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAITACTICALPOINTUPDATETIME"></a>
+<h3>ai_TacticalPointUpdateTime</h3><ul>
+<blockquote><pre><verbatim><tt>
+Maximum allowed update time in main AI thread for Tactical Point System
+Usage: ai_TacticalPointUpdateTime <number>
+Default is 0.0003
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAITARGETTRACKING"></a>
+<h3>ai_TargetTracking</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enable/disable target tracking. 0=disable, any other value = Enable
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAITARGETTRACKSGLOBALTARGETLIMIT"></a>
+<h3>ai_TargetTracks_GlobalTargetLimit</h3><ul>
+<blockquote><pre><verbatim><tt>
+Global override to control the number of agents that can actively target another agent (unless there is no other choice)
+A value of 0 means no global limit is applied. If the global target limit is less than the agent's target limit, the global limit is used.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIUNCLOAKINGTIME"></a>
+<h3>ai_UnCloakingTime</h3><ul>
+<blockquote><pre><verbatim><tt>
+Time it takes the player to uncloak, after which he becomes visible to the AI.
+Usage: ai_UnCloakingTime 0.9
+Default is 0.5.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIUPDATEALLALWAYS"></a>
+<h3>ai_UpdateAllAlways</h3><ul>
+<blockquote><pre><verbatim><tt>
+If non-zero then over-rides the auto-disabling of invisible/distant AI
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIUPDATEINTERVAL"></a>
+<h3>ai_UpdateInterval</h3><ul>
+<blockquote><pre><verbatim><tt>
+In seconds the amount of time between two full updates for AI  
+Usage: ai_UpdateInterval <number>
+Default is 0.1. Number is time in seconds
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIUPDATEPROXY"></a>
+<h3>ai_UpdateProxy</h3><ul>
+<blockquote><pre><verbatim><tt>
+Toggles update of AI proxy (model).
+Usage: ai_UpdateProxy [0/1]
+Default is 1 (on). Updates proxy (AI representation in game)
+set to 0 to disable proxy updating.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIUSESMARTPATHFOLLOWER"></a>
+<h3>ai_UseSmartPathFollower</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enables Smart PathFollower (default: 1).
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIUSESMARTPATHFOLLOWERLOOKAHEADDISTANCE"></a>
+<h3>ai_UseSmartPathFollower_LookAheadDistance</h3><ul>
+<blockquote><pre><verbatim><tt>
+LookAheadDistance of SmartPathFollower
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIVISIONMAPNUMBEROFPVSUPDATESPERFRAME"></a>
+<h3>ai_VisionMapNumberOfPVSUpdatesPerFrame</h3><ul>
+<blockquote></b>*TODO*</b></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIVISIONMAPNUMBEROFVISIBILITYUPDATESPERFRAME"></a>
+<h3>ai_VisionMapNumberOfVisibilityUpdatesPerFrame</h3><ul>
+<blockquote></b>*TODO*</b></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIWATEROCCLUSION"></a>
+<h3>ai_WaterOcclusion</h3><ul>
+<blockquote><pre><verbatim><tt>
+scales how much water hides player from AI
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorAIWRITECOMMSTATS"></a>
+<h3>ai_writeCommStats</h3><ul>
+<blockquote><pre><verbatim><tt>
+Dumps current statistics to log file.
+Usage: ai_writeCommStats
+
+</tt></verbatim></pre></blockquote>
+</ul>
+</ul>
+<br>

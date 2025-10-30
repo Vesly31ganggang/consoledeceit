@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_CoverageBufferAABBExpand</b><br/>
+<pre>
+expanding the AABB's of the objects to test to avoid z-fighting issues in the Coverage buffer
+</pre></div></div>
+

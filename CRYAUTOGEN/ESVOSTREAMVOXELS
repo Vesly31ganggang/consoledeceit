@@ -1,0 +1,8 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoStreamVoxels</b><br/>
+<pre>
+Enable steaming of voxel data from disk instead of run-time voxelization
+Steaming used only in launcher, in the editor voxels are always run-time generated
+If enabled, level export will include voxels pre-computation process which may take up to one hour for big complex levels
+</pre></div></div>
+

@@ -1,0 +1,25 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ai_DrawAgentStats</b><br/>
+<pre>
+Flag field specifying which of the overhead agent stats to display:
+N - name
+k - groupID
+d - distances
+c - cover info
+B - currently selected behavior node
+b - current behavior
+t - target info
+G - goal pipe
+g - goal op
+S - stance
+f - fire
+w - territory/wave
+p - pathfinding status
+l - light level (perception) status
+D - various direction arrows (aim target, move target, ...) status
+L - personal log
+a - alertness
+
+Default is NkcBbtGgSfdDL
+</pre></div></div>
+

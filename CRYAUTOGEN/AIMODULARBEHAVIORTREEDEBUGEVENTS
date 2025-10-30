@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ai_ModularBehaviorTreeDebugEvents</b><br/>
+<pre>
+[0-1] Enable/Disable the debug text of the behavior tree's events.
+</pre></div></div>
+

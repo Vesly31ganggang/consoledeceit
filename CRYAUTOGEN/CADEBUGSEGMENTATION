@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_DebugSegmentation</b><br/>
+<pre>
+if set to 1, we can see the timing and the segment-counter of all assets in a BSpace
+</pre></div></div>
+

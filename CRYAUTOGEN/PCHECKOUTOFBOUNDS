@@ -1,0 +1,7 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>p_check_out_of_bounds</b><br/>
+<pre>
+Check for physics entities outside world (terrain) grid:
+1 - Enable raycasts; 2 - Enable proximity checks; 3 - Both
+</pre></div></div>
+

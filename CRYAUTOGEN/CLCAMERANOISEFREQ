@@ -1,0 +1,7 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>cl_camera_noise_freq</b><br/>
+<pre>
+Defines camera noise frequency for the camera view. 
+ The higher the value, the higher the noise.
+</pre></div></div>
+

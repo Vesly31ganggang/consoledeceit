@@ -1,0 +1,7 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sv_servername</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Server name will be displayed in server list. If empty, machine name will be used.
+</pre></div></div>
+

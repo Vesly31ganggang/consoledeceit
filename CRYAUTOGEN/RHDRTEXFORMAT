@@ -1,0 +1,12 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_HDRTexFormat</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Sets HDR render target precision. Default is 1.
+Usage: r_HDRTexFormat [Value]
+  0: (lower precision)
+  1: (standard precision)
+  2: (extended precision)
+
+</pre></div></div>
+

@@ -1,0 +1,14 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_ScreenShot</b><br/>
+<pre>
+Make screenshot combined up of multiple rendered frames
+(negative values for multiple frames, positive for a a single frame)
+ 1 highres
+ 2 360 degree panorama (not supported)
+ 3 Map top-down view
+
+see:
+  e_ScreenShotWidth, e_ScreenShotHeight, e_ScreenShotQuality, e_ScreenShotMapCenterX,
+  e_ScreenShotMapCenterY, e_ScreenShotMapSize, e_ScreenShotMinSlices, e_ScreenShotDebug
+</pre></div></div>
+

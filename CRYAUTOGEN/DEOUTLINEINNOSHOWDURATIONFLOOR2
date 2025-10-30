@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>de_outline_innoShowDuration_floor2</b><br/>
+<pre>
+How long the infected get to see the innocents for on floor 0 when shown (used if frequency > 0)
+</pre></div></div>
+

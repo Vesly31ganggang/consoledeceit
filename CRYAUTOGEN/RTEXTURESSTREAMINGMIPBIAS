@@ -1,0 +1,9 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_TexturesStreamingMipBias</b><br/>
+<pre>
+Controls how texture LOD depends from distance to the objects.
+Increasing this value will reduce amount of memory required for textures.
+Usage: r_TexturesStreamingMipBias [-4..0..4]
+Default is 0.
+</pre></div></div>
+

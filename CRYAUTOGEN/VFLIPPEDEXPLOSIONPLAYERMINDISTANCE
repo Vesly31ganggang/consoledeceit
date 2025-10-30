@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>v_FlippedExplosionPlayerMinDistance</b><br/>
+<pre>
+If a player is within this distance then don't explode yet
+</pre></div></div>
+

@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ai_PredictivePathFollowing</b><br/>
+<pre>
+Sets if AI should use the predictive path following if allowed by the type's config.
+</pre></div></div>
+

@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>v_FlippedExplosionRetryTimeMS</b><br/>
+<pre>
+If a nearby player blocked explosion then try again after this time period
+</pre></div></div>
+

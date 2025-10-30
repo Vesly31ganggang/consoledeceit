@@ -1,0 +1,8 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_Refraction</b><br/>
+<pre>
+Enables refraction.
+Usage: r_Refraction [0/1]
+Default is 1 (on). Set to 0 to disable.
+</pre></div></div>
+

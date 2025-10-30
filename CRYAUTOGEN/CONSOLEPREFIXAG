@@ -1,0 +1,50 @@
+h1. Console Commands and Variables with Prefix AG_
+High level animation logic, describes animation selection and flow, matches animation state to current game logical state.
+
+| *Possible Flags:* | READONLY, DEPRECATED, DUMPTODISK, REQUIRE_LEVEL_RELOAD, REQUIRE_APP_RESTART, RESTRICTEDMODE |
+
+h3. Alphabetically Sorted
+* [ag_debugExactPos|#AnchorAGDEBUGEXACTPOS]
+* [ag_defaultAIStance|#AnchorAGDEFAULTAISTANCE]
+* [ag_travelSpeedSmoothing|#AnchorAGTRAVELSPEEDSMOOTHING]
+* [ag_turnAngleSmoothing|#AnchorAGTURNANGLESMOOTHING]
+* [ag_turnSpeedParamScale|#AnchorAGTURNSPEEDPARAMSCALE]
+* [ag_turnSpeedSmoothing|#AnchorAGTURNSPEEDSMOOTHING]
+
+h3. Console Variables and Commands
+{anchor:AnchorAGDEBUGEXACTPOS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ag_debugExactPos</b><br/>
+<pre>
+Enable/disable exact positioning debugger
+</pre></div></div>
+
+{anchor:AnchorAGDEFAULTAISTANCE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ag_defaultAIStance</b><br/>
+<pre>
+Specifies default stance name for AI
+</pre></div></div>
+
+{anchor:AnchorAGTRAVELSPEEDSMOOTHING}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ag_travelSpeedSmoothing</b><br/>
+<pre>
+Enables/Disables travel speed smoothing.
+</pre></div></div>
+
+{anchor:AnchorAGTURNANGLESMOOTHING}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ag_turnAngleSmoothing</b><br/>
+<pre>
+Enables/Disables turn angle smoothing.
+</pre></div></div>
+
+{anchor:AnchorAGTURNSPEEDPARAMSCALE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ag_turnSpeedParamScale</b><br/>
+<pre>
+Scale the turn speed animation param (used for leaning)
+</pre></div></div>
+
+{anchor:AnchorAGTURNSPEEDSMOOTHING}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ag_turnSpeedSmoothing</b><br/>
+<pre>
+Enables/Disables turn speed smoothing.
+</pre></div></div>
+

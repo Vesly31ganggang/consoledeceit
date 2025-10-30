@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ai_RODKillRangeMod</b><br/>
+<pre>
+Kill-zone distance = attackRange * killRangeMod.
+</pre></div></div>
+

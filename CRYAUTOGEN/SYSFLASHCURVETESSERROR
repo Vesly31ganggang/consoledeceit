@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_flash_curve_tess_error</b><br/>
+<pre>
+Controls curve tessellation. Larger values result in coarser, more angular curves.
+</pre></div></div>
+

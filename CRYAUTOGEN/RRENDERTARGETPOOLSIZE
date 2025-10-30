@@ -1,0 +1,7 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_RenderTargetPoolSize</b><br/>
+<pre>
+Size of pool for render targets in MB.
+Default is 50(MB).
+</pre></div></div>
+

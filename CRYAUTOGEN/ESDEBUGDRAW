@@ -1,0 +1,14 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>es_DebugDraw</b><br/>
+<pre>
+Provides different debug display options of the entity system
+0 - Off
+1 - Draw entities bbox with name
+2 - Draw entities bbox with world position and physical state
+3 - Draw entities bbox with entity id
+4 - Draw hierarchies between entities. Red = parent -> blue = child
+5 - Draw entity links
+6 - Draw entities with components. Red = component receives updates every frame, Yellow = component receives pre physics update
+
+</pre></div></div>
+

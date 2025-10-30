@@ -1,0 +1,7 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ai_RODReactionDistInc</b><br/>
+<pre>
+Increase for the reaction time when the target is in combat-far-zone or warn-zone.
+In warn-zone the increase is doubled.
+</pre></div></div>
+

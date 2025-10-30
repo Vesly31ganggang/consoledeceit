@@ -1,0 +1,8 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_WaterGodRaysDistortion</b><br/>
+<pre>
+Set the amount of distortion when underwater.
+Usage: r_WaterGodRaysDistortion [n]
+Default is 1.
+</pre></div></div>
+

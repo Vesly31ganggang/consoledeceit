@@ -1,0 +1,9 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_ScreenShotMinSlices</b><br/>
+<pre>
+used for all type highres screenshots made by e_ScreenShot to define the amount
+of sub-screenshots for the width and height to generate the image,
+ the min count
+will be automatically raised if not sufficient (per screenshot-based)
+</pre></div></div>
+

@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>cl_bobMaxHeight</b><br/>
+<pre>
+Clamps the maximum amount of vertical camera movement while the player is moving at maximum speed
+</pre></div></div>
+

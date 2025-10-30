@@ -1,0 +1,9 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_LogTexStreaming</b><br/>
+<pre>
+Logs streaming info to Direct3DLogStreaming.txt
+0: off
+1: normal
+2: extended
+</pre></div></div>
+

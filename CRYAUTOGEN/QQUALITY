@@ -1,0 +1,8 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>q_Quality</b><br/>
+<pre>
+If called with a parameter it sets the quality of all q_.. variables
+otherwise it prints their current state
+Usage: q_Quality [0=low/1=med/2=high/3=very high]
+</pre></div></div>
+

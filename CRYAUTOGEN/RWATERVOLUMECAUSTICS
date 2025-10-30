@@ -1,0 +1,8 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_WaterVolumeCaustics</b><br/>
+<pre>
+Toggles advanced water caustics for watervolumes.
+Usage: r_WaterVolumeCaustics [0/1]
+Default is 0 (disabled). 1 - enables.
+</pre></div></div>
+

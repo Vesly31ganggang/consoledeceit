@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>g_telemetry_memory_size_sp</b><br/>
+<pre>
+this is the size of the gameplay stats circular buffer used in bytes for singleplayer, 0 is unlimited
+</pre></div></div>
+

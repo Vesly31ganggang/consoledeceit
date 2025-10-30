@@ -1,0 +1,9 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ai_commTest</b><br/>
+<pre>
+Tests communication for the specified AI actor.
+If no communication name is specified all communications will be played.
+Usage: ai_commTest <actorName> [commName]
+
+</pre></div></div>
+

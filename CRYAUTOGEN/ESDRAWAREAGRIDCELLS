@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>es_DrawAreaGridCells</b><br/>
+<pre>
+Enables drawing of Area Grid Cells' number and coordinates. Requires "es_DrawAreaGrid" to be enabled!
+</pre></div></div>
+

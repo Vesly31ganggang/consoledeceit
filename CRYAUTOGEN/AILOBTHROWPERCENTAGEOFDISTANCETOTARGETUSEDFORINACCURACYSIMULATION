@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ai_LobThrowPercentageOfDistanceToTargetUsedForInaccuracySimulation</b><br/>
+<pre>
+This value identifies percentage of the distance to the target that will be used to simulate human inaccuracy with parabolic throws.
+</pre></div></div>
+

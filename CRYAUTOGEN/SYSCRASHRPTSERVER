@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_crashrpt_server</b><br/>
+<pre>
+CrashRpt server url address for crash submission
+</pre></div></div>
+

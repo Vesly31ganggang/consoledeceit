@@ -1,0 +1,10 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_RainDropsEffect</b><br/>
+<pre>
+Enable RainDrops effect.
+Usage: r_RainDropEffect [0/1/2]
+0: force off
+1: on (default)
+2: on (forced)
+</pre></div></div>
+

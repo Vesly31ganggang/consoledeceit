@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>p_max_entity_cells</b><br/>
+<pre>
+Limits the number of entity grid cells an entity can occupy
+</pre></div></div>
+

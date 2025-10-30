@@ -1,0 +1,9 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>i_mouse_inertia</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Set mouse inertia. It is disabled (0.0) by default.
+Usage: i_mouse_inertia [float number]
+Default is 0.0
+</pre></div></div>
+

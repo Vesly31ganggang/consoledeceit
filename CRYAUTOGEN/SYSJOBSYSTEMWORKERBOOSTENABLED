@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_job_system_worker_boost_enabled</b><br/>
+<pre>
+Kicks off anadditional worker thread when the Main/Render-Thread have to wait on a job state
+</pre></div></div>
+

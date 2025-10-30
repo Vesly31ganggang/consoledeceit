@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_PakDisableNonLevelRelatedPaks</b><br/>
+<pre>
+Disables all paks that are not required by specific level; This is used with per level splitted assets.
+</pre></div></div>
+

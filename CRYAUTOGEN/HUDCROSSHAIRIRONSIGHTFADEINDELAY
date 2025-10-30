@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>hud_Crosshair_ironsight_fadeInDelay</b><br/>
+<pre>
+This is send with the eHUDEvent_FadeCrosshair event so the UI can respond to different fade time settings when the weapon zooms in
+</pre></div></div>
+

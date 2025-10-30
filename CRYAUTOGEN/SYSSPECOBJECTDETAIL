@@ -1,0 +1,35 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_spec_objectdetail</b><br/>
+<pre>
+Console variable group to apply settings to multiple variables
+
+sys_spec_objectdetail [1/2/3/4/5/6/7/8/default] [current]:
+ ... ca_AttachmentCullingRation = 400/1500/1500/1500/300/1500/300/1500/1500 [1500]
+ ... e_DecalsLifeTimeScale = 1/2/2/2/2/2/2/2/2 [2]
+ ... e_DecalsOverlapping = 1/1/1/1/1/1/1/1/1 [1]
+ ... e_LodMin = 0/0/0/0/0/0/0/0/0 [0]
+ ... e_LodRatio = 10/15/20/40/15/20/15/20/20 [15]
+ ... e_MaxViewDistSpecLerp = 0.5/1/1/1/1/1/1/1/1 [1]
+ ... e_MergedMeshesInstanceDist = 1.0/1.0/1.0/2.0/1.0/1.0/8.0/8.0/1.0 [1]
+ ... e_MergedMeshesPool = 8192/8192/8192/16384/8192/8192/8192/8192/8192 [8192]
+ ... e_ObjQuality = 1/2/3/4/2/3/2/3/3 [2]
+ ... e_OcclusionCullingViewDistRatio = 1/1/1/1/1/1/1/1/1 [1]
+ ... e_TerrainOcclusionCullingMaxDist = 130/200/200/200/200/200/200/200/200 [200]
+ ... e_Tessellation = 0/0/0/1/0/0/0/0/0 [0]
+ ... e_VegetationMinSize = 0.5/0/0/0/0/0/0/0/0 [0]
+ ... e_ViewDistMin = 10/10/10/10/10/10/10/10/10 [10]
+ ... e_ViewDistRatio = 50/75/100/125/75/100/75/100/100 [75]
+ ... e_ViewDistRatioCustom = 60/100/100/125/100/100/100/100/100 [100]
+ ... e_ViewDistRatioDetail = 25/35/100/125/35/100/35/100/100 [35]
+ ... e_ViewDistRatioLights = 25/50/50/75/50/50/50/50/50 [50]
+ ... e_ViewDistRatioVegetation = 50/75/100/125/75/100/75/100/100 [75]
+ ... es_DebrisLifetimeScale = 0.6/0.8/1/1/0.8/1/0.8/1/1 [0.8]
+ ... r_DisplayInfoTargetDrawCalls = 2000/2000/2000/2000/2000/2000/2000/2000/2000 [2000]
+ ... r_DisplayInfoTargetPolygons = 1500000/1500000/1500000/1500000/1500000/1500000/1500000/1500000/1500000 [1500000]
+ ... r_DrawNearZRange = 0.12/0.12/0.12/0.08/0.12/0.12/0.12/0.12/0.12 [0.12]
+ ... r_FlaresTessellationRatio = 0.25/1/1/1/1/1/1/1/1 [1]
+ ... r_SilhouettePOM = 0/0/0/1/0/0/0/0/0 [0]
+ ... sys_flash_curve_tess_error = 4/2/2/2/2/2/2/2/2 [2]
+
+</pre></div></div>
+

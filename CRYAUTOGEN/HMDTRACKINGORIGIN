@@ -1,0 +1,9 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>hmd_tracking_origin</b><br/>
+<pre>
+Determine HMD tracking origin point.
+0 - Actor's feet
+1 - Camera (/Actor's head)
+
+</pre></div></div>
+

@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>de_voice_spectator_volumeReductionAmount</b><br/>
+<pre>
+The volume reduction for players in-game if someone is speaking in spectator voice
+</pre></div></div>
+

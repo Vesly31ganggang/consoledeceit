@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>g_waypointAdsEndFadeDist</b><br/>
+<pre>
+The distance from the screen centre (0 -> 0.5) when waypoints end fading when in ADS
+</pre></div></div>
+

@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>g_stereoFrameworkEnable</b><br/>
+<pre>
+Enables the processing of the game stereo framework. (2=extra debug output)
+</pre></div></div>
+

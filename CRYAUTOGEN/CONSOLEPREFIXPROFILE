@@ -1,0 +1,22 @@
+h1. Console Commands and Variables with Prefix PROFILE_
+
+
+| *Possible Flags:* | READONLY, DEPRECATED, DUMPTODISK, REQUIRE_LEVEL_RELOAD, REQUIRE_APP_RESTART, RESTRICTEDMODE |
+
+h3. Alphabetically Sorted
+* [profile_smooth|#AnchorPROFILESMOOTH]
+* [profile_weighting|#AnchorPROFILEWEIGHTING]
+
+h3. Console Variables and Commands
+{anchor:AnchorPROFILESMOOTH}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>profile_smooth</b><br/>
+<pre>
+Profiler exponential smoothing interval (seconds)
+</pre></div></div>
+
+{anchor:AnchorPROFILEWEIGHTING}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>profile_weighting</b><br/>
+<pre>
+Profiler smoothing mode: 0 = legacy, 1 = average, 2 = peak weighted, 3 = peak hold
+</pre></div></div>
+

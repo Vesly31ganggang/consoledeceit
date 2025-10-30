@@ -1,0 +1,7 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ParticlesHalfRes</b><br/>
+<pre>
+Enables (1) or forces (2) rendering of particles in a half-resolution buffer.
+Usage: r_ParticlesHalfRes [0/1/2]
+</pre></div></div>
+

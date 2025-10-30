@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_ViewDistRatioModifierGameDecals</b><br/>
+<pre>
+View distance ratio for dynamically generated decalsThis will be applied on top of e_ViewDistRatio
+</pre></div></div>
+

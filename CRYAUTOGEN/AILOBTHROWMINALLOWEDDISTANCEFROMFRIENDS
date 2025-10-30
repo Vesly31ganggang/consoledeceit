@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ai_LobThrowMinAllowedDistanceFromFriends</b><br/>
+<pre>
+Minimum distance a grenade (or any object thrown using a lob) should land from mates to accept the throw trajectory.
+</pre></div></div>
+

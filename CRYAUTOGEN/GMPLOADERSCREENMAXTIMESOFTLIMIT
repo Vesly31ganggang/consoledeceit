@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>g_mpLoaderScreenMaxTimeSoftLimit</b><br/>
+<pre>
+Max time mp loader screen will wait for optional loading tasks before moving on (eg patch and playlist updates) should be < g_mpLoaderScreenMaxTime or optional tasks will cause an abort
+</pre></div></div>
+

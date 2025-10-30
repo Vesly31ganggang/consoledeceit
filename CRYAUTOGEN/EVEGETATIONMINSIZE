@@ -1,0 +1,7 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_VegetationMinSize</b><br/>
+<font color="#808080">REQUIRE_LEVEL_RELOAD</font></p>
+<pre>
+Minimal size of static object, smaller objects will be not rendered
+</pre></div></div>
+

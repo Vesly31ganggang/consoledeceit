@@ -1,0 +1,9 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoVoxelPoolResolution</b><br/>
+<pre>
+Size of volume textures (x,y,z dimensions) used for SVO data storage
+Valid values are 128 and 256
+Engine has to be restarted if this value was modified
+Too big pool size may cause long stalls when some GI parameter was changed
+</pre></div></div>
+

@@ -1,0 +1,9 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_GpuParticles</b><br/>
+<pre>
+Enables processing of GPU particles (Default: 1).
+0 - Disabled.
+1 - Enabled.
+
+</pre></div></div>
+

@@ -1,0 +1,8 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_DisplayInfoTargetDrawCalls</b><br/>
+<font color="#808080">DUMPTODISK, RESTRICTEDMODE</font></p>
+<pre>
+Specifies the max draw call count where display info will highlight a warning
+0 disables the warning
+</pre></div></div>
+

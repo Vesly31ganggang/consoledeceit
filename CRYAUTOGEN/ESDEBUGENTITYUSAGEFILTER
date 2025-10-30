@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>es_DebugEntityUsageFilter</b><br/>
+<pre>
+Filter entity usage debugging to classes which have this string in their name
+</pre></div></div>
+

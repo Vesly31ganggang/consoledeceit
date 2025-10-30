@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_flash_video_soundvolume</b><br/>
+<pre>
+Sets volume of video's main sound track(0..1). Has no effect if video support is not compiled in.
+</pre></div></div>
+

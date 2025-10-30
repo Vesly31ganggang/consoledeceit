@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>g_disableSwitchingWeaponsWhenOutOfAmmo</b><br/>
+<pre>
+Prevent automatically switching to the next weapon when out of ammo
+</pre></div></div>
+

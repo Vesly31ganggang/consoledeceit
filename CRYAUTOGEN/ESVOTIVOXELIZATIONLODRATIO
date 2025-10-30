@@ -1,0 +1,8 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoTI_VoxelizationLODRatio</b><br/>
+<pre>
+Controls distance LOD ratio for voxelization
+Bigger value helps getting more detailed lighting at distance but may work slower and will use more memory in pool
+It may be necessary to increase VoxelPoolResolution parameter in order to prevent running out of voxel pool
+</pre></div></div>
+

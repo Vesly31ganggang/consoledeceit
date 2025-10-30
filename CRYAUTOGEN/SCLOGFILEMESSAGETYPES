@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sc_LogFileMessageTypes</b><br/>
+<pre>
+CrySchematyc - Set which message types should be sent to log file
+</pre></div></div>
+

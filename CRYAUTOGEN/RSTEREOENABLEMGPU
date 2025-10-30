@@ -1,0 +1,12 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_StereoEnableMgpu</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Sets support for multi GPU stereo rendering.
+Usage: r_StereoEnableMgpu [0=disabled/else=enabled]
+0: Disable multi-GPU for dual rendering
+ 1: Enable multi-GPU for dual rendering
+-1: Enable multi-GPU for dual rendering, but run on only one GPU (simulation)
+
+</pre></div></div>
+

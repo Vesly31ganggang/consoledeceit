@@ -1,0 +1,7 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ai_RODReactionDirInc</b><br/>
+<pre>
+Increase for the reaction time when the enemy is outside the players FOV or near the edge of the FOV.
+The increment is doubled when the target is behind the player.
+</pre></div></div>
+

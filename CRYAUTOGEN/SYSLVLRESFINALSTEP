@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_LvlRes_finalstep</b><br/>
+<pre>
+to combine all recorded level resources and create final stripped build (pass directory name as parameter)
+</pre></div></div>
+

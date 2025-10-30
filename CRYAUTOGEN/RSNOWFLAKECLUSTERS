@@ -1,0 +1,7 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_SnowFlakeClusters</b><br/>
+<pre>
+Number of snow flake clusters.
+Usage: r_SnowFlakeClusters [n]
+</pre></div></div>
+

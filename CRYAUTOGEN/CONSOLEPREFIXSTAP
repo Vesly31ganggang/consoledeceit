@@ -1,0 +1,50 @@
+h1. Console Commands and Variables with Prefix STAP_
+
+
+| *Possible Flags:* | READONLY, DEPRECATED, DUMPTODISK, REQUIRE_LEVEL_RELOAD, REQUIRE_APP_RESTART, RESTRICTEDMODE |
+
+h3. Alphabetically Sorted
+* [STAP_DEBUG|#AnchorSTAPDEBUG]
+* [STAP_DISABLE|#AnchorSTAPDISABLE]
+* [STAP_LOCK_EFFECTOR|#AnchorSTAPLOCKEFFECTOR]
+* [STAP_OVERRIDE_TRACK_FACTOR|#AnchorSTAPOVERRIDETRACKFACTOR]
+* [STAP_TRANSLATION_FEATHER|#AnchorSTAPTRANSLATIONFEATHER]
+* [STAP_TRANSLATION_FUDGE|#AnchorSTAPTRANSLATIONFUDGE]
+
+h3. Console Variables and Commands
+{anchor:AnchorSTAPDEBUG}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>STAP_DEBUG</b><br/>
+<pre>
+Enable STAP Debug Rendering
+</pre></div></div>
+
+{anchor:AnchorSTAPDISABLE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>STAP_DISABLE</b><br/>
+<pre>
+Disable torso orientation
+</pre></div></div>
+
+{anchor:AnchorSTAPLOCKEFFECTOR}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>STAP_LOCK_EFFECTOR</b><br/>
+<pre>
+Lock the STAP Effector Joint
+</pre></div></div>
+
+{anchor:AnchorSTAPOVERRIDETRACKFACTOR}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>STAP_OVERRIDE_TRACK_FACTOR</b><br/>
+<pre>
+Override the base anim tracking factor
+</pre></div></div>
+
+{anchor:AnchorSTAPTRANSLATIONFEATHER}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>STAP_TRANSLATION_FEATHER</b><br/>
+<pre>
+Enable STAP Translation Feathering
+</pre></div></div>
+
+{anchor:AnchorSTAPTRANSLATIONFUDGE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>STAP_TRANSLATION_FUDGE</b><br/>
+<pre>
+Enable STAP Translation Fudge
+</pre></div></div>
+

@@ -1,0 +1,7 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sv_requireinputdevice</b><br/>
+<font color="#808080">DUMPTODISK, REQUIRE_LEVEL_RELOAD</font></p>
+<pre>
+Which input devices to require at connection (dontcare, none, gamepad, keyboard)
+</pre></div></div>
+

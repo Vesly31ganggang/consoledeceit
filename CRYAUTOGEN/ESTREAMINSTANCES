@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_StreamInstances</b><br/>
+<pre>
+Enable streaming of static world instances (usually vegetation and decals, not used in editor)
+</pre></div></div>
+

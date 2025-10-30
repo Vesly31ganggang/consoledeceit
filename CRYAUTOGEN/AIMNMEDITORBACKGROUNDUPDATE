@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ai_MNMEditorBackgroundUpdate</b><br/>
+<pre>
+[0-1] Enable/Disable editor background update of the Navigation Meshes
+</pre></div></div>
+

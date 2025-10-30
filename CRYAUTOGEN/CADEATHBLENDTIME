@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_DeathBlendTime</b><br/>
+<pre>
+Specifies the blending time between low-detail dead body skeleton and current skeleton
+</pre></div></div>
+

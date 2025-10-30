@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_melee.mp_sliding_auto_melee_enabled</b><br/>
+<pre>
+If a sliding player moves in range of an enemy player they will attempt an automatic melee attack
+</pre></div></div>
+

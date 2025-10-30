@@ -1,0 +1,8 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_window_fullscreen_to_desktop_mode</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Behavior for the window when losing/re-gaining focus (ALT+TAB, etc) in fullscreen exclusive mode
+Usage: r_window_fullscreen_to_desktop_mode [1=minimize,restore/2=revert to windowed mode]
+</pre></div></div>
+

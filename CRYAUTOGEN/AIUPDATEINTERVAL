@@ -1,0 +1,8 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ai_UpdateInterval</b><br/>
+<pre>
+In seconds the amount of time between two full updates for AI  
+Usage: ai_UpdateInterval <number>
+Default is 0.1. Number is time in seconds
+</pre></div></div>
+

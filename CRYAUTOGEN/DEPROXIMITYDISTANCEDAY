@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>de_proximityDistanceDay</b><br/>
+<pre>
+Distance in meters proximity chat is active during day. -1 = global, 0 = muted, >0 = distance
+</pre></div></div>
+

@@ -1,0 +1,8 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ai_DebugDrawNavigationQueryListFilterByCaller</b><br/>
+<pre>
+Navigation Queries list only displays those queries that contain the given filter string. 
+By default value is set to None (no filter is applied). 
+Requires ai_debugDraw, ai_debugDrawNavigation and ai_DebugDrawNavigationQueriesList to be enabled.
+</pre></div></div>
+

@@ -1,0 +1,4422 @@
+h1. Console Commands and Variables with Prefix R_
+
+
+| *Possible Flags:* | READONLY, DEPRECATED, DUMPTODISK, REQUIRE_LEVEL_RELOAD, REQUIRE_APP_RESTART, RESTRICTEDMODE |
+
+h3. Alphabetically Sorted
+* [r_3MonHack|#AnchorR3MONHACK]
+* [r_3MonHackHUDFOVX|#AnchorR3MONHACKHUDFOVX]
+* [r_3MonHackHUDFOVY|#AnchorR3MONHACKHUDFOVY]
+* [r_3MonHackLeftCGFOffsetX|#AnchorR3MONHACKLEFTCGFOFFSETX]
+* [r_3MonHackRightCGFOffsetX|#AnchorR3MONHACKRIGHTCGFOFFSETX]
+* [r_AllowLiveMoCap|#AnchorRALLOWLIVEMOCAP]
+* [r_AntialiasingMode|#AnchorRANTIALIASINGMODE]
+* [r_AntialiasingModeDebug|#AnchorRANTIALIASINGMODEDEBUG]
+* [r_AntialiasingModeEditor|#AnchorRANTIALIASINGMODEEDITOR]
+* [r_AntialiasingModeSCull|#AnchorRANTIALIASINGMODESCULL]
+* [r_AntialiasingSMAAThreshold|#AnchorRANTIALIASINGSMAATHRESHOLD]
+* [r_AntialiasingTAAFalloffHiFreq|#AnchorRANTIALIASINGTAAFALLOFFHIFREQ]
+* [r_AntialiasingTAAFalloffLowFreq|#AnchorRANTIALIASINGTAAFALLOFFLOWFREQ]
+* [r_AntialiasingTAAPattern|#AnchorRANTIALIASINGTAAPATTERN]
+* [r_AntialiasingTAASharpening|#AnchorRANTIALIASINGTAASHARPENING]
+* [r_AntialiasingTSAAMipBias|#AnchorRANTIALIASINGTSAAMIPBIAS]
+* [r_AntialiasingTSAASmoothness|#AnchorRANTIALIASINGTSAASMOOTHNESS]
+* [r_AntialiasingTSAASubpixelDetection|#AnchorRANTIALIASINGTSAASUBPIXELDETECTION]
+* [r_ArmourPulseSpeedMultiplier|#AnchorRARMOURPULSESPEEDMULTIPLIER]
+* [r_auxGeom|#AnchorRAUXGEOM]
+* [r_BreakOnError|#AnchorRBREAKONERROR]
+* [r_Brightness|#AnchorRBRIGHTNESS]
+* [r_buffer_banksize|#AnchorRBUFFERBANKSIZE]
+* [r_buffer_enable_lockless_updates|#AnchorRBUFFERENABLELOCKLESSUPDATES]
+* [r_buffer_pool_defrag_dynamic|#AnchorRBUFFERPOOLDEFRAGDYNAMIC]
+* [r_buffer_pool_defrag_max_moves|#AnchorRBUFFERPOOLDEFRAGMAXMOVES]
+* [r_buffer_pool_defrag_static|#AnchorRBUFFERPOOLDEFRAGSTATIC]
+* [r_buffer_pool_max_allocs|#AnchorRBUFFERPOOLMAXALLOCS]
+* [r_buffer_sli_workaround|#AnchorRBUFFERSLIWORKAROUND]
+* [r_CBufferUseNativeDepth|#AnchorRCBUFFERUSENATIVEDEPTH]
+* [r_Character_NoDeform|#AnchorRCHARACTERNODEFORM]
+* [r_ChromaticAberration|#AnchorRCHROMATICABERRATION]
+* [r_ColorBits|#AnchorRCOLORBITS]
+* [r_ColorGrading|#AnchorRCOLORGRADING]
+* [r_ColorGradingChartImage|#AnchorRCOLORGRADINGCHARTIMAGE]
+* [r_ColorGradingCharts|#AnchorRCOLORGRADINGCHARTS]
+* [r_ColorGradingChartsCache|#AnchorRCOLORGRADINGCHARTSCACHE]
+* [r_ColorGradingFilters|#AnchorRCOLORGRADINGFILTERS]
+* [r_ColorGradingLevels|#AnchorRCOLORGRADINGLEVELS]
+* [r_ColorGradingSelectiveColor|#AnchorRCOLORGRADINGSELECTIVECOLOR]
+* [r_ColorRangeCompression|#AnchorRCOLORRANGECOMPRESSION]
+* [r_ComputeSkinning|#AnchorRCOMPUTESKINNING]
+* [r_ComputeSkinningDebugDraw|#AnchorRCOMPUTESKINNINGDEBUGDRAW]
+* [r_ComputeSkinningMorphs|#AnchorRCOMPUTESKINNINGMORPHS]
+* [r_ComputeSkinningTangents|#AnchorRCOMPUTESKINNINGTANGENTS]
+* [r_constantbuffer_banksize|#AnchorRCONSTANTBUFFERBANKSIZE]
+* [r_constantbuffer_watermarm|#AnchorRCONSTANTBUFFERWATERMARM]
+* [r_Contrast|#AnchorRCONTRAST]
+* [r_CubemapGenerationTimeout|#AnchorRCUBEMAPGENERATIONTIMEOUT]
+* [r_CustomResHeight|#AnchorRCUSTOMRESHEIGHT]
+* [r_CustomResMaxSize|#AnchorRCUSTOMRESMAXSIZE]
+* [r_CustomResPreview|#AnchorRCUSTOMRESPREVIEW]
+* [r_CustomResWidth|#AnchorRCUSTOMRESWIDTH]
+* [r_CustomVisions|#AnchorRCUSTOMVISIONS]
+* [r_D3D12AsynchronousCompute|#AnchorRD3D12ASYNCHRONOUSCOMPUTE]
+* [r_D3D12BatchResourceBarriers|#AnchorRD3D12BATCHRESOURCEBARRIERS]
+* [r_D3D12EarlyResourceBarriers|#AnchorRD3D12EARLYRESOURCEBARRIERS]
+* [r_D3D12HardwareComputeQueue|#AnchorRD3D12HARDWARECOMPUTEQUEUE]
+* [r_D3D12HardwareCopyQueue|#AnchorRD3D12HARDWARECOPYQUEUE]
+* [r_D3D12SubmissionThread|#AnchorRD3D12SUBMISSIONTHREAD]
+* [r_D3D12WaitableSwapChain|#AnchorRD3D12WAITABLESWAPCHAIN]
+* [r_DebugFontRendering|#AnchorRDEBUGFONTRENDERING]
+* [r_DebugGBuffer|#AnchorRDEBUGGBUFFER]
+* [r_DebugLayerEffect|#AnchorRDEBUGLAYEREFFECT]
+* [r_DebugLights|#AnchorRDEBUGLIGHTS]
+* [r_DebugLightVolumes|#AnchorRDEBUGLIGHTVOLUMES]
+* [r_DebugRefraction|#AnchorRDEBUGREFRACTION]
+* [r_DebugRenderMode|#AnchorRDEBUGRENDERMODE]
+* [r_DeferredDecals|#AnchorRDEFERREDDECALS]
+* [r_deferredDecalsDebug|#AnchorRDEFERREDDECALSDEBUG]
+* [r_DeferredShadingAmbientLights|#AnchorRDEFERREDSHADINGAMBIENTLIGHTS]
+* [r_DeferredShadingEnvProbes|#AnchorRDEFERREDSHADINGENVPROBES]
+* [r_DeferredShadingFilterGBuffer|#AnchorRDEFERREDSHADINGFILTERGBUFFER]
+* [r_DeferredShadingLightLodRatio|#AnchorRDEFERREDSHADINGLIGHTLODRATIO]
+* [r_DeferredShadingLights|#AnchorRDEFERREDSHADINGLIGHTS]
+* [r_DeferredShadingLightStencilRatio|#AnchorRDEFERREDSHADINGLIGHTSTENCILRATIO]
+* [r_DeferredShadingLightVolumes|#AnchorRDEFERREDSHADINGLIGHTVOLUMES]
+* [r_DeferredShadingSortLights|#AnchorRDEFERREDSHADINGSORTLIGHTS]
+* [r_DeferredShadingSSS|#AnchorRDEFERREDSHADINGSSS]
+* [r_DeferredShadingTiled|#AnchorRDEFERREDSHADINGTILED]
+* [r_DeferredShadingTiledDebug|#AnchorRDEFERREDSHADINGTILEDDEBUG]
+* [r_DeferredShadingTiledHairQuality|#AnchorRDEFERREDSHADINGTILEDHAIRQUALITY]
+* [r_DepthBits|#AnchorRDEPTHBITS]
+* [r_DepthOfField|#AnchorRDEPTHOFFIELD]
+* [r_DepthOfFieldBokehQuality|#AnchorRDEPTHOFFIELDBOKEHQUALITY]
+* [r_DepthOfFieldDilation|#AnchorRDEPTHOFFIELDDILATION]
+* [r_DepthOfFieldMode|#AnchorRDEPTHOFFIELDMODE]
+* [r_DetailDistance|#AnchorRDETAILDISTANCE]
+* [r_DetailTextures|#AnchorRDETAILTEXTURES]
+* [r_DisplayInfo|#AnchorRDISPLAYINFO]
+* [r_DisplayInfoTargetDrawCalls|#AnchorRDISPLAYINFOTARGETDRAWCALLS]
+* [r_displayinfoTargetFPS|#AnchorRDISPLAYINFOTARGETFPS]
+* [r_DisplayInfoTargetPolygons|#AnchorRDISPLAYINFOTARGETPOLYGONS]
+* [r_dofMinZ|#AnchorRDOFMINZ]
+* [r_dofMinZBlendMult|#AnchorRDOFMINZBLENDMULT]
+* [r_dofMinZScale|#AnchorRDOFMINZSCALE]
+* [r_DrawNearFarPlane|#AnchorRDRAWNEARFARPLANE]
+* [r_DrawNearFoV|#AnchorRDRAWNEARFOV]
+* [r_DrawNearShadows|#AnchorRDRAWNEARSHADOWS]
+* [r_DrawNearZRange|#AnchorRDRAWNEARZRANGE]
+* [r_DrawNumShadowCasters|#AnchorRDRAWNUMSHADOWCASTERS]
+* [r_Driver|#AnchorRDRIVER]
+* [r_durango_async_dips|#AnchorRDURANGOASYNCDIPS]
+* [r_durango_async_dips_sync|#AnchorRDURANGOASYNCDIPSSYNC]
+* [r_DynTexMaxSize|#AnchorRDYNTEXMAXSIZE]
+* [r_DynTexSourceSharedRTHeight|#AnchorRDYNTEXSOURCESHAREDRTHEIGHT]
+* [r_DynTexSourceSharedRTWidth|#AnchorRDYNTEXSOURCESHAREDRTWIDTH]
+* [r_DynTexSourceUseSharedRT|#AnchorRDYNTEXSOURCEUSESHAREDRT]
+* [r_enable_full_gpu_sync|#AnchorRENABLEFULLGPUSYNC]
+* [r_enableAltTab|#AnchorRENABLEALTTAB]
+* [r_enableAuxGeom|#AnchorRENABLEAUXGEOM]
+* [r_EnableDebugLayer|#AnchorRENABLEDEBUGLAYER]
+* [r_EnvCMResolution|#AnchorRENVCMRESOLUTION]
+* [r_EnvTexResolution|#AnchorRENVTEXRESOLUTION]
+* [r_EnvTexUpdateInterval|#AnchorRENVTEXUPDATEINTERVAL]
+* [r_ExcludeMesh|#AnchorREXCLUDEMESH]
+* [r_ExcludeShader|#AnchorREXCLUDESHADER]
+* [r_FlareHqShafts|#AnchorRFLAREHQSHAFTS]
+* [r_Flares|#AnchorRFLARES]
+* [r_FlaresChromaShift|#AnchorRFLARESCHROMASHIFT]
+* [r_FlaresEnableColorGrading|#AnchorRFLARESENABLECOLORGRADING]
+* [r_FlaresIrisShaftMaxPolyNum|#AnchorRFLARESIRISSHAFTMAXPOLYNUM]
+* [r_FlaresTessellationRatio|#AnchorRFLARESTESSELLATIONRATIO]
+* [r_FlashMatTexResQuality|#AnchorRFLASHMATTEXRESQUALITY]
+* [r_FlushToGPU|#AnchorRFLUSHTOGPU]
+* [r_FogDepthTest|#AnchorRFOGDEPTHTEST]
+* [r_FogShadows|#AnchorRFOGSHADOWS]
+* [r_FogShadowsMode|#AnchorRFOGSHADOWSMODE]
+* [r_FogShadowsWater|#AnchorRFOGSHADOWSWATER]
+* [r_Fullscreen|#AnchorRFULLSCREEN]
+* [r_FullscreenNativeRes|#AnchorRFULLSCREENNATIVERES]
+* [r_Gamma|#AnchorRGAMMA]
+* [r_GeomCacheInstanceThreshold|#AnchorRGEOMCACHEINSTANCETHRESHOLD]
+* [r_GeomInstancing|#AnchorRGEOMINSTANCING]
+* [r_GeomInstancingDebug|#AnchorRGEOMINSTANCINGDEBUG]
+* [r_GeomInstancingThreshold|#AnchorRGEOMINSTANCINGTHRESHOLD]
+* [r_GetScreenShot|#AnchorRGETSCREENSHOT]
+* [r_GpuParticles|#AnchorRGPUPARTICLES]
+* [r_GpuParticlesGpuBoundingBox|#AnchorRGPUPARTICLESGPUBOUNDINGBOX]
+* [r_GpuPhysicsFluidDynamicsDebug|#AnchorRGPUPHYSICSFLUIDDYNAMICSDEBUG]
+* [r_GrainEnableExposureThreshold|#AnchorRGRAINENABLEEXPOSURETHRESHOLD]
+* [r_GraphicsPipeline|#AnchorRGRAPHICSPIPELINE]
+* [r_GraphicsPipelineMobile|#AnchorRGRAPHICSPIPELINEMOBILE]
+* [r_GraphicsPipelinePassScheduler|#AnchorRGRAPHICSPIPELINEPASSSCHEDULER]
+* [r_HDRBloom|#AnchorRHDRBLOOM]
+* [r_HDRBloomQuality|#AnchorRHDRBLOOMQUALITY]
+* [r_HDRDebug|#AnchorRHDRDEBUG]
+* [r_HDRDithering|#AnchorRHDRDITHERING]
+* [r_HDREyeAdaptationMode|#AnchorRHDREYEADAPTATIONMODE]
+* [r_HDREyeAdaptationSpeed|#AnchorRHDREYEADAPTATIONSPEED]
+* [r_HDRGrainAmount|#AnchorRHDRGRAINAMOUNT]
+* [r_HDRRangeAdapt|#AnchorRHDRRANGEADAPT]
+* [r_HDRRangeAdaptationSpeed|#AnchorRHDRRANGEADAPTATIONSPEED]
+* [r_HDRRangeAdaptLBufferMax|#AnchorRHDRRANGEADAPTLBUFFERMAX]
+* [r_HDRRangeAdaptLBufferMaxRange|#AnchorRHDRRANGEADAPTLBUFFERMAXRANGE]
+* [r_HDRRangeAdaptMax|#AnchorRHDRRANGEADAPTMAX]
+* [r_HDRRangeAdaptMaxRange|#AnchorRHDRRANGEADAPTMAXRANGE]
+* [r_HDRTexFormat|#AnchorRHDRTEXFORMAT]
+* [r_HDRVignetting|#AnchorRHDRVIGNETTING]
+* [r_Height|#AnchorRHEIGHT]
+* [r_HeightMapAO|#AnchorRHEIGHTMAPAO]
+* [r_HeightMapAOAmount|#AnchorRHEIGHTMAPAOAMOUNT]
+* [r_HeightMapAORange|#AnchorRHEIGHTMAPAORANGE]
+* [r_HeightMapAOResolution|#AnchorRHEIGHTMAPAORESOLUTION]
+* [r_HideSunInCubemaps|#AnchorRHIDESUNINCUBEMAPS]
+* [r_InitialWindowSizeRatio|#AnchorRINITIALWINDOWSIZERATIO]
+* [r_Log|#AnchorRLOG]
+* [r_LogShaders|#AnchorRLOGSHADERS]
+* [r_LogTexStreaming|#AnchorRLOGTEXSTREAMING]
+* [r_LogVBuffers|#AnchorRLOGVBUFFERS]
+* [r_LogVidMem|#AnchorRLOGVIDMEM]
+* [r_MaterialsBatching|#AnchorRMATERIALSBATCHING]
+* [r_MaxFrameLatency|#AnchorRMAXFRAMELATENCY]
+* [r_MaxSuitPulseSpeedMultiplier|#AnchorRMAXSUITPULSESPEEDMULTIPLIER]
+* [r_MeasureOverdrawScale|#AnchorRMEASUREOVERDRAWSCALE]
+* [r_MergeShadowDrawcalls|#AnchorRMERGESHADOWDRAWCALLS]
+* [r_MeshInstancePoolSize|#AnchorRMESHINSTANCEPOOLSIZE]
+* [r_MeshPoolForceFreeAfterUpdate|#AnchorRMESHPOOLFORCEFREEAFTERUPDATE]
+* [r_MeshPoolSize|#AnchorRMESHPOOLSIZE]
+* [r_MeshPrecache|#AnchorRMESHPRECACHE]
+* [r_MotionBlur|#AnchorRMOTIONBLUR]
+* [r_MotionBlurCameraMotionScale|#AnchorRMOTIONBLURCAMERAMOTIONSCALE]
+* [r_MotionBlurGBufferVelocity|#AnchorRMOTIONBLURGBUFFERVELOCITY]
+* [r_MotionBlurMaxViewDist|#AnchorRMOTIONBLURMAXVIEWDIST]
+* [r_MotionBlurQuality|#AnchorRMOTIONBLURQUALITY]
+* [r_MotionBlurShutterSpeed|#AnchorRMOTIONBLURSHUTTERSPEED]
+* [r_MotionBlurThreshold|#AnchorRMOTIONBLURTHRESHOLD]
+* [r_MotionVectors|#AnchorRMOTIONVECTORS]
+* [r_MouseControllerEmulation|#AnchorRMOUSECONTROLLEREMULATION]
+* [r_MouseCursorSoftwareOffsetX|#AnchorRMOUSECURSORSOFTWAREOFFSETX]
+* [r_MouseCursorSoftwareOffsetY|#AnchorRMOUSECURSORSOFTWAREOFFSETY]
+* [r_MouseCursorTexture|#AnchorRMOUSECURSORTEXTURE]
+* [r_MouseUseSystemCursor|#AnchorRMOUSEUSESYSTEMCURSOR]
+* [r_MultiGPU|#AnchorRMULTIGPU]
+* [r_MultiThreaded|#AnchorRMULTITHREADED]
+* [r_MultiThreadedDrawing|#AnchorRMULTITHREADEDDRAWING]
+* [r_MultiThreadedDrawingMinJobSize|#AnchorRMULTITHREADEDDRAWINGMINJOBSIZE]
+* [r_NightVision|#AnchorRNIGHTVISION]
+* [r_NightVisionBrightLevel|#AnchorRNIGHTVISIONBRIGHTLEVEL]
+* [r_NightVisionCamMovNoiseAmount|#AnchorRNIGHTVISIONCAMMOVNOISEAMOUNT]
+* [r_NightVisionCamMovNoiseBlendSpeed|#AnchorRNIGHTVISIONCAMMOVNOISEBLENDSPEED]
+* [r_NightVisionFinalMul|#AnchorRNIGHTVISIONFINALMUL]
+* [r_NightVisionSonarLifetime|#AnchorRNIGHTVISIONSONARLIFETIME]
+* [r_NightVisionSonarMultiplier|#AnchorRNIGHTVISIONSONARMULTIPLIER]
+* [r_NightVisionSonarRadius|#AnchorRNIGHTVISIONSONARRADIUS]
+* [r_NoDraw|#AnchorRNODRAW]
+* [r_NoDrawNear|#AnchorRNODRAWNEAR]
+* [r_NoHWGamma|#AnchorRNOHWGAMMA]
+* [r_NormalsLength|#AnchorRNORMALSLENGTH]
+* [r_OverdrawComplexity|#AnchorROVERDRAWCOMPLEXITY]
+* [r_OverdrawComplexityBluePoint|#AnchorROVERDRAWCOMPLEXITYBLUEPOINT]
+* [r_OverdrawComplexityCompression|#AnchorROVERDRAWCOMPLEXITYCOMPRESSION]
+* [r_OverdrawComplexitySmoothness|#AnchorROVERDRAWCOMPLEXITYSMOOTHNESS]
+* [r_overrideDXGIAdapter|#AnchorROVERRIDEDXGIADAPTER]
+* [r_overrideRefreshRate|#AnchorROVERRIDEREFRESHRATE]
+* [r_overrideScanlineOrder|#AnchorROVERRIDESCANLINEORDER]
+* [r_OverscanBorders|#AnchorROVERSCANBORDERS]
+* [r_OverscanBorderScaleX|#AnchorROVERSCANBORDERSCALEX]
+* [r_OverscanBorderScaleY|#AnchorROVERSCANBORDERSCALEY]
+* [r_OverscanBordersDrawDebugView|#AnchorROVERSCANBORDERSDRAWDEBUGVIEW]
+* [r_ParticleMaxVerticePoolSize|#AnchorRPARTICLEMAXVERTICEPOOLSIZE]
+* [r_ParticlesAmountGI|#AnchorRPARTICLESAMOUNTGI]
+* [r_ParticlesDebug|#AnchorRPARTICLESDEBUG]
+* [r_ParticlesHalfRes|#AnchorRPARTICLESHALFRES]
+* [r_ParticlesHalfResAmount|#AnchorRPARTICLESHALFRESAMOUNT]
+* [r_ParticlesHalfResBlendMode|#AnchorRPARTICLESHALFRESBLENDMODE]
+* [r_ParticlesInstanceVertices|#AnchorRPARTICLESINSTANCEVERTICES]
+* [r_ParticlesRefraction|#AnchorRPARTICLESREFRACTION]
+* [r_ParticlesSoftIsec|#AnchorRPARTICLESSOFTISEC]
+* [r_ParticlesTessellation|#AnchorRPARTICLESTESSELLATION]
+* [r_ParticlesTessellationTriSize|#AnchorRPARTICLESTESSELLATIONTRISIZE]
+* [r_ParticleVerticePoolSize|#AnchorRPARTICLEVERTICEPOOLSIZE]
+* [r_PipelineResourceDiscardAfterFrame|#AnchorRPIPELINERESOURCEDISCARDAFTERFRAME]
+* [r_PostProcessEffects|#AnchorRPOSTPROCESSEFFECTS]
+* [r_PostProcessFilters|#AnchorRPOSTPROCESSFILTERS]
+* [r_PostProcessGameFx|#AnchorRPOSTPROCESSGAMEFX]
+* [r_PostProcessHUD3D|#AnchorRPOSTPROCESSHUD3D]
+* [r_PostProcessHUD3DCache|#AnchorRPOSTPROCESSHUD3DCACHE]
+* [r_PostProcessHUD3DDebugView|#AnchorRPOSTPROCESSHUD3DDEBUGVIEW]
+* [r_PostProcessHUD3DGlowAmount|#AnchorRPOSTPROCESSHUD3DGLOWAMOUNT]
+* [r_PostProcessHUD3DShadowAmount|#AnchorRPOSTPROCESSHUD3DSHADOWAMOUNT]
+* [r_PostProcessHUD3DStencilClear|#AnchorRPOSTPROCESSHUD3DSTENCILCLEAR]
+* [r_PostProcessNanoGlassDebugView|#AnchorRPOSTPROCESSNANOGLASSDEBUGVIEW]
+* [r_PostProcessParamsBlending|#AnchorRPOSTPROCESSPARAMSBLENDING]
+* [r_PostprocessParamsBlendingTimeScale|#AnchorRPOSTPROCESSPARAMSBLENDINGTIMESCALE]
+* [r_PostProcessReset|#AnchorRPOSTPROCESSRESET]
+* [r_PrecacheShaderList|#AnchorRPRECACHESHADERLIST]
+* [r_PrintMemoryLeaks|#AnchorRPRINTMEMORYLEAKS]
+* [r_profiler|#AnchorRPROFILER]
+* [r_profilerSmoothingWeight|#AnchorRPROFILERSMOOTHINGWEIGHT]
+* [r_profilerTargetFPS|#AnchorRPROFILERTARGETFPS]
+* [r_Rain|#AnchorRRAIN]
+* [r_RainAmount|#AnchorRRAINAMOUNT]
+* [r_RainDistMultiplier|#AnchorRRAINDISTMULTIPLIER]
+* [r_RainDropsEffect|#AnchorRRAINDROPSEFFECT]
+* [r_RainIgnoreNearest|#AnchorRRAINIGNORENEAREST]
+* [r_RainMaxViewDist|#AnchorRRAINMAXVIEWDIST]
+* [r_RainMaxViewDist_Deferred|#AnchorRRAINMAXVIEWDISTDEFERRED]
+* [r_RainOccluderSizeTreshold|#AnchorRRAINOCCLUDERSIZETRESHOLD]
+* [r_RC_AutoInvoke|#AnchorRRCAUTOINVOKE]
+* [r_Reflections|#AnchorRREFLECTIONS]
+* [r_ReflectionsOffset|#AnchorRREFLECTIONSOFFSET]
+* [r_ReflectionsQuality|#AnchorRREFLECTIONSQUALITY]
+* [r_ReflectTextureSlots|#AnchorRREFLECTTEXTURESLOTS]
+* [r_Refraction|#AnchorRREFRACTION]
+* [r_RefractionPartialResolveMaxResolveCount|#AnchorRREFRACTIONPARTIALRESOLVEMAXRESOLVECOUNT]
+* [r_RefractionPartialResolveMinimalResolveArea|#AnchorRREFRACTIONPARTIALRESOLVEMINIMALRESOLVEAREA]
+* [r_RefractionPartialResolveMode|#AnchorRREFRACTIONPARTIALRESOLVEMODE]
+* [r_RefractionPartialResolvesDebug|#AnchorRREFRACTIONPARTIALRESOLVESDEBUG]
+* [r_ReleaseAllResourcesOnExit|#AnchorRRELEASEALLRESOURCESONEXIT]
+* [r_ReloadShaders|#AnchorRRELOADSHADERS]
+* [r_RenderMeshHashGridUnitSize|#AnchorRRENDERMESHHASHGRIDUNITSIZE]
+* [r_RenderTargetPoolSize|#AnchorRRENDERTARGETPOOLSIZE]
+* [r_ReprojectOnlyStaticObjects|#AnchorRREPROJECTONLYSTATICOBJECTS]
+* [r_resizableWindow|#AnchorRRESIZABLEWINDOW]
+* [r_ShaderCompilerDontCache|#AnchorRSHADERCOMPILERDONTCACHE]
+* [r_ShaderCompilerFolderName|#AnchorRSHADERCOMPILERFOLDERNAME]
+* [r_ShaderCompilerFolderSuffix|#AnchorRSHADERCOMPILERFOLDERSUFFIX]
+* [r_ShaderCompilerPort|#AnchorRSHADERCOMPILERPORT]
+* [r_ShaderCompilerServer|#AnchorRSHADERCOMPILERSERVER]
+* [r_ShaderEmailCCs|#AnchorRSHADEREMAILCCS]
+* [r_ShaderEmailTags|#AnchorRSHADEREMAILTAGS]
+* [r_ShadersAllowCompilation|#AnchorRSHADERSALLOWCOMPILATION]
+* [r_ShadersAsyncActivation|#AnchorRSHADERSASYNCACTIVATION]
+* [r_ShadersAsyncCompiling|#AnchorRSHADERSASYNCCOMPILING]
+* [r_ShadersAsyncMaxThreads|#AnchorRSHADERSASYNCMAXTHREADS]
+* [r_shadersCacheClearOnVersionChange|#AnchorRSHADERSCACHECLEARONVERSIONCHANGE]
+* [r_ShadersCacheDeterministic|#AnchorRSHADERSCACHEDETERMINISTIC]
+* [r_ShadersCachePrecacheAll|#AnchorRSHADERSCACHEPRECACHEALL]
+* [r_ShadersCompileAutoActivate|#AnchorRSHADERSCOMPILEAUTOACTIVATE]
+* [r_ShadersCompileCompatible|#AnchorRSHADERSCOMPILECOMPATIBLE]
+* [r_ShadersCompileStrict|#AnchorRSHADERSCOMPILESTRICT]
+* [r_ShadersDebug|#AnchorRSHADERSDEBUG]
+* [r_ShadersEditing|#AnchorRSHADERSEDITING]
+* [r_ShadersExport|#AnchorRSHADERSEXPORT]
+* [r_ShadersIgnoreIncludesChanging|#AnchorRSHADERSIGNOREINCLUDESCHANGING]
+* [r_ShadersImport|#AnchorRSHADERSIMPORT]
+* [r_ShadersLazyUnload|#AnchorRSHADERSLAZYUNLOAD]
+* [r_ShadersLogCacheMisses|#AnchorRSHADERSLOGCACHEMISSES]
+* [r_ShadersPrecacheAllLights|#AnchorRSHADERSPRECACHEALLLIGHTS]
+* [r_ShadersRemoteCompiler|#AnchorRSHADERSREMOTECOMPILER]
+* [r_ShadersSubmitRequestline|#AnchorRSHADERSSUBMITREQUESTLINE]
+* [r_ShaderTarget|#AnchorRSHADERTARGET]
+* [r_ShadowCastingLightsMaxCount|#AnchorRSHADOWCASTINGLIGHTSMAXCOUNT]
+* [r_ShadowGenDepthClip|#AnchorRSHADOWGENDEPTHCLIP]
+* [r_ShadowJittering|#AnchorRSHADOWJITTERING]
+* [r_ShadowMapsUpdate|#AnchorRSHADOWMAPSUPDATE]
+* [r_ShadowMaskStencilPrepass|#AnchorRSHADOWMASKSTENCILPREPASS]
+* [r_ShadowPoolMaxFrames|#AnchorRSHADOWPOOLMAXFRAMES]
+* [r_ShadowPoolMaxTimeslicedUpdatesPerFrame|#AnchorRSHADOWPOOLMAXTIMESLICEDUPDATESPERFRAME]
+* [r_ShadowsAdaptionMin|#AnchorRSHADOWSADAPTIONMIN]
+* [r_ShadowsAdaptionRangeClamp|#AnchorRSHADOWSADAPTIONRANGECLAMP]
+* [r_ShadowsAdaptionSize|#AnchorRSHADOWSADAPTIONSIZE]
+* [r_ShadowsBias|#AnchorRSHADOWSBIAS]
+* [r_ShadowsCache|#AnchorRSHADOWSCACHE]
+* [r_ShadowsCacheFormat|#AnchorRSHADOWSCACHEFORMAT]
+* [r_ShadowsCacheResolutions|#AnchorRSHADOWSCACHERESOLUTIONS]
+* [r_ShadowsGridAligned|#AnchorRSHADOWSGRIDALIGNED]
+* [r_ShadowsLocalLightsLinearizeDepth|#AnchorRSHADOWSLOCALLIGHTSLINEARIZEDEPTH]
+* [r_ShadowsMask|#AnchorRSHADOWSMASK]
+* [r_ShadowsMaskResolution|#AnchorRSHADOWSMASKRESOLUTION]
+* [r_ShadowsNearestMapResolution|#AnchorRSHADOWSNEARESTMAPRESOLUTION]
+* [r_ShadowsParticleAnimJitterAmount|#AnchorRSHADOWSPARTICLEANIMJITTERAMOUNT]
+* [r_ShadowsParticleJitterAmount|#AnchorRSHADOWSPARTICLEJITTERAMOUNT]
+* [r_ShadowsParticleKernelSize|#AnchorRSHADOWSPARTICLEKERNELSIZE]
+* [r_ShadowsParticleNormalEffect|#AnchorRSHADOWSPARTICLENORMALEFFECT]
+* [r_ShadowsPCFiltering|#AnchorRSHADOWSPCFILTERING]
+* [r_ShadowsScreenSpace|#AnchorRSHADOWSSCREENSPACE]
+* [r_ShadowsScreenSpaceLength|#AnchorRSHADOWSSCREENSPACELENGTH]
+* [r_ShadowTexFormat|#AnchorRSHADOWTEXFORMAT]
+* [r_Sharpening|#AnchorRSHARPENING]
+* [r_ShowDynTextures|#AnchorRSHOWDYNTEXTURES]
+* [r_ShowDynTexturesFilter|#AnchorRSHOWDYNTEXTURESFILTER]
+* [r_ShowDynTexturesMaxCount|#AnchorRSHOWDYNTEXTURESMAXCOUNT]
+* [r_ShowLightBounds|#AnchorRSHOWLIGHTBOUNDS]
+* [r_ShowLines|#AnchorRSHOWLINES]
+* [r_ShowNormals|#AnchorRSHOWNORMALS]
+* [r_ShowRenderTarget|#AnchorRSHOWRENDERTARGET]
+* [r_ShowTangents|#AnchorRSHOWTANGENTS]
+* [r_ShowTexture|#AnchorRSHOWTEXTURE]
+* [r_ShowTimeGraph|#AnchorRSHOWTIMEGRAPH]
+* [r_ShowVideoMemoryStats|#AnchorRSHOWVIDEOMEMORYSTATS]
+* [r_SilhouettePOM|#AnchorRSILHOUETTEPOM]
+* [r_SkipAlphaTested|#AnchorRSKIPALPHATESTED]
+* [r_Snow|#AnchorRSNOW]
+* [r_SnowDisplacement|#AnchorRSNOWDISPLACEMENT]
+* [r_SnowFlakeClusters|#AnchorRSNOWFLAKECLUSTERS]
+* [r_SnowHalfRes|#AnchorRSNOWHALFRES]
+* [r_SonarVision|#AnchorRSONARVISION]
+* [r_ssdo|#AnchorRSSDO]
+* [r_ssdoAmountAmbient|#AnchorRSSDOAMOUNTAMBIENT]
+* [r_ssdoAmountDirect|#AnchorRSSDOAMOUNTDIRECT]
+* [r_ssdoAmountReflection|#AnchorRSSDOAMOUNTREFLECTION]
+* [r_ssdoColorBleeding|#AnchorRSSDOCOLORBLEEDING]
+* [r_ssdoHalfRes|#AnchorRSSDOHALFRES]
+* [r_ssdoRadius|#AnchorRSSDORADIUS]
+* [r_ssdoRadiusMax|#AnchorRSSDORADIUSMAX]
+* [r_ssdoRadiusMin|#AnchorRSSDORADIUSMIN]
+* [r_SSReflDistance|#AnchorRSSREFLDISTANCE]
+* [r_SSReflections|#AnchorRSSREFLECTIONS]
+* [r_SSReflHalfRes|#AnchorRSSREFLHALFRES]
+* [r_SSReflSamples|#AnchorRSSREFLSAMPLES]
+* [r_Stats|#AnchorRSTATS]
+* [r_statsMinDrawCalls|#AnchorRSTATSMINDRAWCALLS]
+* [r_StatsShaderList|#AnchorRSTATSSHADERLIST]
+* [r_StencilBits|#AnchorRSTENCILBITS]
+* [r_StereoDevice|#AnchorRSTEREODEVICE]
+* [r_StereoEnableMgpu|#AnchorRSTEREOENABLEMGPU]
+* [r_StereoEyeDist|#AnchorRSTEREOEYEDIST]
+* [r_StereoFlipEyes|#AnchorRSTEREOFLIPEYES]
+* [r_StereoGammaAdjustment|#AnchorRSTEREOGAMMAADJUSTMENT]
+* [r_StereoHudScreenDist|#AnchorRSTEREOHUDSCREENDIST]
+* [r_stereoMirrorProjection|#AnchorRSTEREOMIRRORPROJECTION]
+* [r_StereoMode|#AnchorRSTEREOMODE]
+* [r_StereoNearGeoScale|#AnchorRSTEREONEARGEOSCALE]
+* [r_StereoOutput|#AnchorRSTEREOOUTPUT]
+* [r_stereoScaleCoefficient|#AnchorRSTEREOSCALECOEFFICIENT]
+* [r_StereoScreenDist|#AnchorRSTEREOSCREENDIST]
+* [r_StereoStrength|#AnchorRSTEREOSTRENGTH]
+* [r_sunshafts|#AnchorRSUNSHAFTS]
+* [r_Supersampling|#AnchorRSUPERSAMPLING]
+* [r_SupersamplingFilter|#AnchorRSUPERSAMPLINGFILTER]
+* [r_SyncToFrameFence|#AnchorRSYNCTOFRAMEFENCE]
+* [r_TessellationDebug|#AnchorRTESSELLATIONDEBUG]
+* [r_TessellationTriangleSize|#AnchorRTESSELLATIONTRIANGLESIZE]
+* [r_TexBindMode|#AnchorRTEXBINDMODE]
+* [r_TexelsPerMeter|#AnchorRTEXELSPERMETER]
+* [r_TexLog|#AnchorRTEXLOG]
+* [r_TexMaxAnisotropy|#AnchorRTEXMAXANISOTROPY]
+* [r_TexMinAnisotropy|#AnchorRTEXMINANISOTROPY]
+* [r_TexNoAnisoAlphaTest|#AnchorRTEXNOANISOALPHATEST]
+* [r_TexNoLoad|#AnchorRTEXNOLOAD]
+* [r_TexPostponeLoading|#AnchorRTEXPOSTPONELOADING]
+* [r_TexPreallocateAtlases|#AnchorRTEXPREALLOCATEATLASES]
+* [r_TextureCompiling|#AnchorRTEXTURECOMPILING]
+* [r_TextureCompilingIndicator|#AnchorRTEXTURECOMPILINGINDICATOR]
+* [r_TextureLodDistanceRatio|#AnchorRTEXTURELODDISTANCERATIO]
+* [r_TexturesStreaming|#AnchorRTEXTURESSTREAMING]
+* [r_TexturesStreamingDebug|#AnchorRTEXTURESSTREAMINGDEBUG]
+* [r_TexturesStreamingDebugDumpIntoLog|#AnchorRTEXTURESSTREAMINGDEBUGDUMPINTOLOG]
+* [r_TexturesStreamingDebugFilter|#AnchorRTEXTURESSTREAMINGDEBUGFILTER]
+* [r_TexturesStreamingDebugMinMip|#AnchorRTEXTURESSTREAMINGDEBUGMINMIP]
+* [r_TexturesStreamingDebugMinSize|#AnchorRTEXTURESSTREAMINGDEBUGMINSIZE]
+* [r_texturesstreamingDeferred|#AnchorRTEXTURESSTREAMINGDEFERRED]
+* [r_TexturesStreamingDisableNoStreamDuringLoad|#AnchorRTEXTURESSTREAMINGDISABLENOSTREAMDURINGLOAD]
+* [r_texturesstreamingJobUpdate|#AnchorRTEXTURESSTREAMINGJOBUPDATE]
+* [r_TexturesStreamingLowestPrefetchBias|#AnchorRTEXTURESSTREAMINGLOWESTPREFETCHBIAS]
+* [r_TexturesStreamingMaxRequestedJobs|#AnchorRTEXTURESSTREAMINGMAXREQUESTEDJOBS]
+* [r_TexturesStreamingMaxRequestedMB|#AnchorRTEXTURESSTREAMINGMAXREQUESTEDMB]
+* [r_TexturesStreamingMaxUpdateRate|#AnchorRTEXTURESSTREAMINGMAXUPDATERATE]
+* [r_TexturesStreamingMinReadSizeKB|#AnchorRTEXTURESSTREAMINGMINREADSIZEKB]
+* [r_texturesstreamingMinUsableMips|#AnchorRTEXTURESSTREAMINGMINUSABLEMIPS]
+* [r_TexturesStreamingMipBias|#AnchorRTEXTURESSTREAMINGMIPBIAS]
+* [r_TexturesStreamingMipClampDVD|#AnchorRTEXTURESSTREAMINGMIPCLAMPDVD]
+* [r_TexturesStreamingMipFading|#AnchorRTEXTURESSTREAMINGMIPFADING]
+* [r_TexturesStreamingNoUpload|#AnchorRTEXTURESSTREAMINGNOUPLOAD]
+* [r_TexturesStreamingOnlyVideo|#AnchorRTEXTURESSTREAMINGONLYVIDEO]
+* [r_TexturesStreamingPostponeMips|#AnchorRTEXTURESSTREAMINGPOSTPONEMIPS]
+* [r_TexturesStreamingPostponeThresholdKB|#AnchorRTEXTURESSTREAMINGPOSTPONETHRESHOLDKB]
+* [r_texturesstreamingPostponeThresholdMip|#AnchorRTEXTURESSTREAMINGPOSTPONETHRESHOLDMIP]
+* [r_TexturesStreamingPrecacheRounds|#AnchorRTEXTURESSTREAMINGPRECACHEROUNDS]
+* [r_texturesstreamingSkipMips|#AnchorRTEXTURESSTREAMINGSKIPMIPS]
+* [r_TexturesStreamingSuppress|#AnchorRTEXTURESSTREAMINGSUPPRESS]
+* [r_TexturesStreamingUpdateType|#AnchorRTEXTURESSTREAMINGUPDATETYPE]
+* [r_texturesstreampooldefragmentation|#AnchorRTEXTURESSTREAMPOOLDEFRAGMENTATION]
+* [r_texturesstreampooldefragmentationmaxamount|#AnchorRTEXTURESSTREAMPOOLDEFRAGMENTATIONMAXAMOUNT]
+* [r_texturesstreampooldefragmentationmaxmoves|#AnchorRTEXTURESSTREAMPOOLDEFRAGMENTATIONMAXMOVES]
+* [r_TexturesStreamPoolSize|#AnchorRTEXTURESSTREAMPOOLSIZE]
+* [r_ThermalVision|#AnchorRTHERMALVISION]
+* [r_ThermalVisionViewCloakFlickerMaxIntensity|#AnchorRTHERMALVISIONVIEWCLOAKFLICKERMAXINTENSITY]
+* [r_ThermalVisionViewCloakFlickerMinIntensity|#AnchorRTHERMALVISIONVIEWCLOAKFLICKERMININTENSITY]
+* [r_ThermalVisionViewCloakFrequencyPrimary|#AnchorRTHERMALVISIONVIEWCLOAKFREQUENCYPRIMARY]
+* [r_ThermalVisionViewCloakFrequencySecondary|#AnchorRTHERMALVISIONVIEWCLOAKFREQUENCYSECONDARY]
+* [r_transient_pool_size|#AnchorRTRANSIENTPOOLSIZE]
+* [r_TransparentPasses|#AnchorRTRANSPARENTPASSES]
+* [r_TranspDepthFixup|#AnchorRTRANSPDEPTHFIXUP]
+* [r_UpdateInstances|#AnchorRUPDATEINSTANCES]
+* [r_UseDisplacementFactor|#AnchorRUSEDISPLACEMENTFACTOR]
+* [r_UseESRAM|#AnchorRUSEESRAM]
+* [r_UseHWSkinning|#AnchorRUSEHWSKINNING]
+* [r_UseMaterialLayers|#AnchorRUSEMATERIALLAYERS]
+* [r_UseZPass|#AnchorRUSEZPASS]
+* [r_ValidateDraw|#AnchorRVALIDATEDRAW]
+* [r_VegetationSpritesDebug|#AnchorRVEGETATIONSPRITESDEBUG]
+* [r_VegetationSpritesGenAlways|#AnchorRVEGETATIONSPRITESGENALWAYS]
+* [r_VegetationSpritesMaxLightingUpdates|#AnchorRVEGETATIONSPRITESMAXLIGHTINGUPDATES]
+* [r_VegetationSpritesNoGen|#AnchorRVEGETATIONSPRITESNOGEN]
+* [r_VegetationSpritesTexRes|#AnchorRVEGETATIONSPRITESTEXRES]
+* [r_VisAreaClipLightsPerPixel|#AnchorRVISAREACLIPLIGHTSPERPIXEL]
+* [r_VolumetricClouds|#AnchorRVOLUMETRICCLOUDS]
+* [r_VolumetricCloudsPipeline|#AnchorRVOLUMETRICCLOUDSPIPELINE]
+* [r_VolumetricCloudsRaymarchStepNum|#AnchorRVOLUMETRICCLOUDSRAYMARCHSTEPNUM]
+* [r_VolumetricCloudsShadowResolution|#AnchorRVOLUMETRICCLOUDSSHADOWRESOLUTION]
+* [r_VolumetricCloudsStereoReprojection|#AnchorRVOLUMETRICCLOUDSSTEREOREPROJECTION]
+* [r_VolumetricCloudsTemporalReprojection|#AnchorRVOLUMETRICCLOUDSTEMPORALREPROJECTION]
+* [r_VolumetricFogDownscaledSunShadow|#AnchorRVOLUMETRICFOGDOWNSCALEDSUNSHADOW]
+* [r_VolumetricFogDownscaledSunShadowRatio|#AnchorRVOLUMETRICFOGDOWNSCALEDSUNSHADOWRATIO]
+* [r_VolumetricFogMinimumLightBulbSize|#AnchorRVOLUMETRICFOGMINIMUMLIGHTBULBSIZE]
+* [r_VolumetricFogReprojectionBlendFactor|#AnchorRVOLUMETRICFOGREPROJECTIONBLENDFACTOR]
+* [r_VolumetricFogReprojectionMode|#AnchorRVOLUMETRICFOGREPROJECTIONMODE]
+* [r_VolumetricFogSample|#AnchorRVOLUMETRICFOGSAMPLE]
+* [r_VolumetricFogShadow|#AnchorRVOLUMETRICFOGSHADOW]
+* [r_VolumetricFogSunLightCorrection|#AnchorRVOLUMETRICFOGSUNLIGHTCORRECTION]
+* [r_VolumetricFogTexDepth|#AnchorRVOLUMETRICFOGTEXDEPTH]
+* [r_VolumetricFogTexScale|#AnchorRVOLUMETRICFOGTEXSCALE]
+* [r_VrProjectionPreset|#AnchorRVRPROJECTIONPRESET]
+* [r_VrProjectionType|#AnchorRVRPROJECTIONTYPE]
+* [r_VSync|#AnchorRVSYNC]
+* [r_WaterCaustics|#AnchorRWATERCAUSTICS]
+* [r_WaterCausticsDeferred|#AnchorRWATERCAUSTICSDEFERRED]
+* [r_WaterCausticsDistance|#AnchorRWATERCAUSTICSDISTANCE]
+* [r_WaterGodRays|#AnchorRWATERGODRAYS]
+* [r_WaterGodRaysDistortion|#AnchorRWATERGODRAYSDISTORTION]
+* [r_WaterReflections|#AnchorRWATERREFLECTIONS]
+* [r_WaterReflectionsMGPU|#AnchorRWATERREFLECTIONSMGPU]
+* [r_WaterReflectionsMinVisiblePixelsUpdate|#AnchorRWATERREFLECTIONSMINVISIBLEPIXELSUPDATE]
+* [r_WaterReflectionsMinVisUpdateDistanceMul|#AnchorRWATERREFLECTIONSMINVISUPDATEDISTANCEMUL]
+* [r_WaterReflectionsMinVisUpdateFactorMul|#AnchorRWATERREFLECTIONSMINVISUPDATEFACTORMUL]
+* [r_WaterReflectionsQuality|#AnchorRWATERREFLECTIONSQUALITY]
+* [r_WaterReflectionsUseMinOffset|#AnchorRWATERREFLECTIONSUSEMINOFFSET]
+* [r_WaterTessellationHW|#AnchorRWATERTESSELLATIONHW]
+* [r_WaterUpdateDistance|#AnchorRWATERUPDATEDISTANCE]
+* [r_WaterUpdateFactor|#AnchorRWATERUPDATEFACTOR]
+* [r_WaterUpdateThread|#AnchorRWATERUPDATETHREAD]
+* [r_WaterVolumeCaustics|#AnchorRWATERVOLUMECAUSTICS]
+* [r_WaterVolumeCausticsDensity|#AnchorRWATERVOLUMECAUSTICSDENSITY]
+* [r_WaterVolumeCausticsMaxDist|#AnchorRWATERVOLUMECAUSTICSMAXDIST]
+* [r_WaterVolumeCausticsSnapFactor|#AnchorRWATERVOLUMECAUSTICSSNAPFACTOR]
+* [r_Width|#AnchorRWIDTH]
+* [r_window_fullscreen_to_desktop_mode|#AnchorRWINDOWFULLSCREENTODESKTOPMODE]
+* [r_WindowIconTexture|#AnchorRWINDOWICONTEXTURE]
+* [r_WindowType|#AnchorRWINDOWTYPE]
+* [r_wireframe|#AnchorRWIREFRAME]
+* [r_ZFightingDepthScale|#AnchorRZFIGHTINGDEPTHSCALE]
+* [r_ZFightingExtrude|#AnchorRZFIGHTINGEXTRUDE]
+* [r_ZPassDepthSorting|#AnchorRZPASSDEPTHSORTING]
+* [r_ZPassOnly|#AnchorRZPASSONLY]
+* [r_ZPrepassMaxDist|#AnchorRZPREPASSMAXDIST]
+
+h3. Console Variables and Commands
+{anchor:AnchorR3MONHACK}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_3MonHack</b><br/>
+<pre>
+Enables 3 monitor hack hud in center
+</pre></div></div>
+
+{anchor:AnchorR3MONHACKHUDFOVX}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_3MonHackHUDFOVX</b><br/>
+<pre>
+3 monitor hack hud in center - X FOV
+</pre></div></div>
+
+{anchor:AnchorR3MONHACKHUDFOVY}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_3MonHackHUDFOVY</b><br/>
+<pre>
+3 monitor hack hud in center - Y FOV
+</pre></div></div>
+
+{anchor:AnchorR3MONHACKLEFTCGFOFFSETX}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_3MonHackLeftCGFOffsetX</b><br/>
+<pre>
+3 monitor hack hud in center - Adds position offset in X direction to all left CGF planes
+</pre></div></div>
+
+{anchor:AnchorR3MONHACKRIGHTCGFOFFSETX}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_3MonHackRightCGFOffsetX</b><br/>
+<pre>
+3 monitor hack hud in center - Adds position offset in X direction to all right CGF planes
+</pre></div></div>
+
+{anchor:AnchorRALLOWLIVEMOCAP}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_AllowLiveMoCap</b><br/>
+<pre>
+Offers the LiveCreate MoCap Editor on Editor Startup when 1
+</pre></div></div>
+
+{anchor:AnchorRANTIALIASINGMODE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_AntialiasingMode</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Enables post process based anti-aliasing modes.
+Usage: r_AntialiasingMode [n]
+0: NO AA
+1: SMAA 1X
+2: SMAA 1TX
+3: SMAA 2TX
+4: TSAA
+
+</pre></div></div>
+
+{anchor:AnchorRANTIALIASINGMODEDEBUG}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_AntialiasingModeDebug</b><br/>
+<pre>
+Enables AA debugging views
+Usage: r_AntialiasingModeDebug [zoom-factor]
+</pre></div></div>
+
+{anchor:AnchorRANTIALIASINGMODEEDITOR}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_AntialiasingModeEditor</b><br/>
+<pre>
+Sets antialiasing modes to editing mode (disables jitter on modes using camera jitter which can cause flickering of helper objects)
+Usage: r_AntialiasingModeEditor [0/1]
+</pre></div></div>
+
+{anchor:AnchorRANTIALIASINGMODESCULL}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_AntialiasingModeSCull</b><br/>
+<pre>
+Enables post processed based aa modes stencil culling optimization
+
+</pre></div></div>
+
+{anchor:AnchorRANTIALIASINGSMAATHRESHOLD}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_AntialiasingSMAAThreshold</b><br/>
+<pre>
+Specifies threshold (in normalized brightness) when SMAA considers edge-detection. Default 0.1
+Bigger values requires larger brightness differences to trigger edge-detection, which is faster but antialiases less.
+Smaller value allows smaller brightness differences to trigger edge-detection, which is slower but antialiases more.
+</pre></div></div>
+
+{anchor:AnchorRANTIALIASINGTAAFALLOFFHIFREQ}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_AntialiasingTAAFalloffHiFreq</b><br/>
+<pre>
+Set TAA falloff for high frequencies (high contrast regions). Default 6.0
+Bigger value increases temporal stability but also overall image blurriness
+Smaller value decreases temporal stability but gives overall sharper image
+</pre></div></div>
+
+{anchor:AnchorRANTIALIASINGTAAFALLOFFLOWFREQ}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_AntialiasingTAAFalloffLowFreq</b><br/>
+<pre>
+Set TAA falloff for low frequencies (low contrast regions). Default 2.0
+Bigger value increases temporal stability but also overall image blurriness
+Smaller value decreases temporal stability but gives overall sharper image
+</pre></div></div>
+
+{anchor:AnchorRANTIALIASINGTAAPATTERN}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_AntialiasingTAAPattern</b><br/>
+<pre>
+Selects TAA sampling pattern.
+  0: no subsamples
+ ------------------
+  1: optimal pattern for selected aa mode
+  2: 2x
+  3: 3x
+  4: 4x aligned grid
+  5: 4x rotated grid
+  6: 8x
+  7: 8x sparse grid
+ ------------------
+  8: 8x Halton
+  9: 16x Halton
+ 10: 1024x Halton
+ ------------------
+ 11: 4x N-queens (solution to 5)
+ 12: 5x N-queens
+ 13: 7x N-queens
+ 14: 8x N-queens (solution to 6)
+ ------------------
+ -1: Random
+</pre></div></div>
+
+{anchor:AnchorRANTIALIASINGTAASHARPENING}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_AntialiasingTAASharpening</b><br/>
+<pre>
+Enables TAA sharpening.
+
+</pre></div></div>
+
+{anchor:AnchorRANTIALIASINGTSAAMIPBIAS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_AntialiasingTSAAMipBias</b><br/>
+<pre>
+Sets mimap lod bias for TSAA (negative values for sharpening).
+
+</pre></div></div>
+
+{anchor:AnchorRANTIALIASINGTSAASMOOTHNESS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_AntialiasingTSAASmoothness</b><br/>
+<pre>
+Adjusts smoothness of image under motion.
+
+</pre></div></div>
+
+{anchor:AnchorRANTIALIASINGTSAASUBPIXELDETECTION}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_AntialiasingTSAASubpixelDetection</b><br/>
+<pre>
+Adjusts metric for detecting subpixel changes (higher: less flickering but more ghosting)
+
+</pre></div></div>
+
+{anchor:AnchorRARMOURPULSESPEEDMULTIPLIER}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ArmourPulseSpeedMultiplier</b><br/>
+<pre>
+Armour pulse speed multiplier - default = 1.0
+</pre></div></div>
+
+{anchor:AnchorRAUXGEOM}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_auxGeom</b><br/>
+{warning}TODO{warning}
+</div></div>
+
+{anchor:AnchorRBREAKONERROR}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_BreakOnError</b><br/>
+<pre>
+calls debugbreak on illegal behaviour
+</pre></div></div>
+
+{anchor:AnchorRBRIGHTNESS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_Brightness</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Sets the display brightness.
+Usage: r_Brightness 0.5
+Default is 0.5.
+</pre></div></div>
+
+{anchor:AnchorRBUFFERBANKSIZE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_buffer_banksize</b><br/>
+<pre>
+the bank size in MB for buffer pooling
+</pre></div></div>
+
+{anchor:AnchorRBUFFERENABLELOCKLESSUPDATES}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_buffer_enable_lockless_updates</b><br/>
+<pre>
+enable/disable lockless buffer updates on platforms that support them
+</pre></div></div>
+
+{anchor:AnchorRBUFFERPOOLDEFRAGDYNAMIC}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_buffer_pool_defrag_dynamic</b><br/>
+<pre>
+enable/disable runtime defragmentation of dynamic buffers
+</pre></div></div>
+
+{anchor:AnchorRBUFFERPOOLDEFRAGMAXMOVES}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_buffer_pool_defrag_max_moves</b><br/>
+<pre>
+maximum number of moves the defragmentation system is allowed to perform per frame
+</pre></div></div>
+
+{anchor:AnchorRBUFFERPOOLDEFRAGSTATIC}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_buffer_pool_defrag_static</b><br/>
+<pre>
+enable/disable runtime defragmentation of static buffers
+</pre></div></div>
+
+{anchor:AnchorRBUFFERPOOLMAXALLOCS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_buffer_pool_max_allocs</b><br/>
+<pre>
+the maximum number of allocations per buffer pool if defragmentation is enabled
+</pre></div></div>
+
+{anchor:AnchorRBUFFERSLIWORKAROUND}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_buffer_sli_workaround</b><br/>
+<pre>
+enable SLI workaround for buffer pooling
+</pre></div></div>
+
+{anchor:AnchorRCBUFFERUSENATIVEDEPTH}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_CBufferUseNativeDepth</b><br/>
+<pre>
+1= enable, 0 = disable
+Usage: r_CBufferUseNativeDepth [0/1]
+</pre></div></div>
+
+{anchor:AnchorRCHARACTERNODEFORM}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_Character_NoDeform</b><br/>
+{warning}TODO{warning}
+</div></div>
+
+{anchor:AnchorRCHROMATICABERRATION}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ChromaticAberration</b><br/>
+<pre>
+Chromatic aberration amount
+Usage: r_ChromaticAberration [Value]
+</pre></div></div>
+
+{anchor:AnchorRCOLORBITS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ColorBits</b><br/>
+<font color="#808080">DUMPTODISK, REQUIRE_APP_RESTART</font></p>
+<pre>
+Sets the color resolution, in bits per pixel. Default is 32.
+Usage: r_ColorBits [32/24/16/8]
+</pre></div></div>
+
+{anchor:AnchorRCOLORGRADING}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ColorGrading</b><br/>
+<pre>
+Enables color grading.
+Usage: r_ColorGrading [0/1]
+</pre></div></div>
+
+{anchor:AnchorRCOLORGRADINGCHARTIMAGE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ColorGradingChartImage</b><br/>
+<pre>
+If called with a parameter it loads the color chart immediately.
+This image will overwrite all current loaded layers.
+To reset to a neutral color chart, call r_ColorGradingChartImage 0.
+Usage: r_ColorGradingChartImage [path of color chart image/ '0']
+</pre></div></div>
+
+{anchor:AnchorRCOLORGRADINGCHARTS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ColorGradingCharts</b><br/>
+<pre>
+Enables color grading via color charts.
+Usage: r_ColorGradingCharts [0/1]
+</pre></div></div>
+
+{anchor:AnchorRCOLORGRADINGCHARTSCACHE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ColorGradingChartsCache</b><br/>
+<pre>
+Enables color grading charts update caching.
+Usage: r_ColorGradingCharts [0/1/2/etc]
+Default is 4 (update every 4 frames), 0 - always update, 1- update every other frame
+</pre></div></div>
+
+{anchor:AnchorRCOLORGRADINGFILTERS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ColorGradingFilters</b><br/>
+<pre>
+Enables color grading.
+Usage: r_ColorGradingFilters [0/1]
+</pre></div></div>
+
+{anchor:AnchorRCOLORGRADINGLEVELS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ColorGradingLevels</b><br/>
+<pre>
+Enables color grading.
+Usage: r_ColorGradingLevels [0/1]
+</pre></div></div>
+
+{anchor:AnchorRCOLORGRADINGSELECTIVECOLOR}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ColorGradingSelectiveColor</b><br/>
+<pre>
+Enables color grading.
+Usage: r_ColorGradingSelectiveColor [0/1]
+</pre></div></div>
+
+{anchor:AnchorRCOLORRANGECOMPRESSION}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ColorRangeCompression</b><br/>
+<pre>
+Enables color range compression to account for the limited RGB range of TVs.
+  0: Disabled (full extended range)
+  1: Range 16-235
+
+</pre></div></div>
+
+{anchor:AnchorRCOMPUTESKINNING}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ComputeSkinning</b><br/>
+<pre>
+Activate skinning via compute shaders (0=disabled, 1=enabled, 2=forced)
+</pre></div></div>
+
+{anchor:AnchorRCOMPUTESKINNINGDEBUGDRAW}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ComputeSkinningDebugDraw</b><br/>
+<pre>
+Enable debug draw mode for geometry deformation
+</pre></div></div>
+
+{anchor:AnchorRCOMPUTESKINNINGMORPHS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ComputeSkinningMorphs</b><br/>
+<pre>
+Apply morphs before skinning (0=disabled, 1=enabled, 2=forced)
+</pre></div></div>
+
+{anchor:AnchorRCOMPUTESKINNINGTANGENTS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ComputeSkinningTangents</b><br/>
+<pre>
+Calculate new tangents after skinning is computed (0=disabled, 1=enabled, 2=forced)
+</pre></div></div>
+
+{anchor:AnchorRCONSTANTBUFFERBANKSIZE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_constantbuffer_banksize</b><br/>
+<pre>
+the bank size in MB for constant buffers pooling
+</pre></div></div>
+
+{anchor:AnchorRCONSTANTBUFFERWATERMARM}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_constantbuffer_watermarm</b><br/>
+<pre>
+the threshold aftyer which constants buffers will reclaim memory
+</pre></div></div>
+
+{anchor:AnchorRCONTRAST}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_Contrast</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Sets the display contrast.
+Usage: r_Contrast 0.5
+Default is 0.5.
+</pre></div></div>
+
+{anchor:AnchorRCUBEMAPGENERATIONTIMEOUT}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_CubemapGenerationTimeout</b><br/>
+<pre>
+Maximum number of frames cubemap generation waits for streaming operations to complete.
+
+</pre></div></div>
+
+{anchor:AnchorRCUSTOMRESHEIGHT}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_CustomResHeight</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Height of custom resolution rendering
+</pre></div></div>
+
+{anchor:AnchorRCUSTOMRESMAXSIZE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_CustomResMaxSize</b><br/>
+<font color="#808080">REQUIRE_APP_RESTART</font></p>
+<pre>
+Maximum resolution of custom resolution rendering
+</pre></div></div>
+
+{anchor:AnchorRCUSTOMRESPREVIEW}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_CustomResPreview</b><br/>
+<pre>
+Enable/disable preview of custom resolution rendering in viewport(0 - no preview, 1 - scaled to match viewport, 2 - custom resolution clipped to viewport
+</pre></div></div>
+
+{anchor:AnchorRCUSTOMRESWIDTH}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_CustomResWidth</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Width of custom resolution rendering
+</pre></div></div>
+
+{anchor:AnchorRCUSTOMVISIONS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_CustomVisions</b><br/>
+<pre>
+Enables custom visions, like heatvision, binocular view, etc.
+Usage: r_CustomVisions [0/1/2/3]
+Default is 0 (disabled). 1 enables. 2 - cheaper version, no post processing. 3 - cheaper post version
+</pre></div></div>
+
+{anchor:AnchorRD3D12ASYNCHRONOUSCOMPUTE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_D3D12AsynchronousCompute</b><br/>
+<pre>
+Enables asynchronous compute for different sub-systems.
+Setting this to a non-zero value also enables concurrent UAV access.
+0=Off,
++1=GPU-Skinning (default off),
++2=GPU-Particles (default off),
++4=Tiled-Shading (default off),
++8=Volumetric-Clouds (default off)
+Usage: r_D3D12SubmissionThread [0-15]
+</pre></div></div>
+
+{anchor:AnchorRD3D12BATCHRESOURCEBARRIERS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_D3D12BatchResourceBarriers</b><br/>
+<pre>
+Enables batching of resource barriers.
+0=Off,
+1=On,
+2=On + actively rewrite redundant barriers
+Usage: r_D3D12BatchResourceBarriers [0-2]
+</pre></div></div>
+
+{anchor:AnchorRD3D12EARLYRESOURCEBARRIERS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_D3D12EarlyResourceBarriers</b><br/>
+<pre>
+Enables explicitly scheduled split barriers.
+</pre></div></div>
+
+{anchor:AnchorRD3D12HARDWARECOMPUTEQUEUE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_D3D12HardwareComputeQueue</b><br/>
+<pre>
+Selects the hardware queue on which compute tasks run.
+0=Direct Queue,
+1=Compute Queue
+Usage: r_D3D12HardwareComputeQueue [0-1]
+</pre></div></div>
+
+{anchor:AnchorRD3D12HARDWARECOPYQUEUE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_D3D12HardwareCopyQueue</b><br/>
+<pre>
+Selects the hardware queue on which copy tasks run.
+0=Direct Queue,
+1=Compute Queue,
+2=Copy Queue
+Usage: r_D3D12HardwareCopyQueue [0-2]
+</pre></div></div>
+
+{anchor:AnchorRD3D12SUBMISSIONTHREAD}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_D3D12SubmissionThread</b><br/>
+<pre>
+Run DX12 command queue submission tasks from dedicated thread(s).
+0=Off,
++1=Direct (default off),
++2=Bundle (default off),
++4=Compute (default off),
++8=Copy (default on)
+Usage: r_D3D12SubmissionThread [0-15]
+</pre></div></div>
+
+{anchor:AnchorRD3D12WAITABLESWAPCHAIN}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_D3D12WaitableSwapChain</b><br/>
+<font color="#808080">REQUIRE_APP_RESTART</font></p>
+<pre>
+Enables highest performance in windowed mode (does not allow switching to fullscreen).
+</pre></div></div>
+
+{anchor:AnchorRDEBUGFONTRENDERING}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_DebugFontRendering</b><br/>
+<pre>
+0=off, 1=display various features of the font rendering to verify function and to document usage
+</pre></div></div>
+
+{anchor:AnchorRDEBUGGBUFFER}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_DebugGBuffer</b><br/>
+<pre>
+Debug view for gbuffer attributes
+  0 - Disabled
+  1 - Normals
+  2 - Smoothness
+  3 - Reflectance
+  4 - Albedo
+  5 - Lighting model
+  6 - Translucency
+  7 - Sun self-shadowing
+  8 - Subsurface scattering
+  9 - Specular validation overlay
+
+</pre></div></div>
+
+{anchor:AnchorRDEBUGLAYEREFFECT}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_DebugLayerEffect</b><br/>
+<pre>
+Enables debug mode (independent from game code) for layer effects
+Usage: r_DebugLayerEffect [0/1/2/3/etc]
+Default is 0 (disabled). 1: 1st layer mode, etc
+</pre></div></div>
+
+{anchor:AnchorRDEBUGLIGHTS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_DebugLights</b><br/>
+<pre>
+Display dynamic lights for debugging.
+Usage: r_DebugLights [0/1/2/3]
+Default is 0 (off). Set to 1 to display centers of light sources,
+or set to 2 to display light centers and attenuation spheres, 3 to get light properties to the screen
+</pre></div></div>
+
+{anchor:AnchorRDEBUGLIGHTVOLUMES}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_DebugLightVolumes</b><br/>
+<pre>
+0=Disable
+1=Enable
+Usage: r_DebugLightVolumes[0/1]
+</pre></div></div>
+
+{anchor:AnchorRDEBUGREFRACTION}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_DebugRefraction</b><br/>
+<pre>
+Debug refraction usage. Displays red instead of refraction
+Usage: r_DebugRefraction
+Default is 0 (off)
+</pre></div></div>
+
+{anchor:AnchorRDEBUGRENDERMODE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_DebugRenderMode</b><br/>
+{warning}TODO{warning}
+</div></div>
+
+{anchor:AnchorRDEFERREDDECALS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_DeferredDecals</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Toggles deferred decals.
+Usage: r_DeferredDecals [0/1]
+Default is 1 (enabled), 0 Disabled. 
+</pre></div></div>
+
+{anchor:AnchorRDEFERREDDECALSDEBUG}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_deferredDecalsDebug</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Display decals debug info.
+Usage: r_deferredDecalsDebug [0/1]
+</pre></div></div>
+
+{anchor:AnchorRDEFERREDSHADINGAMBIENTLIGHTS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_DeferredShadingAmbientLights</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Enables/Disables ambient lights.
+Usage: r_DeferredShadingAmbientLights [0/1]
+Default is 1 (enabled)
+</pre></div></div>
+
+{anchor:AnchorRDEFERREDSHADINGENVPROBES}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_DeferredShadingEnvProbes</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Toggles deferred environment probes rendering.
+Usage: r_DeferredShadingEnvProbes [0/1]
+Default is 1 (enabled)
+</pre></div></div>
+
+{anchor:AnchorRDEFERREDSHADINGFILTERGBUFFER}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_DeferredShadingFilterGBuffer</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Enables filtering of GBuffer to reduce specular aliasing.
+
+</pre></div></div>
+
+{anchor:AnchorRDEFERREDSHADINGLIGHTLODRATIO}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_DeferredShadingLightLodRatio</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Sets deferred shading light intensity threshold.
+Usage: r_DeferredShadingLightLodRatio [value]
+Default is 0.1
+</pre></div></div>
+
+{anchor:AnchorRDEFERREDSHADINGLIGHTS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_DeferredShadingLights</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Enables/Disables lights processing.
+Usage: r_DeferredShadingLights [0/1]
+Default is 1 (enabled)
+</pre></div></div>
+
+{anchor:AnchorRDEFERREDSHADINGLIGHTSTENCILRATIO}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_DeferredShadingLightStencilRatio</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Sets screen ratio for deferred lights to use stencil (eg: 0.2 - 20% of screen).
+Usage: r_DeferredShadingLightStencilRatio [value]
+Default is 0.2
+</pre></div></div>
+
+{anchor:AnchorRDEFERREDSHADINGLIGHTVOLUMES}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_DeferredShadingLightVolumes</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Toggles Light volumes for deferred shading.
+Usage: r_DeferredShadingLightVolumes [0/1]
+Default is 1 (enabled)
+</pre></div></div>
+
+{anchor:AnchorRDEFERREDSHADINGSORTLIGHTS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_DeferredShadingSortLights</b><br/>
+<pre>
+Sorts light by influence
+Usage: r_DeferredShadingSortLights [0/1]
+Default is 0 (off)
+</pre></div></div>
+
+{anchor:AnchorRDEFERREDSHADINGSSS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_DeferredShadingSSS</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Toggles deferred subsurface scattering (requires full deferred shading)
+</pre></div></div>
+
+{anchor:AnchorRDEFERREDSHADINGTILED}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_DeferredShadingTiled</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Toggles tile based shading.
+0 - Off1 - Tiled forward shading for transparent objects
+2 - Tiled deferred and forward shading
+3 - Tiled deferred and forward shading using volume rasterization for light list generation
+4 - Tiled forward shading for opaque and transparent objects (using volume rasterization)
+
+</pre></div></div>
+
+{anchor:AnchorRDEFERREDSHADINGTILEDDEBUG}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_DeferredShadingTiledDebug</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+1 - Display debug info
+2 - Light coverage visualization
+
+</pre></div></div>
+
+{anchor:AnchorRDEFERREDSHADINGTILEDHAIRQUALITY}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_DeferredShadingTiledHairQuality</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Tiled shading hair quality
+0 - Regular forward shading
+1 - Tiled shading on selected assets and more accurate probe blending
+2 - Full tiled shading with high quality shadow filter
+
+</pre></div></div>
+
+{anchor:AnchorRDEPTHBITS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_DepthBits</b><br/>
+<font color="#808080">DUMPTODISK, REQUIRE_APP_RESTART</font></p>
+<pre>
+Sets the depth precision, in bits per pixel. Default is 24.
+Usage: r_DepthBits [32/24/16]
+</pre></div></div>
+
+{anchor:AnchorRDEPTHOFFIELD}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_DepthOfField</b><br/>
+<pre>
+Enables depth of field.
+Usage: r_DepthOfField [0/1/2]
+Default is 0 (disabled). 1 enables, 2 hdr time of day dof enabled
+</pre></div></div>
+
+{anchor:AnchorRDEPTHOFFIELDBOKEHQUALITY}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_DepthOfFieldBokehQuality</b><br/>
+<pre>
+Sets depth of field bokeh quality (samples multiplier).
+Usage: r_DepthOfFieldBokeh [0/1/etc]
+Default is 0: ingame quality, 1: high quality mode
+</pre></div></div>
+
+{anchor:AnchorRDEPTHOFFIELDDILATION}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_DepthOfFieldDilation</b><br/>
+<pre>
+Sets dilation width to reduce ghosting artifacts on near objects (can introduce other artifacts)
+
+</pre></div></div>
+
+{anchor:AnchorRDEPTHOFFIELDMODE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_DepthOfFieldMode</b><br/>
+<pre>
+Selects DOF implementation (0: sprite-based, 1: gather-based).
+
+</pre></div></div>
+
+{anchor:AnchorRDETAILDISTANCE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_DetailDistance</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Distance used for per-pixel detail layers blending.
+Usage: r_DetailDistance (1-20)
+Default is 6.
+</pre></div></div>
+
+{anchor:AnchorRDETAILTEXTURES}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_DetailTextures</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Toggles detail texture overlays.
+Usage: r_DetailTextures [0/1]
+Default is 1 (detail textures on).
+</pre></div></div>
+
+{anchor:AnchorRDISPLAYINFO}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_DisplayInfo</b><br/>
+<font color="#808080">DUMPTODISK, RESTRICTEDMODE</font></p>
+<pre>
+Toggles debugging information display.
+Usage: r_DisplayInfo [0=off/1=show/2=enhanced/3=minimal/4=fps bar/5=heartbeat]
+</pre></div></div>
+
+{anchor:AnchorRDISPLAYINFOTARGETDRAWCALLS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_DisplayInfoTargetDrawCalls</b><br/>
+<font color="#808080">DUMPTODISK, RESTRICTEDMODE</font></p>
+<pre>
+Specifies the max draw call count where display info will highlight a warning
+0 disables the warning
+</pre></div></div>
+
+{anchor:AnchorRDISPLAYINFOTARGETFPS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_displayinfoTargetFPS</b><br/>
+<font color="#808080">DUMPTODISK, RESTRICTEDMODE</font></p>
+<pre>
+Specifies the aimed number of FPS that is considered ideal for the game.
+The value must be positive and is used to display budgeting information with r_DisplayInfo=3
+</pre></div></div>
+
+{anchor:AnchorRDISPLAYINFOTARGETPOLYGONS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_DisplayInfoTargetPolygons</b><br/>
+<font color="#808080">DUMPTODISK, RESTRICTEDMODE</font></p>
+<pre>
+Specifies the max polygon count where display info will highlight a warning
+0 disables the warning
+</pre></div></div>
+
+{anchor:AnchorRDOFMINZ}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_dofMinZ</b><br/>
+<pre>
+Set dof min z distance, anything behind this distance will get out focus. (good default value 0.4) 
+
+</pre></div></div>
+
+{anchor:AnchorRDOFMINZBLENDMULT}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_dofMinZBlendMult</b><br/>
+<pre>
+Set dof min z blend multiplier (bigger value means faster blendind transition)
+
+</pre></div></div>
+
+{anchor:AnchorRDOFMINZSCALE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_dofMinZScale</b><br/>
+<pre>
+Set dof min z out of focus strenght (good default value - 1.0f)
+
+</pre></div></div>
+
+{anchor:AnchorRDRAWNEARFARPLANE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_DrawNearFarPlane</b><br/>
+<pre>
+Default is 40.
+</pre></div></div>
+
+{anchor:AnchorRDRAWNEARFOV}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_DrawNearFoV</b><br/>
+<pre>
+Sets the FoV for drawing of near objects.
+Usage: r_DrawNearFoV [n]
+Default is 60.
+</pre></div></div>
+
+{anchor:AnchorRDRAWNEARSHADOWS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_DrawNearShadows</b><br/>
+<pre>
+Enable shadows for near objects.
+Usage: r_DrawNearShadows [0/1]
+
+</pre></div></div>
+
+{anchor:AnchorRDRAWNEARZRANGE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_DrawNearZRange</b><br/>
+<pre>
+Default is 0.1.
+</pre></div></div>
+
+{anchor:AnchorRDRAWNUMSHADOWCASTERS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_DrawNumShadowCasters</b><br/>
+<pre>
+Draw the number of shadow casters to the screen.
+</pre></div></div>
+
+{anchor:AnchorRDRIVER}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_Driver</b><br/>
+<font color="#808080">DUMPTODISK, REQUIRE_APP_RESTART</font></p>
+<pre>
+Sets the renderer driver ( DX11/DX12/GL/VK/AUTO ).
+Specify in system.cfg like this: r_Driver = "DX11"
+</pre></div></div>
+
+{anchor:AnchorRDURANGOASYNCDIPS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_durango_async_dips</b><br/>
+<pre>
+enables async dip submission on durango
+</pre></div></div>
+
+{anchor:AnchorRDURANGOASYNCDIPSSYNC}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_durango_async_dips_sync</b><br/>
+<pre>
+enables async dip submission sync on durango
+</pre></div></div>
+
+{anchor:AnchorRDYNTEXMAXSIZE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_DynTexMaxSize</b><br/>
+{warning}TODO{warning}
+</div></div>
+
+{anchor:AnchorRDYNTEXSOURCESHAREDRTHEIGHT}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_DynTexSourceSharedRTHeight</b><br/>
+<pre>
+Height override of shared RT for dynamic texture sources. Takes effect when bigger than 0.
+</pre></div></div>
+
+{anchor:AnchorRDYNTEXSOURCESHAREDRTWIDTH}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_DynTexSourceSharedRTWidth</b><br/>
+<pre>
+Width override for shared RT for dynamic texture sources. Takes effect when bigger than 0.
+</pre></div></div>
+
+{anchor:AnchorRDYNTEXSOURCEUSESHAREDRT}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_DynTexSourceUseSharedRT</b><br/>
+<font color="#808080">REQUIRE_LEVEL_RELOAD</font></p>
+<pre>
+Defines if dynamic flash textures are rendered into shared RT
+Usage: r_DynTexSourceUseSharedRT [0/1].
+0: Use Unique RT for each dynamic flash texture (with alpha support)
+1: Use Shared RT for all dynamic flash textures (no alpha support!)
+Disabled by default. Requires level reload to change.
+</pre></div></div>
+
+{anchor:AnchorRENABLEFULLGPUSYNC}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_enable_full_gpu_sync</b><br/>
+<pre>
+enable full gpu synchronization for debugging purposes on the every buffer I/O operation (debugging only)
+</pre></div></div>
+
+{anchor:AnchorRENABLEALTTAB}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_enableAltTab</b><br/>
+<pre>
+Toggles alt tabbing in and out of fullscreen when the game is not in devmode.
+Usage: r_enableAltTab [toggle]
+Notes: Should only be added to system.cfg and requires a restart
+</pre></div></div>
+
+{anchor:AnchorRENABLEAUXGEOM}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_enableAuxGeom</b><br/>
+<font color="#808080">REQUIRE_APP_RESTART</font></p>
+<pre>
+Enables aux geometry rendering.
+</pre></div></div>
+
+{anchor:AnchorRENABLEDEBUGLAYER}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_EnableDebugLayer</b><br/>
+<pre>
+Enable Graphics API specific debug layer0: Debug layers disabled1: Debug layers enabled2: (DX12 specific) Enable GBV (GPU-Based Validation) in addition to debug layers
+</pre></div></div>
+
+{anchor:AnchorRENVCMRESOLUTION}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_EnvCMResolution</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Sets resolution for target environment cubemap, in pixels.
+Usage: r_EnvCMResolution #
+where # represents:
+	0: 64
+	1: 128
+	2: 256
+Default is 2 (256 by 256 pixels).
+</pre></div></div>
+
+{anchor:AnchorRENVTEXRESOLUTION}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_EnvTexResolution</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Sets resolution for 2d target environment texture, in pixels.
+Usage: r_EnvTexResolution #
+where # represents:
+	0: 64
+	1: 128
+	2: 256
+	3: 512
+Default is 3 (512 by 512 pixels).
+</pre></div></div>
+
+{anchor:AnchorRENVTEXUPDATEINTERVAL}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_EnvTexUpdateInterval</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Sets the interval between environmental 2d texture updates.
+Usage: r_EnvTexUpdateInterval 0.001
+Default is 0.001.
+</pre></div></div>
+
+{anchor:AnchorREXCLUDEMESH}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ExcludeMesh</b><br/>
+<pre>
+Exclude or ShowOnly the named mesh from the render list.
+Usage: r_ExcludeShader Name
+Usage: r_ExcludeShader !Name
+Sometimes this is useful when debugging.
+</pre></div></div>
+
+{anchor:AnchorREXCLUDESHADER}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ExcludeShader</b><br/>
+<pre>
+Exclude the named shader from the render list.
+Usage: r_ExcludeShader ShaderName
+Sometimes this is useful when debugging.
+</pre></div></div>
+
+{anchor:AnchorRFLAREHQSHAFTS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_FlareHqShafts</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Toggles high quality mode for point light shafts.
+Usage: r_FlareHqShafts [0/1]
+Default is 1 (on).
+</pre></div></div>
+
+{anchor:AnchorRFLARES}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_Flares</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Toggles lens flare effect.
+Usage: r_Flares [0/1]
+Default is 1 (on).
+</pre></div></div>
+
+{anchor:AnchorRFLARESCHROMASHIFT}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_FlaresChromaShift</b><br/>
+<pre>
+Set flares chroma shift amount.
+Usage: r_FlaresChromaShift [n]
+Default is 6
+0 Disables
+</pre></div></div>
+
+{anchor:AnchorRFLARESENABLECOLORGRADING}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_FlaresEnableColorGrading</b><br/>
+<pre>
+Toggles color grading on lens flares.
+Usage : r_FlaresEnableColorGrading [n]
+Default is 1 (on).
+</pre></div></div>
+
+{anchor:AnchorRFLARESIRISSHAFTMAXPOLYNUM}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_FlaresIrisShaftMaxPolyNum</b><br/>
+<pre>
+Set the maximum number of polygon of IrisShaft.
+Usage : r_FlaresIrisShaftMaxPolyNum [n]
+Default is 200
+0 Infinite
+</pre></div></div>
+
+{anchor:AnchorRFLARESTESSELLATIONRATIO}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_FlaresTessellationRatio</b><br/>
+<pre>
+Set the tessellation rate of flares. 1 is the original mesh.
+Usage : r_FlaresTessellationRatio 0.5
+Default is 1.0
+Range is from 0 to 1
+</pre></div></div>
+
+{anchor:AnchorRFLASHMATTEXRESQUALITY}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_FlashMatTexResQuality</b><br/>
+<pre>
+Texture resolution quality of flash materials.
+Only used if flash asset is tagged CE_HQR!
+</pre></div></div>
+
+{anchor:AnchorRFLUSHTOGPU}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_FlushToGPU</b><br/>
+<pre>
+Configure gpu-work flushing behaviour0: Flush at end-frame only1: Flush at positions where the character of the work changes drastically (Flash vs. Scene vs. Post vs. Uploads etc.)
+</pre></div></div>
+
+{anchor:AnchorRFOGDEPTHTEST}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_FogDepthTest</b><br/>
+<pre>
+Enables per-pixel culling for deferred volumetric fog pass.
+Fog computations for all pixels closer than a given depth value will be skipped.
+Usage: r_FogDepthTest z with...
+  z = 0, culling disabled
+  z > 0, fixed linear world space culling depth
+  z < 0, optimal culling depth will be computed automatically based on camera direction and fog settings
+</pre></div></div>
+
+{anchor:AnchorRFOGSHADOWS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_FogShadows</b><br/>
+<pre>
+Enables deferred volumetric fog shadows
+Usage: r_FogShadows [0/1/2]
+  0: off
+  1: standard resolution
+  2: reduced resolution
+
+</pre></div></div>
+
+{anchor:AnchorRFOGSHADOWSMODE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_FogShadowsMode</b><br/>
+<pre>
+Ray-casting mode for shadowed fog
+Usage: r_FogShadowsMode [0/1]
+  0: brute force shadowmap sampling
+  1: optimized shadowmap sampling
+
+</pre></div></div>
+
+{anchor:AnchorRFOGSHADOWSWATER}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_FogShadowsWater</b><br/>
+<pre>
+Enables volumetric fog shadows for watervolumes
+</pre></div></div>
+
+{anchor:AnchorRFULLSCREEN}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_Fullscreen</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Toggles fullscreen mode. Default is 1 in normal game and 0 in DevMode.
+Usage: r_Fullscreen [0=window/1=fullscreen]
+</pre></div></div>
+
+{anchor:AnchorRFULLSCREENNATIVERES}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_FullscreenNativeRes</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Toggles native resolution upscaling.
+If enabled, scene gets upscaled from specified resolution while UI is rendered in native resolution.
+</pre></div></div>
+
+{anchor:AnchorRGAMMA}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_Gamma</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Adjusts the graphics card gamma correction (fast, needs hardware support, affects also HUD and desktop)
+Usage: r_Gamma 1.0
+1 off (default)
+</pre></div></div>
+
+{anchor:AnchorRGEOMCACHEINSTANCETHRESHOLD}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_GeomCacheInstanceThreshold</b><br/>
+<pre>
+Threshold after which instancing is used to draw geometry cache pieces
+</pre></div></div>
+
+{anchor:AnchorRGEOMINSTANCING}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_GeomInstancing</b><br/>
+<pre>
+Toggles HW geometry instancing.
+Usage: r_GeomInstancing [0/1]
+Default is 1 (on). Set to 0 to disable geom. instancing.
+</pre></div></div>
+
+{anchor:AnchorRGEOMINSTANCINGDEBUG}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_GeomInstancingDebug</b><br/>
+<pre>
+Toggles HW geometry instancing debug display.
+Usage: r_GeomInstancingDebug [0/1/2]
+Default is 0 (off). Set to 1 to add GPU markers around instanced objects. 2 will visually highlight them as well.
+</pre></div></div>
+
+{anchor:AnchorRGEOMINSTANCINGTHRESHOLD}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_GeomInstancingThreshold</b><br/>
+<pre>
+If the instance count gets bigger than the specified value the instancing feature is used.
+Usage: r_GeomInstancingThreshold [Num]
+Default is -1 (automatic depending on hardware, used value can be found in the log)
+</pre></div></div>
+
+{anchor:AnchorRGETSCREENSHOT}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_GetScreenShot</b><br/>
+<pre>
+To capture one screenshot (variable is set to 0 after capturing)
+0=do not take a screenshot (default), 1=save a screenshot (together with .HDR if enabled), 2=save a screenshot
+</pre></div></div>
+
+{anchor:AnchorRGPUPARTICLES}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_GpuParticles</b><br/>
+<pre>
+Enables processing of GPU particles (Default: 1).
+0 - Disabled.
+1 - Enabled.
+
+</pre></div></div>
+
+{anchor:AnchorRGPUPARTICLESGPUBOUNDINGBOX}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_GpuParticlesGpuBoundingBox</b><br/>
+<pre>
+Compute bounding boxes on GPU (Default: 0).
+0 - Bounding box estimated on CPU.
+1 - Bounding box taken from GPU particles.
+
+</pre></div></div>
+
+{anchor:AnchorRGPUPHYSICSFLUIDDYNAMICSDEBUG}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_GpuPhysicsFluidDynamicsDebug</b><br/>
+<pre>
+Draw GPU Fluid Particles for debugging purposes. This drastically decreases simulation performance. (Default: 1).
+0 - Don't draw any debug information.
+1 - Draw acceleration structure bounds and fluid particle positions.
+
+</pre></div></div>
+
+{anchor:AnchorRGRAINENABLEEXPOSURETHRESHOLD}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_GrainEnableExposureThreshold</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Enable/Disable Legacy Exposure-based grain threshold
+Usage: r_GrainEnableExposureThreshold [Value]
+Default is 0
+</pre></div></div>
+
+{anchor:AnchorRGRAPHICSPIPELINE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_GraphicsPipeline</b><br/>
+<pre>
+Toggles new optimized graphics pipeline
+  0: Use legacy graphics pipeline
+  1: Use new graphics pipeline with objects compiled on the fly
+  2: Use new graphics pipeline with permanent render objects
+</pre></div></div>
+
+{anchor:AnchorRGRAPHICSPIPELINEMOBILE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_GraphicsPipelineMobile</b><br/>
+<pre>
+Run limited pipeline specifically optimized for mobile devices.
+  1: Using compressed micro GBuffer
+  2: Using standard GBuffer
+</pre></div></div>
+
+{anchor:AnchorRGRAPHICSPIPELINEPASSSCHEDULER}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_GraphicsPipelinePassScheduler</b><br/>
+<pre>
+Toggles render pass scheduler that submits passes in a deferred way, allowing improved multithreading and barrier scheduling.
+</pre></div></div>
+
+{anchor:AnchorRHDRBLOOM}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_HDRBloom</b><br/>
+<pre>
+Enables bloom/glare.
+Usage: r_HDRBloom [0/1]
+
+</pre></div></div>
+
+{anchor:AnchorRHDRBLOOMQUALITY}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_HDRBloomQuality</b><br/>
+<pre>
+Set bloom quality (0: low, 1: medium, 2: high)
+
+</pre></div></div>
+
+{anchor:AnchorRHDRDEBUG}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_HDRDebug</b><br/>
+<pre>
+Toggles HDR debugging info (to debug HDR/eye adaptation)
+Usage: r_HDRDebug
+0 off (default)
+1 display avgerage luminance, estimated luminance, and exposure values
+2 show gamma-corrected scene target without tone-mapping processing
+3 identify illegal colors (grey=normal, red=NotANumber, green=negative)
+
+</pre></div></div>
+
+{anchor:AnchorRHDRDITHERING}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_HDRDithering</b><br/>
+<pre>
+Toggles hdr dithering.
+  0: disabled
+  1: enabled
+
+</pre></div></div>
+
+{anchor:AnchorRHDREYEADAPTATIONMODE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_HDREyeAdaptationMode</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Set the eye adaptation (auto exposure) mode.
+  1: Standard auto exposure (using EV values)
+  2: Legacy auto exposure for backwards compatibility (CE 3.6 to 3.8.1)
+</pre></div></div>
+
+{anchor:AnchorRHDREYEADAPTATIONSPEED}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_HDREyeAdaptationSpeed</b><br/>
+<pre>
+HDR rendering eye adaptation speed
+Usage: r_EyeAdaptationSpeed [Value]
+</pre></div></div>
+
+{anchor:AnchorRHDRGRAINAMOUNT}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_HDRGrainAmount</b><br/>
+<pre>
+HDR camera grain amount
+Usage: r_HDRGrainAmount [Value]
+Modulates the grain configured in FlowGraph or TimeOfDay.
+</pre></div></div>
+
+{anchor:AnchorRHDRRANGEADAPT}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_HDRRangeAdapt</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Enable/Disable HDR range adaptation (improve precision - minimize banding) 
+Usage: r_HDRRangeAdapt [Value]
+Default is 1
+</pre></div></div>
+
+{anchor:AnchorRHDRRANGEADAPTATIONSPEED}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_HDRRangeAdaptationSpeed</b><br/>
+<pre>
+HDR range adaption speed
+Usage: r_HDRRangeAdaptationSpeed [Value]
+</pre></div></div>
+
+{anchor:AnchorRHDRRANGEADAPTLBUFFERMAX}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_HDRRangeAdaptLBufferMax</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Set range adaptation max adaptation for light buffers (improve precision - minimize banding) 
+Usage: r_HDRRangeAdaptLBufferMax [Value]
+Default is 0.25f
+</pre></div></div>
+
+{anchor:AnchorRHDRRANGEADAPTLBUFFERMAXRANGE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_HDRRangeAdaptLBufferMaxRange</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Set range adaptation max range adaptation for light buffers (improve precision - minimize banding) 
+Usage: r_HDRRangeAdaptLBufferMaxRange [Value]
+Default is 2.0f
+</pre></div></div>
+
+{anchor:AnchorRHDRRANGEADAPTMAX}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_HDRRangeAdaptMax</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Set HDR range adaptation max adaptation (improve precision - minimize banding) 
+Usage: r_HDRRangeAdaptMax [Value]
+Default is 1.0f
+</pre></div></div>
+
+{anchor:AnchorRHDRRANGEADAPTMAXRANGE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_HDRRangeAdaptMaxRange</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Set HDR range adaptation max adaptation (improve precision - minimize banding) 
+Usage: r_HDRRangeAdaptMaxRange [Value]
+Default is 4.0f
+</pre></div></div>
+
+{anchor:AnchorRHDRTEXFORMAT}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_HDRTexFormat</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Sets HDR render target precision. Default is 1.
+Usage: r_HDRTexFormat [Value]
+  0: (lower precision)
+  1: (standard precision)
+  2: (extended precision)
+
+</pre></div></div>
+
+{anchor:AnchorRHDRVIGNETTING}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_HDRVignetting</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+HDR viggneting
+Usage: r_HDRVignetting [Value]
+Default is 1 (enabled)
+</pre></div></div>
+
+{anchor:AnchorRHEIGHT}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_Height</b><br/>
+<pre>
+Sets the display height, in pixels.
+Usage: r_Height [600/768/..]
+</pre></div></div>
+
+{anchor:AnchorRHEIGHTMAPAO}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_HeightMapAO</b><br/>
+<pre>
+Large Scale Ambient Occlusion based on height map approximation of the scene
+0=off
+1=quarter resolution
+2=half resolution
+3=full resolution
+</pre></div></div>
+
+{anchor:AnchorRHEIGHTMAPAOAMOUNT}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_HeightMapAOAmount</b><br/>
+<pre>
+Height Map Ambient Occlusion Amount
+</pre></div></div>
+
+{anchor:AnchorRHEIGHTMAPAORANGE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_HeightMapAORange</b><br/>
+<pre>
+Range of height map AO around viewer in meters
+</pre></div></div>
+
+{anchor:AnchorRHEIGHTMAPAORESOLUTION}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_HeightMapAOResolution</b><br/>
+<pre>
+Texture resolution of the height map used for HeightMapAO
+</pre></div></div>
+
+{anchor:AnchorRHIDESUNINCUBEMAPS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_HideSunInCubemaps</b><br/>
+<pre>
+Stops the sun being drawn during cubemap generation.
+
+</pre></div></div>
+
+{anchor:AnchorRINITIALWINDOWSIZERATIO}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_InitialWindowSizeRatio</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Sets the size ratio of the initial application window in relation to the primary monitor resolution.
+Usage: r_InitialWindowSizeRatio [1.0/0.666/..]
+</pre></div></div>
+
+{anchor:AnchorRLOG}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_Log</b><br/>
+<pre>
+Logs rendering information to Direct3DLog.txt.
+Use negative values to log a single frame.
+Usage: r_Log +/-[0/1/2/3/4]
+	1: Logs a list of all shaders without profile info.
+	2: Log contains a list of all shaders with profile info.
+	3: Logs all API function calls.
+	4: Highly detailed pipeline log, including all passes,
+			states, lights and pixel/vertex shaders.
+Default is 0 (off). Use this function carefully, because
+log files grow very quickly.
+</pre></div></div>
+
+{anchor:AnchorRLOGSHADERS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_LogShaders</b><br/>
+<pre>
+Logs shaders info to Direct3DLogShaders.txt
+0: off
+1: normal
+2: extended
+</pre></div></div>
+
+{anchor:AnchorRLOGTEXSTREAMING}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_LogTexStreaming</b><br/>
+<pre>
+Logs streaming info to Direct3DLogStreaming.txt
+0: off
+1: normal
+2: extended
+</pre></div></div>
+
+{anchor:AnchorRLOGVBUFFERS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_LogVBuffers</b><br/>
+<pre>
+Logs vertex buffers in memory to 'LogVBuffers.txt'.
+Usage: r_LogVBuffers [0/1]
+Default is 0 (off).
+</pre></div></div>
+
+{anchor:AnchorRLOGVIDMEM}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_LogVidMem</b><br/>
+<pre>
+Logs vid mem information to VidMemLog.txt.
+</pre></div></div>
+
+{anchor:AnchorRMATERIALSBATCHING}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_MaterialsBatching</b><br/>
+<pre>
+Toggles materials batching.
+Usage: r_MaterialsBatching [0/1]
+Default is 1 (on). Set to 0 to disable.
+</pre></div></div>
+
+{anchor:AnchorRMAXFRAMELATENCY}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_MaxFrameLatency</b><br/>
+<pre>
+Maximum number of frames that can be in-flight on the GPU
+</pre></div></div>
+
+{anchor:AnchorRMAXSUITPULSESPEEDMULTIPLIER}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_MaxSuitPulseSpeedMultiplier</b><br/>
+<pre>
+Max suit pulse speed multiplier - default = 1.0
+</pre></div></div>
+
+{anchor:AnchorRMEASUREOVERDRAWSCALE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_MeasureOverdrawScale</b><br/>
+{warning}TODO{warning}
+</div></div>
+
+{anchor:AnchorRMERGESHADOWDRAWCALLS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_MergeShadowDrawcalls</b><br/>
+<pre>
+Enabled Merging of RenderChunks for ShadowRendering
+Default is 1 (enabled). 0 disabled
+</pre></div></div>
+
+{anchor:AnchorRMESHINSTANCEPOOLSIZE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_MeshInstancePoolSize</b><br/>
+<pre>
+The size of the pool for volatile render data in kilobytes. Disabled by default on PC (mesh data allocated on heap).Enabled by default on consoles. Requires app restart to change.
+</pre></div></div>
+
+{anchor:AnchorRMESHPOOLFORCEFREEAFTERUPDATE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_MeshPoolForceFreeAfterUpdate</b><br/>
+<pre>
+Force mesh pool (malloc) allocations to free after the GPU buffer update.Fixes allocations not being freed when RENDERMESH_BUFFER_ENABLE_DIRECT_ACCESS is off on consoles.Disabled by default on PC.Enabled by default on consoles. Requires app restart to change.
+</pre></div></div>
+
+{anchor:AnchorRMESHPOOLSIZE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_MeshPoolSize</b><br/>
+<pre>
+The size of the pool for render data in kilobytes. Disabled by default on PC (mesh data allocated on heap).Enabled by default on consoles. Requires app restart to change.
+</pre></div></div>
+
+{anchor:AnchorRMESHPRECACHE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_MeshPrecache</b><br/>
+{warning}TODO{warning}
+</div></div>
+
+{anchor:AnchorRMOTIONBLUR}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_MotionBlur</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Enables per object and camera motion blur.
+Usage: r_MotionBlur [0/1/2/3]
+Default is 1 (camera motion blur on).
+1: camera motion blur
+2: camera and object motion blur
+3: debug mode
+
+</pre></div></div>
+
+{anchor:AnchorRMOTIONBLURCAMERAMOTIONSCALE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_MotionBlurCameraMotionScale</b><br/>
+<pre>
+Reduces motion blur for camera movements to account for a fixed focus point of the viewer.
+Default: 0.2
+</pre></div></div>
+
+{anchor:AnchorRMOTIONBLURGBUFFERVELOCITY}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_MotionBlurGBufferVelocity</b><br/>
+<pre>
+Pack velocity output in g-buffer.
+Usage: r_MotionBlurGBufferVelocity [0/1]
+Default is 1 (enabled). 0 - disabled
+
+</pre></div></div>
+
+{anchor:AnchorRMOTIONBLURMAXVIEWDIST}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_MotionBlurMaxViewDist</b><br/>
+<pre>
+Sets motion blur max view distance for objects.
+Usage: r_MotionBlurMaxViewDist [0...1]
+Default is 16 meters
+</pre></div></div>
+
+{anchor:AnchorRMOTIONBLURQUALITY}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_MotionBlurQuality</b><br/>
+<pre>
+Set motion blur sample count.
+Usage: r_MotionBlurQuality [0/1]
+0 - low quality, 1 - medium quality, 2 - high quality
+
+</pre></div></div>
+
+{anchor:AnchorRMOTIONBLURSHUTTERSPEED}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_MotionBlurShutterSpeed</b><br/>
+<pre>
+Sets camera exposure time for motion blur as 1/x seconds.
+Default: 250 (1/250 of a second)
+</pre></div></div>
+
+{anchor:AnchorRMOTIONBLURTHRESHOLD}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_MotionBlurThreshold</b><br/>
+<pre>
+Object motion blur velocity threshold.
+Usage: r_MotionBlurThreshold (val)
+Default is 0.0001.  0 - disabled
+
+</pre></div></div>
+
+{anchor:AnchorRMOTIONVECTORS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_MotionVectors</b><br/>
+<pre>
+Enables generation of motion vectors for dynamic objects
+
+</pre></div></div>
+
+{anchor:AnchorRMOUSECONTROLLEREMULATION}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_MouseControllerEmulation</b><br/>
+<pre>
+Should the controller be used to emulate mouse input?
+</pre></div></div>
+
+{anchor:AnchorRMOUSECURSORSOFTWAREOFFSETX}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_MouseCursorSoftwareOffsetX</b><br/>
+<pre>
+X offset for the mouse cursor to render at (Software cursor only)
+</pre></div></div>
+
+{anchor:AnchorRMOUSECURSORSOFTWAREOFFSETY}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_MouseCursorSoftwareOffsetY</b><br/>
+<pre>
+Y offset for the mouse cursor to render at (Software cursor only)
+</pre></div></div>
+
+{anchor:AnchorRMOUSECURSORTEXTURE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_MouseCursorTexture</b><br/>
+<pre>
+Sets the image (dds file) to be displayed as the mouse cursor
+</pre></div></div>
+
+{anchor:AnchorRMOUSEUSESYSTEMCURSOR}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_MouseUseSystemCursor</b><br/>
+<pre>
+Should the application use the hardware mouse cursor?
+</pre></div></div>
+
+{anchor:AnchorRMULTIGPU}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_MultiGPU</b><br/>
+<pre>
+Toggles MGPU support. Should usually be set before startup.
+  0: force off
+  1: automatic detection (reliable with SLI, does not respect driver app profiles with Crossfire)
+
+</pre></div></div>
+
+{anchor:AnchorRMULTITHREADED}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_MultiThreaded</b><br/>
+<font color="#808080">REQUIRE_APP_RESTART</font></p>
+<pre>
+Enables dedicated render thread.
+  0: disabled
+  1: enabled
+  2: automatic detection
+</pre></div></div>
+
+{anchor:AnchorRMULTITHREADEDDRAWING}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_MultiThreadedDrawing</b><br/>
+<pre>
+Enables submission of render items in dedicated jobs.
+  0: disabled
+  N: use specified number of concurrent draw recording jobs
+ -1: automatically choose optimal number of recording jobs
+</pre></div></div>
+
+{anchor:AnchorRMULTITHREADEDDRAWINGMINJOBSIZE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_MultiThreadedDrawingMinJobSize</b><br/>
+<pre>
+Specifies threshold for creation of recording jobs.
+  0: no threshold
+  N: minimum number of render items per job
+
+</pre></div></div>
+
+{anchor:AnchorRNIGHTVISION}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_NightVision</b><br/>
+<pre>
+Toggles nightvision enabling.
+Usage: r_NightVision [0/1]
+Default is 2 (HDR). Set to 1 (older version - kept for backward compatibility)Set to 3 to enable debug mode (force enabling).Set to 0 to completely disable nightvision. 
+</pre></div></div>
+
+{anchor:AnchorRNIGHTVISIONBRIGHTLEVEL}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_NightVisionBrightLevel</b><br/>
+<pre>
+Set nightvision bloom brightlevel.
+
+</pre></div></div>
+
+{anchor:AnchorRNIGHTVISIONCAMMOVNOISEAMOUNT}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_NightVisionCamMovNoiseAmount</b><br/>
+<pre>
+Set nightvision noise amount based on camera movement.
+
+</pre></div></div>
+
+{anchor:AnchorRNIGHTVISIONCAMMOVNOISEBLENDSPEED}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_NightVisionCamMovNoiseBlendSpeed</b><br/>
+<pre>
+Set nightvision noise amount blend speed.
+
+</pre></div></div>
+
+{anchor:AnchorRNIGHTVISIONFINALMUL}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_NightVisionFinalMul</b><br/>
+<pre>
+Set nightvision final color multiplier for fine tunning.
+
+</pre></div></div>
+
+{anchor:AnchorRNIGHTVISIONSONARLIFETIME}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_NightVisionSonarLifetime</b><br/>
+<pre>
+Set nightvision sonar hints lifetime.
+
+</pre></div></div>
+
+{anchor:AnchorRNIGHTVISIONSONARMULTIPLIER}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_NightVisionSonarMultiplier</b><br/>
+<pre>
+Set nightvision sonar hints color multiplier.
+
+</pre></div></div>
+
+{anchor:AnchorRNIGHTVISIONSONARRADIUS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_NightVisionSonarRadius</b><br/>
+<pre>
+Set nightvision sonar hints radius.
+
+</pre></div></div>
+
+{anchor:AnchorRNODRAW}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_NoDraw</b><br/>
+<pre>
+Disable submitting of certain draw operations: 1-(Do not process render objects at all), 2-(Do not submit individual render objects), 3-(No DrawIndexed) 4-Disable entire GraphicsPipeline execution.
+</pre></div></div>
+
+{anchor:AnchorRNODRAWNEAR}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_NoDrawNear</b><br/>
+<pre>
+Disable drawing of near objects.
+Usage: r_NoDrawNear [0/1]
+Default is 0 (near objects are drawn).
+</pre></div></div>
+
+{anchor:AnchorRNOHWGAMMA}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_NoHWGamma</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Sets renderer to ignore hardware gamma correction.
+Usage: r_NoHWGamma [0/1/2]
+0 - allow hardware gamma correction
+1 - disable hardware gamma correction
+2 - disable hardware gamma correction in Editor
+
+</pre></div></div>
+
+{anchor:AnchorRNORMALSLENGTH}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_NormalsLength</b><br/>
+<pre>
+Sets the length of displayed vectors.
+r_NormalsLength 0.2
+Default is 0.2 (meters). Used with r_ShowTangents and r_ShowNormals.
+</pre></div></div>
+
+{anchor:AnchorROVERDRAWCOMPLEXITY}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_OverdrawComplexity</b><br/>
+<pre>
+Enables visualization of depth- and quad-overdraw complexity.
+Making the mode negative results in all evaluations taking ZPrePass into account.Usage: r_OverdrawComplexity [0/1/2/3/4]
+0: no overdraw shown (default)
+1: overdraw without any culling
+2: overdraw with depth culling (z-test)
+3: rejection rate with depth culling (z-test)
+4: overdraw without any culling, including quad-overdraw (dead lanes)
+5: overdraw with depth culling (z-test), including quad-overdraw (dead lanes)
+6: rejection rate with depth culling (z-test), including quad-overdraw (dead lanes)
+
+</pre></div></div>
+
+{anchor:AnchorROVERDRAWCOMPLEXITYBLUEPOINT}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_OverdrawComplexityBluePoint</b><br/>
+<pre>
+Specifies which integer count is anchored at dark blue (2,25,147). Default is 4.
+Usage: r_OverdrawComplexityBluePoint [n]
+
+</pre></div></div>
+
+{anchor:AnchorROVERDRAWCOMPLEXITYCOMPRESSION}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_OverdrawComplexityCompression</b><br/>
+<pre>
+Amount of compression applied after logarithmic mapping (linear divisor).
+Usage: r_OverdrawComplexityCompression [n]
+
+</pre></div></div>
+
+{anchor:AnchorROVERDRAWCOMPLEXITYSMOOTHNESS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_OverdrawComplexitySmoothness</b><br/>
+<pre>
+Smoothness of the logarithmic mapping of the counts (the value is the log-base).
+Smaller values produce a steeper mapping than larger values.
+Usage: r_OverdrawComplexitySmoothness [n]
+
+</pre></div></div>
+
+{anchor:AnchorROVERRIDEDXGIADAPTER}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_overrideDXGIAdapter</b><br/>
+<font color="#808080">REQUIRE_APP_RESTART</font></p>
+<pre>
+Specifies index of the preferred video adapter to be used for rendering (-1=off, loops until first suitable adapter is found).
+Use this to resolve which video card to use if more than one DX11 capable GPU is available in the system.
+</pre></div></div>
+
+{anchor:AnchorROVERRIDEREFRESHRATE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_overrideRefreshRate</b><br/>
+<font color="#808080">DUMPTODISK, RESTRICTEDMODE</font></p>
+<pre>
+Enforces specified refresh rate when running in fullscreen (0=off).
+</pre></div></div>
+
+{anchor:AnchorROVERRIDESCANLINEORDER}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_overrideScanlineOrder</b><br/>
+<font color="#808080">DUMPTODISK, RESTRICTEDMODE</font></p>
+<pre>
+Enforces specified scanline order when running in fullscreen.
+0=off,
+1=progressive,
+2=interlaced (upper field first),
+3=interlaced (lower field first)
+Usage: r_overrideScanlineOrder [0/1/2/3]
+</pre></div></div>
+
+{anchor:AnchorROVERSCANBORDERS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_OverscanBorders</b><br/>
+<pre>
+Changes the size of the overscan borders for the left/right and top/bottom
+of the screen for adjusting the title safe area. This is for logo placements
+and text printout to account for the TV overscan and is mostly needed for consoles.
+If only one value is specified, the overscan borders for left/right and top/bottom
+are set simultaneously, but you may also specify different percentages for left/right
+and top/bottom.
+Usage: r_OverscanBorders [0..25]
+       r_OverscanBorders [0..25] [0..25]
+Default is 0=off, >0 defines the size of the overscan borders for left/right
+or top/bottom as percentages of the whole screen size (e.g. 7.5).
+</pre></div></div>
+
+{anchor:AnchorROVERSCANBORDERSCALEX}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_OverscanBorderScaleX</b><br/>
+<pre>
+Sets the overscan border width scale
+Usage: r_OverscanBorderScaleX [0.0->0.25]
+</pre></div></div>
+
+{anchor:AnchorROVERSCANBORDERSCALEY}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_OverscanBorderScaleY</b><br/>
+<pre>
+Sets the overscan border height scale
+Usage: r_OverscanBorderScaleY [0.0->0.25]
+</pre></div></div>
+
+{anchor:AnchorROVERSCANBORDERSDRAWDEBUGVIEW}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_OverscanBordersDrawDebugView</b><br/>
+<font color="#808080">DUMPTODISK, RESTRICTEDMODE</font></p>
+<pre>
+Toggles drawing overscan borders.
+Usage: r_OverscanBordersDrawDebugView [0=off/1=show]
+</pre></div></div>
+
+{anchor:AnchorRPARTICLEMAXVERTICEPOOLSIZE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ParticleMaxVerticePoolSize</b><br/>
+<font color="#808080">REQUIRE_APP_RESTART</font></p>
+<pre>
+Max size of Particles' buffers
+</pre></div></div>
+
+{anchor:AnchorRPARTICLESAMOUNTGI}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ParticlesAmountGI</b><br/>
+<pre>
+Global illumination amount for particles without material.
+Usage: r_ParticlesAmountGI [n]
+</pre></div></div>
+
+{anchor:AnchorRPARTICLESDEBUG}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ParticlesDebug</b><br/>
+<pre>
+Particles debugging
+Usage: 
+0 disabled
+1 particles screen coverage (red = bad, blue = good)
+2 particles overdraw (white = really bad, red = bad, blue = good)
+</pre></div></div>
+
+{anchor:AnchorRPARTICLESHALFRES}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ParticlesHalfRes</b><br/>
+<pre>
+Enables (1) or forces (2) rendering of particles in a half-resolution buffer.
+Usage: r_ParticlesHalfRes [0/1/2]
+</pre></div></div>
+
+{anchor:AnchorRPARTICLESHALFRESAMOUNT}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ParticlesHalfResAmount</b><br/>
+<pre>
+Sets particle half-res buffer to half (0) or quarter (1) screen size.
+Usage: r_ParticlesHalfResForce [0/1]
+</pre></div></div>
+
+{anchor:AnchorRPARTICLESHALFRESBLENDMODE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ParticlesHalfResBlendMode</b><br/>
+<pre>
+Specifies which particles can be rendered in half resolution.
+Usage: r_ParticlesHalfResBlendMode [0=alpha / 1=additive]
+</pre></div></div>
+
+{anchor:AnchorRPARTICLESINSTANCEVERTICES}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ParticlesInstanceVertices</b><br/>
+<pre>
+Enable instanced-vertex rendering.
+Usage: r_ParticlesInstanceVertices [0/1]
+</pre></div></div>
+
+{anchor:AnchorRPARTICLESREFRACTION}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ParticlesRefraction</b><br/>
+<pre>
+Enables refractive particles.
+Usage: r_ParticlesRefraction [0/1]
+</pre></div></div>
+
+{anchor:AnchorRPARTICLESSOFTISEC}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ParticlesSoftIsec</b><br/>
+<pre>
+Enables particles soft intersections.
+Usage: r_ParticlesSoftIsec [0/1]
+</pre></div></div>
+
+{anchor:AnchorRPARTICLESTESSELLATION}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ParticlesTessellation</b><br/>
+<pre>
+Enables particle tessellation for higher quality lighting. (DX11 only)
+</pre></div></div>
+
+{anchor:AnchorRPARTICLESTESSELLATIONTRISIZE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ParticlesTessellationTriSize</b><br/>
+<pre>
+Sets particles tessellation triangle screen space size in pixels (DX11 only)
+</pre></div></div>
+
+{anchor:AnchorRPARTICLEVERTICEPOOLSIZE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ParticleVerticePoolSize</b><br/>
+<font color="#808080">REQUIRE_APP_RESTART</font></p>
+<pre>
+Initial size Particles' buffers
+</pre></div></div>
+
+{anchor:AnchorRPIPELINERESOURCEDISCARDAFTERFRAME}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_PipelineResourceDiscardAfterFrame</b><br/>
+<pre>
+0=Off,
+1=Allow for CharacterToolPipeline only,
+2=Allow for all graphics pipelines
+</pre></div></div>
+
+{anchor:AnchorRPOSTPROCESSEFFECTS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_PostProcessEffects</b><br/>
+<pre>
+Enables post processing special effects.
+Usage: r_PostProcessEffects [0/1/2]
+Default is 1 (enabled). 2 enables and displays active effects
+</pre></div></div>
+
+{anchor:AnchorRPOSTPROCESSFILTERS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_PostProcessFilters</b><br/>
+<pre>
+Enables post processing special effects filters.
+Usage: r_PostProcessEffectsFilters [0/1]
+Default is 1 (enabled). 0 disabled
+</pre></div></div>
+
+{anchor:AnchorRPOSTPROCESSGAMEFX}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_PostProcessGameFx</b><br/>
+<pre>
+Enables post processing special effects game fx.
+Usage: r_PostProcessEffectsGameFx [0/1]
+Default is 1 (enabled). 0 disabled
+</pre></div></div>
+
+{anchor:AnchorRPOSTPROCESSHUD3D}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_PostProcessHUD3D</b><br/>
+<pre>
+Toggles 3d hud post processing.
+Usage: r_PostProcessHUD3D [0/1]
+Default is 1 (post process hud enabled). 0 Disabled
+</pre></div></div>
+
+{anchor:AnchorRPOSTPROCESSHUD3DCACHE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_PostProcessHUD3DCache</b><br/>
+<pre>
+Enables 3d hud caching overframes.
+Usage: r_PostProcessHUD3DCache [0/1/2/3]
+Default is 0 (disabled). 1 Cache every 1 frame. 2 Every 2 frames. Etc
+</pre></div></div>
+
+{anchor:AnchorRPOSTPROCESSHUD3DDEBUGVIEW}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_PostProcessHUD3DDebugView</b><br/>
+<pre>
+Debug views for 3d hud post processing.
+Usage: CV_r_PostProcessHUD3DDebugView [0/1/2/3]
+Default is 0 (disabled). 1 Solid fill. 2 Wire frame. 3 Unwrap mesh onto flash texture
+</pre></div></div>
+
+{anchor:AnchorRPOSTPROCESSHUD3DGLOWAMOUNT}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_PostProcessHUD3DGlowAmount</b><br/>
+<pre>
+Controls 3D HUD 'Glow' Amount.
+Usage: r_PostProcessHUD3DGlowAmount [> 0.0]
+Default is 1.0f, higher = more glow
+</pre></div></div>
+
+{anchor:AnchorRPOSTPROCESSHUD3DSHADOWAMOUNT}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_PostProcessHUD3DShadowAmount</b><br/>
+<pre>
+Controls 3D HUD 'Shadow' Amount.
+Usage: r_PostProcessHUD3DShadowAmount [> 0.0]
+Default is 1.7f, higher = darker
+</pre></div></div>
+
+{anchor:AnchorRPOSTPROCESSHUD3DSTENCILCLEAR}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_PostProcessHUD3DStencilClear</b><br/>
+<pre>
+Enables stencil clears for flash masks when rendering HUD in 3D post process.
+Usage: r_PostProcessHUD3DNoStencilClear [0/1]
+Default is 1 (enabled), 0 disabled
+</pre></div></div>
+
+{anchor:AnchorRPOSTPROCESSNANOGLASSDEBUGVIEW}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_PostProcessNanoGlassDebugView</b><br/>
+<pre>
+Debug views for Nano Glass post processing.
+Usage: CV_r_PostProcessNanoGlassDebugView [0/1]
+Default is 0 (disabled). 1 Wire frame.
+</pre></div></div>
+
+{anchor:AnchorRPOSTPROCESSPARAMSBLENDING}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_PostProcessParamsBlending</b><br/>
+<pre>
+Enables post processing effects parameters smooth blending
+Usage: r_PostProcessEffectsParamsBlending [0/1]
+Default is 1 (enabled).
+</pre></div></div>
+
+{anchor:AnchorRPOSTPROCESSPARAMSBLENDINGTIMESCALE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_PostprocessParamsBlendingTimeScale</b><br/>
+<pre>
+Sets post processing effects parameters smooth blending time scale
+Usage: r_PostprocessParamsBlendingTimeScale [scale]
+Default is 12.0f.
+</pre></div></div>
+
+{anchor:AnchorRPOSTPROCESSRESET}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_PostProcessReset</b><br/>
+<pre>
+Enables post processing special effects reset.
+Usage: r_PostProcessEffectsReset [0/1]
+Default is 0 (disabled). 1 enabled
+</pre></div></div>
+
+{anchor:AnchorRPRECACHESHADERLIST}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_PrecacheShaderList</b><br/>
+{warning}TODO{warning}
+</div></div>
+
+{anchor:AnchorRPRINTMEMORYLEAKS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_PrintMemoryLeaks</b><br/>
+{warning}TODO{warning}
+</div></div>
+
+{anchor:AnchorRPROFILER}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_profiler</b><br/>
+<pre>
+Display render pipeline profiler.
+  0: Disabled
+  1: Basic overview
+  2: Detailed pass stats
+
+</pre></div></div>
+
+{anchor:AnchorRPROFILERSMOOTHINGWEIGHT}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_profilerSmoothingWeight</b><br/>
+<pre>
+Set how much the current time measurement weights into the previous one.
+  Single Exponential Smoothing -> (1-a)*oldVal + a*newVal
+  Range: [0.0, 1.0]
+</pre></div></div>
+
+{anchor:AnchorRPROFILERTARGETFPS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_profilerTargetFPS</b><br/>
+<pre>
+Target framerate for application.
+</pre></div></div>
+
+{anchor:AnchorRRAIN}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_Rain</b><br/>
+<pre>
+Enables rain rendering
+Usage: r_Rain [0/1/2]
+0 - disabled1 - enabled2 - enabled with rain occlusion
+</pre></div></div>
+
+{anchor:AnchorRRAINAMOUNT}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_RainAmount</b><br/>
+<pre>
+Sets rain amount
+Usage: r_RainAmount
+</pre></div></div>
+
+{anchor:AnchorRRAINDISTMULTIPLIER}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_RainDistMultiplier</b><br/>
+<pre>
+Rain layer distance from camera multiplier
+</pre></div></div>
+
+{anchor:AnchorRRAINDROPSEFFECT}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_RainDropsEffect</b><br/>
+<pre>
+Enable RainDrops effect.
+Usage: r_RainDropEffect [0/1/2]
+0: force off
+1: on (default)
+2: on (forced)
+</pre></div></div>
+
+{anchor:AnchorRRAINIGNORENEAREST}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_RainIgnoreNearest</b><br/>
+<pre>
+Disables rain wet/reflection layer for nearest objects
+Usage: r_RainIgnoreNearest [0/1]
+
+</pre></div></div>
+
+{anchor:AnchorRRAINMAXVIEWDIST}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_RainMaxViewDist</b><br/>
+<pre>
+Sets rain max view distance
+Usage: r_RainMaxViewDist
+</pre></div></div>
+
+{anchor:AnchorRRAINMAXVIEWDISTDEFERRED}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_RainMaxViewDist_Deferred</b><br/>
+<pre>
+Sets maximum view distance (in meters) for deferred rain reflection layer
+Usage: r_RainMaxViewDist_Deferred [n]
+</pre></div></div>
+
+{anchor:AnchorRRAINOCCLUDERSIZETRESHOLD}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_RainOccluderSizeTreshold</b><br/>
+<pre>
+Only objects bigger than this size will occlude rain
+</pre></div></div>
+
+{anchor:AnchorRRCAUTOINVOKE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_RC_AutoInvoke</b><br/>
+<pre>
+Enable calling the resource compiler (rc.exe) to compile assets at run-time if the date check
+shows that the destination is older or does not exist.
+Usage: r_RC_AutoInvoke 0 (default is 1)
+</pre></div></div>
+
+{anchor:AnchorRREFLECTIONS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_Reflections</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Toggles reflections.
+Usage: r_Reflections [0/1]
+Default is 1 (reflects).
+</pre></div></div>
+
+{anchor:AnchorRREFLECTIONSOFFSET}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ReflectionsOffset</b><br/>
+{warning}TODO{warning}
+</div></div>
+
+{anchor:AnchorRREFLECTIONSQUALITY}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ReflectionsQuality</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Toggles reflections quality.
+Usage: r_ReflectionsQuality [0/1/2/3]
+Default is 0 (terrain only), 1 (terrain + particles), 2 (terrain + particles + brushes), 3 (everything)
+</pre></div></div>
+
+{anchor:AnchorRREFLECTTEXTURESLOTS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ReflectTextureSlots</b><br/>
+<pre>
+Reflect texture slot information from shader
+</pre></div></div>
+
+{anchor:AnchorRREFRACTION}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_Refraction</b><br/>
+<pre>
+Enables refraction.
+Usage: r_Refraction [0/1]
+Default is 1 (on). Set to 0 to disable.
+</pre></div></div>
+
+{anchor:AnchorRREFRACTIONPARTIALRESOLVEMAXRESOLVECOUNT}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_RefractionPartialResolveMaxResolveCount</b><br/>
+<pre>
+Provides an upper limit on partial screen resolves per render-items list.
+(Unlimited if a non-positive integer is provided)
+</pre></div></div>
+
+{anchor:AnchorRREFRACTIONPARTIALRESOLVEMINIMALRESOLVEAREA}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_RefractionPartialResolveMinimalResolveArea</b><br/>
+<pre>
+Minimal resolve area, in pixels, required to inject a partial resolve (default: 0).
+</pre></div></div>
+
+{anchor:AnchorRREFRACTIONPARTIALRESOLVEMODE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_RefractionPartialResolveMode</b><br/>
+<pre>
+Specifies mode of operation of partial screen resolves before refraction
+Usage: r_RefractionPartialResolveMode [0/1/2]
+0: Static approach: Single resolve pass before transparent forward pass.
+1: Simple iterative approach: Resolve pass before every refractive render items that requires resolve.
+2: Topological sorting of overlaping resolve regions (default)
+</pre></div></div>
+
+{anchor:AnchorRREFRACTIONPARTIALRESOLVESDEBUG}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_RefractionPartialResolvesDebug</b><br/>
+<pre>
+Toggle refraction partial resolves debug display
+Usage: r_RefractionPartialResolvesDebug
+0: disable 
+1: Statistics 
+2: Bounding boxes 
+
+</pre></div></div>
+
+{anchor:AnchorRRELEASEALLRESOURCESONEXIT}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ReleaseAllResourcesOnExit</b><br/>
+{warning}TODO{warning}
+</div></div>
+
+{anchor:AnchorRRELOADSHADERS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ReloadShaders</b><br/>
+<pre>
+Reloads shaders.
+Usage: r_ReloadShaders [0/1]
+Default is 0. Set to 1 to reload shaders.
+</pre></div></div>
+
+{anchor:AnchorRRENDERMESHHASHGRIDUNITSIZE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_RenderMeshHashGridUnitSize</b><br/>
+<pre>
+Controls density of render mesh triangle indexing structures
+</pre></div></div>
+
+{anchor:AnchorRRENDERTARGETPOOLSIZE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_RenderTargetPoolSize</b><br/>
+<pre>
+Size of pool for render targets in MB.
+Default is 50(MB).
+</pre></div></div>
+
+{anchor:AnchorRREPROJECTONLYSTATICOBJECTS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ReprojectOnlyStaticObjects</b><br/>
+<pre>
+Forces a split in the zpass, to prevent moving object from beeing reprojected
+</pre></div></div>
+
+{anchor:AnchorRRESIZABLEWINDOW}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_resizableWindow</b><br/>
+<pre>
+Turn on resizable window borders. Changes are only applied after changing the window style once.
+</pre></div></div>
+
+{anchor:AnchorRSHADERCOMPILERDONTCACHE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ShaderCompilerDontCache</b><br/>
+<pre>
+Disables caching on server side.
+Usage: r_ShaderCompilerDontCache 0 #
+Default is 0
+</pre></div></div>
+
+{anchor:AnchorRSHADERCOMPILERFOLDERNAME}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ShaderCompilerFolderName</b><br/>
+<pre>
+Usage: r_ShaderCompilerFolderName foldername 
+Default is empty. This overwrites the default path of using the game directory name when storing shader caches.
+</pre></div></div>
+
+{anchor:AnchorRSHADERCOMPILERFOLDERSUFFIX}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ShaderCompilerFolderSuffix</b><br/>
+<pre>
+Usage: r_ShaderCompilerFolderSuffix suffix 
+Default is empty. Set to some other value to append this suffix to the sys_game_folder when compiling shaders
+</pre></div></div>
+
+{anchor:AnchorRSHADERCOMPILERPORT}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ShaderCompilerPort</b><br/>
+<pre>
+set user defined port of the shader compile server.
+Usage: r_ShaderCompilerPort 61453 #
+Default is 61453
+</pre></div></div>
+
+{anchor:AnchorRSHADERCOMPILERSERVER}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ShaderCompilerServer</b><br/>
+<pre>
+Usage: r_ShaderCompilerServer <ip;ip;ip;...> 
+Default is localhost 
+</pre></div></div>
+
+{anchor:AnchorRSHADEREMAILCCS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ShaderEmailCCs</b><br/>
+<pre>
+Adds optional CC addresses to shader error emails
+Default is empty 
+</pre></div></div>
+
+{anchor:AnchorRSHADEREMAILTAGS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ShaderEmailTags</b><br/>
+<pre>
+Adds optional tags to shader error emails e.g. own name or build run
+Usage: r_ShaderEmailTags "some set of tags or text" 
+Default is build version 
+</pre></div></div>
+
+{anchor:AnchorRSHADERSALLOWCOMPILATION}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ShadersAllowCompilation</b><br/>
+{warning}TODO{warning}
+</div></div>
+
+{anchor:AnchorRSHADERSASYNCACTIVATION}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ShadersAsyncActivation</b><br/>
+<pre>
+Enable asynchronous shader activation
+Usage: r_ShadersAsyncActivation [0/1]
+ 0 = off, (stalling) synchronous shaders activation
+ 1 = on, shaders are activated/streamed asynchronously
+
+</pre></div></div>
+
+{anchor:AnchorRSHADERSASYNCCOMPILING}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ShadersAsyncCompiling</b><br/>
+<pre>
+Enable asynchronous shader compiling
+Usage: r_ShadersAsyncCompiling [0/1/2/3]
+ 0 = off, (stalling) shaders compiling
+ 1 = on, shaders are compiled in parallel, missing shaders are rendered in yellow
+ 2 = on, shaders are compiled in parallel, missing shaders are not rendered
+ 3 = on, shaders are compiled in parallel in precache mode
+</pre></div></div>
+
+{anchor:AnchorRSHADERSASYNCMAXTHREADS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ShadersAsyncMaxThreads</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+{warning}TODO{warning}
+</div></div>
+
+{anchor:AnchorRSHADERSCACHECLEARONVERSIONCHANGE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_shadersCacheClearOnVersionChange</b><br/>
+<pre>
+0 off, 1 locally cached compiled shader folder is deleted if a new game version is detected.
+</pre></div></div>
+
+{anchor:AnchorRSHADERSCACHEDETERMINISTIC}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ShadersCacheDeterministic</b><br/>
+<pre>
+Ensures that 2 shaderCaches built from the same source are binary equal
+</pre></div></div>
+
+{anchor:AnchorRSHADERSCACHEPRECACHEALL}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ShadersCachePrecacheAll</b><br/>
+<pre>
+Precaches all possible combinations for every shader instance
+</pre></div></div>
+
+{anchor:AnchorRSHADERSCOMPILEAUTOACTIVATE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ShadersCompileAutoActivate</b><br/>
+<pre>
+Automatically reenable shader compilation if outdated shader is detected
+</pre></div></div>
+
+{anchor:AnchorRSHADERSCOMPILECOMPATIBLE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ShadersCompileCompatible</b><br/>
+{warning}TODO{warning}
+</div></div>
+
+{anchor:AnchorRSHADERSCOMPILESTRICT}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ShadersCompileStrict</b><br/>
+{warning}TODO{warning}
+</div></div>
+
+{anchor:AnchorRSHADERSDEBUG}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ShadersDebug</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Enable special logging when shaders become compiled
+Usage: r_ShadersDebug [0/1/2/3/4]
+ 1 = assembly into directory Main/{Game}/shaders/cache/d3d9
+ 2 = compiler input into directory Main/{Game}/testcg
+ 3 = compiler input with debug information (useful for PIX etc./{Game}/testcg_1pass
+ 4 = compiler input with debug information, but optimized shaders
+Default is 0 (off)
+</pre></div></div>
+
+{anchor:AnchorRSHADERSEDITING}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ShadersEditing</b><br/>
+<pre>
+Force all cvars to settings, which allow shader editing
+</pre></div></div>
+
+{anchor:AnchorRSHADERSEXPORT}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ShadersExport</b><br/>
+<pre>
+0 off, 1 allow shader export during shader cache generation - Currently unavailable.
+</pre></div></div>
+
+{anchor:AnchorRSHADERSIGNOREINCLUDESCHANGING}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ShadersIgnoreIncludesChanging</b><br/>
+{warning}TODO{warning}
+</div></div>
+
+{anchor:AnchorRSHADERSIMPORT}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ShadersImport</b><br/>
+<pre>
+0 off, 1 import and allow fallback to getBinShader, 2 import, no fallback if import fails (optimal).
+</pre></div></div>
+
+{anchor:AnchorRSHADERSLAZYUNLOAD}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ShadersLazyUnload</b><br/>
+{warning}TODO{warning}
+</div></div>
+
+{anchor:AnchorRSHADERSLOGCACHEMISSES}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ShadersLogCacheMisses</b><br/>
+<pre>
+Log all shader caches misses on HD (both level and global shader cache misses).
+0 = No logging to disk or TTY
+1 = Logging to disk only
+2 = Logging to disk and TTY (default)
+</pre></div></div>
+
+{anchor:AnchorRSHADERSPRECACHEALLLIGHTS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ShadersPrecacheAllLights</b><br/>
+{warning}TODO{warning}
+</div></div>
+
+{anchor:AnchorRSHADERSREMOTECOMPILER}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ShadersRemoteCompiler</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Enables remote shader compilation on dedicated machine
+</pre></div></div>
+
+{anchor:AnchorRSHADERSSUBMITREQUESTLINE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ShadersSubmitRequestline</b><br/>
+{warning}TODO{warning}
+</div></div>
+
+{anchor:AnchorRSHADERTARGET}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ShaderTarget</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Shader cache generation only CVar.Sets the shader generation target ( Orbis/Durango/D3D11/D3D12/Vulkan ).
+Specify in system.cfg like this: r_ShaderTarget = "D3D11"
+</pre></div></div>
+
+{anchor:AnchorRSHADOWCASTINGLIGHTSMAXCOUNT}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ShadowCastingLightsMaxCount</b><br/>
+<font color="#808080">REQUIRE_APP_RESTART</font></p>
+<pre>
+Maximum number of simultaneously visible shadow casting lights
+</pre></div></div>
+
+{anchor:AnchorRSHADOWGENDEPTHCLIP}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ShadowGenDepthClip</b><br/>
+<pre>
+0=disable shadow gen depth clipping, 1=enable shadow gen depth clipping
+</pre></div></div>
+
+{anchor:AnchorRSHADOWJITTERING}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ShadowJittering</b><br/>
+<pre>
+Shadow map jittering radius.
+In PC the only use of this cvar is to instantly see the effects of diferent jittering values,
+because any value set here will be overwritten by ToD animation (only in PC) as soon as ToD changes.
+Usage: r_ShadowJittering [0=off]
+</pre></div></div>
+
+{anchor:AnchorRSHADOWMAPSUPDATE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ShadowMapsUpdate</b><br/>
+<pre>
+0=disable shadow map updates, 1=enable shadow map updates
+</pre></div></div>
+
+{anchor:AnchorRSHADOWMASKSTENCILPREPASS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ShadowMaskStencilPrepass</b><br/>
+<pre>
+1=Run explicit stencil prepass for shadow mask generation (as opposed to merged stencil/sampling passes)
+</pre></div></div>
+
+{anchor:AnchorRSHADOWPOOLMAXFRAMES}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ShadowPoolMaxFrames</b><br/>
+<pre>
+Maximum number of frames a shadow can exist in the pool
+</pre></div></div>
+
+{anchor:AnchorRSHADOWPOOLMAXTIMESLICEDUPDATESPERFRAME}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ShadowPoolMaxTimeslicedUpdatesPerFrame</b><br/>
+<pre>
+Max number of time sliced shadow pool updates allowed per frame
+</pre></div></div>
+
+{anchor:AnchorRSHADOWSADAPTIONMIN}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ShadowsAdaptionMin</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+starting kernel size, to avoid blocky shadows.
+Usage: r_ShadowsAdaptionMin [0.0 for blocky - 1.0 for blury], 0.35 is default
+</pre></div></div>
+
+{anchor:AnchorRSHADOWSADAPTIONRANGECLAMP}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ShadowsAdaptionRangeClamp</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+maximum range between caster and reciever to take into account.
+Usage: r_ShadowsAdaptionRangeClamp [0.0 - 1.0], default 0.01
+</pre></div></div>
+
+{anchor:AnchorRSHADOWSADAPTIONSIZE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ShadowsAdaptionSize</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Select shadow map blurriness if r_ShadowsBias is activated.
+Usage: r_ShadowsAdaptoinSize [0 for none - 10 for rapidly changing]
+</pre></div></div>
+
+{anchor:AnchorRSHADOWSBIAS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ShadowsBias</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Select shadow map blurriness if r_ShadowsBias is activated.
+Usage: r_ShadowsBias [0.1 - 16]
+</pre></div></div>
+
+{anchor:AnchorRSHADOWSCACHE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ShadowsCache</b><br/>
+<pre>
+Replace all sun cascades above cvar value with cached (static) shadow map:
+0=no cached shadows,
+1=replace first cascade and up
+2=replace second cascade and up,...
+</pre></div></div>
+
+{anchor:AnchorRSHADOWSCACHEFORMAT}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ShadowsCacheFormat</b><br/>
+<pre>
+0=use D32 texture format for shadow cache
+1=use D16 texture format for shadow cache
+
+</pre></div></div>
+
+{anchor:AnchorRSHADOWSCACHERESOLUTIONS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ShadowsCacheResolutions</b><br/>
+<pre>
+Shadow cache resolution per cascade.
+
+</pre></div></div>
+
+{anchor:AnchorRSHADOWSGRIDALIGNED}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ShadowsGridAligned</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Selects algorithm to use for shadow mask generation:
+0 - Disable shadows snapping
+1 - Enable shadows snapping
+</pre></div></div>
+
+{anchor:AnchorRSHADOWSLOCALLIGHTSLINEARIZEDEPTH}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ShadowsLocalLightsLinearizeDepth</b><br/>
+<pre>
+Usage: e_ShadowsLocalLightsLinearizeDepth [0-1]
+Changes how depth by local lights will be output for shadow mapping
+0=output non-linear depth
+1=output linear depth (default)
+
+</pre></div></div>
+
+{anchor:AnchorRSHADOWSMASK}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ShadowsMask</b><br/>
+<pre>
+Controls screen space calculation of shadow contribution0=off
+1=all shadow casting lights
+2=sun only
+3=point lights only
+Usage: r_ShadowsMask [0/1/2/3]
+</pre></div></div>
+
+{anchor:AnchorRSHADOWSMASKRESOLUTION}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ShadowsMaskResolution</b><br/>
+<pre>
+0=per pixel shadow mask
+1=horizontal half resolution shadow mask
+2=horizontal and vertical half resolution shadow mask
+Usage: r_ShadowsMaskResolution [0/1/2]
+</pre></div></div>
+
+{anchor:AnchorRSHADOWSNEARESTMAPRESOLUTION}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ShadowsNearestMapResolution</b><br/>
+<font color="#808080">REQUIRE_APP_RESTART</font></p>
+<pre>
+Nearest shadow map resolution. Default: 4096
+</pre></div></div>
+
+{anchor:AnchorRSHADOWSPARTICLEANIMJITTERAMOUNT}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ShadowsParticleAnimJitterAmount</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Amount of animated jittering for particles shadows.
+Usage: r_ShadowsParticleJitterAmount [x], 1. is default
+</pre></div></div>
+
+{anchor:AnchorRSHADOWSPARTICLEJITTERAMOUNT}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ShadowsParticleJitterAmount</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Amount of jittering for particles shadows.
+Usage: r_ShadowsParticleJitterAmount [x], 0.5 is default
+</pre></div></div>
+
+{anchor:AnchorRSHADOWSPARTICLEKERNELSIZE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ShadowsParticleKernelSize</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Blur kernel size for particles shadows.
+Usage: r_ShadowsParticleKernelSize [0.0 hard edge - x for blur], 1. is default
+</pre></div></div>
+
+{anchor:AnchorRSHADOWSPARTICLENORMALEFFECT}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ShadowsParticleNormalEffect</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Shadow taps on particles affected by normal and intensity (breaks lines and uniformity of shadows).
+Usage: r_ShadowsParticleNormalEffect [x], 1. is default
+</pre></div></div>
+
+{anchor:AnchorRSHADOWSPCFILTERING}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ShadowsPCFiltering</b><br/>
+<pre>
+1=use PCF for shadows
+Usage: r_ShadowsPCFiltering [0/1]
+</pre></div></div>
+
+{anchor:AnchorRSHADOWSSCREENSPACE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ShadowsScreenSpace</b><br/>
+<pre>
+Include screen space tracing into shadow computations
+Helps reducing artifacts caused by limited shadow map resolution and biasing
+</pre></div></div>
+
+{anchor:AnchorRSHADOWSSCREENSPACELENGTH}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ShadowsScreenSpaceLength</b><br/>
+<pre>
+Controls the tracing length of Screen Space Shadows
+</pre></div></div>
+
+{anchor:AnchorRSHADOWTEXFORMAT}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ShadowTexFormat</b><br/>
+<pre>
+0=use D32 texture format for depth map
+1=use D16 texture format for depth map
+2=use D24S8 texture format for depth map
+Usage: r_ShadowTexFormat [0-2]
+</pre></div></div>
+
+{anchor:AnchorRSHARPENING}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_Sharpening</b><br/>
+<pre>
+Image sharpening amount
+Usage: r_Sharpening [Value]
+</pre></div></div>
+
+{anchor:AnchorRSHOWDYNTEXTURES}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ShowDynTextures</b><br/>
+<pre>
+Display a dyn. textures, filtered by r_ShowDynTexturesFilter
+Usage: r_ShowDynTextures 0/1/2
+Default is 0. Set to 1 to show all dynamic textures or 2 to display only the ones used in this frame
+Textures are sorted by memory usage
+</pre></div></div>
+
+{anchor:AnchorRSHOWDYNTEXTURESFILTER}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ShowDynTexturesFilter</b><br/>
+<pre>
+Usage: r_ShowDynTexturesFilter *end
+Usage: r_ShowDynTexturesFilter *mid*
+Usage: r_ShowDynTexturesFilter start*
+Default is *. Set to 'pattern' to show only specific textures (activate r_ShowDynTextures)
+</pre></div></div>
+
+{anchor:AnchorRSHOWDYNTEXTURESMAXCOUNT}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ShowDynTexturesMaxCount</b><br/>
+<pre>
+Allows to adjust number of textures shown on the screen
+Usage: r_ShowDynTexturesMaxCount [1...36]
+Default is 36
+</pre></div></div>
+
+{anchor:AnchorRSHOWLIGHTBOUNDS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ShowLightBounds</b><br/>
+<pre>
+Display light bounds - for debug purpose
+Usage: r_ShowLightBounds [0=off/1=on]
+</pre></div></div>
+
+{anchor:AnchorRSHOWLINES}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ShowLines</b><br/>
+<pre>
+Toggles visibility of wireframe overlay.
+Usage: r_ShowLines [0/1]
+Default is 0 (off).
+</pre></div></div>
+
+{anchor:AnchorRSHOWNORMALS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ShowNormals</b><br/>
+<pre>
+Toggles visibility of normal vectors.
+Usage: r_ShowNormals [0/1]Default is 0 (off).
+</pre></div></div>
+
+{anchor:AnchorRSHOWRENDERTARGET}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ShowRenderTarget</b><br/>
+<pre>
+Displays render targets - for debug purpose
+[Usage]
+r_ShowRenderTarget -l : list all available render targets
+r_ShowRenderTarget -l hdr : list all available render targets whose name contain 'hdr'
+r_ShowRenderTarget -nf zpass : show any render targets whose name contain 'zpass' with no filtering in 2x2(default) table
+r_ShowRenderTarget -c:3 pass : show any render targets whose name contain 'pass' in 3x3 table
+r_ShowRenderTarget z hdr : show any render targets whose name contain either 'z' or 'hdr'
+r_ShowRenderTarget scene:rg scene:b : show any render targets whose name contain 'scene' first with red-green channels only and then with a blue channel only
+r_ShowRenderTarget scenetarget:rgba:2 : show any render targets whose name contain 'scenetarget' with all channels multiplied by 2
+r_ShowRenderTarget scene:b hdr:a : show any render targets whose name contain 'scene' with a blue channel only and ones whose name contain 'hdr' with an alpha channel only
+r_ShowRenderTarget -e $ztarget : show a render target whose name exactly matches '$ztarget'
+r_ShowRenderTarget -s scene : separately shows each channel of any 'scene' render targets
+r_ShowRenderTarget -k scene : shows any 'scene' render targets with RGBK decoding
+r_ShowRenderTarget -a scene : shows any 'scene' render targets with 101110/8888 aliasingr_ShowRenderTarget -m:2 scene : shows mip map level 2 of 'scene' render targetsr_ShowRenderTarget -s:3 scene : shows array slice 3 of 'scene' render targets
+</pre></div></div>
+
+{anchor:AnchorRSHOWTANGENTS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ShowTangents</b><br/>
+<pre>
+Toggles visibility of three tangent space vectors.
+Usage: r_ShowTangents [0/1]
+Default is 0 (off).
+</pre></div></div>
+
+{anchor:AnchorRSHOWTEXTURE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ShowTexture</b><br/>
+<pre>
+Displays loaded texture - for debug purpose
+
+</pre></div></div>
+
+{anchor:AnchorRSHOWTIMEGRAPH}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ShowTimeGraph</b><br/>
+<pre>
+Configures graphic display of frame-times.
+Usage: r_ShowTimeGraph [0/1/2]
+	1: Graph displayed as points.	2: Graph displayed as lines.Default is 0 (off).
+</pre></div></div>
+
+{anchor:AnchorRSHOWVIDEOMEMORYSTATS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ShowVideoMemoryStats</b><br/>
+{warning}TODO{warning}
+</div></div>
+
+{anchor:AnchorRSILHOUETTEPOM}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_SilhouettePOM</b><br/>
+<pre>
+Enables use of silhouette parallax occlusion mapping.
+Usage: r_SilhouettePOM [0/1]
+</pre></div></div>
+
+{anchor:AnchorRSKIPALPHATESTED}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_SkipAlphaTested</b><br/>
+<pre>
+Disables rendering of alpha-tested objects.
+
+</pre></div></div>
+
+{anchor:AnchorRSNOW}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_Snow</b><br/>
+<pre>
+Enables snow rendering
+Usage: r_Snow [0/1/2]
+0 - disabled
+1 - enabled
+2 - enabled with snow occlusion
+</pre></div></div>
+
+{anchor:AnchorRSNOWDISPLACEMENT}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_SnowDisplacement</b><br/>
+<pre>
+Enables displacement for snow accumulation
+Usage: r_SnowDisplacement [0/1]
+0 - disabled
+1 - enabled
+</pre></div></div>
+
+{anchor:AnchorRSNOWFLAKECLUSTERS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_SnowFlakeClusters</b><br/>
+<pre>
+Number of snow flake clusters.
+Usage: r_SnowFlakeClusters [n]
+</pre></div></div>
+
+{anchor:AnchorRSNOWHALFRES}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_SnowHalfRes</b><br/>
+<pre>
+When enabled, snow renders at half resolution to conserve fill rate.
+Usage: r_SnowHalfRes [0/1]
+0 - disabled
+1 - enabled
+
+</pre></div></div>
+
+{anchor:AnchorRSONARVISION}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_SonarVision</b><br/>
+<pre>
+Toggles sonar vision enabling.
+Usage: r_SonarVision [0/1]
+Default is 1 (on). Set to 2 to enable debug mode (force enabling). Set to 0 to completely disable sonar vision modes.
+</pre></div></div>
+
+{anchor:AnchorRSSDO}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ssdo</b><br/>
+<pre>
+Screen Space Directional Occlusion [0/1]
+
+</pre></div></div>
+
+{anchor:AnchorRSSDOAMOUNTAMBIENT}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ssdoAmountAmbient</b><br/>
+<pre>
+Strength of occlusion applied to probe irradiance
+</pre></div></div>
+
+{anchor:AnchorRSSDOAMOUNTDIRECT}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ssdoAmountDirect</b><br/>
+<pre>
+Strength of occlusion applied to light sources
+</pre></div></div>
+
+{anchor:AnchorRSSDOAMOUNTREFLECTION}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ssdoAmountReflection</b><br/>
+<pre>
+Strength of occlusion applied to probe specular
+</pre></div></div>
+
+{anchor:AnchorRSSDOCOLORBLEEDING}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ssdoColorBleeding</b><br/>
+<pre>
+Enables AO color bleeding to avoid overly dark occlusion on bright surfaces (requires tiled deferred shading)
+Usage: r_ssdoColorBleeding [0/1]
+
+</pre></div></div>
+
+{anchor:AnchorRSSDOHALFRES}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ssdoHalfRes</b><br/>
+<pre>
+Apply SSDO bandwidth optimizations
+0 - Full resolution (not recommended)
+1 - Use lower resolution depth
+2 - Low res depth except for small camera FOVs to avoid artifacts
+3 - Half resolution output
+</pre></div></div>
+
+{anchor:AnchorRSSDORADIUS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ssdoRadius</b><br/>
+<pre>
+SSDO radius
+</pre></div></div>
+
+{anchor:AnchorRSSDORADIUSMAX}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ssdoRadiusMax</b><br/>
+<pre>
+Max clamped SSDO radius
+</pre></div></div>
+
+{anchor:AnchorRSSDORADIUSMIN}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ssdoRadiusMin</b><br/>
+<pre>
+Min clamped SSDO radius
+</pre></div></div>
+
+{anchor:AnchorRSSREFLDISTANCE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_SSReflDistance</b><br/>
+<pre>
+Maximum distance of SS raytrace in relation to far-plane.
+Usage: r_SSReflDistance [0...1]
+Default is 0.25, which is about 500m (further away content is fetched from cube-maps)
+</pre></div></div>
+
+{anchor:AnchorRSSREFLECTIONS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_SSReflections</b><br/>
+<pre>
+Glossy screen space reflections [0/1]
+
+</pre></div></div>
+
+{anchor:AnchorRSSREFLHALFRES}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_SSReflHalfRes</b><br/>
+<pre>
+Toggles rendering reflections in half resolution
+
+</pre></div></div>
+
+{anchor:AnchorRSSREFLSAMPLES}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_SSReflSamples</b><br/>
+<pre>
+Maximum number of samples taken within allowed distance, in addition to 4 always taken samples.
+Usage: r_SSReflSamples [0...inf]
+Default is 4+28, which is about 1 sample every 15m (with default distance of 500m)
+</pre></div></div>
+
+{anchor:AnchorRSTATS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_Stats</b><br/>
+<pre>
+Toggles render statistics.
+0=disabled,
+1=global render stats,
+2=print shaders for selected object,
+3=CPU times of render passes and video memory usage,
+4=CPU times of render passes,
+5=Occlusion query calls (calls to mfDraw/mfReadResult_Now/mfReadResult_Try),
+6=display per-instance drawcall count,
+8=Info about instanced DIPs,
+13=print info about cleared RT's,
+Usage: r_Stats [0/1/n]
+</pre></div></div>
+
+{anchor:AnchorRSTATSMINDRAWCALLS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_statsMinDrawCalls</b><br/>
+<pre>
+Minimum drawcall amount to display for use with r_Stats 6
+</pre></div></div>
+
+{anchor:AnchorRSTATSSHADERLIST}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_StatsShaderList</b><br/>
+{warning}TODO{warning}
+</div></div>
+
+{anchor:AnchorRSTENCILBITS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_StencilBits</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Sets the stencil precision, in bits per pixel. Default is 8.
+
+</pre></div></div>
+
+{anchor:AnchorRSTEREODEVICE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_StereoDevice</b><br/>
+<font color="#808080">DUMPTODISK, REQUIRE_APP_RESTART</font></p>
+<pre>
+Sets stereo device (only possible before app start)
+Usage: r_StereoDevice [0/1/2/3/4]
+0: No stereo support (default)
+1: Frame compatible formats (side-by-side, interlaced, anaglyph)
+2: Stereo driver (PC only, NVidia or AMD)
+100: Auto-detect device for platform
+</pre></div></div>
+
+{anchor:AnchorRSTEREOENABLEMGPU}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_StereoEnableMgpu</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Sets support for multi GPU stereo rendering.
+Usage: r_StereoEnableMgpu [0=disabled/else=enabled]
+0: Disable multi-GPU for dual rendering
+ 1: Enable multi-GPU for dual rendering
+-1: Enable multi-GPU for dual rendering, but run on only one GPU (simulation)
+
+</pre></div></div>
+
+{anchor:AnchorRSTEREOEYEDIST}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_StereoEyeDist</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+[For 3D TV] Maximum separation between stereo images in percentage of the screen.
+</pre></div></div>
+
+{anchor:AnchorRSTEREOFLIPEYES}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_StereoFlipEyes</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Flip eyes in stereo mode.
+Usage: r_StereoFlipEyes [0=off/1=on]
+0: don't flip
+1: flip
+
+</pre></div></div>
+
+{anchor:AnchorRSTEREOGAMMAADJUSTMENT}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_StereoGammaAdjustment</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Additional adjustment to the graphics card gamma correction when Stereo is enabled.
+Usage: r_StereoGammaAdjustment [offset]0: off
+</pre></div></div>
+
+{anchor:AnchorRSTEREOHUDSCREENDIST}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_StereoHudScreenDist</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Distance to plane where hud stereo parallax converges to zero.
+If not zero, HUD needs to be rendered two times.
+</pre></div></div>
+
+{anchor:AnchorRSTEREOMIRRORPROJECTION}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_stereoMirrorProjection</b><br/>
+<pre>
+Enables mirroring of MRS or LMS projection for the right eye
+Usage: r_LensMatchedRendering [0/1]
+Default is 1 (enabled).
+</pre></div></div>
+
+{anchor:AnchorRSTEREOMODE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_StereoMode</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Sets stereo rendering mode.
+Usage: r_StereoMode [0=off/1/2]
+1: Dual rendering
+2: Post Stereo
+3: Menu mode: Flash rendered twice, once to social screen and once to HMD
+</pre></div></div>
+
+{anchor:AnchorRSTEREONEARGEOSCALE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_StereoNearGeoScale</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Scale for near geometry (weapon) that gets pushed into the screen
+</pre></div></div>
+
+{anchor:AnchorRSTEREOOUTPUT}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_StereoOutput</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Sets stereo output. Output depends on the stereo monitor
+Usage: r_StereoOutput [0=off/1/2/3/4/5/6/...]
+0: Standard
+1: Side by Side Squeezed
+2: Checkerboard
+3: Above and Below (not supported)
+4: Side by Side
+5: Line by Line (Interlaced)
+6: Anaglyph
+7: VR Device
+
+</pre></div></div>
+
+{anchor:AnchorRSTEREOSCALECOEFFICIENT}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_stereoScaleCoefficient</b><br/>
+<pre>
+Multiplier which influences the perceived scale of the world in VR (1.f = no effect, 0.25 = you are about 1/4th the size).
+</pre></div></div>
+
+{anchor:AnchorRSTEREOSCREENDIST}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_StereoScreenDist</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Distance to plane where stereo parallax converges to zero.
+</pre></div></div>
+
+{anchor:AnchorRSTEREOSTRENGTH}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_StereoStrength</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Multiplier which influences the strength of the stereo effect.
+</pre></div></div>
+
+{anchor:AnchorRSUNSHAFTS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_sunshafts</b><br/>
+<pre>
+Enables sun shafts.
+Usage: r_sunshafts [0/1]
+Default is 1 (on). Set to 0 to disable.
+</pre></div></div>
+
+{anchor:AnchorRSUPERSAMPLING}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_Supersampling</b><br/>
+<pre>
+Use supersampled antialiasing(1 - 1x1 no SSAA, 2 - 2x2, 3 - 3x3 ...)
+</pre></div></div>
+
+{anchor:AnchorRSUPERSAMPLINGFILTER}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_SupersamplingFilter</b><br/>
+<pre>
+Filter method to use when resolving supersampled output
+0 - Box filter
+1 - Tent filter
+2 - Gaussian filter
+3 - Lanczos filter
+</pre></div></div>
+
+{anchor:AnchorRSYNCTOFRAMEFENCE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_SyncToFrameFence</b><br/>
+<pre>
+Stall the render thread until GPU finished processing previous frame
+</pre></div></div>
+
+{anchor:AnchorRTESSELLATIONDEBUG}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_TessellationDebug</b><br/>
+<pre>
+1 - Factor visualizing.
+Default is 0
+</pre></div></div>
+
+{anchor:AnchorRTESSELLATIONTRIANGLESIZE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_TessellationTriangleSize</b><br/>
+<pre>
+Desired triangle size for screen-space tessellation.
+Default is 10.
+</pre></div></div>
+
+{anchor:AnchorRTEXBINDMODE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_TexBindMode</b><br/>
+<pre>
+Enable texture overrides.
+Usage: r_TexBindMode [0/1/2/4/5/6/7/8/9/10/11]
+	1 - Force gray non-font maps
+	5 - Force flat normal maps
+	6 - Force white diffuse maps
+	7 - Force diffuse maps to use mipmapdebug texture
+	8 - Colour code diffuse maps to show minimum uploaded mip [0:green,1:cyan,2:blue,3:purple,4:magenta,5:yellow,6:orange,7:red,higher:white]
+	9 - Colour code diffuse maps to show textures streaming in in green and out in red
+	10 - Colour code diffuse maps that have requested a lower mip than the lowest available [-3: red, -2: yellow, -1: green]
+	11 - Force white diffuse map and flat normal map
+	12 - Visualise textures that have more or less mips in memory than needed
+Default is 0 (disabled).
+</pre></div></div>
+
+{anchor:AnchorRTEXELSPERMETER}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_TexelsPerMeter</b><br/>
+<pre>
+Enables visualization of the color coded "texels per meter" ratio for objects in view.
+The checkerboard pattern displayed represents the mapping of the assigned diffuse
+texture onto the object's uv space. One block in the pattern represents 8x8 texels.
+Usage: r_TexelsPerMeter [n] (where n is the desired number of texels per meter; 0 = off)
+</pre></div></div>
+
+{anchor:AnchorRTEXLOG}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_TexLog</b><br/>
+<pre>
+Configures texture information logging.
+Usage:	r_TexLog #
+where # represents:
+	0: Texture logging off
+	1: Texture information logged to screen
+	2: All loaded textures logged to 'UsedTextures.txt'
+	3: Missing textures logged to 'MissingTextures.txt
+</pre></div></div>
+
+{anchor:AnchorRTEXMAXANISOTROPY}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_TexMaxAnisotropy</b><br/>
+<font color="#808080">REQUIRE_LEVEL_RELOAD</font></p>
+<pre>
+Specifies the maximum level allowed for anisotropic texture filtering.
+</pre></div></div>
+
+{anchor:AnchorRTEXMINANISOTROPY}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_TexMinAnisotropy</b><br/>
+<font color="#808080">REQUIRE_LEVEL_RELOAD</font></p>
+<pre>
+Specifies the minimum level allowed for anisotropic texture filtering.
+0(default) means abiding by the filtering setting in each material, except possibly being capped by r_TexMaxAnisotropy.
+</pre></div></div>
+
+{anchor:AnchorRTEXNOANISOALPHATEST}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_TexNoAnisoAlphaTest</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Disables anisotropic filtering on alpha-tested geometry like vegetation.
+
+</pre></div></div>
+
+{anchor:AnchorRTEXNOLOAD}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_TexNoLoad</b><br/>
+<pre>
+Disables loading of textures.
+Usage:	r_TexNoLoad [0/1]
+When 1 texture loading is disabled.
+</pre></div></div>
+
+{anchor:AnchorRTEXPOSTPONELOADING}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_TexPostponeLoading</b><br/>
+{warning}TODO{warning}
+</div></div>
+
+{anchor:AnchorRTEXPREALLOCATEATLASES}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_TexPreallocateAtlases</b><br/>
+{warning}TODO{warning}
+</div></div>
+
+{anchor:AnchorRTEXTURECOMPILING}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_TextureCompiling</b><br/>
+<pre>
+Enables Run-time compilation and subsequent injection of changed textures from disk during editing.
+Usage: r_TextureCompiling [0/1]
+Default is 1 (on). Changes are tracked and passed through to the rendering.
+Compilation can also be muted by the r_RC_AutoInvoke config.
+</pre></div></div>
+
+{anchor:AnchorRTEXTURECOMPILINGINDICATOR}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_TextureCompilingIndicator</b><br/>
+<pre>
+Replaces the textures which are currently compiled by a violet indicator-texture.
+Usage: r_TextureCompilingIndicator [-1/0/1]
+Default is 0 (off). Textures are silently replaced by their updated versions without any indication.
+Negative values will also stop show indicators for compilation errors.
+Positive values will show indicators whenever a texture is subject to imminent changes.
+
+</pre></div></div>
+
+{anchor:AnchorRTEXTURELODDISTANCERATIO}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_TextureLodDistanceRatio</b><br/>
+<pre>
+Controls dynamic LOD system for textures used in materials.
+Usage: r_TextureLodDistanceRatio [-1, 0 and bigger]
+Default is -1 (completely off). Value 0 will set full LOD to all textures used in frame.
+Values bigger than 0 will activate texture LOD selection depending on distance to the objects.
+</pre></div></div>
+
+{anchor:AnchorRTEXTURESSTREAMING}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_TexturesStreaming</b><br/>
+<font color="#808080">REQUIRE_APP_RESTART</font></p>
+<pre>
+Enables direct streaming of textures from disk during game.
+Usage: r_TexturesStreaming [0/1/2]
+Default is 0 (off). All textures save in native format with mips in a
+cache file. Textures are then loaded into texture memory from the cache.
+1 - stream only mesh/material textures on-demand
+2 - stream also cube textures on-demand
+</pre></div></div>
+
+{anchor:AnchorRTEXTURESSTREAMINGDEBUG}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_TexturesStreamingDebug</b><br/>
+<pre>
+Enables textures streaming debug mode. (Log uploads and remove unnecessary mip levels)
+Usage: r_TexturesStreamingDebug [0/1/2]
+Default is 0 (off).
+1 - texture streaming log.
+2 - Show textures hit-parade based on streaming priorities
+3 - Show textures hit-parade based on the memory consumed
+</pre></div></div>
+
+{anchor:AnchorRTEXTURESSTREAMINGDEBUGDUMPINTOLOG}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_TexturesStreamingDebugDumpIntoLog</b><br/>
+<pre>
+Dump content of current texture streaming debug screen into log
+</pre></div></div>
+
+{anchor:AnchorRTEXTURESSTREAMINGDEBUGFILTER}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_TexturesStreamingDebugFilter</b><br/>
+<pre>
+Filters displayed textures by name in texture streaming debug mode
+
+</pre></div></div>
+
+{anchor:AnchorRTEXTURESSTREAMINGDEBUGMINMIP}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_TexturesStreamingDebugMinMip</b><br/>
+<pre>
+Filters displayed textures by loaded mip in texture streaming debug mode
+</pre></div></div>
+
+{anchor:AnchorRTEXTURESSTREAMINGDEBUGMINSIZE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_TexturesStreamingDebugMinSize</b><br/>
+<pre>
+Filters displayed textures by size in texture streaming debug mode
+</pre></div></div>
+
+{anchor:AnchorRTEXTURESSTREAMINGDEFERRED}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_texturesstreamingDeferred</b><br/>
+<pre>
+When enabled textures will be uploaded through a deferred context.
+
+</pre></div></div>
+
+{anchor:AnchorRTEXTURESSTREAMINGDISABLENOSTREAMDURINGLOAD}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_TexturesStreamingDisableNoStreamDuringLoad</b><br/>
+<pre>
+Load time optimisation. When enabled, textures flagged as non-streaming will still be streamed during level load, but will have a high priority stream request added in RT_Precache. Once streamed in, the texture will remain resident
+
+</pre></div></div>
+
+{anchor:AnchorRTEXTURESSTREAMINGJOBUPDATE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_texturesstreamingJobUpdate</b><br/>
+<pre>
+Enable texture streaming update job
+</pre></div></div>
+
+{anchor:AnchorRTEXTURESSTREAMINGLOWESTPREFETCHBIAS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_TexturesStreamingLowestPrefetchBias</b><br/>
+<pre>
+Clamping texture prefetch to at most fetch this many more mips than requested if there's free pool memory.
+Usage: r_TexturesStreamingLowestPrefetchBias [-0...-inf]
+Default is 0 (don't prefetch).
+</pre></div></div>
+
+{anchor:AnchorRTEXTURESSTREAMINGMAXREQUESTEDJOBS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_TexturesStreamingMaxRequestedJobs</b><br/>
+<pre>
+Maximum number of tasks submitted to streaming system.
+Usage: r_TexturesStreamingMaxRequestedJobs [jobs number]
+Default is 32 jobs
+</pre></div></div>
+
+{anchor:AnchorRTEXTURESSTREAMINGMAXREQUESTEDMB}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_TexturesStreamingMaxRequestedMB</b><br/>
+<pre>
+Maximum amount of texture data requested from streaming system per frame in MB.
+Usage: r_TexturesStreamingMaxRequestedMB [size]
+Default is 2.0(MB)
+</pre></div></div>
+
+{anchor:AnchorRTEXTURESSTREAMINGMAXUPDATERATE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_TexturesStreamingMaxUpdateRate</b><br/>
+<pre>
+Clamping texture stream in to at most fetch this many mips at the same time.
+Usage: r_TexturesStreamingMaxUpdateRate [1...inf]
+Default is 1 (stream in at most 1 mip per frame per texture).
+</pre></div></div>
+
+{anchor:AnchorRTEXTURESSTREAMINGMINREADSIZEKB}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_TexturesStreamingMinReadSizeKB</b><br/>
+<pre>
+Minimal streaming request size in KB.
+Usage: r_TexturesStreamingMinReadSizeKB [size]
+Default is 64KiBi
+</pre></div></div>
+
+{anchor:AnchorRTEXTURESSTREAMINGMINUSABLEMIPS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_texturesstreamingMinUsableMips</b><br/>
+<pre>
+Minimum number of mips a texture should be able to use after applying r_texturesstreamingSkipMips.
+
+</pre></div></div>
+
+{anchor:AnchorRTEXTURESSTREAMINGMIPBIAS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_TexturesStreamingMipBias</b><br/>
+<pre>
+Controls how texture LOD depends from distance to the objects.
+Increasing this value will reduce amount of memory required for textures.
+Usage: r_TexturesStreamingMipBias [-4..0..4]
+Default is 0.
+</pre></div></div>
+
+{anchor:AnchorRTEXTURESSTREAMINGMIPCLAMPDVD}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_TexturesStreamingMipClampDVD</b><br/>
+<pre>
+Clamp the texture mip level to certain value when streaming from DVD. 1 will never allow highest mips to be loaded for example.
+Usage: r_TexturesStreamingMipClampDVD [0..4]
+Default is 1.
+</pre></div></div>
+
+{anchor:AnchorRTEXTURESSTREAMINGMIPFADING}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_TexturesStreamingMipFading</b><br/>
+<pre>
+Controls how the new texture MIP appears after being streamed in.
+This variable influences only a visual quality of appearing texture details.
+Usage: r_TexturesStreamingMipFading [0/1...N]
+Default is 8 (fade-in in 8 frames time). N is the number of frames needed to fade-in all mips
+</pre></div></div>
+
+{anchor:AnchorRTEXTURESSTREAMINGNOUPLOAD}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_TexturesStreamingNoUpload</b><br/>
+<pre>
+Disable uploading data into texture from system memory. Useful for debug purposes.
+Usage: r_TexturesStreamingNoUpload [0/1]
+Default is 0 (off).
+</pre></div></div>
+
+{anchor:AnchorRTEXTURESSTREAMINGONLYVIDEO}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_TexturesStreamingOnlyVideo</b><br/>
+<pre>
+Don't store system memory copy of texture. Applicable only for PC.
+Usage: r_TexturesStreamingOnlyVideo [0/1]
+Default is 0 (off).
+</pre></div></div>
+
+{anchor:AnchorRTEXTURESSTREAMINGPOSTPONEMIPS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_TexturesStreamingPostponeMips</b><br/>
+<pre>
+Postpone loading of high res mipmaps to improve resolution ballance of texture streaming.
+Usage: r_TexturesStreamingPostponeMips [0/1]
+Default is 1 (on).
+</pre></div></div>
+
+{anchor:AnchorRTEXTURESSTREAMINGPOSTPONETHRESHOLDKB}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_TexturesStreamingPostponeThresholdKB</b><br/>
+<pre>
+Threshold used to postpone high resolution mipmap loads in KB.
+Usage: r_TexturesStreamingPostponeThresholdKB [size]
+Default is 1024(KB)
+</pre></div></div>
+
+{anchor:AnchorRTEXTURESSTREAMINGPOSTPONETHRESHOLDMIP}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_texturesstreamingPostponeThresholdMip</b><br/>
+<pre>
+Threshold used to postpone high resolution mipmaps.
+Usage: r_texturesstreamingPostponeThresholdMip [count]
+Default is 1
+</pre></div></div>
+
+{anchor:AnchorRTEXTURESSTREAMINGPRECACHEROUNDS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_TexturesStreamingPrecacheRounds</b><br/>
+<pre>
+Number of precache rounds to include in active streamed texture lists.
+Default is 1
+</pre></div></div>
+
+{anchor:AnchorRTEXTURESSTREAMINGSKIPMIPS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_texturesstreamingSkipMips</b><br/>
+<pre>
+Number of top mips to ignore when streaming.
+
+</pre></div></div>
+
+{anchor:AnchorRTEXTURESSTREAMINGSUPPRESS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_TexturesStreamingSuppress</b><br/>
+<pre>
+Force unloading of all textures and suppress new stream tasks.
+Default is 0
+</pre></div></div>
+
+{anchor:AnchorRTEXTURESSTREAMINGUPDATETYPE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_TexturesStreamingUpdateType</b><br/>
+<pre>
+Texture streaming update type.
+Default is 0
+0 - Unavailable (maps to 1)
+1 - Use planning texture streamer
+</pre></div></div>
+
+{anchor:AnchorRTEXTURESSTREAMPOOLDEFRAGMENTATION}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_texturesstreampooldefragmentation</b><br/>
+<pre>
+Enabled CPU (1), GPU(2) and disable (0) textures stream pool defragmentation.
+
+</pre></div></div>
+
+{anchor:AnchorRTEXTURESSTREAMPOOLDEFRAGMENTATIONMAXAMOUNT}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_texturesstreampooldefragmentationmaxamount</b><br/>
+<pre>
+Specify the limit (in bytes) that defrag update will stop
+</pre></div></div>
+
+{anchor:AnchorRTEXTURESSTREAMPOOLDEFRAGMENTATIONMAXMOVES}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_texturesstreampooldefragmentationmaxmoves</b><br/>
+<pre>
+Specify the maximum number of blocks to move per defragmentation update
+</pre></div></div>
+
+{anchor:AnchorRTEXTURESSTREAMPOOLSIZE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_TexturesStreamPoolSize</b><br/>
+<pre>
+Size of texture streaming pool in MB.
+
+</pre></div></div>
+
+{anchor:AnchorRTHERMALVISION}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ThermalVision</b><br/>
+<pre>
+Toggles termal vision enabling.
+Usage: r_ThermalVision [0/1]
+Default is 1 (on). Set to 2 to enable debug mode (force enabling). Set to 0 to completely disable termal vision modes.
+</pre></div></div>
+
+{anchor:AnchorRTHERMALVISIONVIEWCLOAKFLICKERMAXINTENSITY}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ThermalVisionViewCloakFlickerMaxIntensity</b><br/>
+<pre>
+Sets thermal vision cloaked-object flicker random max intensity.
+Usage: r_ThermalVisionViewCloakFlickerMaxIntensity [0.0+]
+When looking at a refracting (cloaked) object sets the min scaling factor at which the object displays hot in thermal vision
+</pre></div></div>
+
+{anchor:AnchorRTHERMALVISIONVIEWCLOAKFLICKERMININTENSITY}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ThermalVisionViewCloakFlickerMinIntensity</b><br/>
+<pre>
+Sets thermal vision cloaked-object flicker random min intensity.
+Usage: r_ThermalVisionViewCloakFlickerMinIntensity [0.0+]
+When looking at a refracting (cloaked) object sets the min scaling factor at which the object displays hot in thermal vision
+</pre></div></div>
+
+{anchor:AnchorRTHERMALVISIONVIEWCLOAKFREQUENCYPRIMARY}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ThermalVisionViewCloakFrequencyPrimary</b><br/>
+<pre>
+Sets thermal vision cloaked-object flicker primary frequency.
+Usage: r_ThermalVisionViewCloakFrequencyPrimary [1+]
+When looking at a refracting (cloaked) object sets the inverse frequency of the primary sine wave for the objects heat. Higher = slower
+</pre></div></div>
+
+{anchor:AnchorRTHERMALVISIONVIEWCLOAKFREQUENCYSECONDARY}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ThermalVisionViewCloakFrequencySecondary</b><br/>
+<pre>
+Sets thermal vision cloaked-object flicker secondary frequency.
+Usage: r_ThermalVisionViewCloakFrequencySecondary [1+]
+When looking at a refracting (cloaked) object sets the inverse frequency of the secondary sine wave for the objects heat. Higher = slower
+</pre></div></div>
+
+{anchor:AnchorRTRANSIENTPOOLSIZE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_transient_pool_size</b><br/>
+<pre>
+the bank size in MB for the transient pool
+</pre></div></div>
+
+{anchor:AnchorRTRANSPARENTPASSES}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_TransparentPasses</b><br/>
+<pre>
+Toggles rendering of transparent/alpha blended objects.
+
+</pre></div></div>
+
+{anchor:AnchorRTRANSPDEPTHFIXUP}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_TranspDepthFixup</b><br/>
+<pre>
+Write approximate depth for certain transparent objects before post effects
+Usage: r_TranspDepthFixup [0/1]
+Default is 1 (enabled)
+
+</pre></div></div>
+
+{anchor:AnchorRUPDATEINSTANCES}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_UpdateInstances</b><br/>
+<pre>
+Enabling runtime instancing CB updatings each frame
+</pre></div></div>
+
+{anchor:AnchorRUSEDISPLACEMENTFACTOR}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_UseDisplacementFactor</b><br/>
+<pre>
+Global displacement amount.
+Default is 0.4f.
+</pre></div></div>
+
+{anchor:AnchorRUSEESRAM}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_UseESRAM</b><br/>
+<pre>
+Toggles using ESRAM for GPU resources (Durango only)
+Usage: r_UseESRAM [0/1]
+</pre></div></div>
+
+{anchor:AnchorRUSEHWSKINNING}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_UseHWSkinning</b><br/>
+<pre>
+Toggles HW skinning.
+Usage: r_UseHWSkinning [0/1]
+Default is 1 (on). Set to 0 to disable HW-skinning.
+</pre></div></div>
+
+{anchor:AnchorRUSEMATERIALLAYERS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_UseMaterialLayers</b><br/>
+<pre>
+Enables material layers rendering.
+Usage: r_UseMaterialLayers [0/1/2]
+Default is 2 (optimized). Set to 1 for enabling but with optimization disabled (for debug).
+</pre></div></div>
+
+{anchor:AnchorRUSEZPASS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_UseZPass</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Toggles g-buffer pass.
+Usage: r_UseZPass [0/1/2/3]
+0: Disable Z-pass (not recommended, this disables any g-buffer rendering)
+1: Enable Z-pass (g-buffer only)
+2: Enable Z-pass (g-buffer and additional Z-prepass)
+3: Enable Z-pass (g-buffer and additional Z-prepass with alpha-tested/dissolved objects)
+4: Enable Z-pass (g-buffer and additional Z-prepass containing all objects and producing an early depth-buffer)
+</pre></div></div>
+
+{anchor:AnchorRVALIDATEDRAW}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ValidateDraw</b><br/>
+<pre>
+0=disabled, 1=validate each DIP (meshes consistency, shaders, declarations, etc)
+</pre></div></div>
+
+{anchor:AnchorRVEGETATIONSPRITESDEBUG}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_VegetationSpritesDebug</b><br/>
+<font color="#808080">DEPRECATED</font></p>
+<pre>
+[DEPRECATED]
+</pre></div></div>
+
+{anchor:AnchorRVEGETATIONSPRITESGENALWAYS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_VegetationSpritesGenAlways</b><br/>
+<font color="#808080">DEPRECATED</font></p>
+<pre>
+[DEPRECATED]
+</pre></div></div>
+
+{anchor:AnchorRVEGETATIONSPRITESMAXLIGHTINGUPDATES}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_VegetationSpritesMaxLightingUpdates</b><br/>
+<font color="#808080">DEPRECATED</font></p>
+<pre>
+[DEPRECATED]
+</pre></div></div>
+
+{anchor:AnchorRVEGETATIONSPRITESNOGEN}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_VegetationSpritesNoGen</b><br/>
+<font color="#808080">DEPRECATED</font></p>
+<pre>
+[DEPRECATED]
+</pre></div></div>
+
+{anchor:AnchorRVEGETATIONSPRITESTEXRES}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_VegetationSpritesTexRes</b><br/>
+<font color="#808080">DEPRECATED</font></p>
+<pre>
+[DEPRECATED]
+</pre></div></div>
+
+{anchor:AnchorRVISAREACLIPLIGHTSPERPIXEL}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_VisAreaClipLightsPerPixel</b><br/>
+<pre>
+Per pixel light/cubemap culling for vis areas: 0=off, 1=on
+</pre></div></div>
+
+{anchor:AnchorRVOLUMETRICCLOUDS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_VolumetricClouds</b><br/>
+<pre>
+Enables procedural volumetric clouds (experimental feature, data compatibility may break in a future release.).
+0 - Disabled.
+1 - Enabled (1/2x Res).
+2 - Enabled (1/4x Res).
+</pre></div></div>
+
+{anchor:AnchorRVOLUMETRICCLOUDSPIPELINE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_VolumetricCloudsPipeline</b><br/>
+<pre>
+Set the pipeline mode of procedural volumetric clouds.
+0 - Monolithic shader pipeline, using less memory.
+1 - Multiple shaders pipeline, using more memory, faster when using Cloud Blocker.
+</pre></div></div>
+
+{anchor:AnchorRVOLUMETRICCLOUDSRAYMARCHSTEPNUM}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_VolumetricCloudsRaymarchStepNum</b><br/>
+<pre>
+Set the step number of ray-marching for procedural volumetric clouds.
+Acceptable number is from 16 to 256, and it should be multiple of 16.
+</pre></div></div>
+
+{anchor:AnchorRVOLUMETRICCLOUDSSHADOWRESOLUTION}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_VolumetricCloudsShadowResolution</b><br/>
+<pre>
+Set the resolution of volumetric clouds shadow map for casting shadow on the terrain and low shading-LOD clouds.
+</pre></div></div>
+
+{anchor:AnchorRVOLUMETRICCLOUDSSTEREOREPROJECTION}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_VolumetricCloudsStereoReprojection</b><br/>
+<pre>
+Enables stereoscopic reprojection for procedural volumetric clouds to accelerate the rendering.
+0 - Disabled.
+1 - Enabled.
+
+</pre></div></div>
+
+{anchor:AnchorRVOLUMETRICCLOUDSTEMPORALREPROJECTION}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_VolumetricCloudsTemporalReprojection</b><br/>
+<pre>
+Set temporal reprojection mode for procedural volumetric clouds.
+0 - faster but prone to flickering artifacts.
+1 - a bit slower but less flickering artifacts.
+
+</pre></div></div>
+
+{anchor:AnchorRVOLUMETRICFOGDOWNSCALEDSUNSHADOW}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_VolumetricFogDownscaledSunShadow</b><br/>
+<pre>
+Enable replacing sun shadow maps with downscaled shadow maps or static shadow map if possible.
+0: disabled
+1: replace first and second cascades with downscaled shadow maps. the others are replaced with static shadow map if possible.
+2: replace first, second, and third cascades with downscaled shadow maps. the others are replaced with static shadow map if possible.
+
+</pre></div></div>
+
+{anchor:AnchorRVOLUMETRICFOGDOWNSCALEDSUNSHADOWRATIO}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_VolumetricFogDownscaledSunShadowRatio</b><br/>
+<pre>
+Set downscale ratio for sun shadow maps
+0: 1/4 downscaled sun shadow maps
+1: 1/8 downscaled sun shadow maps
+2: 1/16 downscaled sun shadow maps
+
+</pre></div></div>
+
+{anchor:AnchorRVOLUMETRICFOGMINIMUMLIGHTBULBSIZE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_VolumetricFogMinimumLightBulbSize</b><br/>
+<pre>
+Adjust the minimum size threshold for light attenuation bulb size. Small bulb size causes the light flicker.
+</pre></div></div>
+
+{anchor:AnchorRVOLUMETRICFOGREPROJECTIONBLENDFACTOR}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_VolumetricFogReprojectionBlendFactor</b><br/>
+<pre>
+Adjust the blend factor of temporal reprojection.
+Acceptable value is between 0 and 1.
+0 means temporal reprojecton is off.
+
+</pre></div></div>
+
+{anchor:AnchorRVOLUMETRICFOGREPROJECTIONMODE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_VolumetricFogReprojectionMode</b><br/>
+<pre>
+Set the mode of ghost reduction for temporal reprojection.
+0: conservative
+1: advanced
+</pre></div></div>
+
+{anchor:AnchorRVOLUMETRICFOGSAMPLE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_VolumetricFogSample</b><br/>
+<pre>
+Adjust number of sample points.
+0: 1 sample point in a voxel
+1: 2 sample points in a voxel
+2: 4 sample points in a voxel
+
+</pre></div></div>
+
+{anchor:AnchorRVOLUMETRICFOGSHADOW}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_VolumetricFogShadow</b><br/>
+<pre>
+Adjust shadow sample count per sample point.
+0: 1 shadow sample per sample point
+1: 2 shadow samples per sample point 
+2: 3 shadow samples per sample point
+3: 4 shadow samples per sample point
+
+</pre></div></div>
+
+{anchor:AnchorRVOLUMETRICFOGSUNLIGHTCORRECTION}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_VolumetricFogSunLightCorrection</b><br/>
+<pre>
+Enables the correction of sun light luminance. Volumetric fog gets brighter but it's consistent with other lighting.
+0: Disabled.
+1: Enabled.
+
+</pre></div></div>
+
+{anchor:AnchorRVOLUMETRICFOGTEXDEPTH}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_VolumetricFogTexDepth</b><br/>
+<pre>
+Depth resolution of volume texture.
+Huge value runs out of performance and video memory.
+
+</pre></div></div>
+
+{anchor:AnchorRVOLUMETRICFOGTEXSCALE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_VolumetricFogTexScale</b><br/>
+<pre>
+Width and height scale factor (divided by screen resolution) for volume texture.
+Acceptable value is more than equal 2.
+
+</pre></div></div>
+
+{anchor:AnchorRVRPROJECTIONPRESET}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_VrProjectionPreset</b><br/>
+<pre>
+Selects the quality preset for the modified projection
+Usage: r_VrProjectionPreset [0..8]
+0: full-resolution preset, can be used for quality testing
+1,2: desktop high and low quality presets
+3..5: Oculus Rift high..low quality presets
+6..8: HTC Vive high..low quality presets
+</pre></div></div>
+
+{anchor:AnchorRVRPROJECTIONTYPE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_VrProjectionType</b><br/>
+<font color="#808080">REQUIRE_APP_RESTART</font></p>
+<pre>
+Selects which modified projection to use for rendering
+Usage: r_VrProjectionType [0/1/2]
+0: none/planar (default)
+1: Nvidia Multi-Res Shading
+2: NVidia Lens-Matched Shading
+</pre></div></div>
+
+{anchor:AnchorRVSYNC}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_VSync</b><br/>
+<font color="#808080">DUMPTODISK, RESTRICTEDMODE</font></p>
+<pre>
+Toggles vertical sync.
+0: Disabled
+1: Enabled
+
+</pre></div></div>
+
+{anchor:AnchorRWATERCAUSTICS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_WaterCaustics</b><br/>
+<pre>
+Toggles under water caustics.
+Usage: r_WaterCaustics [0/1]
+Default is 1 (enabled).
+</pre></div></div>
+
+{anchor:AnchorRWATERCAUSTICSDEFERRED}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_WaterCausticsDeferred</b><br/>
+<pre>
+Toggles under water caustics deferred pass.
+Usage: r_WaterCausticsDeferred [0/1/2]
+Default is 0 (disabled). 1 - enables. 2 - enables with stencil pre-pass
+</pre></div></div>
+
+{anchor:AnchorRWATERCAUSTICSDISTANCE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_WaterCausticsDistance</b><br/>
+<pre>
+Toggles under water caustics max distance.
+Usage: r_WaterCausticsDistance
+Default is 100.0 meters
+</pre></div></div>
+
+{anchor:AnchorRWATERGODRAYS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_WaterGodRays</b><br/>
+<pre>
+Enables under water god rays.
+Usage: r_WaterGodRays [0/1]
+Default is 1 (enabled).
+</pre></div></div>
+
+{anchor:AnchorRWATERGODRAYSDISTORTION}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_WaterGodRaysDistortion</b><br/>
+<pre>
+Set the amount of distortion when underwater.
+Usage: r_WaterGodRaysDistortion [n]
+Default is 1.
+</pre></div></div>
+
+{anchor:AnchorRWATERREFLECTIONS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_WaterReflections</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Toggles water reflections.
+Usage: r_WaterReflections [0/1]
+Default is 1 (water reflects).
+</pre></div></div>
+
+{anchor:AnchorRWATERREFLECTIONSMGPU}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_WaterReflectionsMGPU</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Toggles water reflections.multi-gpu support
+Usage: r_WaterReflectionsMGPU [0/1/2]
+Default is 0 (single render update), 1 (multiple render updates)
+</pre></div></div>
+
+{anchor:AnchorRWATERREFLECTIONSMINVISIBLEPIXELSUPDATE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_WaterReflectionsMinVisiblePixelsUpdate</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Activates water reflections if visible pixels above a certain threshold.
+</pre></div></div>
+
+{anchor:AnchorRWATERREFLECTIONSMINVISUPDATEDISTANCEMUL}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_WaterReflectionsMinVisUpdateDistanceMul</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Activates update distance multiplier when water mostly occluded.
+</pre></div></div>
+
+{anchor:AnchorRWATERREFLECTIONSMINVISUPDATEFACTORMUL}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_WaterReflectionsMinVisUpdateFactorMul</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Activates update factor multiplier when water mostly occluded.
+</pre></div></div>
+
+{anchor:AnchorRWATERREFLECTIONSQUALITY}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_WaterReflectionsQuality</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Activates water reflections quality setting.
+Usage: r_WaterReflectionsQuality [0/1/2/3]
+Default is 0 (terrain only), 1 (terrain + particles), 2 (terrain + particles + brushes), 3 (everything)
+</pre></div></div>
+
+{anchor:AnchorRWATERREFLECTIONSUSEMINOFFSET}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_WaterReflectionsUseMinOffset</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Activates water reflections use min distance offset.
+</pre></div></div>
+
+{anchor:AnchorRWATERTESSELLATIONHW}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_WaterTessellationHW</b><br/>
+<pre>
+Enables hw water tessellation.
+Usage: r_WaterTessellationHW [0/1]
+</pre></div></div>
+
+{anchor:AnchorRWATERUPDATEDISTANCE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_WaterUpdateDistance</b><br/>
+{warning}TODO{warning}
+</div></div>
+
+{anchor:AnchorRWATERUPDATEFACTOR}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_WaterUpdateFactor</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Distance factor for water reflected texture updating.
+Usage: r_WaterUpdateFactor 0.01
+Default is 0.01. 0 means update every frame
+</pre></div></div>
+
+{anchor:AnchorRWATERUPDATETHREAD}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_WaterUpdateThread</b><br/>
+<pre>
+Enables water updating on separate thread (when MT supported).
+Usage: r_WaterUpdateThread [0/1/2/3/4/n]
+Default is 5 (enabled and on 5 hw thread).
+</pre></div></div>
+
+{anchor:AnchorRWATERVOLUMECAUSTICS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_WaterVolumeCaustics</b><br/>
+<pre>
+Toggles advanced water caustics for watervolumes.
+Usage: r_WaterVolumeCaustics [0/1]
+Default is 0 (disabled). 1 - enables.
+</pre></div></div>
+
+{anchor:AnchorRWATERVOLUMECAUSTICSDENSITY}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_WaterVolumeCausticsDensity</b><br/>
+<pre>
+Density/resolution of watervolume caustic grid.
+Usage: r_WaterVolumeCausticsDensity [16/256]
+Default is 256
+</pre></div></div>
+
+{anchor:AnchorRWATERVOLUMECAUSTICSMAXDIST}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_WaterVolumeCausticsMaxDist</b><br/>
+<pre>
+Maximum distance in which caustics are visible.
+Usage: r_WaterVolumeCausticsMaxDist [n]
+Default is 35
+</pre></div></div>
+
+{anchor:AnchorRWATERVOLUMECAUSTICSSNAPFACTOR}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_WaterVolumeCausticsSnapFactor</b><br/>
+<pre>
+Distance in which to snap the vertex grid/projection (to avoid aliasing).
+Usage: r_WaterVolumeCausticsSnapFactor [n]
+Default is 1.0
+</pre></div></div>
+
+{anchor:AnchorRWIDTH}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_Width</b><br/>
+<pre>
+Sets the display width, in pixels.
+Usage: r_Width [800/1024/..]
+</pre></div></div>
+
+{anchor:AnchorRWINDOWFULLSCREENTODESKTOPMODE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_window_fullscreen_to_desktop_mode</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Behavior for the window when losing/re-gaining focus (ALT+TAB, etc) in fullscreen exclusive mode
+Usage: r_window_fullscreen_to_desktop_mode [1=minimize,restore/2=revert to windowed mode]
+</pre></div></div>
+
+{anchor:AnchorRWINDOWICONTEXTURE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_WindowIconTexture</b><br/>
+<pre>
+Sets the image (dds file) to be displayed as the window and taskbar icon
+</pre></div></div>
+
+{anchor:AnchorRWINDOWTYPE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_WindowType</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Changes the type of window for the rendered viewport.
+Usage: r_WindowType [0=normal window/1=borderless window/2=borderless full screen/3=exclusive full screen]
+</pre></div></div>
+
+{anchor:AnchorRWIREFRAME}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_wireframe</b><br/>
+<pre>
+Toggles wireframe rendering mode
+</pre></div></div>
+
+{anchor:AnchorRZFIGHTINGDEPTHSCALE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ZFightingDepthScale</b><br/>
+<pre>
+Controls anti z-fighting measures in shaders (scaling homogeneous z).
+</pre></div></div>
+
+{anchor:AnchorRZFIGHTINGEXTRUDE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ZFightingExtrude</b><br/>
+<pre>
+Controls anti z-fighting measures in shaders (extrusion along normal in world units).
+</pre></div></div>
+
+{anchor:AnchorRZPASSDEPTHSORTING}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ZPassDepthSorting</b><br/>
+<pre>
+Toggles Z pass depth sorting.
+Usage: r_ZPassDepthSorting [0/1/2]
+0: No depth sorting
+1: Sort by depth layers (default)
+2: Sort by distance
+
+</pre></div></div>
+
+{anchor:AnchorRZPASSONLY}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ZPassOnly</b><br/>
+{warning}TODO{warning}
+</div></div>
+
+{anchor:AnchorRZPREPASSMAXDIST}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ZPrepassMaxDist</b><br/>
+<pre>
+Set ZPrepass max dist.
+Usage: r_ZPrepassMaxDist (16.0f default) [distance in meters]
+
+</pre></div></div>
+

@@ -1,0 +1,9 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_TexelsPerMeter</b><br/>
+<pre>
+Enables visualization of the color coded "texels per meter" ratio for objects in view.
+The checkerboard pattern displayed represents the mapping of the assigned diffuse
+texture onto the object's uv space. One block in the pattern represents 8x8 texels.
+Usage: r_TexelsPerMeter [n] (where n is the desired number of texels per meter; 0 = off)
+</pre></div></div>
+

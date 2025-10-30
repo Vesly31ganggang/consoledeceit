@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>cl_voice_volume</b><br/>
+<pre>
+Set VOIP playback volume: 0-1
+</pre></div></div>
+

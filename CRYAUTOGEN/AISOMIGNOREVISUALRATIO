@@ -1,0 +1,8 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ai_SOMIgnoreVisualRatio</b><br/>
+<pre>
+Ratio from [0,1] where the AI will ignore seeing an enemy (keep the threat at none).
+Usage: ai_SOMIgnoreVisualRatio 0.35
+Default is 35%. Putting this at a higher value will result in the AI first considering a visual target to be non-threatening for a percentage of the SOM time period
+</pre></div></div>
+

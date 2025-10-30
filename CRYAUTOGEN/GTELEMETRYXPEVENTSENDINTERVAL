@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>g_telemetry_xp_event_send_interval</b><br/>
+<pre>
+How often in seconds the client should send its XP events to the server for logging in the telemetry files
+</pre></div></div>
+

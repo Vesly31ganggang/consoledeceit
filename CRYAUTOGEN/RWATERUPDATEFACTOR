@@ -1,0 +1,9 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_WaterUpdateFactor</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Distance factor for water reflected texture updating.
+Usage: r_WaterUpdateFactor 0.01
+Default is 0.01. 0 means update every frame
+</pre></div></div>
+

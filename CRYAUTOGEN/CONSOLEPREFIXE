@@ -1,0 +1,4006 @@
+h1. Console Commands and Variables with Prefix E_
+
+
+| *Possible Flags:* | READONLY, DEPRECATED, DUMPTODISK, REQUIRE_LEVEL_RELOAD, REQUIRE_APP_RESTART, RESTRICTEDMODE |
+
+h3. Alphabetically Sorted
+* [e_3dEngineLogAlways|#AnchorE3DENGINELOGALWAYS]
+* [e_3dEngineTempPoolSize|#AnchorE3DENGINETEMPPOOLSIZE]
+* [e_AutoPrecacheCameraJumpDist|#AnchorEAUTOPRECACHECAMERAJUMPDIST]
+* [e_AutoPrecacheCgf|#AnchorEAUTOPRECACHECGF]
+* [e_AutoPrecacheTerrainAndProcVeget|#AnchorEAUTOPRECACHETERRAINANDPROCVEGET]
+* [e_AutoPrecacheTexturesAndShaders|#AnchorEAUTOPRECACHETEXTURESANDSHADERS]
+* [e_AutoViewDistRatio|#AnchorEAUTOVIEWDISTRATIO]
+* [e_BBoxes|#AnchorEBBOXES]
+* [e_Brushes|#AnchorEBRUSHES]
+* [e_BrushUseTerrainColor|#AnchorEBRUSHUSETERRAINCOLOR]
+* [e_CacheNearestCubePicking|#AnchorECACHENEARESTCUBEPICKING]
+* [e_CameraFreeze|#AnchorECAMERAFREEZE]
+* [e_CameraGoto|#AnchorECAMERAGOTO]
+* [e_CameraRotationSpeed|#AnchorECAMERAROTATIONSPEED]
+* [e_CGFMaxFileSize|#AnchorECGFMAXFILESIZE]
+* [e_CharLodMin|#AnchorECHARLODMIN]
+* [e_CheckOcclusion|#AnchorECHECKOCCLUSION]
+* [e_CheckOcclusionOutputQueueSize|#AnchorECHECKOCCLUSIONOUTPUTQUEUESIZE]
+* [e_CheckOctreeObjectsBoxSize|#AnchorECHECKOCTREEOBJECTSBOXSIZE]
+* [e_ClipVolumes|#AnchorECLIPVOLUMES]
+* [e_Clouds|#AnchorECLOUDS]
+* [e_CoverageBuffer|#AnchorECOVERAGEBUFFER]
+* [e_CoverageBufferAABBExpand|#AnchorECOVERAGEBUFFERAABBEXPAND]
+* [e_CoverageBufferBias|#AnchorECOVERAGEBUFFERBIAS]
+* [e_CoverageBufferCullIndividualBrushesMaxNodeSize|#AnchorECOVERAGEBUFFERCULLINDIVIDUALBRUSHESMAXNODESIZE]
+* [e_CoverageBufferDebug|#AnchorECOVERAGEBUFFERDEBUG]
+* [e_CoverageBufferDebugFreeze|#AnchorECOVERAGEBUFFERDEBUGFREEZE]
+* [e_CoverageBufferDrawOccluders|#AnchorECOVERAGEBUFFERDRAWOCCLUDERS]
+* [e_CoverageBufferEarlyOut|#AnchorECOVERAGEBUFFEREARLYOUT]
+* [e_CoverageBufferEarlyOutDelay|#AnchorECOVERAGEBUFFEREARLYOUTDELAY]
+* [e_CoverageBufferOccludersViewDistRatio|#AnchorECOVERAGEBUFFEROCCLUDERSVIEWDISTRATIO]
+* [e_CoverageBufferRastPolyLimit|#AnchorECOVERAGEBUFFERRASTPOLYLIMIT]
+* [e_CoverageBufferReproj|#AnchorECOVERAGEBUFFERREPROJ]
+* [e_CoverageBufferShowOccluder|#AnchorECOVERAGEBUFFERSHOWOCCLUDER]
+* [e_CoverageBufferTerrain|#AnchorECOVERAGEBUFFERTERRAIN]
+* [e_CoverageBufferTerrainExpand|#AnchorECOVERAGEBUFFERTERRAINEXPAND]
+* [e_CoverCgfDebug|#AnchorECOVERCGFDEBUG]
+* [e_CullVegActivation|#AnchorECULLVEGACTIVATION]
+* [e_DebugDraw|#AnchorEDEBUGDRAW]
+* [e_DebugDrawFilter|#AnchorEDEBUGDRAWFILTER]
+* [e_DebugDrawMaxDistance|#AnchorEDEBUGDRAWMAXDISTANCE]
+* [e_DebugDrawShowOnlyCompound|#AnchorEDEBUGDRAWSHOWONLYCOMPOUND]
+* [e_DebugDrawShowOnlyLod|#AnchorEDEBUGDRAWSHOWONLYLOD]
+* [e_DebugGeomPrep|#AnchorEDEBUGGEOMPREP]
+* [e_DebugLights|#AnchorEDEBUGLIGHTS]
+* [e_Decals|#AnchorEDECALS]
+* [e_DecalsAllowGameDecals|#AnchorEDECALSALLOWGAMEDECALS]
+* [e_DecalsClip|#AnchorEDECALSCLIP]
+* [e_DecalsDeferredDynamic|#AnchorEDECALSDEFERREDDYNAMIC]
+* [e_DecalsDeferredDynamicDepthScale|#AnchorEDECALSDEFERREDDYNAMICDEPTHSCALE]
+* [e_DecalsDeferredDynamicMinSize|#AnchorEDECALSDEFERREDDYNAMICMINSIZE]
+* [e_DecalsDeferredStatic|#AnchorEDECALSDEFERREDSTATIC]
+* [e_DecalsForceDeferred|#AnchorEDECALSFORCEDEFERRED]
+* [e_DecalsHitCache|#AnchorEDECALSHITCACHE]
+* [e_DecalsLifeTimeScale|#AnchorEDECALSLIFETIMESCALE]
+* [e_DecalsMaxTrisInObject|#AnchorEDECALSMAXTRISINOBJECT]
+* [e_DecalsMaxUpdatesPerFrame|#AnchorEDECALSMAXUPDATESPERFRAME]
+* [e_DecalsMaxValidFrames|#AnchorEDECALSMAXVALIDFRAMES]
+* [e_DecalsMerge|#AnchorEDECALSMERGE]
+* [e_DecalsNeighborMaxLifeTime|#AnchorEDECALSNEIGHBORMAXLIFETIME]
+* [e_DecalsOverlapping|#AnchorEDECALSOVERLAPPING]
+* [e_DecalsPlacementTestAreaSize|#AnchorEDECALSPLACEMENTTESTAREASIZE]
+* [e_DecalsPlacementTestMinDepth|#AnchorEDECALSPLACEMENTTESTMINDEPTH]
+* [e_DecalsPreCreate|#AnchorEDECALSPRECREATE]
+* [e_DecalsRange|#AnchorEDECALSRANGE]
+* [e_DecalsSpawnDistRatio|#AnchorEDECALSSPAWNDISTRATIO]
+* [e_DefaultMaterial|#AnchorEDEFAULTMATERIAL]
+* [e_DeferredPhysicsEvents|#AnchorEDEFERREDPHYSICSEVENTS]
+* [e_DeformableObjects|#AnchorEDEFORMABLEOBJECTS]
+* [e_DisplayMemoryUsageIcon|#AnchorEDISPLAYMEMORYUSAGEICON]
+* [e_DynamicDistanceShadows|#AnchorEDYNAMICDISTANCESHADOWS]
+* [e_DynamicLights|#AnchorEDYNAMICLIGHTS]
+* [e_DynamicLightsConsistentSortOrder|#AnchorEDYNAMICLIGHTSCONSISTENTSORTORDER]
+* [e_DynamicLightsForceDeferred|#AnchorEDYNAMICLIGHTSFORCEDEFERRED]
+* [e_DynamicLightsFrameIdVisTest|#AnchorEDYNAMICLIGHTSFRAMEIDVISTEST]
+* [e_DynamicLightsMaxCount|#AnchorEDYNAMICLIGHTSMAXCOUNT]
+* [e_DynamicLightsMaxEntityLights|#AnchorEDYNAMICLIGHTSMAXENTITYLIGHTS]
+* [e_Entities|#AnchorEENTITIES]
+* [e_EntitySuppressionLevel|#AnchorEENTITYSUPPRESSIONLEVEL]
+* [e_ExecuteRenderAsJobMask|#AnchorEEXECUTERENDERASJOBMASK]
+* [e_Fog|#AnchorEFOG]
+* [e_FogVolumes|#AnchorEFOGVOLUMES]
+* [e_FoliageBranchesDamping|#AnchorEFOLIAGEBRANCHESDAMPING]
+* [e_FoliageBranchesStiffness|#AnchorEFOLIAGEBRANCHESSTIFFNESS]
+* [e_FoliageBranchesTimeout|#AnchorEFOLIAGEBRANCHESTIMEOUT]
+* [e_FoliageBrokenBranchesDamping|#AnchorEFOLIAGEBROKENBRANCHESDAMPING]
+* [e_FoliageStiffness|#AnchorEFOLIAGESTIFFNESS]
+* [e_FoliageWindActivationDist|#AnchorEFOLIAGEWINDACTIVATIONDIST]
+* [e_ForceDetailLevelForScreenRes|#AnchorEFORCEDETAILLEVELFORSCREENRES]
+* [e_GeomCacheBufferSize|#AnchorEGEOMCACHEBUFFERSIZE]
+* [e_GeomCacheDecodeAheadTime|#AnchorEGEOMCACHEDECODEAHEADTIME]
+* [e_GeomCacheEnabled|#AnchorEGEOMCACHEENABLED]
+* [e_GeomCacheLerpBetweenFrames|#AnchorEGEOMCACHELERPBETWEENFRAMES]
+* [e_GeomCacheMaxBufferAheadTime|#AnchorEGEOMCACHEMAXBUFFERAHEADTIME]
+* [e_GeomCacheMaxPlaybackFromMemorySize|#AnchorEGEOMCACHEMAXPLAYBACKFROMMEMORYSIZE]
+* [e_GeomCacheMinBufferAheadTime|#AnchorEGEOMCACHEMINBUFFERAHEADTIME]
+* [e_GeomCachePreferredDiskRequestSize|#AnchorEGEOMCACHEPREFERREDDISKREQUESTSIZE]
+* [e_GeomCaches|#AnchorEGEOMCACHES]
+* [e_GsmCastFromTerrain|#AnchorEGSMCASTFROMTERRAIN]
+* [e_GsmDepthBoundsDebug|#AnchorEGSMDEPTHBOUNDSDEBUG]
+* [e_GsmLodsNum|#AnchorEGSMLODSNUM]
+* [e_GsmRange|#AnchorEGSMRANGE]
+* [e_GsmRangeStep|#AnchorEGSMRANGESTEP]
+* [e_GsmStats|#AnchorEGSMSTATS]
+* [e_HwOcclusionCullingWater|#AnchorEHWOCCLUSIONCULLINGWATER]
+* [e_JointStrengthScale|#AnchorEJOINTSTRENGTHSCALE]
+* [e_levelStartupFrameDelay|#AnchorELEVELSTARTUPFRAMEDELAY]
+* [e_levelStartupFrameNum|#AnchorELEVELSTARTUPFRAMENUM]
+* [e_LightIlluminanceThreshold|#AnchorELIGHTILLUMINANCETHRESHOLD]
+* [e_LightVolumes|#AnchorELIGHTVOLUMES]
+* [e_LightVolumesDebug|#AnchorELIGHTVOLUMESDEBUG]
+* [e_LodCompMaxSize|#AnchorELODCOMPMAXSIZE]
+* [e_LodFaceArea|#AnchorELODFACEAREA]
+* [e_LodFaceAreaTargetSize|#AnchorELODFACEAREATARGETSIZE]
+* [e_LodMax|#AnchorELODMAX]
+* [e_LodMin|#AnchorELODMIN]
+* [e_LodMinTtris|#AnchorELODMINTTRIS]
+* [e_LodRatio|#AnchorELODRATIO]
+* [e_Lods|#AnchorELODS]
+* [e_LodsForceUse|#AnchorELODSFORCEUSE]
+* [e_LodTransitionSpriteDistRatio|#AnchorELODTRANSITIONSPRITEDISTRATIO]
+* [e_LodTransitionSpriteMinDist|#AnchorELODTRANSITIONSPRITEMINDIST]
+* [e_LodTransitionTime|#AnchorELODTRANSITIONTIME]
+* [e_MaxDrawCalls|#AnchorEMAXDRAWCALLS]
+* [e_MaxViewDistance|#AnchorEMAXVIEWDISTANCE]
+* [e_MaxViewDistFullDistCamHeight|#AnchorEMAXVIEWDISTFULLDISTCAMHEIGHT]
+* [e_MaxViewDistSpecLerp|#AnchorEMAXVIEWDISTSPECLERP]
+* [e_MergedMeshes|#AnchorEMERGEDMESHES]
+* [e_MergedMeshesActiveDist|#AnchorEMERGEDMESHESACTIVEDIST]
+* [e_MergedMeshesBulletLifetime|#AnchorEMERGEDMESHESBULLETLIFETIME]
+* [e_MergedMeshesBulletScale|#AnchorEMERGEDMESHESBULLETSCALE]
+* [e_MergedMeshesBulletSpeedFactor|#AnchorEMERGEDMESHESBULLETSPEEDFACTOR]
+* [e_MergedMeshesDebug|#AnchorEMERGEDMESHESDEBUG]
+* [e_MergedMeshesDeformViewDistMod|#AnchorEMERGEDMESHESDEFORMVIEWDISTMOD]
+* [e_MergedMeshesInstanceDist|#AnchorEMERGEDMESHESINSTANCEDIST]
+* [e_MergedMeshesLodRatio|#AnchorEMERGEDMESHESLODRATIO]
+* [e_MergedMeshesMaxTriangles|#AnchorEMERGEDMESHESMAXTRIANGLES]
+* [e_MergedMeshesOutdoorOnly|#AnchorEMERGEDMESHESOUTDOORONLY]
+* [e_MergedMeshesPool|#AnchorEMERGEDMESHESPOOL]
+* [e_MergedMeshesPoolSpines|#AnchorEMERGEDMESHESPOOLSPINES]
+* [e_MergedMeshesTesselationSupport|#AnchorEMERGEDMESHESTESSELATIONSUPPORT]
+* [e_MergedMeshesUseSpines|#AnchorEMERGEDMESHESUSESPINES]
+* [e_MergedMeshesViewDistRatio|#AnchorEMERGEDMESHESVIEWDISTRATIO]
+* [e_MinMassDistanceCheckRenderMeshCollision|#AnchorEMINMASSDISTANCECHECKRENDERMESHCOLLISION]
+* [e_ObjectLayersActivation|#AnchorEOBJECTLAYERSACTIVATION]
+* [e_ObjectLayersActivationPhysics|#AnchorEOBJECTLAYERSACTIVATIONPHYSICS]
+* [e_Objects|#AnchorEOBJECTS]
+* [e_ObjectsTreeBBoxes|#AnchorEOBJECTSTREEBBOXES]
+* [e_ObjectsTreeLevelsDebug|#AnchorEOBJECTSTREELEVELSDEBUG]
+* [e_ObjectsTreeNodeMinSize|#AnchorEOBJECTSTREENODEMINSIZE]
+* [e_ObjectsTreeNodeSizeRatio|#AnchorEOBJECTSTREENODESIZERATIO]
+* [e_ObjFastRegister|#AnchorEOBJFASTREGISTER]
+* [e_ObjQuality|#AnchorEOBJQUALITY]
+* [e_ObjShadowCastSpec|#AnchorEOBJSHADOWCASTSPEC]
+* [e_ObjStats|#AnchorEOBJSTATS]
+* [e_OcclusionCullingViewDistRatio|#AnchorEOCCLUSIONCULLINGVIEWDISTRATIO]
+* [e_OcclusionLazyHideFrames|#AnchorEOCCLUSIONLAZYHIDEFRAMES]
+* [e_OcclusionVolumes|#AnchorEOCCLUSIONVOLUMES]
+* [e_OcclusionVolumesViewDistRatio|#AnchorEOCCLUSIONVOLUMESVIEWDISTRATIO]
+* [e_OnDemandMaxSize|#AnchorEONDEMANDMAXSIZE]
+* [e_OnDemandPhysics|#AnchorEONDEMANDPHYSICS]
+* [e_ParticleListEffects|#AnchorEPARTICLELISTEFFECTS]
+* [e_ParticleListEmitters|#AnchorEPARTICLELISTEMITTERS]
+* [e_ParticleMemory|#AnchorEPARTICLEMEMORY]
+* [e_Particles|#AnchorEPARTICLES]
+* [e_ParticlesAllowRuntimeLoad|#AnchorEPARTICLESALLOWRUNTIMELOAD]
+* [e_ParticlesAnimBlend|#AnchorEPARTICLESANIMBLEND]
+* [e_ParticlesAudio|#AnchorEPARTICLESAUDIO]
+* [e_ParticlesCollisions|#AnchorEPARTICLESCOLLISIONS]
+* [e_ParticlesConvertPfx1|#AnchorEPARTICLESCONVERTPFX1]
+* [e_ParticlesCullAgainstOcclusionBuffer|#AnchorEPARTICLESCULLAGAINSTOCCLUSIONBUFFER]
+* [e_ParticlesCullAgainstViewFrustum|#AnchorEPARTICLESCULLAGAINSTVIEWFRUSTUM]
+* [e_ParticlesDebug|#AnchorEPARTICLESDEBUG]
+* [e_ParticlesDumpMemoryAfterMapLoad|#AnchorEPARTICLESDUMPMEMORYAFTERMAPLOAD]
+* [e_ParticlesForceSeed|#AnchorEPARTICLESFORCESEED]
+* [e_ParticlesGI|#AnchorEPARTICLESGI]
+* [e_ParticleShadowsNumGSMs|#AnchorEPARTICLESHADOWSNUMGSMS]
+* [e_ParticlesIndexPoolSize|#AnchorEPARTICLESINDEXPOOLSIZE]
+* [e_ParticlesJobsPerThread|#AnchorEPARTICLESJOBSPERTHREAD]
+* [e_ParticlesLights|#AnchorEPARTICLESLIGHTS]
+* [e_ParticlesLightsViewDistRatio|#AnchorEPARTICLESLIGHTSVIEWDISTRATIO]
+* [e_ParticlesLod|#AnchorEPARTICLESLOD]
+* [e_ParticlesMaxDrawScreen|#AnchorEPARTICLESMAXDRAWSCREEN]
+* [e_ParticlesMaxScreenFill|#AnchorEPARTICLESMAXSCREENFILL]
+* [e_ParticlesMinDrawAlpha|#AnchorEPARTICLESMINDRAWALPHA]
+* [e_ParticlesMinDrawPixels|#AnchorEPARTICLESMINDRAWPIXELS]
+* [e_ParticlesMinPhysicsDynamicBounds|#AnchorEPARTICLESMINPHYSICSDYNAMICBOUNDS]
+* [e_ParticlesMotionBlur|#AnchorEPARTICLESMOTIONBLUR]
+* [e_ParticlesObjectCollisions|#AnchorEPARTICLESOBJECTCOLLISIONS]
+* [e_ParticlesPrecacheAssets|#AnchorEPARTICLESPRECACHEASSETS]
+* [e_ParticlesPreload|#AnchorEPARTICLESPRELOAD]
+* [e_ParticlesProfile|#AnchorEPARTICLESPROFILE]
+* [e_ParticlesProfiler|#AnchorEPARTICLESPROFILER]
+* [e_ParticlesProfilerCountBudget|#AnchorEPARTICLESPROFILERCOUNTBUDGET]
+* [e_ParticlesProfilerOutputFolder|#AnchorEPARTICLESPROFILEROUTPUTFOLDER]
+* [e_ParticlesProfilerOutputName|#AnchorEPARTICLESPROFILEROUTPUTNAME]
+* [e_ParticlesProfilerTimingBudget|#AnchorEPARTICLESPROFILERTIMINGBUDGET]
+* [e_ParticlesQuality|#AnchorEPARTICLESQUALITY]
+* [e_ParticlesSerializeNamedFields|#AnchorEPARTICLESSERIALIZENAMEDFIELDS]
+* [e_ParticlesShadows|#AnchorEPARTICLESSHADOWS]
+* [e_ParticlesSoftIntersect|#AnchorEPARTICLESSOFTINTERSECT]
+* [e_ParticlesSortQuality|#AnchorEPARTICLESSORTQUALITY]
+* [e_ParticlesThread|#AnchorEPARTICLESTHREAD]
+* [e_ParticlesUseLevelSpecificLibs|#AnchorEPARTICLESUSELEVELSPECIFICLIBS]
+* [e_ParticlesVertexPoolSize|#AnchorEPARTICLESVERTEXPOOLSIZE]
+* [e_PermanentRenderObjects|#AnchorEPERMANENTRENDEROBJECTS]
+* [e_PhysFoliage|#AnchorEPHYSFOLIAGE]
+* [e_PhysMinCellSize|#AnchorEPHYSMINCELLSIZE]
+* [e_PhysOceanCell|#AnchorEPHYSOCEANCELL]
+* [e_PhysProxyTriLimit|#AnchorEPHYSPROXYTRILIMIT]
+* [e_Portals|#AnchorEPORTALS]
+* [e_PortalsBigEntitiesFix|#AnchorEPORTALSBIGENTITIESFIX]
+* [e_PortalsBlend|#AnchorEPORTALSBLEND]
+* [e_PortalsMaxRecursion|#AnchorEPORTALSMAXRECURSION]
+* [e_PrecacheLevel|#AnchorEPRECACHELEVEL]
+* [e_PreloadDecals|#AnchorEPRELOADDECALS]
+* [e_PreloadMaterials|#AnchorEPRELOADMATERIALS]
+* [e_PrepareDeformableObjectsAtLoadTime|#AnchorEPREPAREDEFORMABLEOBJECTSATLOADTIME]
+* [e_ProcVegetation|#AnchorEPROCVEGETATION]
+* [e_ProcVegetationMaxCacheLevels|#AnchorEPROCVEGETATIONMAXCACHELEVELS]
+* [e_ProcVegetationMaxObjectsPerSector|#AnchorEPROCVEGETATIONMAXOBJECTSPERSECTOR]
+* [e_ProcVegetationMaxSectorsInCache|#AnchorEPROCVEGETATIONMAXSECTORSINCACHE]
+* [e_ProcVegetationMaxViewDistance|#AnchorEPROCVEGETATIONMAXVIEWDISTANCE]
+* [e_Recursion|#AnchorERECURSION]
+* [e_RecursionViewDistRatio|#AnchorERECURSIONVIEWDISTRATIO]
+* [e_ReloadSurfaces|#AnchorERELOADSURFACES]
+* [e_Render|#AnchorERENDER]
+* [e_RenderMeshCollisionLod|#AnchorERENDERMESHCOLLISIONLOD]
+* [e_RenderMeshCollisionTolerance|#AnchorERENDERMESHCOLLISIONTOLERANCE]
+* [e_RenderMeshUpdateAsync|#AnchorERENDERMESHUPDATEASYNC]
+* [e_RNTmpDataPoolMaxFrames|#AnchorERNTMPDATAPOOLMAXFRAMES]
+* [e_Roads|#AnchorEROADS]
+* [e_Ropes|#AnchorEROPES]
+* [e_ScissorDebug|#AnchorESCISSORDEBUG]
+* [e_ScreenShot|#AnchorESCREENSHOT]
+* [e_ScreenShotDebug|#AnchorESCREENSHOTDEBUG]
+* [e_ScreenShotFileFormat|#AnchorESCREENSHOTFILEFORMAT]
+* [e_ScreenShotHeight|#AnchorESCREENSHOTHEIGHT]
+* [e_ScreenShotMapCamHeight|#AnchorESCREENSHOTMAPCAMHEIGHT]
+* [e_ScreenShotMapCenterX|#AnchorESCREENSHOTMAPCENTERX]
+* [e_ScreenShotMapCenterY|#AnchorESCREENSHOTMAPCENTERY]
+* [e_ScreenShotMapOrientation|#AnchorESCREENSHOTMAPORIENTATION]
+* [e_ScreenShotMapResolution|#AnchorESCREENSHOTMAPRESOLUTION]
+* [e_ScreenShotMapSizeX|#AnchorESCREENSHOTMAPSIZEX]
+* [e_ScreenShotMapSizeY|#AnchorESCREENSHOTMAPSIZEY]
+* [e_ScreenShotMinSlices|#AnchorESCREENSHOTMINSLICES]
+* [e_ScreenShotQuality|#AnchorESCREENSHOTQUALITY]
+* [e_ScreenShotWidth|#AnchorESCREENSHOTWIDTH]
+* [e_Shadows|#AnchorESHADOWS]
+* [e_ShadowsAdaptScale|#AnchorESHADOWSADAPTSCALE]
+* [e_ShadowsAutoBias|#AnchorESHADOWSAUTOBIAS]
+* [e_ShadowsBlendCascades|#AnchorESHADOWSBLENDCASCADES]
+* [e_ShadowsBlendCascadesVal|#AnchorESHADOWSBLENDCASCADESVAL]
+* [e_ShadowsCacheExtendLastCascade|#AnchorESHADOWSCACHEEXTENDLASTCASCADE]
+* [e_ShadowsCacheJobs|#AnchorESHADOWSCACHEJOBS]
+* [e_ShadowsCacheMaxNodesPerFrame|#AnchorESHADOWSCACHEMAXNODESPERFRAME]
+* [e_ShadowsCacheObjectLod|#AnchorESHADOWSCACHEOBJECTLOD]
+* [e_ShadowsCacheRenderCharacters|#AnchorESHADOWSCACHERENDERCHARACTERS]
+* [e_ShadowsCacheUpdate|#AnchorESHADOWSCACHEUPDATE]
+* [e_ShadowsCascadesCentered|#AnchorESHADOWSCASCADESCENTERED]
+* [e_ShadowsCascadesDebug|#AnchorESHADOWSCASCADESDEBUG]
+* [e_ShadowsCastViewDistRatio|#AnchorESHADOWSCASTVIEWDISTRATIO]
+* [e_ShadowsCastViewDistRatioLights|#AnchorESHADOWSCASTVIEWDISTRATIOLIGHTS]
+* [e_ShadowsClouds|#AnchorESHADOWSCLOUDS]
+* [e_ShadowsConstBias|#AnchorESHADOWSCONSTBIAS]
+* [e_ShadowsDebug|#AnchorESHADOWSDEBUG]
+* [e_ShadowsFrustums|#AnchorESHADOWSFRUSTUMS]
+* [e_ShadowsLodBiasFixed|#AnchorESHADOWSLODBIASFIXED]
+* [e_ShadowsLodBiasInvis|#AnchorESHADOWSLODBIASINVIS]
+* [e_ShadowsMaxTexRes|#AnchorESHADOWSMAXTEXRES]
+* [e_ShadowsPerObject|#AnchorESHADOWSPEROBJECT]
+* [e_ShadowsPerObjectResolutionScale|#AnchorESHADOWSPEROBJECTRESOLUTIONSCALE]
+* [e_ShadowsPoolSize|#AnchorESHADOWSPOOLSIZE]
+* [e_ShadowsResScale|#AnchorESHADOWSRESSCALE]
+* [e_ShadowsSlopeBias|#AnchorESHADOWSSLOPEBIAS]
+* [e_ShadowsTessellateCascades|#AnchorESHADOWSTESSELLATECASCADES]
+* [e_ShadowsTessellateDLights|#AnchorESHADOWSTESSELLATEDLIGHTS]
+* [e_ShadowsUpdateViewDistRatio|#AnchorESHADOWSUPDATEVIEWDISTRATIO]
+* [e_SkyBox|#AnchorESKYBOX]
+* [e_SkyQuality|#AnchorESKYQUALITY]
+* [e_SkyType|#AnchorESKYTYPE]
+* [e_SkyUpdateRate|#AnchorESKYUPDATERATE]
+* [e_Sleep|#AnchorESLEEP]
+* [e_SQTestBegin|#AnchorESQTESTBEGIN]
+* [e_SQTestCount|#AnchorESQTESTCOUNT]
+* [e_SQTestDelay|#AnchorESQTESTDELAY]
+* [e_SQTestDistance|#AnchorESQTESTDISTANCE]
+* [e_SQTestExitOnFinish|#AnchorESQTESTEXITONFINISH]
+* [e_SQTestMip|#AnchorESQTESTMIP]
+* [e_SQTestMoveSpeed|#AnchorESQTESTMOVESPEED]
+* [e_SQTestTextureName|#AnchorESQTESTTEXTURENAME]
+* [e_StaticInstancing|#AnchorESTATICINSTANCING]
+* [e_StaticInstancingMinInstNum|#AnchorESTATICINSTANCINGMININSTNUM]
+* [e_StatObjBufferRenderTasks|#AnchorESTATOBJBUFFERRENDERTASKS]
+* [e_StatObjMerge|#AnchorESTATOBJMERGE]
+* [e_StatObjMergeMaxTrisPerDrawCall|#AnchorESTATOBJMERGEMAXTRISPERDRAWCALL]
+* [e_StatObjPreload|#AnchorESTATOBJPRELOAD]
+* [e_StatObjStoreMesh|#AnchorESTATOBJSTOREMESH]
+* [e_StatObjTessellationMode|#AnchorESTATOBJTESSELLATIONMODE]
+* [e_StatObjValidate|#AnchorESTATOBJVALIDATE]
+* [e_StreamAutoMipFactorMax|#AnchorESTREAMAUTOMIPFACTORMAX]
+* [e_StreamAutoMipFactorMaxDVD|#AnchorESTREAMAUTOMIPFACTORMAXDVD]
+* [e_StreamAutoMipFactorMin|#AnchorESTREAMAUTOMIPFACTORMIN]
+* [e_StreamAutoMipFactorSpeedThreshold|#AnchorESTREAMAUTOMIPFACTORSPEEDTHRESHOLD]
+* [e_StreamCgf|#AnchorESTREAMCGF]
+* [e_StreamCgfDebug|#AnchorESTREAMCGFDEBUG]
+* [e_StreamCgfDebugFilter|#AnchorESTREAMCGFDEBUGFILTER]
+* [e_StreamCgfDebugHeatMap|#AnchorESTREAMCGFDEBUGHEATMAP]
+* [e_StreamCgfDebugMinObjSize|#AnchorESTREAMCGFDEBUGMINOBJSIZE]
+* [e_StreamCgfFastUpdateMaxDistance|#AnchorESTREAMCGFFASTUPDATEMAXDISTANCE]
+* [e_StreamCgfGridUpdateDistance|#AnchorESTREAMCGFGRIDUPDATEDISTANCE]
+* [e_StreamCgfMaxNewTasksPerUpdate|#AnchorESTREAMCGFMAXNEWTASKSPERUPDATE]
+* [e_StreamCgfMaxTasksInProgress|#AnchorESTREAMCGFMAXTASKSINPROGRESS]
+* [e_StreamCgfPoolSize|#AnchorESTREAMCGFPOOLSIZE]
+* [e_StreamCgfUpdatePerNodeDistance|#AnchorESTREAMCGFUPDATEPERNODEDISTANCE]
+* [e_StreamCgfVisObjPriority|#AnchorESTREAMCGFVISOBJPRIORITY]
+* [e_StreamInstances|#AnchorESTREAMINSTANCES]
+* [e_StreamInstancesDistRatio|#AnchorESTREAMINSTANCESDISTRATIO]
+* [e_StreamInstancesMaxTasks|#AnchorESTREAMINSTANCESMAXTASKS]
+* [e_StreamPredictionAhead|#AnchorESTREAMPREDICTIONAHEAD]
+* [e_StreamPredictionAheadDebug|#AnchorESTREAMPREDICTIONAHEADDEBUG]
+* [e_StreamPredictionAlwaysIncludeOutside|#AnchorESTREAMPREDICTIONALWAYSINCLUDEOUTSIDE]
+* [e_StreamPredictionBoxRadius|#AnchorESTREAMPREDICTIONBOXRADIUS]
+* [e_StreamPredictionDistanceFar|#AnchorESTREAMPREDICTIONDISTANCEFAR]
+* [e_StreamPredictionDistanceNear|#AnchorESTREAMPREDICTIONDISTANCENEAR]
+* [e_StreamPredictionMaxVisAreaRecursion|#AnchorESTREAMPREDICTIONMAXVISAREARECURSION]
+* [e_StreamPredictionMinFarZoneDistance|#AnchorESTREAMPREDICTIONMINFARZONEDISTANCE]
+* [e_StreamPredictionMinReportDistance|#AnchorESTREAMPREDICTIONMINREPORTDISTANCE]
+* [e_StreamPredictionTexelDensity|#AnchorESTREAMPREDICTIONTEXELDENSITY]
+* [e_StreamPredictionUpdateTimeSlice|#AnchorESTREAMPREDICTIONUPDATETIMESLICE]
+* [e_StreamSaveStartupResultsIntoXML|#AnchorESTREAMSAVESTARTUPRESULTSINTOXML]
+* [e_Sun|#AnchorESUN]
+* [e_SunAngleSnapDot|#AnchorESUNANGLESNAPDOT]
+* [e_SunAngleSnapSec|#AnchorESUNANGLESNAPSEC]
+* [e_svoDebug|#AnchorESVODEBUG]
+* [e_svoDispatchX|#AnchorESVODISPATCHX]
+* [e_svoDispatchY|#AnchorESVODISPATCHY]
+* [e_svoDVR|#AnchorESVODVR]
+* [e_svoDVR_DistRatio|#AnchorESVODVRDISTRATIO]
+* [e_svoEnabled|#AnchorESVOENABLED]
+* [e_svoLoadTree|#AnchorESVOLOADTREE]
+* [e_svoMaxAreaMeshSizeKB|#AnchorESVOMAXAREAMESHSIZEKB]
+* [e_svoMaxAreaSize|#AnchorESVOMAXAREASIZE]
+* [e_svoMaxBricksOnCPU|#AnchorESVOMAXBRICKSONCPU]
+* [e_svoMaxBrickUpdates|#AnchorESVOMAXBRICKUPDATES]
+* [e_svoMaxNodeSize|#AnchorESVOMAXNODESIZE]
+* [e_svoMaxStreamRequests|#AnchorESVOMAXSTREAMREQUESTS]
+* [e_svoMinNodeSize|#AnchorESVOMINNODESIZE]
+* [e_svoRender|#AnchorESVORENDER]
+* [e_svoRootless|#AnchorESVOROOTLESS]
+* [e_svoStreamVoxels|#AnchorESVOSTREAMVOXELS]
+* [e_svoTI_Active|#AnchorESVOTIACTIVE]
+* [e_svoTI_AnalyticalGI|#AnchorESVOTIANALYTICALGI]
+* [e_svoTI_AnalyticalOccluders|#AnchorESVOTIANALYTICALOCCLUDERS]
+* [e_svoTI_AnalyticalOccludersRange|#AnchorESVOTIANALYTICALOCCLUDERSRANGE]
+* [e_svoTI_AnalyticalOccludersSoftness|#AnchorESVOTIANALYTICALOCCLUDERSSOFTNESS]
+* [e_svoTI_Apply|#AnchorESVOTIAPPLY]
+* [e_svoTI_AsyncCompute|#AnchorESVOTIASYNCCOMPUTE]
+* [e_svoTI_ConeMaxLength|#AnchorESVOTICONEMAXLENGTH]
+* [e_svoTI_ConstantAmbientDebug|#AnchorESVOTICONSTANTAMBIENTDEBUG]
+* [e_svoTI_Diffuse_Cache|#AnchorESVOTIDIFFUSECACHE]
+* [e_svoTI_Diffuse_Spr|#AnchorESVOTIDIFFUSESPR]
+* [e_svoTI_DiffuseAmplifier|#AnchorESVOTIDIFFUSEAMPLIFIER]
+* [e_svoTI_DiffuseBias|#AnchorESVOTIDIFFUSEBIAS]
+* [e_svoTI_DiffuseConeWidth|#AnchorESVOTIDIFFUSECONEWIDTH]
+* [e_svoTI_DistantSsaoAmount|#AnchorESVOTIDISTANTSSAOAMOUNT]
+* [e_svoTI_DualTracing|#AnchorESVOTIDUALTRACING]
+* [e_svoTI_DynLights|#AnchorESVOTIDYNLIGHTS]
+* [e_svoTI_EmissiveMultiplier|#AnchorESVOTIEMISSIVEMULTIPLIER]
+* [e_svoTI_ForceGIForAllLights|#AnchorESVOTIFORCEGIFORALLLIGHTS]
+* [e_svoTI_GsmCascadeLod|#AnchorESVOTIGSMCASCADELOD]
+* [e_svoTI_HalfresKernelPrimary|#AnchorESVOTIHALFRESKERNELPRIMARY]
+* [e_svoTI_HalfresKernelSecondary|#AnchorESVOTIHALFRESKERNELSECONDARY]
+* [e_svoTI_HighGlossOcclusion|#AnchorESVOTIHIGHGLOSSOCCLUSION]
+* [e_svoTI_InjectionMultiplier|#AnchorESVOTIINJECTIONMULTIPLIER]
+* [e_svoTI_IntegrationMode|#AnchorESVOTIINTEGRATIONMODE]
+* [e_svoTI_LowSpecMode|#AnchorESVOTILOWSPECMODE]
+* [e_svoTI_MaxSyncUpdateTime|#AnchorESVOTIMAXSYNCUPDATETIME]
+* [e_svoTI_MinReflectance|#AnchorESVOTIMINREFLECTANCE]
+* [e_svoTI_MinVoxelOpacity|#AnchorESVOTIMINVOXELOPACITY]
+* [e_svoTI_NumberOfBounces|#AnchorESVOTINUMBEROFBOUNCES]
+* [e_svoTI_NumStreamingThreads|#AnchorESVOTINUMSTREAMINGTHREADS]
+* [e_svoTI_ObjectsLod|#AnchorESVOTIOBJECTSLOD]
+* [e_svoTI_ObjectsMaxViewDistance|#AnchorESVOTIOBJECTSMAXVIEWDISTANCE]
+* [e_svoTI_ObjectsMaxViewDistanceScale|#AnchorESVOTIOBJECTSMAXVIEWDISTANCESCALE]
+* [e_svoTI_PointLightsBias|#AnchorESVOTIPOINTLIGHTSBIAS]
+* [e_svoTI_PointLightsMaxDistance|#AnchorESVOTIPOINTLIGHTSMAXDISTANCE]
+* [e_svoTI_PointLightsMultiplier|#AnchorESVOTIPOINTLIGHTSMULTIPLIER]
+* [e_svoTI_PortalsDeform|#AnchorESVOTIPORTALSDEFORM]
+* [e_svoTI_PortalsInject|#AnchorESVOTIPORTALSINJECT]
+* [e_svoTI_PropagationBooster|#AnchorESVOTIPROPAGATIONBOOSTER]
+* [e_svoTI_Reflect_Vox_Max|#AnchorESVOTIREFLECTVOXMAX]
+* [e_svoTI_Reflect_Vox_Max_Overhead|#AnchorESVOTIREFLECTVOXMAXOVERHEAD]
+* [e_svoTI_Reflect_Vox_MaxEdit|#AnchorESVOTIREFLECTVOXMAXEDIT]
+* [e_svoTI_ResScaleAir|#AnchorESVOTIRESSCALEAIR]
+* [e_svoTI_ResScaleBase|#AnchorESVOTIRESSCALEBASE]
+* [e_svoTI_ResScaleSpecular|#AnchorESVOTIRESSCALESPECULAR]
+* [e_svoTI_RsmConeMaxLength|#AnchorESVOTIRSMCONEMAXLENGTH]
+* [e_svoTI_RsmUseColors|#AnchorESVOTIRSMUSECOLORS]
+* [e_svoTI_RT_Active|#AnchorESVOTIRTACTIVE]
+* [e_svoTI_RT_MaxDistCam|#AnchorESVOTIRTMAXDISTCAM]
+* [e_svoTI_RT_MaxDistRay|#AnchorESVOTIRTMAXDISTRAY]
+* [e_svoTI_RT_MaxTexRes|#AnchorESVOTIRTMAXTEXRES]
+* [e_svoTI_RT_MaxTrisPerVoxel|#AnchorESVOTIRTMAXTRISPERVOXEL]
+* [e_svoTI_RT_MinGloss|#AnchorESVOTIRTMINGLOSS]
+* [e_svoTI_RT_MinRefl|#AnchorESVOTIRTMINREFL]
+* [e_svoTI_RT_SafetyBorder|#AnchorESVOTIRTSAFETYBORDER]
+* [e_svoTI_Saturation|#AnchorESVOTISATURATION]
+* [e_svoTI_ShadowsFromHeightmap|#AnchorESVOTISHADOWSFROMHEIGHTMAP]
+* [e_svoTI_ShadowsFromSun|#AnchorESVOTISHADOWSFROMSUN]
+* [e_svoTI_ShadowsSoftness|#AnchorESVOTISHADOWSSOFTNESS]
+* [e_svoTI_SkipNonGILights|#AnchorESVOTISKIPNONGILIGHTS]
+* [e_svoTI_SkyColorMultiplier|#AnchorESVOTISKYCOLORMULTIPLIER]
+* [e_svoTI_SkyLightBottomMultiplier|#AnchorESVOTISKYLIGHTBOTTOMMULTIPLIER]
+* [e_svoTI_Specular_Sev|#AnchorESVOTISPECULARSEV]
+* [e_svoTI_SpecularAmplifier|#AnchorESVOTISPECULARAMPLIFIER]
+* [e_svoTI_SpecularFromDiffuse|#AnchorESVOTISPECULARFROMDIFFUSE]
+* [e_svoTI_SSAOAmount|#AnchorESVOTISSAOAMOUNT]
+* [e_svoTI_SSDepthTrace|#AnchorESVOTISSDEPTHTRACE]
+* [e_svoTI_SunRSMInject|#AnchorESVOTISUNRSMINJECT]
+* [e_svoTI_TemporalFilteringBase|#AnchorESVOTITEMPORALFILTERINGBASE]
+* [e_svoTI_TraceVoxels|#AnchorESVOTITRACEVOXELS]
+* [e_svoTI_TranslucentBrightness|#AnchorESVOTITRANSLUCENTBRIGHTNESS]
+* [e_svoTI_Troposphere_Active|#AnchorESVOTITROPOSPHEREACTIVE]
+* [e_svoTI_Troposphere_Brightness|#AnchorESVOTITROPOSPHEREBRIGHTNESS]
+* [e_svoTI_Troposphere_CloudGen_Freq|#AnchorESVOTITROPOSPHERECLOUDGENFREQ]
+* [e_svoTI_Troposphere_CloudGen_FreqStep|#AnchorESVOTITROPOSPHERECLOUDGENFREQSTEP]
+* [e_svoTI_Troposphere_CloudGen_Height|#AnchorESVOTITROPOSPHERECLOUDGENHEIGHT]
+* [e_svoTI_Troposphere_CloudGen_Scale|#AnchorESVOTITROPOSPHERECLOUDGENSCALE]
+* [e_svoTI_Troposphere_CloudGenTurb_Freq|#AnchorESVOTITROPOSPHERECLOUDGENTURBFREQ]
+* [e_svoTI_Troposphere_CloudGenTurb_Scale|#AnchorESVOTITROPOSPHERECLOUDGENTURBSCALE]
+* [e_svoTI_Troposphere_Density|#AnchorESVOTITROPOSPHEREDENSITY]
+* [e_svoTI_Troposphere_Ground_Height|#AnchorESVOTITROPOSPHEREGROUNDHEIGHT]
+* [e_svoTI_Troposphere_Layer0_Dens|#AnchorESVOTITROPOSPHERELAYER0DENS]
+* [e_svoTI_Troposphere_Layer0_Height|#AnchorESVOTITROPOSPHERELAYER0HEIGHT]
+* [e_svoTI_Troposphere_Layer0_Rand|#AnchorESVOTITROPOSPHERELAYER0RAND]
+* [e_svoTI_Troposphere_Layer1_Dens|#AnchorESVOTITROPOSPHERELAYER1DENS]
+* [e_svoTI_Troposphere_Layer1_Height|#AnchorESVOTITROPOSPHERELAYER1HEIGHT]
+* [e_svoTI_Troposphere_Layer1_Rand|#AnchorESVOTITROPOSPHERELAYER1RAND]
+* [e_svoTI_Troposphere_Snow_Height|#AnchorESVOTITROPOSPHERESNOWHEIGHT]
+* [e_svoTI_Troposphere_Subdivide|#AnchorESVOTITROPOSPHERESUBDIVIDE]
+* [e_svoTI_UpdateGeometry|#AnchorESVOTIUPDATEGEOMETRY]
+* [e_svoTI_UpdateLighting|#AnchorESVOTIUPDATELIGHTING]
+* [e_svoTI_UseLightProbes|#AnchorESVOTIUSELIGHTPROBES]
+* [e_svoTI_UseTODSkyColor|#AnchorESVOTIUSETODSKYCOLOR]
+* [e_svoTI_VegetationMaxOpacity|#AnchorESVOTIVEGETATIONMAXOPACITY]
+* [e_svoTI_VoxelizationLODRatio|#AnchorESVOTIVOXELIZATIONLODRATIO]
+* [e_svoTI_VoxelizationMapBorder|#AnchorESVOTIVOXELIZATIONMAPBORDER]
+* [e_svoTI_VoxelizationPostpone|#AnchorESVOTIVOXELIZATIONPOSTPONE]
+* [e_svoTI_VoxelizeHiddenObjects|#AnchorESVOTIVOXELIZEHIDDENOBJECTS]
+* [e_svoTI_VoxelizeUnderTerrain|#AnchorESVOTIVOXELIZEUNDERTERRAIN]
+* [e_svoTI_VoxelOpacityMultiplier|#AnchorESVOTIVOXELOPACITYMULTIPLIER]
+* [e_svoVoxDistRatio|#AnchorESVOVOXDISTRATIO]
+* [e_svoVoxelPoolResolution|#AnchorESVOVOXELPOOLRESOLUTION]
+* [e_svoVoxGenRes|#AnchorESVOVOXGENRES]
+* [e_svoVoxNodeRatio|#AnchorESVOVOXNODERATIO]
+* [e_Terrain|#AnchorETERRAIN]
+* [e_TerrainAutoGenerateBaseTexture|#AnchorETERRAINAUTOGENERATEBASETEXTURE]
+* [e_TerrainAutoGenerateBaseTextureTiling|#AnchorETERRAINAUTOGENERATEBASETEXTURETILING]
+* [e_TerrainBBoxes|#AnchorETERRAINBBOXES]
+* [e_TerrainBlendingDebug|#AnchorETERRAINBLENDINGDEBUG]
+* [e_TerrainDeformations|#AnchorETERRAINDEFORMATIONS]
+* [e_TerrainDetailMaterials|#AnchorETERRAINDETAILMATERIALS]
+* [e_TerrainDetailMaterialsDebug|#AnchorETERRAINDETAILMATERIALSDEBUG]
+* [e_TerrainDetailMaterialsViewDistXY|#AnchorETERRAINDETAILMATERIALSVIEWDISTXY]
+* [e_TerrainDetailMaterialsViewDistZ|#AnchorETERRAINDETAILMATERIALSVIEWDISTZ]
+* [e_TerrainDetailMaterialsWeightedBlending|#AnchorETERRAINDETAILMATERIALSWEIGHTEDBLENDING]
+* [e_TerrainDrawThisSectorOnly|#AnchorETERRAINDRAWTHISSECTORONLY]
+* [e_TerrainEditPostponeTexturesUpdate|#AnchorETERRAINEDITPOSTPONETEXTURESUPDATE]
+* [e_TerrainIntegrateObjectsMaxHeight|#AnchorETERRAININTEGRATEOBJECTSMAXHEIGHT]
+* [e_TerrainIntegrateObjectsMaxVertices|#AnchorETERRAININTEGRATEOBJECTSMAXVERTICES]
+* [e_TerrainLodDistanceRatio|#AnchorETERRAINLODDISTANCERATIO]
+* [e_TerrainLodErrorRatio|#AnchorETERRAINLODERRORRATIO]
+* [e_TerrainMeshInstancingMinLod|#AnchorETERRAINMESHINSTANCINGMINLOD]
+* [e_TerrainMeshInstancingShadowBias|#AnchorETERRAINMESHINSTANCINGSHADOWBIAS]
+* [e_TerrainMeshInstancingShadowLodRatio|#AnchorETERRAINMESHINSTANCINGSHADOWLODRATIO]
+* [e_TerrainOcclusionCulling|#AnchorETERRAINOCCLUSIONCULLING]
+* [e_TerrainOcclusionCullingDebug|#AnchorETERRAINOCCLUSIONCULLINGDEBUG]
+* [e_TerrainOcclusionCullingMaxDist|#AnchorETERRAINOCCLUSIONCULLINGMAXDIST]
+* [e_TerrainOcclusionCullingMaxSteps|#AnchorETERRAINOCCLUSIONCULLINGMAXSTEPS]
+* [e_TerrainOcclusionCullingPrecision|#AnchorETERRAINOCCLUSIONCULLINGPRECISION]
+* [e_TerrainOcclusionCullingPrecisionDistRatio|#AnchorETERRAINOCCLUSIONCULLINGPRECISIONDISTRATIO]
+* [e_TerrainOcclusionCullingStepSize|#AnchorETERRAINOCCLUSIONCULLINGSTEPSIZE]
+* [e_TerrainOcclusionCullingStepSizeDelta|#AnchorETERRAINOCCLUSIONCULLINGSTEPSIZEDELTA]
+* [e_TerrainTextureLodRatio|#AnchorETERRAINTEXTURELODRATIO]
+* [e_TerrainTextureStreamingDebug|#AnchorETERRAINTEXTURESTREAMINGDEBUG]
+* [e_TerrainTextureStreamingPoolItemsNum|#AnchorETERRAINTEXTURESTREAMINGPOOLITEMSNUM]
+* [e_Tessellation|#AnchorETESSELLATION]
+* [e_TessellationMaxDistance|#AnchorETESSELLATIONMAXDISTANCE]
+* [e_TimeOfDay|#AnchorETIMEOFDAY]
+* [e_TimeOfDayDebug|#AnchorETIMEOFDAYDEBUG]
+* [e_TimeOfDaySpeed|#AnchorETIMEOFDAYSPEED]
+* [e_Vegetation|#AnchorEVEGETATION]
+* [e_VegetationBending|#AnchorEVEGETATIONBENDING]
+* [e_VegetationBillboards|#AnchorEVEGETATIONBILLBOARDS]
+* [e_VegetationBoneInfo|#AnchorEVEGETATIONBONEINFO]
+* [e_VegetationMinSize|#AnchorEVEGETATIONMINSIZE]
+* [e_VegetationSprites|#AnchorEVEGETATIONSPRITES]
+* [e_VegetationSpritesBatching|#AnchorEVEGETATIONSPRITESBATCHING]
+* [e_VegetationSpritesDistanceCustomRatioMin|#AnchorEVEGETATIONSPRITESDISTANCECUSTOMRATIOMIN]
+* [e_VegetationSpritesDistanceRatio|#AnchorEVEGETATIONSPRITESDISTANCERATIO]
+* [e_VegetationSpritesMinDistance|#AnchorEVEGETATIONSPRITESMINDISTANCE]
+* [e_VegetationSpritesScaleFactor|#AnchorEVEGETATIONSPRITESSCALEFACTOR]
+* [e_VegetationUseTerrainColor|#AnchorEVEGETATIONUSETERRAINCOLOR]
+* [e_VegetationUseTerrainColorDistance|#AnchorEVEGETATIONUSETERRAINCOLORDISTANCE]
+* [e_ViewDistCompMaxSize|#AnchorEVIEWDISTCOMPMAXSIZE]
+* [e_ViewDistMin|#AnchorEVIEWDISTMIN]
+* [e_ViewDistRatio|#AnchorEVIEWDISTRATIO]
+* [e_ViewDistRatioCustom|#AnchorEVIEWDISTRATIOCUSTOM]
+* [e_ViewDistRatioDetail|#AnchorEVIEWDISTRATIODETAIL]
+* [e_ViewDistRatioLights|#AnchorEVIEWDISTRATIOLIGHTS]
+* [e_ViewDistRatioModifierGameDecals|#AnchorEVIEWDISTRATIOMODIFIERGAMEDECALS]
+* [e_ViewDistRatioPortals|#AnchorEVIEWDISTRATIOPORTALS]
+* [e_ViewDistRatioVegetation|#AnchorEVIEWDISTRATIOVEGETATION]
+* [e_VolObjShadowStrength|#AnchorEVOLOBJSHADOWSTRENGTH]
+* [e_VolumetricFog|#AnchorEVOLUMETRICFOG]
+* [e_WaterOcean|#AnchorEWATEROCEAN]
+* [e_WaterOceanBottom|#AnchorEWATEROCEANBOTTOM]
+* [e_WaterOceanFFT|#AnchorEWATEROCEANFFT]
+* [e_WaterRipplesDebug|#AnchorEWATERRIPPLESDEBUG]
+* [e_WaterTessellationAmount|#AnchorEWATERTESSELLATIONAMOUNT]
+* [e_WaterTessellationAmountX|#AnchorEWATERTESSELLATIONAMOUNTX]
+* [e_WaterTessellationAmountY|#AnchorEWATERTESSELLATIONAMOUNTY]
+* [e_WaterTessellationSwathWidth|#AnchorEWATERTESSELLATIONSWATHWIDTH]
+* [e_WaterVolumes|#AnchorEWATERVOLUMES]
+* [e_WaterWaves|#AnchorEWATERWAVES]
+* [e_WaterWavesTessellationAmount|#AnchorEWATERWAVESTESSELLATIONAMOUNT]
+* [e_Wind|#AnchorEWIND]
+* [e_WindAreas|#AnchorEWINDAREAS]
+* [e_WindBendingAreaStrength|#AnchorEWINDBENDINGAREASTRENGTH]
+* [e_WindBendingDistRatio|#AnchorEWINDBENDINGDISTRATIO]
+* [e_WindBendingStrength|#AnchorEWINDBENDINGSTRENGTH]
+
+h3. Console Variables and Commands
+{anchor:AnchorE3DENGINELOGALWAYS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_3dEngineLogAlways</b><br/>
+<pre>
+Set maximum verbosity to 3dengine.dll log messages
+</pre></div></div>
+
+{anchor:AnchorE3DENGINETEMPPOOLSIZE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_3dEngineTempPoolSize</b><br/>
+<font color="#808080">REQUIRE_APP_RESTART</font></p>
+<pre>
+pool size for temporary allocations in kb, requires app restart
+</pre></div></div>
+
+{anchor:AnchorEAUTOPRECACHECAMERAJUMPDIST}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_AutoPrecacheCameraJumpDist</b><br/>
+<pre>
+When not 0 - Force full pre-cache of textures, procedural vegetation and shaders
+if camera moved for more than X meters in one frame or on new cut scene start
+</pre></div></div>
+
+{anchor:AnchorEAUTOPRECACHECGF}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_AutoPrecacheCgf</b><br/>
+<pre>
+Force auto pre-cache of CGF render meshes. 1=pre-cache all mehes around camera. 2=pre-cache only important ones (twice faster)
+</pre></div></div>
+
+{anchor:AnchorEAUTOPRECACHETERRAINANDPROCVEGET}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_AutoPrecacheTerrainAndProcVeget</b><br/>
+<pre>
+Force auto pre-cache of terrain textures and procedural vegetation
+</pre></div></div>
+
+{anchor:AnchorEAUTOPRECACHETEXTURESANDSHADERS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_AutoPrecacheTexturesAndShaders</b><br/>
+<pre>
+Force auto pre-cache of general textures and shaders
+</pre></div></div>
+
+{anchor:AnchorEAUTOVIEWDISTRATIO}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_AutoViewDistRatio</b><br/>
+<pre>
+If  - will be skip auto calculating the ViewDistRatio for a selected object
+</pre></div></div>
+
+{anchor:AnchorEBBOXES}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_BBoxes</b><br/>
+<pre>
+Activates drawing of bounding boxes
+</pre></div></div>
+
+{anchor:AnchorEBRUSHES}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_Brushes</b><br/>
+<pre>
+Draw brushes
+</pre></div></div>
+
+{anchor:AnchorEBRUSHUSETERRAINCOLOR}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_BrushUseTerrainColor</b><br/>
+<pre>
+Allow blend with terrain color for brushes
+</pre></div></div>
+
+{anchor:AnchorECACHENEARESTCUBEPICKING}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_CacheNearestCubePicking</b><br/>
+<pre>
+Enable caching nearest cube maps probe picking for alpha blended geometry
+</pre></div></div>
+
+{anchor:AnchorECAMERAFREEZE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_CameraFreeze</b><br/>
+<pre>
+Freeze 3dengine camera (good to debug object culling and LOD).
+The view frustum is drawn in write frame.
+ 0 = off
+ 1 = activated
+</pre></div></div>
+
+{anchor:AnchorECAMERAGOTO}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_CameraGoto</b><br/>
+<pre>
+Move cameras to a certain pos/angle
+</pre></div></div>
+
+{anchor:AnchorECAMERAROTATIONSPEED}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_CameraRotationSpeed</b><br/>
+<pre>
+Rotate camera around Z axis for debugging
+</pre></div></div>
+
+{anchor:AnchorECGFMAXFILESIZE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_CGFMaxFileSize</b><br/>
+<pre>
+will refuse to load any cgf larger than the given filesize (in kb)
+-1 - 1024 (<0 off (default), >0 filesize limit)
+</pre></div></div>
+
+{anchor:AnchorECHARLODMIN}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_CharLodMin</b><br/>
+<pre>
+Min LOD for character objects
+</pre></div></div>
+
+{anchor:AnchorECHECKOCCLUSION}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_CheckOcclusion</b><br/>
+<pre>
+Perform a visible check in check occlusion job
+</pre></div></div>
+
+{anchor:AnchorECHECKOCCLUSIONOUTPUTQUEUESIZE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_CheckOcclusionOutputQueueSize</b><br/>
+<pre>
+Size of queue for data send from check occlusion job
+</pre></div></div>
+
+{anchor:AnchorECHECKOCTREEOBJECTSBOXSIZE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_CheckOctreeObjectsBoxSize</b><br/>
+<pre>
+CryWarning for crazy sized COctreeNode m_objectsBoxes
+</pre></div></div>
+
+{anchor:AnchorECLIPVOLUMES}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_ClipVolumes</b><br/>
+<pre>
+Enable/Disable light clip volumes. Default: 1 - Enabled
+</pre></div></div>
+
+{anchor:AnchorECLOUDS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_Clouds</b><br/>
+<pre>
+Enable clouds rendering
+</pre></div></div>
+
+{anchor:AnchorECOVERAGEBUFFER}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_CoverageBuffer</b><br/>
+<pre>
+Activates usage of software coverage buffer.
+1 - camera culling only
+2 - camera culling and light-to-object check
+</pre></div></div>
+
+{anchor:AnchorECOVERAGEBUFFERAABBEXPAND}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_CoverageBufferAABBExpand</b><br/>
+<pre>
+expanding the AABB's of the objects to test to avoid z-fighting issues in the Coverage buffer
+</pre></div></div>
+
+{anchor:AnchorECOVERAGEBUFFERBIAS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_CoverageBufferBias</b><br/>
+<pre>
+Coverage buffer z-biasing
+</pre></div></div>
+
+{anchor:AnchorECOVERAGEBUFFERCULLINDIVIDUALBRUSHESMAXNODESIZE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_CoverageBufferCullIndividualBrushesMaxNodeSize</b><br/>
+<pre>
+128 - cull only nodes of scene tree and very big brushes
+0 - cull all brushes individually
+</pre></div></div>
+
+{anchor:AnchorECOVERAGEBUFFERDEBUG}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_CoverageBufferDebug</b><br/>
+<pre>
+Display content of main camera coverage buffer
+</pre></div></div>
+
+{anchor:AnchorECOVERAGEBUFFERDEBUGFREEZE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_CoverageBufferDebugFreeze</b><br/>
+<pre>
+Freezes view matrix/-frustum 
+</pre></div></div>
+
+{anchor:AnchorECOVERAGEBUFFERDRAWOCCLUDERS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_CoverageBufferDrawOccluders</b><br/>
+<pre>
+Debug draw of occluders for coverage buffer
+</pre></div></div>
+
+{anchor:AnchorECOVERAGEBUFFEREARLYOUT}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_CoverageBufferEarlyOut</b><br/>
+<pre>
+preempting occluder rasterization to avoid stalling in the main thread if rendering is faster
+</pre></div></div>
+
+{anchor:AnchorECOVERAGEBUFFEREARLYOUTDELAY}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_CoverageBufferEarlyOutDelay</b><br/>
+<pre>
+Time in ms that rasterizer is allowed to continue working after early out request
+</pre></div></div>
+
+{anchor:AnchorECOVERAGEBUFFEROCCLUDERSVIEWDISTRATIO}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_CoverageBufferOccludersViewDistRatio</b><br/>
+<pre>
+Debug
+</pre></div></div>
+
+{anchor:AnchorECOVERAGEBUFFERRASTPOLYLIMIT}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_CoverageBufferRastPolyLimit</b><br/>
+<pre>
+maximum amount of polys to rasterize cap, 0 means no limit
+default is 500000
+</pre></div></div>
+
+{anchor:AnchorECOVERAGEBUFFERREPROJ}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_CoverageBufferReproj</b><br/>
+<pre>
+Selects occlusion culling mode
+  1 - Simple reprojection
+  2 - Reprojection with hole filling
+  4 - Rasterized occlusion meshes
+  6 - Reprojection and occlusion meshes
+</pre></div></div>
+
+{anchor:AnchorECOVERAGEBUFFERSHOWOCCLUDER}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_CoverageBufferShowOccluder</b><br/>
+<pre>
+1 show only meshes used as occluder, 2 show only meshes not used as occluder
+</pre></div></div>
+
+{anchor:AnchorECOVERAGEBUFFERTERRAIN}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_CoverageBufferTerrain</b><br/>
+<pre>
+Activates usage of coverage buffer for terrain
+</pre></div></div>
+
+{anchor:AnchorECOVERAGEBUFFERTERRAINEXPAND}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_CoverageBufferTerrainExpand</b><br/>
+<pre>
+expanding the AABB Z axis of terrain to avoid flat terrain flickering
+</pre></div></div>
+
+{anchor:AnchorECOVERCGFDEBUG}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_CoverCgfDebug</b><br/>
+<pre>
+Shows the cover setups on cfg files
+</pre></div></div>
+
+{anchor:AnchorECULLVEGACTIVATION}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_CullVegActivation</b><br/>
+<pre>
+Vegetation activation distance limit; 0 disables visibility-based culling (= unconditional activation)
+</pre></div></div>
+
+{anchor:AnchorEDEBUGDRAW}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_DebugDraw</b><br/>
+<pre>
+Draw helpers with information for each object (same number negative hides the text)
+ 1: Name of the used cgf, polycount, used LOD
+ 2: Color coded polygon count
+ 3: Show color coded LODs count, flashing color indicates no Lod
+ 4: Display object texture memory usage
+ 5: Display color coded number of render materials
+ 6: Display ambient color
+ 7: Display tri count, number of render materials, texture memory
+ 8: Display per object editor MaxViewDistance
+ 9: Free slot
+10: Render geometry with simple lines and triangles
+11: Free slot
+12: Free slot
+13: Display occlusion amount (used during AO computations). Warning: can take a long time to calculate, depending on level size! 
+15: Display helpers
+16: Display debug gun
+17: Streaming info (buffer sizes)
+18: Free slot
+19: Physics proxy triangle count
+20: Display Character attachments texture memory usage
+21: Display animated object distance to camera
+22: Display object's current LOD vertex count
+23: Display shadow casters in red
+24: Show LOD info for characters
+----------------debug draw list values. Any of them enable 2d on-screen listing type info debug. Specific values define the list sorting-----------
+ 100: tri count
+ 101: verts count
+ 102: draw calls
+ 103: texture memory
+ 104: mesh memory
+</pre></div></div>
+
+{anchor:AnchorEDEBUGDRAWFILTER}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_DebugDrawFilter</b><br/>
+<pre>
+Show a specified text on DebugDraw
+</pre></div></div>
+
+{anchor:AnchorEDEBUGDRAWMAXDISTANCE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_DebugDrawMaxDistance</b><br/>
+<pre>
+Draw distance for e_debugDraw text
+</pre></div></div>
+
+{anchor:AnchorEDEBUGDRAWSHOWONLYCOMPOUND}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_DebugDrawShowOnlyCompound</b><br/>
+<pre>
+e_DebugDraw shows only Compound (less efficient) static meshes
+</pre></div></div>
+
+{anchor:AnchorEDEBUGDRAWSHOWONLYLOD}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_DebugDrawShowOnlyLod</b><br/>
+<pre>
+e_DebugDraw shows only objects showing lod X
+</pre></div></div>
+
+{anchor:AnchorEDEBUGGEOMPREP}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_DebugGeomPrep</b><br/>
+<pre>
+enable logging of Geom preparation
+</pre></div></div>
+
+{anchor:AnchorEDEBUGLIGHTS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_DebugLights</b><br/>
+<pre>
+Use different colors for objects affected by different number of lights
+black:0, blue:1, green:2, red:3 or more, blinking yellow: more then the maximum enabled
+Obsolete for deferred lights. Use r_DeferredShadingDebug.
+</pre></div></div>
+
+{anchor:AnchorEDECALS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_Decals</b><br/>
+<pre>
+Activates drawing of decals (game decals and hand-placed)
+</pre></div></div>
+
+{anchor:AnchorEDECALSALLOWGAMEDECALS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_DecalsAllowGameDecals</b><br/>
+<pre>
+Allows creation of decals by game (like weapon bullets marks)
+</pre></div></div>
+
+{anchor:AnchorEDECALSCLIP}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_DecalsClip</b><br/>
+<pre>
+Clip decal geometry by decal bbox
+</pre></div></div>
+
+{anchor:AnchorEDECALSDEFERREDDYNAMIC}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_DecalsDeferredDynamic</b><br/>
+<pre>
+1 - make all game play decals deferred, 2 - make all game play decals non deferred
+</pre></div></div>
+
+{anchor:AnchorEDECALSDEFERREDDYNAMICDEPTHSCALE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_DecalsDeferredDynamicDepthScale</b><br/>
+<pre>
+Scale decal projection depth
+</pre></div></div>
+
+{anchor:AnchorEDECALSDEFERREDDYNAMICMINSIZE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_DecalsDeferredDynamicMinSize</b><br/>
+<pre>
+Convert only dynamic decals bigger than X into deferred
+</pre></div></div>
+
+{anchor:AnchorEDECALSDEFERREDSTATIC}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_DecalsDeferredStatic</b><br/>
+<pre>
+1 - switch all non-planar decals placed by level designer to deferred
+</pre></div></div>
+
+{anchor:AnchorEDECALSFORCEDEFERRED}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_DecalsForceDeferred</b><br/>
+<pre>
+1 - force to convert all decals to use deferred ones
+</pre></div></div>
+
+{anchor:AnchorEDECALSHITCACHE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_DecalsHitCache</b><br/>
+<pre>
+Use smart hit caching for bullet hits (may cause no decals in some cases)
+</pre></div></div>
+
+{anchor:AnchorEDECALSLIFETIMESCALE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_DecalsLifeTimeScale</b><br/>
+<pre>
+Allows to increase or reduce decals life time for different specs
+</pre></div></div>
+
+{anchor:AnchorEDECALSMAXTRISINOBJECT}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_DecalsMaxTrisInObject</b><br/>
+<pre>
+Do not create decals on objects having more than X triangles
+</pre></div></div>
+
+{anchor:AnchorEDECALSMAXUPDATESPERFRAME}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_DecalsMaxUpdatesPerFrame</b><br/>
+<pre>
+Maximum number of static decal render mesh updates per frame
+</pre></div></div>
+
+{anchor:AnchorEDECALSMAXVALIDFRAMES}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_DecalsMaxValidFrames</b><br/>
+<pre>
+Number of frames after which not visible static decals are removed
+</pre></div></div>
+
+{anchor:AnchorEDECALSMERGE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_DecalsMerge</b><br/>
+<pre>
+Combine pieces of decals into one render call
+</pre></div></div>
+
+{anchor:AnchorEDECALSNEIGHBORMAXLIFETIME}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_DecalsNeighborMaxLifeTime</b><br/>
+<pre>
+If not zero - new decals will force old decals to fade in X seconds
+</pre></div></div>
+
+{anchor:AnchorEDECALSOVERLAPPING}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_DecalsOverlapping</b><br/>
+<pre>
+If zero - new decals will not be spawned if the distance to nearest decals less than X
+</pre></div></div>
+
+{anchor:AnchorEDECALSPLACEMENTTESTAREASIZE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_DecalsPlacementTestAreaSize</b><br/>
+<pre>
+Avoid spawning decals on the corners or edges of entity geometry
+</pre></div></div>
+
+{anchor:AnchorEDECALSPLACEMENTTESTMINDEPTH}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_DecalsPlacementTestMinDepth</b><br/>
+<pre>
+Avoid spawning decals on the corners or edges of entity geometry
+</pre></div></div>
+
+{anchor:AnchorEDECALSPRECREATE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_DecalsPreCreate</b><br/>
+<pre>
+Pre-create decals at load time
+</pre></div></div>
+
+{anchor:AnchorEDECALSRANGE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_DecalsRange</b><br/>
+<pre>
+Less precision for decals outside this range
+</pre></div></div>
+
+{anchor:AnchorEDECALSSPAWNDISTRATIO}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_DecalsSpawnDistRatio</b><br/>
+<pre>
+Max distance ratio for spawning dynamic decals.
+This will be applied on top of e_ViewDistRatio
+</pre></div></div>
+
+{anchor:AnchorEDEFAULTMATERIAL}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_DefaultMaterial</b><br/>
+<pre>
+use gray illumination as default
+</pre></div></div>
+
+{anchor:AnchorEDEFERREDPHYSICSEVENTS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_DeferredPhysicsEvents</b><br/>
+<pre>
+Enable to Perform some physics events deferred as a task/job
+</pre></div></div>
+
+{anchor:AnchorEDEFORMABLEOBJECTS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_DeformableObjects</b><br/>
+<pre>
+Enable / Disable morph based deformable objects
+</pre></div></div>
+
+{anchor:AnchorEDISPLAYMEMORYUSAGEICON}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_DisplayMemoryUsageIcon</b><br/>
+<pre>
+Turns On/Off the memory usage icon rendering: 1 on, 0 off.
+</pre></div></div>
+
+{anchor:AnchorEDYNAMICDISTANCESHADOWS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_DynamicDistanceShadows</b><br/>
+<pre>
+Enable dynamic distance shadows, 0 = disable, 1 = enable only for movable object types, 2 = enable for all object types, -1 = don't render dynamic distance shadows
+</pre></div></div>
+
+{anchor:AnchorEDYNAMICLIGHTS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_DynamicLights</b><br/>
+<pre>
+Activates dynamic light sources
+  0 - Disable dynamic lights
+  1 - Enable dynamic lights
+  2 - Show entity debug info on regular lights
+  3 - Show entity debug info on environment probes
+</pre></div></div>
+
+{anchor:AnchorEDYNAMICLIGHTSCONSISTENTSORTORDER}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_DynamicLightsConsistentSortOrder</b><br/>
+<pre>
+Debug
+</pre></div></div>
+
+{anchor:AnchorEDYNAMICLIGHTSFORCEDEFERRED}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_DynamicLightsForceDeferred</b><br/>
+<pre>
+Convert all lights to deferred (except sun)
+</pre></div></div>
+
+{anchor:AnchorEDYNAMICLIGHTSFRAMEIDVISTEST}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_DynamicLightsFrameIdVisTest</b><br/>
+<pre>
+Use based on last draw frame visibility test
+</pre></div></div>
+
+{anchor:AnchorEDYNAMICLIGHTSMAXCOUNT}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_DynamicLightsMaxCount</b><br/>
+<pre>
+Sets maximum amount of dynamic light sources
+</pre></div></div>
+
+{anchor:AnchorEDYNAMICLIGHTSMAXENTITYLIGHTS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_DynamicLightsMaxEntityLights</b><br/>
+<pre>
+Set maximum number of lights affecting object
+</pre></div></div>
+
+{anchor:AnchorEENTITIES}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_Entities</b><br/>
+<pre>
+Activates drawing of entities and brushes
+</pre></div></div>
+
+{anchor:AnchorEENTITYSUPPRESSIONLEVEL}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_EntitySuppressionLevel</b><br/>
+<pre>
+Defines the level at which entities are spawned.
+Entities marked with lower level will not be spawned - 0 means no level.
+Usage: e_EntitySuppressionLevel [0-infinity]
+Default is 0 (off)
+</pre></div></div>
+
+{anchor:AnchorEEXECUTERENDERASJOBMASK}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_ExecuteRenderAsJobMask</b><br/>
+<pre>
+Each bit specifies object type to render it in jobs
+</pre></div></div>
+
+{anchor:AnchorEFOG}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_Fog</b><br/>
+<pre>
+Activates global height/distance based fog
+</pre></div></div>
+
+{anchor:AnchorEFOGVOLUMES}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_FogVolumes</b><br/>
+<pre>
+Activates local height/distance based fog volumes
+</pre></div></div>
+
+{anchor:AnchorEFOLIAGEBRANCHESDAMPING}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_FoliageBranchesDamping</b><br/>
+<pre>
+Damping of branch ropes
+</pre></div></div>
+
+{anchor:AnchorEFOLIAGEBRANCHESSTIFFNESS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_FoliageBranchesStiffness</b><br/>
+<pre>
+Stiffness of branch ropes
+</pre></div></div>
+
+{anchor:AnchorEFOLIAGEBRANCHESTIMEOUT}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_FoliageBranchesTimeout</b><br/>
+<pre>
+Maximum lifetime of branch ropes (if there are no collisions)
+</pre></div></div>
+
+{anchor:AnchorEFOLIAGEBROKENBRANCHESDAMPING}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_FoliageBrokenBranchesDamping</b><br/>
+<pre>
+Damping of branch ropes of broken vegetation
+</pre></div></div>
+
+{anchor:AnchorEFOLIAGESTIFFNESS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_FoliageStiffness</b><br/>
+<pre>
+Stiffness of the spongy obstruct geometry
+</pre></div></div>
+
+{anchor:AnchorEFOLIAGEWINDACTIVATIONDIST}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_FoliageWindActivationDist</b><br/>
+<pre>
+If the wind is sufficiently strong, visible foliage in this view dist will be forcefully activated
+</pre></div></div>
+
+{anchor:AnchorEFORCEDETAILLEVELFORSCREENRES}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_ForceDetailLevelForScreenRes</b><br/>
+<font color="#808080">DEPRECATED</font></p>
+<pre>
+[DEPRECATED] Force sprite distance and other values used for some specific screen resolution, 0 means current
+</pre></div></div>
+
+{anchor:AnchorEGEOMCACHEBUFFERSIZE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_GeomCacheBufferSize</b><br/>
+<pre>
+Geometry cache stream buffer upper limit size in MB. Default: 128
+</pre></div></div>
+
+{anchor:AnchorEGEOMCACHEDECODEAHEADTIME}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_GeomCacheDecodeAheadTime</b><br/>
+<pre>
+Time in seconds that data will be decoded ahead for geom cache streaming. Default: 0.5
+</pre></div></div>
+
+{anchor:AnchorEGEOMCACHEENABLED}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_GeomCacheEnabled</b><br/>
+<font color="#808080">REQUIRE_APP_RESTART</font></p>
+<pre>
+Enable Geom Caches
+</pre></div></div>
+
+{anchor:AnchorEGEOMCACHELERPBETWEENFRAMES}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_GeomCacheLerpBetweenFrames</b><br/>
+<pre>
+Interpolate between geometry cache frames. Default: 1
+</pre></div></div>
+
+{anchor:AnchorEGEOMCACHEMAXBUFFERAHEADTIME}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_GeomCacheMaxBufferAheadTime</b><br/>
+<pre>
+Time in seconds maximum that data will be buffered ahead for geom cache streaming. Default: 5.0
+</pre></div></div>
+
+{anchor:AnchorEGEOMCACHEMAXPLAYBACKFROMMEMORYSIZE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_GeomCacheMaxPlaybackFromMemorySize</b><br/>
+<pre>
+Maximum size of geometry cache animated data in MB before always streaming from disk ignoring the memory playback flag. Default: 16
+</pre></div></div>
+
+{anchor:AnchorEGEOMCACHEMINBUFFERAHEADTIME}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_GeomCacheMinBufferAheadTime</b><br/>
+<pre>
+Time in seconds minimum that data will be buffered ahead for geom cache streaming. Default: 2.0
+</pre></div></div>
+
+{anchor:AnchorEGEOMCACHEPREFERREDDISKREQUESTSIZE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_GeomCachePreferredDiskRequestSize</b><br/>
+<pre>
+Preferred disk request size for geometry cache streaming in KB. Default: 1024
+</pre></div></div>
+
+{anchor:AnchorEGEOMCACHES}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_GeomCaches</b><br/>
+<pre>
+Activates drawing of geometry caches
+</pre></div></div>
+
+{anchor:AnchorEGSMCASTFROMTERRAIN}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_GsmCastFromTerrain</b><br/>
+<pre>
+Allows sun shadows from terrain to be activated in editor level settings
+</pre></div></div>
+
+{anchor:AnchorEGSMDEPTHBOUNDSDEBUG}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_GsmDepthBoundsDebug</b><br/>
+<pre>
+Debug GSM bounds regions calculation
+</pre></div></div>
+
+{anchor:AnchorEGSMLODSNUM}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_GsmLodsNum</b><br/>
+<pre>
+Number of GSM lods (0..5)
+</pre></div></div>
+
+{anchor:AnchorEGSMRANGE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_GsmRange</b><br/>
+<pre>
+Size of LOD 0 GSM area (in meters)
+</pre></div></div>
+
+{anchor:AnchorEGSMRANGESTEP}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_GsmRangeStep</b><br/>
+<pre>
+Range of next GSM lod is previous range multiplied by step
+</pre></div></div>
+
+{anchor:AnchorEGSMSTATS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_GsmStats</b><br/>
+<pre>
+Show GSM statistics 0=off, 1=enable debug to the screens
+</pre></div></div>
+
+{anchor:AnchorEHWOCCLUSIONCULLINGWATER}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_HwOcclusionCullingWater</b><br/>
+<pre>
+Activates usage of HW occlusion test for ocean
+</pre></div></div>
+
+{anchor:AnchorEJOINTSTRENGTHSCALE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_JointStrengthScale</b><br/>
+<pre>
+Scales the strength of prebroken objects' joints (for tweaking)
+</pre></div></div>
+
+{anchor:AnchorELEVELSTARTUPFRAMEDELAY}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_levelStartupFrameDelay</b><br/>
+<pre>
+Set to number of frames to wait after level load before beginning fps measuring
+</pre></div></div>
+
+{anchor:AnchorELEVELSTARTUPFRAMENUM}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_levelStartupFrameNum</b><br/>
+<pre>
+Set to number of frames to capture for avg fps computation
+</pre></div></div>
+
+{anchor:AnchorELIGHTILLUMINANCETHRESHOLD}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_LightIlluminanceThreshold</b><br/>
+<pre>
+Min illuminance to determine light effect radius
+</pre></div></div>
+
+{anchor:AnchorELIGHTVOLUMES}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_LightVolumes</b><br/>
+<pre>
+Allows deferred lighting for registered alpha blended geometry
+0 = Off
+1 = Enabled
+2 = Enabled just for sun light
+
+</pre></div></div>
+
+{anchor:AnchorELIGHTVOLUMESDEBUG}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_LightVolumesDebug</b><br/>
+<pre>
+Display light volumes debug info
+0 = Off
+1 = Enabled
+
+</pre></div></div>
+
+{anchor:AnchorELODCOMPMAXSIZE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_LodCompMaxSize</b><br/>
+<pre>
+Affects LOD selection for big objects, small number will switch more objects into lower LOD
+</pre></div></div>
+
+{anchor:AnchorELODFACEAREA}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_LodFaceArea</b><br/>
+<pre>
+Use geometric mean of faces area to compute LOD
+</pre></div></div>
+
+{anchor:AnchorELODFACEAREATARGETSIZE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_LodFaceAreaTargetSize</b><br/>
+<pre>
+Threshold used for LOD computation.
+</pre></div></div>
+
+{anchor:AnchorELODMAX}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_LodMax</b><br/>
+<pre>
+Max LOD for objects
+</pre></div></div>
+
+{anchor:AnchorELODMIN}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_LodMin</b><br/>
+<pre>
+Min LOD for objects
+</pre></div></div>
+
+{anchor:AnchorELODMINTTRIS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_LodMinTtris</b><br/>
+<pre>
+LODs with less triangles will not be used
+</pre></div></div>
+
+{anchor:AnchorELODRATIO}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_LodRatio</b><br/>
+<pre>
+LOD distance ratio for objects
+</pre></div></div>
+
+{anchor:AnchorELODS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_Lods</b><br/>
+<pre>
+Load and use LOD models for static geometry
+</pre></div></div>
+
+{anchor:AnchorELODSFORCEUSE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_LodsForceUse</b><br/>
+<pre>
+Force using LODs even if triangle count do not suit
+</pre></div></div>
+
+{anchor:AnchorELODTRANSITIONSPRITEDISTRATIO}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_LodTransitionSpriteDistRatio</b><br/>
+<font color="#808080">DEPRECATED</font></p>
+<pre>
+[DEPRECATED] The fraction of vegetation sprite draw distance over which to dissolve
+</pre></div></div>
+
+{anchor:AnchorELODTRANSITIONSPRITEMINDIST}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_LodTransitionSpriteMinDist</b><br/>
+<font color="#808080">DEPRECATED</font></p>
+<pre>
+[DEPRECATED] The min dist over which vegetation sprites dissolve
+</pre></div></div>
+
+{anchor:AnchorELODTRANSITIONTIME}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_LodTransitionTime</b><br/>
+<pre>
+If non 0 - use dissolve for smooth LOD transition
+</pre></div></div>
+
+{anchor:AnchorEMAXDRAWCALLS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_MaxDrawCalls</b><br/>
+<pre>
+Will not render CGFs past the given amount of drawcalls
+(<=0 off (default), >0 draw calls limit)
+</pre></div></div>
+
+{anchor:AnchorEMAXVIEWDISTANCE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_MaxViewDistance</b><br/>
+<pre>
+Far clipping plane distance
+</pre></div></div>
+
+{anchor:AnchorEMAXVIEWDISTFULLDISTCAMHEIGHT}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_MaxViewDistFullDistCamHeight</b><br/>
+<pre>
+Debug
+</pre></div></div>
+
+{anchor:AnchorEMAXVIEWDISTSPECLERP}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_MaxViewDistSpecLerp</b><br/>
+<pre>
+1 - use max view distance set by designer for very high spec
+0 - for very low spec
+Values between 0 and 1 - will lerp between high and low spec max view distances
+</pre></div></div>
+
+{anchor:AnchorEMERGEDMESHES}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_MergedMeshes</b><br/>
+<pre>
+Show runtime merged meshes
+</pre></div></div>
+
+{anchor:AnchorEMERGEDMESHESACTIVEDIST}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_MergedMeshesActiveDist</b><br/>
+<pre>
+Active distance up until merged mesh patches will be streamed in
+</pre></div></div>
+
+{anchor:AnchorEMERGEDMESHESBULLETLIFETIME}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_MergedMeshesBulletLifetime</b><br/>
+<pre>
+MergedMesh Bullet approximations lifetime
+</pre></div></div>
+
+{anchor:AnchorEMERGEDMESHESBULLETSCALE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_MergedMeshesBulletScale</b><br/>
+<pre>
+MergedMesh Bullet approximations size scale
+</pre></div></div>
+
+{anchor:AnchorEMERGEDMESHESBULLETSPEEDFACTOR}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_MergedMeshesBulletSpeedFactor</b><br/>
+<pre>
+MergedMesh Bullet approximations speed factor
+</pre></div></div>
+
+{anchor:AnchorEMERGEDMESHESDEBUG}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_MergedMeshesDebug</b><br/>
+<pre>
+enable debug drawing of runtime merged meshes
+2: Show AABB + debug info (position, state, size, visibility)
+64: Show the calculated wind
+256: Draw colliders of objects influencing the merged meshes
+544: Draw spines
+1056: Draw simulated spines
+2080: Draw spines with LOD info (red/blue)
+
+</pre></div></div>
+
+{anchor:AnchorEMERGEDMESHESDEFORMVIEWDISTMOD}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_MergedMeshesDeformViewDistMod</b><br/>
+<pre>
+distance modifier applied to view dist ratios after which deformables stop updating
+</pre></div></div>
+
+{anchor:AnchorEMERGEDMESHESINSTANCEDIST}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_MergedMeshesInstanceDist</b><br/>
+<pre>
+Distance fudge factor at which merged meshes turn off animation
+</pre></div></div>
+
+{anchor:AnchorEMERGEDMESHESLODRATIO}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_MergedMeshesLodRatio</b><br/>
+<pre>
+merged meshes lod ratio
+</pre></div></div>
+
+{anchor:AnchorEMERGEDMESHESMAXTRIANGLES}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_MergedMeshesMaxTriangles</b><br/>
+<pre>
+Do not merge meshes containing too many triangles. It's more efficient to render them without merging
+</pre></div></div>
+
+{anchor:AnchorEMERGEDMESHESOUTDOORONLY}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_MergedMeshesOutdoorOnly</b><br/>
+<pre>
+MergedMeshes will recieve ERF_OUTDOORONLY by default
+</pre></div></div>
+
+{anchor:AnchorEMERGEDMESHESPOOL}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_MergedMeshesPool</b><br/>
+<pre>
+amount of mainmeory (in kb) that merged meshes are allowed to sustain
+</pre></div></div>
+
+{anchor:AnchorEMERGEDMESHESPOOLSPINES}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_MergedMeshesPoolSpines</b><br/>
+<pre>
+percentage of the pool for spines
+</pre></div></div>
+
+{anchor:AnchorEMERGEDMESHESTESSELATIONSUPPORT}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_MergedMeshesTesselationSupport</b><br/>
+<pre>
+Enable or disable support for tesselation on mergedmeshes
+</pre></div></div>
+
+{anchor:AnchorEMERGEDMESHESUSESPINES}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_MergedMeshesUseSpines</b><br/>
+<pre>
+MergedMeshes use touchbending
+</pre></div></div>
+
+{anchor:AnchorEMERGEDMESHESVIEWDISTRATIO}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_MergedMeshesViewDistRatio</b><br/>
+<pre>
+merged meshes view dist ratio
+</pre></div></div>
+
+{anchor:AnchorEMINMASSDISTANCECHECKRENDERMESHCOLLISION}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_MinMassDistanceCheckRenderMeshCollision</b><br/>
+<pre>
+Minimum mass to check for e_DecalsRange as distance in a RenderMesh Collision check
+</pre></div></div>
+
+{anchor:AnchorEOBJECTLAYERSACTIVATION}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_ObjectLayersActivation</b><br/>
+<pre>
+Allow game to activate/deactivate object layers
+</pre></div></div>
+
+{anchor:AnchorEOBJECTLAYERSACTIVATIONPHYSICS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_ObjectLayersActivationPhysics</b><br/>
+<pre>
+Allow game to create/free physics of objects: 0: Disable; 1: All; 2: Water only.
+</pre></div></div>
+
+{anchor:AnchorEOBJECTS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_Objects</b><br/>
+<pre>
+Render or not all objects
+</pre></div></div>
+
+{anchor:AnchorEOBJECTSTREEBBOXES}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_ObjectsTreeBBoxes</b><br/>
+<pre>
+Debug draw of object tree bboxes
+</pre></div></div>
+
+{anchor:AnchorEOBJECTSTREELEVELSDEBUG}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_ObjectsTreeLevelsDebug</b><br/>
+<pre>
+If non 0 - render only octree nodes of specified size
+</pre></div></div>
+
+{anchor:AnchorEOBJECTSTREENODEMINSIZE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_ObjectsTreeNodeMinSize</b><br/>
+<pre>
+Controls objects tree balancing
+</pre></div></div>
+
+{anchor:AnchorEOBJECTSTREENODESIZERATIO}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_ObjectsTreeNodeSizeRatio</b><br/>
+<pre>
+Controls objects tree balancing
+</pre></div></div>
+
+{anchor:AnchorEOBJFASTREGISTER}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_ObjFastRegister</b><br/>
+<pre>
+Debug
+</pre></div></div>
+
+{anchor:AnchorEOBJQUALITY}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_ObjQuality</b><br/>
+<pre>
+Object detail quality
+</pre></div></div>
+
+{anchor:AnchorEOBJSHADOWCASTSPEC}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_ObjShadowCastSpec</b><br/>
+<pre>
+Object shadow casting spec. Only objects with Shadow Cast Spec <= e_ObjShadowCastSpec will cast shadows
+</pre></div></div>
+
+{anchor:AnchorEOBJSTATS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_ObjStats</b><br/>
+<pre>
+Show instances count
+</pre></div></div>
+
+{anchor:AnchorEOCCLUSIONCULLINGVIEWDISTRATIO}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_OcclusionCullingViewDistRatio</b><br/>
+<pre>
+Skip per object occlusion test for very far objects - culling on tree level will handle it
+</pre></div></div>
+
+{anchor:AnchorEOCCLUSIONLAZYHIDEFRAMES}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_OcclusionLazyHideFrames</b><br/>
+<pre>
+Makes less occluson tests, but it takes more frames to detect invisible objects
+</pre></div></div>
+
+{anchor:AnchorEOCCLUSIONVOLUMES}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_OcclusionVolumes</b><br/>
+<pre>
+Enable occlusion volumes(antiportals)
+</pre></div></div>
+
+{anchor:AnchorEOCCLUSIONVOLUMESVIEWDISTRATIO}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_OcclusionVolumesViewDistRatio</b><br/>
+<pre>
+Controls how far occlusion volumes starts to occlude objects
+</pre></div></div>
+
+{anchor:AnchorEONDEMANDMAXSIZE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_OnDemandMaxSize</b><br/>
+<pre>
+Specifies the maximum size of vegetation objects that are physicalized on-demand
+</pre></div></div>
+
+{anchor:AnchorEONDEMANDPHYSICS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_OnDemandPhysics</b><br/>
+<pre>
+Turns on on-demand physicalization (0=off, 1=vegetation only[default], 2=brushes only, 3=brushes&vegetation
+</pre></div></div>
+
+{anchor:AnchorEPARTICLELISTEFFECTS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_ParticleListEffects</b><br/>
+<pre>
+Writes all effects used and counts to log
+</pre></div></div>
+
+{anchor:AnchorEPARTICLELISTEMITTERS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_ParticleListEmitters</b><br/>
+<pre>
+Writes all emitters to log
+</pre></div></div>
+
+{anchor:AnchorEPARTICLEMEMORY}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_ParticleMemory</b><br/>
+<pre>
+Displays current particle memory usage
+</pre></div></div>
+
+{anchor:AnchorEPARTICLES}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_Particles</b><br/>
+<pre>
+Activates drawing of particles
+</pre></div></div>
+
+{anchor:AnchorEPARTICLESALLOWRUNTIMELOAD}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_ParticlesAllowRuntimeLoad</b><br/>
+<pre>
+Allow loading of dynamic particle effects at runtime
+</pre></div></div>
+
+{anchor:AnchorEPARTICLESANIMBLEND}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_ParticlesAnimBlend</b><br/>
+<pre>
+Blend between animated texture frames
+Usage: e_ParticlesAnimBlend [0/1/2]
+0 = Off
+1 = On
+2 = Force
+</pre></div></div>
+
+{anchor:AnchorEPARTICLESAUDIO}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_ParticlesAudio</b><br/>
+<pre>
+Toggles audio on particles on or off.
+Usage: e_ParticlesAudio [0/1]
+0 = Off
+1 = On (Default)
+
+</pre></div></div>
+
+{anchor:AnchorEPARTICLESCOLLISIONS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_ParticlesCollisions</b><br/>
+<pre>
+Enable collisions for non-physical particles:
+  1 = terrain only, 2 = static objects also, 3 = dynamic objects also
+</pre></div></div>
+
+{anchor:AnchorEPARTICLESCONVERTPFX1}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_ParticlesConvertPfx1</b><br/>
+<pre>
+Convert pfx1 to pfx2 when loaded. Combinable options:
+  1 = Convert if pfx2 version doesn't exist.
+  2 = Convert and overwrite pfx2 version.
+  4 = Replace loaded pfx1 effects with pfx2 version.
+
+</pre></div></div>
+
+{anchor:AnchorEPARTICLESCULLAGAINSTOCCLUSIONBUFFER}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_ParticlesCullAgainstOcclusionBuffer</b><br/>
+<pre>
+Cull Particles against the Occlusion Buffer
+</pre></div></div>
+
+{anchor:AnchorEPARTICLESCULLAGAINSTVIEWFRUSTUM}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_ParticlesCullAgainstViewFrustum</b><br/>
+<pre>
+Cull Particles against the view-frustum
+</pre></div></div>
+
+{anchor:AnchorEPARTICLESDEBUG}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_ParticlesDebug</b><br/>
+<pre>
+Particle debug flags: <flags> to set, <flags>+ to add, <flags>- to remove 1 = show basic stats m = show memory usage r = show reiteration, rejection, and collision stats b = draw bounding boxes and labels, show bounding box stats x = show bounding box stats d = force dynamic bounds and update for all emitters c = disable clipping against water and vis area bounds z = freeze particle system t = used by developers to debug test algorithms
+</pre></div></div>
+
+{anchor:AnchorEPARTICLESDUMPMEMORYAFTERMAPLOAD}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_ParticlesDumpMemoryAfterMapLoad</b><br/>
+<pre>
+Set to 1 to dump particle memory informations after map load
+</pre></div></div>
+
+{anchor:AnchorEPARTICLESFORCESEED}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_ParticlesForceSeed</b><br/>
+<pre>
+0 - every emitter is random unless a seed is specified
+n - uses this value as seed for all emitters without specified seed
+</pre></div></div>
+
+{anchor:AnchorEPARTICLESGI}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_ParticlesGI</b><br/>
+<pre>
+Apply global illumination to appropriate particle effects
+Usage: e_ParticlesGI [0/1/2]
+0 = Off
+1 = On
+2 = Force
+</pre></div></div>
+
+{anchor:AnchorEPARTICLESHADOWSNUMGSMS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_ParticleShadowsNumGSMs</b><br/>
+<pre>
+Number of shadow GSMs used for particle shadows
+</pre></div></div>
+
+{anchor:AnchorEPARTICLESINDEXPOOLSIZE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_ParticlesIndexPoolSize</b><br/>
+<pre>
+Memory Size of Index Pool between Particle and Render Thread
+</pre></div></div>
+
+{anchor:AnchorEPARTICLESJOBSPERTHREAD}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_ParticlesJobsPerThread</b><br/>
+<pre>
+Maximum particle jobs to assign per worker thread
+</pre></div></div>
+
+{anchor:AnchorEPARTICLESLIGHTS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_ParticlesLights</b><br/>
+<pre>
+Allows to have light source attached to every particle
+0 = Off
+1 = Deferred lights
+
+</pre></div></div>
+
+{anchor:AnchorEPARTICLESLIGHTSVIEWDISTRATIO}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_ParticlesLightsViewDistRatio</b><br/>
+<pre>
+Set particles lights view distance ratio
+</pre></div></div>
+
+{anchor:AnchorEPARTICLESLOD}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_ParticlesLod</b><br/>
+<pre>
+Multiplier to particle count
+</pre></div></div>
+
+{anchor:AnchorEPARTICLESMAXDRAWSCREEN}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_ParticlesMaxDrawScreen</b><br/>
+<pre>
+Screen size max per particle -- fade out earlier
+</pre></div></div>
+
+{anchor:AnchorEPARTICLESMAXSCREENFILL}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_ParticlesMaxScreenFill</b><br/>
+<pre>
+Screen size max of total particles to draw
+</pre></div></div>
+
+{anchor:AnchorEPARTICLESMINDRAWALPHA}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_ParticlesMinDrawAlpha</b><br/>
+<pre>
+Alpha cutoff for rendering particles
+</pre></div></div>
+
+{anchor:AnchorEPARTICLESMINDRAWPIXELS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_ParticlesMinDrawPixels</b><br/>
+<pre>
+Pixel size min per particle -- fade out earlier
+</pre></div></div>
+
+{anchor:AnchorEPARTICLESMINPHYSICSDYNAMICBOUNDS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_ParticlesMinPhysicsDynamicBounds</b><br/>
+<pre>
+Min particle PhysicsType to force dynamic bounds computation:
+  0 = never force, 1 = SimpleCollision, 2 = SimplePhysics, 3 = RigidBody
+</pre></div></div>
+
+{anchor:AnchorEPARTICLESMOTIONBLUR}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_ParticlesMotionBlur</b><br/>
+<pre>
+Motion blur for particles
+Usage: e_ParticlesMotionBlur [0/1/2]
+0 = Off
+1 = On
+2 = Force
+</pre></div></div>
+
+{anchor:AnchorEPARTICLESOBJECTCOLLISIONS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_ParticlesObjectCollisions</b><br/>
+<pre>
+Enable particle/object collisions for SimpleCollision:
+  1 = against static objects only, 2 = dynamic also
+</pre></div></div>
+
+{anchor:AnchorEPARTICLESPRECACHEASSETS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_ParticlesPrecacheAssets</b><br/>
+<pre>
+Precache particle textures and meshes instead of streaming
+</pre></div></div>
+
+{anchor:AnchorEPARTICLESPRELOAD}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_ParticlesPreload</b><br/>
+<pre>
+Enable preloading of all particle effects at the beginning
+</pre></div></div>
+
+{anchor:AnchorEPARTICLESPROFILE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_ParticlesProfile</b><br/>
+<pre>
+PFx1 only:
+1 - always show statistics about particle pools usage
+2 - disable the warning message when running out of pool memory
+</pre></div></div>
+
+{anchor:AnchorEPARTICLESPROFILER}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_ParticlesProfiler</b><br/>
+<pre>
+Wavicle only:
+1 - Display performance profiler on screen
+2 - Display memory profiler on screen
+f - Output statistics to a csv file
+</pre></div></div>
+
+{anchor:AnchorEPARTICLESPROFILERCOUNTBUDGET}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_ParticlesProfilerCountBudget</b><br/>
+<pre>
+Particle counts budget to be shown during profiling
+</pre></div></div>
+
+{anchor:AnchorEPARTICLESPROFILEROUTPUTFOLDER}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_ParticlesProfilerOutputFolder</b><br/>
+<pre>
+Folder to output particle profiler
+</pre></div></div>
+
+{anchor:AnchorEPARTICLESPROFILEROUTPUTNAME}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_ParticlesProfilerOutputName</b><br/>
+<pre>
+Name of the particle statistics file name
+</pre></div></div>
+
+{anchor:AnchorEPARTICLESPROFILERTIMINGBUDGET}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_ParticlesProfilerTimingBudget</b><br/>
+<pre>
+Particle processing time budget (in nanoseconds) to be shown during profiling
+</pre></div></div>
+
+{anchor:AnchorEPARTICLESQUALITY}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_ParticlesQuality</b><br/>
+<pre>
+Particles detail quality
+</pre></div></div>
+
+{anchor:AnchorEPARTICLESSERIALIZENAMEDFIELDS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_ParticlesSerializeNamedFields</b><br/>
+<pre>
+Save effects libraries with named fields for future compatibility (compatible with versions >= 24)
+</pre></div></div>
+
+{anchor:AnchorEPARTICLESSHADOWS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_ParticlesShadows</b><br/>
+<pre>
+Shadows on particles
+Usage: e_ParticlesShadows [0/1/2]
+0 = Off
+1 = On
+2 = Force
+</pre></div></div>
+
+{anchor:AnchorEPARTICLESSOFTINTERSECT}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_ParticlesSoftIntersect</b><br/>
+<pre>
+Render appropriate particles with soft intersection
+Usage: e_ParticlesSoftIntersect [0/1/2]
+0 = Off
+1 = On
+2 = Force
+</pre></div></div>
+
+{anchor:AnchorEPARTICLESSORTQUALITY}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_ParticlesSortQuality</b><br/>
+<pre>
+Minimum sort quality for new particle insertion:
+  0 = basic, 1 = better, 2 = best
+</pre></div></div>
+
+{anchor:AnchorEPARTICLESTHREAD}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_ParticlesThread</b><br/>
+<pre>
+Enable particle threading: 1 = basic, 4 = optimal, 5 = asynchronous
+</pre></div></div>
+
+{anchor:AnchorEPARTICLESUSELEVELSPECIFICLIBS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_ParticlesUseLevelSpecificLibs</b><br/>
+<pre>
+Allows searching for level-specific version of effects files
+0 = Off
+1 = Enabled
+
+</pre></div></div>
+
+{anchor:AnchorEPARTICLESVERTEXPOOLSIZE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_ParticlesVertexPoolSize</b><br/>
+<pre>
+Memory Size of Vertex Pool between Particle and Render Thread
+</pre></div></div>
+
+{anchor:AnchorEPERMANENTRENDEROBJECTS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_PermanentRenderObjects</b><br/>
+<pre>
+Activates usage of permanent render objects
+2 = skip level objects where permanent render objects are used
+</pre></div></div>
+
+{anchor:AnchorEPHYSFOLIAGE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_PhysFoliage</b><br/>
+<pre>
+Enables physicalized foliage
+1 - only for dynamic objects
+2 - for static and dynamic)
+</pre></div></div>
+
+{anchor:AnchorEPHYSMINCELLSIZE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_PhysMinCellSize</b><br/>
+<pre>
+Min size of cell in physical entity grid
+</pre></div></div>
+
+{anchor:AnchorEPHYSOCEANCELL}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_PhysOceanCell</b><br/>
+<pre>
+Cell size for ocean approximation in physics, 0 assumes flat plane
+</pre></div></div>
+
+{anchor:AnchorEPHYSPROXYTRILIMIT}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_PhysProxyTriLimit</b><br/>
+<pre>
+Maximum allowed triangle count for phys proxies
+</pre></div></div>
+
+{anchor:AnchorEPORTALS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_Portals</b><br/>
+<pre>
+Activates drawing of visareas content (indoors), values 2,3,4 used for debugging
+</pre></div></div>
+
+{anchor:AnchorEPORTALSBIGENTITIESFIX}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_PortalsBigEntitiesFix</b><br/>
+<pre>
+Enables special processing of big entities like 1p vehicles intersecting portals
+</pre></div></div>
+
+{anchor:AnchorEPORTALSBLEND}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_PortalsBlend</b><br/>
+<pre>
+Blend lights and cubemaps of vis areas connected to portals 0=off, 1=on
+</pre></div></div>
+
+{anchor:AnchorEPORTALSMAXRECURSION}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_PortalsMaxRecursion</b><br/>
+<pre>
+Maximum number of visareas and portals to traverse for indoor rendering
+</pre></div></div>
+
+{anchor:AnchorEPRECACHELEVEL}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_PrecacheLevel</b><br/>
+<pre>
+Pre-render objects right after level loading
+</pre></div></div>
+
+{anchor:AnchorEPRELOADDECALS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_PreloadDecals</b><br/>
+<pre>
+Preload all materials for decals
+</pre></div></div>
+
+{anchor:AnchorEPRELOADMATERIALS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_PreloadMaterials</b><br/>
+<pre>
+Preload level materials from level cache pak and resources list
+</pre></div></div>
+
+{anchor:AnchorEPREPAREDEFORMABLEOBJECTSATLOADTIME}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_PrepareDeformableObjectsAtLoadTime</b><br/>
+<pre>
+Enable to Prepare deformable objects at load time instead on demand, prevents peaks but increases memory usage
+</pre></div></div>
+
+{anchor:AnchorEPROCVEGETATION}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_ProcVegetation</b><br/>
+<pre>
+Show procedurally distributed vegetation
+</pre></div></div>
+
+{anchor:AnchorEPROCVEGETATIONMAXCACHELEVELS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_ProcVegetationMaxCacheLevels</b><br/>
+<font color="#808080">REQUIRE_APP_RESTART</font></p>
+<pre>
+Number of heightmap quad-tree levels used for vegetation spawning
+</pre></div></div>
+
+{anchor:AnchorEPROCVEGETATIONMAXOBJECTSPERSECTOR}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_ProcVegetationMaxObjectsPerSector</b><br/>
+<font color="#808080">REQUIRE_APP_RESTART</font></p>
+<pre>
+Maximum number of procedural instances in level
+</pre></div></div>
+
+{anchor:AnchorEPROCVEGETATIONMAXSECTORSINCACHE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_ProcVegetationMaxSectorsInCache</b><br/>
+<font color="#808080">REQUIRE_APP_RESTART</font></p>
+<pre>
+Maximum number of 64x64 meter sectors cached in memory
+</pre></div></div>
+
+{anchor:AnchorEPROCVEGETATIONMAXVIEWDISTANCE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_ProcVegetationMaxViewDistance</b><br/>
+<pre>
+Maximum distance where procedural objects may be spawn for heightmap quad-tree level 0, every next level multiply it by 2
+</pre></div></div>
+
+{anchor:AnchorERECURSION}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_Recursion</b><br/>
+<pre>
+If 0 - will skip recursive render calls like render into texture
+</pre></div></div>
+
+{anchor:AnchorERECURSIONVIEWDISTRATIO}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_RecursionViewDistRatio</b><br/>
+<pre>
+Set all view distances shorter by factor of X
+</pre></div></div>
+
+{anchor:AnchorERELOADSURFACES}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_ReloadSurfaces</b><br/>
+<pre>
+Reload physical properties of all materials
+</pre></div></div>
+
+{anchor:AnchorERENDER}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_Render</b><br/>
+<pre>
+Enable engine rendering
+</pre></div></div>
+
+{anchor:AnchorERENDERMESHCOLLISIONLOD}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_RenderMeshCollisionLod</b><br/>
+<pre>
+Lod for render mesh collision check test
+</pre></div></div>
+
+{anchor:AnchorERENDERMESHCOLLISIONTOLERANCE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_RenderMeshCollisionTolerance</b><br/>
+<pre>
+Min distance between physics-proxy and rendermesh before collision is considered a hole
+</pre></div></div>
+
+{anchor:AnchorERENDERMESHUPDATEASYNC}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_RenderMeshUpdateAsync</b><br/>
+<pre>
+Enables async updating of dynamically updated rendermeshes
+0 - performs a synchronous update
+1 - performs the update in an async job (default))
+</pre></div></div>
+
+{anchor:AnchorERNTMPDATAPOOLMAXFRAMES}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_RNTmpDataPoolMaxFrames</b><br/>
+<pre>
+Cache RNTmpData at least for X framres
+</pre></div></div>
+
+{anchor:AnchorEROADS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_Roads</b><br/>
+<pre>
+Activates drawing of road objects
+</pre></div></div>
+
+{anchor:AnchorEROPES}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_Ropes</b><br/>
+<pre>
+Turn Rendering of Ropes on/off
+</pre></div></div>
+
+{anchor:AnchorESCISSORDEBUG}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_ScissorDebug</b><br/>
+<pre>
+Debug
+</pre></div></div>
+
+{anchor:AnchorESCREENSHOT}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_ScreenShot</b><br/>
+<pre>
+Make screenshot combined up of multiple rendered frames
+(negative values for multiple frames, positive for a a single frame)
+ 1 highres
+ 2 360 degree panorama (not supported)
+ 3 Map top-down view
+
+see:
+  e_ScreenShotWidth, e_ScreenShotHeight, e_ScreenShotQuality, e_ScreenShotMapCenterX,
+  e_ScreenShotMapCenterY, e_ScreenShotMapSize, e_ScreenShotMinSlices, e_ScreenShotDebug
+</pre></div></div>
+
+{anchor:AnchorESCREENSHOTDEBUG}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_ScreenShotDebug</b><br/>
+<pre>
+0 off
+1 show stitching borders
+2 show overlapping areas
+</pre></div></div>
+
+{anchor:AnchorESCREENSHOTFILEFORMAT}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_ScreenShotFileFormat</b><br/>
+<pre>
+Set output image file format for hires screen shots. Can be JPG or TGA
+</pre></div></div>
+
+{anchor:AnchorESCREENSHOTHEIGHT}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_ScreenShotHeight</b><br/>
+<pre>
+used for all type highres screenshots made by e_ScreenShot to define the
+height of the destination image, 1080 default [1-4096]
+</pre></div></div>
+
+{anchor:AnchorESCREENSHOTMAPCAMHEIGHT}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_ScreenShotMapCamHeight</b><br/>
+<pre>
+param for top-down-view screenshot creation, defining the camera height for screenshots,
+see e_ScreenShotMap defines the y position of the bottom right corner of the
+screenshot-area on the terrain,
+0.0 - 1.0 (1.0 is default)
+</pre></div></div>
+
+{anchor:AnchorESCREENSHOTMAPCENTERX}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_ScreenShotMapCenterX</b><br/>
+<pre>
+param for the centerX position of the camera, see e_ScreenShotMap
+defines the x position of the top left corner of the screenshot-area on the terrain,
+0.0 - 1.0 (0.0 is default)
+</pre></div></div>
+
+{anchor:AnchorESCREENSHOTMAPCENTERY}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_ScreenShotMapCenterY</b><br/>
+<pre>
+param for the centerX position of the camera, see e_ScreenShotMap
+defines the y position of the top left corner of the screenshot-area on the terrain,
+0.0 - 1.0 (0.0 is default)
+</pre></div></div>
+
+{anchor:AnchorESCREENSHOTMAPORIENTATION}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_ScreenShotMapOrientation</b><br/>
+<pre>
+param for rotating the orientation through 90 degrees so the screen shot width is along the X axis
+see e_ScreenShotMap
+0 - 1 (0 is default)
+</pre></div></div>
+
+{anchor:AnchorESCREENSHOTMAPRESOLUTION}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_ScreenShotMapResolution</b><br/>
+<pre>
+used for mini map screenshots to define the
+resolution of the destination image, 512 default [1-4096]
+</pre></div></div>
+
+{anchor:AnchorESCREENSHOTMAPSIZEX}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_ScreenShotMapSizeX</b><br/>
+<pre>
+param for the size in worldunits of area to make map screenshot, see e_ScreenShotMap
+defines the x position of the bottom right corner of the screenshot-area on the terrain,
+0.0 - 1.0 (1.0 is default)
+</pre></div></div>
+
+{anchor:AnchorESCREENSHOTMAPSIZEY}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_ScreenShotMapSizeY</b><br/>
+<pre>
+param for the size in worldunits of area to make map screenshot, see e_ScreenShotMap
+defines the x position of the bottom right corner of the screenshot-area on the terrain,
+0.0 - 1.0 (1.0 is default)
+</pre></div></div>
+
+{anchor:AnchorESCREENSHOTMINSLICES}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_ScreenShotMinSlices</b><br/>
+<pre>
+used for all type highres screenshots made by e_ScreenShot to define the amount
+of sub-screenshots for the width and height to generate the image,
+ the min count
+will be automatically raised if not sufficient (per screenshot-based)
+</pre></div></div>
+
+{anchor:AnchorESCREENSHOTQUALITY}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_ScreenShotQuality</b><br/>
+<pre>
+used for all type highres screenshots made by e_ScreenShot to define the quality
+0=fast, 10 .. 30 .. 100 = extra border in percent (soften seams), negative value to debug
+</pre></div></div>
+
+{anchor:AnchorESCREENSHOTWIDTH}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_ScreenShotWidth</b><br/>
+<pre>
+used for all type highres screenshots made by e_ScreenShot to define the
+width of the destination image, 1920 default [1-4096]
+</pre></div></div>
+
+{anchor:AnchorESHADOWS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_Shadows</b><br/>
+<pre>
+Controls rendering of shadows
+  0=off,
+  1=on,
+  2=sun shadows only,
+  3=point light shadows only
+
+</pre></div></div>
+
+{anchor:AnchorESHADOWSADAPTSCALE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_ShadowsAdaptScale</b><br/>
+<pre>
+Shadows slope bias for shadowgen
+</pre></div></div>
+
+{anchor:AnchorESHADOWSAUTOBIAS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_ShadowsAutoBias</b><br/>
+<pre>
+Attempts to compute an optimal shadow bias, ignoring all other bias settings (Experimental)
+  0: Deactivated
+  1.0: Good default value
+  Other values scale bias relative to default
+
+</pre></div></div>
+
+{anchor:AnchorESHADOWSBLENDCASCADES}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_ShadowsBlendCascades</b><br/>
+<pre>
+Blend between shadow cascades: 0=off, 1=on
+</pre></div></div>
+
+{anchor:AnchorESHADOWSBLENDCASCADESVAL}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_ShadowsBlendCascadesVal</b><br/>
+<pre>
+Size of cascade blend region
+</pre></div></div>
+
+{anchor:AnchorESHADOWSCACHEEXTENDLASTCASCADE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_ShadowsCacheExtendLastCascade</b><br/>
+<pre>
+Always render full extent of last cached shadow cascade. 0=disabled, 1=enabled
+</pre></div></div>
+
+{anchor:AnchorESHADOWSCACHEJOBS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_ShadowsCacheJobs</b><br/>
+<pre>
+Jobify gathering of shadow casters for the shadow cache
+</pre></div></div>
+
+{anchor:AnchorESHADOWSCACHEMAXNODESPERFRAME}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_ShadowsCacheMaxNodesPerFrame</b><br/>
+<pre>
+Maximum number of octree nodes to visit during incremental update. default: 50
+</pre></div></div>
+
+{anchor:AnchorESHADOWSCACHEOBJECTLOD}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_ShadowsCacheObjectLod</b><br/>
+<pre>
+The lod used for rendering objects into the shadow cache. Set to -1 to disable
+</pre></div></div>
+
+{anchor:AnchorESHADOWSCACHERENDERCHARACTERS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_ShadowsCacheRenderCharacters</b><br/>
+<pre>
+Render characters into the shadow cache. 0=disabled, 1=enabled
+</pre></div></div>
+
+{anchor:AnchorESHADOWSCACHEUPDATE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_ShadowsCacheUpdate</b><br/>
+<pre>
+Trigger updates of the shadow cache: 0=no update, 1=one update, 2=continuous updates
+</pre></div></div>
+
+{anchor:AnchorESHADOWSCASCADESCENTERED}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_ShadowsCascadesCentered</b><br/>
+<pre>
+Force shadow cascades to be centered 0=disable 1=enable 
+</pre></div></div>
+
+{anchor:AnchorESHADOWSCASCADESDEBUG}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_ShadowsCascadesDebug</b><br/>
+<pre>
+0=off, 1=visualize sun shadow cascades on screen
+</pre></div></div>
+
+{anchor:AnchorESHADOWSCASTVIEWDISTRATIO}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_ShadowsCastViewDistRatio</b><br/>
+<pre>
+View dist ratio for shadow maps casting from objects
+</pre></div></div>
+
+{anchor:AnchorESHADOWSCASTVIEWDISTRATIOLIGHTS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_ShadowsCastViewDistRatioLights</b><br/>
+<pre>
+View dist ratio for shadow maps casting for light sources
+</pre></div></div>
+
+{anchor:AnchorESHADOWSCLOUDS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_ShadowsClouds</b><br/>
+<pre>
+Cloud shadows
+</pre></div></div>
+
+{anchor:AnchorESHADOWSCONSTBIAS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_ShadowsConstBias</b><br/>
+<pre>
+Shadows slope bias for shadowgen
+</pre></div></div>
+
+{anchor:AnchorESHADOWSDEBUG}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_ShadowsDebug</b><br/>
+<pre>
+0=off,
+2=visualize shadow maps on the screen,
+4=visualize shadow frustums as spheres and cones
+
+</pre></div></div>
+
+{anchor:AnchorESHADOWSFRUSTUMS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_ShadowsFrustums</b><br/>
+<pre>
+Debug
+</pre></div></div>
+
+{anchor:AnchorESHADOWSLODBIASFIXED}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_ShadowsLodBiasFixed</b><br/>
+<pre>
+Simplifies mesh for shadow map generation by X LOD levels
+</pre></div></div>
+
+{anchor:AnchorESHADOWSLODBIASINVIS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_ShadowsLodBiasInvis</b><br/>
+<pre>
+Simplifies mesh for shadow map generation by X LOD levels, if object is not visible in main frame
+</pre></div></div>
+
+{anchor:AnchorESHADOWSMAXTEXRES}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_ShadowsMaxTexRes</b><br/>
+<pre>
+Set maximum resolution of shadow map
+256(faster), 512(medium), 1024(better quality)
+</pre></div></div>
+
+{anchor:AnchorESHADOWSPEROBJECT}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_ShadowsPerObject</b><br/>
+<pre>
+Per object shadow maps 0=off, 1=on, -1=don't draw object shadows
+</pre></div></div>
+
+{anchor:AnchorESHADOWSPEROBJECTRESOLUTIONSCALE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_ShadowsPerObjectResolutionScale</b><br/>
+<pre>
+Global scale for per object shadow texture resolution
+NOTE: individual texture resolution is rounded to next power of two 
+</pre></div></div>
+
+{anchor:AnchorESHADOWSPOOLSIZE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_ShadowsPoolSize</b><br/>
+<pre>
+Set size of shadow pool (e_ShadowsPoolSize*e_ShadowsPoolSize)
+</pre></div></div>
+
+{anchor:AnchorESHADOWSRESSCALE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_ShadowsResScale</b><br/>
+<pre>
+Shadows slope bias for shadowgen
+</pre></div></div>
+
+{anchor:AnchorESHADOWSSLOPEBIAS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_ShadowsSlopeBias</b><br/>
+<pre>
+Shadows slope bias for shadowgen
+</pre></div></div>
+
+{anchor:AnchorESHADOWSTESSELLATECASCADES}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_ShadowsTessellateCascades</b><br/>
+<pre>
+Maximum cascade number to render tessellated shadows (0 = no tessellation for sun shadows)
+</pre></div></div>
+
+{anchor:AnchorESHADOWSTESSELLATEDLIGHTS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_ShadowsTessellateDLights</b><br/>
+<pre>
+Disable/enable tessellation for local lights shadows
+</pre></div></div>
+
+{anchor:AnchorESHADOWSUPDATEVIEWDISTRATIO}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_ShadowsUpdateViewDistRatio</b><br/>
+<pre>
+View dist ratio for shadow maps updating for shadowpool
+</pre></div></div>
+
+{anchor:AnchorESKYBOX}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_SkyBox</b><br/>
+<pre>
+Activates drawing of skybox and moving cloud layers
+</pre></div></div>
+
+{anchor:AnchorESKYQUALITY}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_SkyQuality</b><br/>
+<pre>
+Quality of dynamic sky: 1 (very high), 2 (high).
+</pre></div></div>
+
+{anchor:AnchorESKYTYPE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_SkyType</b><br/>
+<pre>
+Type of sky used: 0 (low-spec), 1 (default-spec).
+</pre></div></div>
+
+{anchor:AnchorESKYUPDATERATE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_SkyUpdateRate</b><br/>
+<pre>
+Percentage of a full dynamic sky update calculated per frame (0..100].
+</pre></div></div>
+
+{anchor:AnchorESLEEP}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_Sleep</b><br/>
+<pre>
+Sleep X in C3DEngine::Draw
+</pre></div></div>
+
+{anchor:AnchorESQTESTBEGIN}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_SQTestBegin</b><br/>
+<pre>
+If not zero - start streaming latency unit test
+</pre></div></div>
+
+{anchor:AnchorESQTESTCOUNT}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_SQTestCount</b><br/>
+<pre>
+If not zero - restart test X times
+</pre></div></div>
+
+{anchor:AnchorESQTESTDELAY}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_SQTestDelay</b><br/>
+<pre>
+Time to stabilize the system before camera movements
+</pre></div></div>
+
+{anchor:AnchorESQTESTDISTANCE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_SQTestDistance</b><br/>
+<pre>
+Distance to travel
+</pre></div></div>
+
+{anchor:AnchorESQTESTEXITONFINISH}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_SQTestExitOnFinish</b><br/>
+<pre>
+If not zero - shutdown when finished testing
+</pre></div></div>
+
+{anchor:AnchorESQTESTMIP}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_SQTestMip</b><br/>
+<pre>
+Mip to wait during test
+</pre></div></div>
+
+{anchor:AnchorESQTESTMOVESPEED}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_SQTestMoveSpeed</b><br/>
+<pre>
+Camera speed during test (meters/sec)
+</pre></div></div>
+
+{anchor:AnchorESQTESTTEXTURENAME}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_SQTestTextureName</b><br/>
+<pre>
+Reference texture name for streaming latency test
+</pre></div></div>
+
+{anchor:AnchorESTATICINSTANCING}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_StaticInstancing</b><br/>
+<pre>
+Prepare and cache instancing info (mostly for vegetation)
+2 = Show only instanced objects
+3 = Show only instanced objects and bounding boxes
+4 = Show only non instanced objects
+
+</pre></div></div>
+
+{anchor:AnchorESTATICINSTANCINGMININSTNUM}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_StaticInstancingMinInstNum</b><br/>
+<pre>
+Minimum number of objects for grouping
+</pre></div></div>
+
+{anchor:AnchorESTATOBJBUFFERRENDERTASKS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_StatObjBufferRenderTasks</b><br/>
+<pre>
+1 - occlusion test on render node level, 2 - occlusion test on render mesh level
+</pre></div></div>
+
+{anchor:AnchorESTATOBJMERGE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_StatObjMerge</b><br/>
+<pre>
+Enable CGF sub-objects meshes merging
+</pre></div></div>
+
+{anchor:AnchorESTATOBJMERGEMAXTRISPERDRAWCALL}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_StatObjMergeMaxTrisPerDrawCall</b><br/>
+<pre>
+Skip merging of meshes already having acceptable number of triangles per draw call
+</pre></div></div>
+
+{anchor:AnchorESTATOBJPRELOAD}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_StatObjPreload</b><br/>
+<pre>
+Load level CGF's in efficient way
+</pre></div></div>
+
+{anchor:AnchorESTATOBJSTOREMESH}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_StatObjStoreMesh</b><br/>
+<pre>
+Store the mesh if enabled, used for cheat detection purposes (they will be stored by default on the dedi server)
+</pre></div></div>
+
+{anchor:AnchorESTATOBJTESSELLATIONMODE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_StatObjTessellationMode</b><br/>
+<pre>
+Set they way pre-tessellated version of meshes is created: 0 = no pre-tessellation, 1 = load from disk, 2 = generate from normal mesh on loading
+</pre></div></div>
+
+{anchor:AnchorESTATOBJVALIDATE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_StatObjValidate</b><br/>
+<pre>
+Enable CGF mesh validation during loading
+</pre></div></div>
+
+{anchor:AnchorESTREAMAUTOMIPFACTORMAX}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_StreamAutoMipFactorMax</b><br/>
+<pre>
+Debug
+</pre></div></div>
+
+{anchor:AnchorESTREAMAUTOMIPFACTORMAXDVD}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_StreamAutoMipFactorMaxDVD</b><br/>
+<pre>
+Debug
+</pre></div></div>
+
+{anchor:AnchorESTREAMAUTOMIPFACTORMIN}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_StreamAutoMipFactorMin</b><br/>
+<pre>
+Debug
+</pre></div></div>
+
+{anchor:AnchorESTREAMAUTOMIPFACTORSPEEDTHRESHOLD}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_StreamAutoMipFactorSpeedThreshold</b><br/>
+<pre>
+Debug
+</pre></div></div>
+
+{anchor:AnchorESTREAMCGF}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_StreamCgf</b><br/>
+<font color="#808080">REQUIRE_APP_RESTART</font></p>
+<pre>
+Enable streaming of static render meshes
+</pre></div></div>
+
+{anchor:AnchorESTREAMCGFDEBUG}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_StreamCgfDebug</b><br/>
+<pre>
+Draw helpers and other debug information about CGF streaming
+ 1: Draw color coded boxes for objects taking more than e_StreamCgfDebugMinObjSize,
+    also shows are the LOD's stored in single CGF or were split into several CGF's
+ 2: Trace into console every loading and unloading operation
+ 3: Print list of currently active objects taking more than e_StreamCgfDebugMinObjSize KB
+</pre></div></div>
+
+{anchor:AnchorESTREAMCGFDEBUGFILTER}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_StreamCgfDebugFilter</b><br/>
+<pre>
+Show only items containing specified text
+</pre></div></div>
+
+{anchor:AnchorESTREAMCGFDEBUGHEATMAP}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_StreamCgfDebugHeatMap</b><br/>
+<pre>
+Generate and show mesh streaming heat map
+ 1: Generate heat map for entire level
+ 2: Show last heat map
+</pre></div></div>
+
+{anchor:AnchorESTREAMCGFDEBUGMINOBJSIZE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_StreamCgfDebugMinObjSize</b><br/>
+<pre>
+Threshold for objects debugging in KB
+</pre></div></div>
+
+{anchor:AnchorESTREAMCGFFASTUPDATEMAXDISTANCE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_StreamCgfFastUpdateMaxDistance</b><br/>
+<pre>
+Update streaming priorities for near objects every second frame
+</pre></div></div>
+
+{anchor:AnchorESTREAMCGFGRIDUPDATEDISTANCE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_StreamCgfGridUpdateDistance</b><br/>
+<pre>
+Update streaming priorities when camera moves more than this value
+</pre></div></div>
+
+{anchor:AnchorESTREAMCGFMAXNEWTASKSPERUPDATE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_StreamCgfMaxNewTasksPerUpdate</b><br/>
+<pre>
+Maximum number of files requested from streaming system per update
+</pre></div></div>
+
+{anchor:AnchorESTREAMCGFMAXTASKSINPROGRESS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_StreamCgfMaxTasksInProgress</b><br/>
+<pre>
+Maximum number of files simultaneously requested from streaming system
+</pre></div></div>
+
+{anchor:AnchorESTREAMCGFPOOLSIZE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_StreamCgfPoolSize</b><br/>
+<pre>
+Render mesh cache size in MB
+</pre></div></div>
+
+{anchor:AnchorESTREAMCGFUPDATEPERNODEDISTANCE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_StreamCgfUpdatePerNodeDistance</b><br/>
+<pre>
+Use node distance as entity distance for far nodex 
+</pre></div></div>
+
+{anchor:AnchorESTREAMCGFVISOBJPRIORITY}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_StreamCgfVisObjPriority</b><br/>
+<pre>
+Priority boost for visible objects
+0 - visible objects has no priority over invisible objects, camera direction does not affect streaming
+1 - visible objects has highest priority, in case of trashing will produce even more trashing
+</pre></div></div>
+
+{anchor:AnchorESTREAMINSTANCES}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_StreamInstances</b><br/>
+<pre>
+Enable streaming of static world instances (usually vegetation and decals, not used in editor)
+</pre></div></div>
+
+{anchor:AnchorESTREAMINSTANCESDISTRATIO}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_StreamInstancesDistRatio</b><br/>
+<pre>
+Controls streaming distance
+</pre></div></div>
+
+{anchor:AnchorESTREAMINSTANCESMAXTASKS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_StreamInstancesMaxTasks</b><br/>
+<pre>
+Maximum allowed number of file streaming requests for instances streaming (one request reads single octree node)
+</pre></div></div>
+
+{anchor:AnchorESTREAMPREDICTIONAHEAD}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_StreamPredictionAhead</b><br/>
+<pre>
+Use preducted camera position for streaming priority updates
+</pre></div></div>
+
+{anchor:AnchorESTREAMPREDICTIONAHEADDEBUG}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_StreamPredictionAheadDebug</b><br/>
+<pre>
+Draw ball at predicted position
+</pre></div></div>
+
+{anchor:AnchorESTREAMPREDICTIONALWAYSINCLUDEOUTSIDE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_StreamPredictionAlwaysIncludeOutside</b><br/>
+<pre>
+Always include outside octrees in streaming
+</pre></div></div>
+
+{anchor:AnchorESTREAMPREDICTIONBOXRADIUS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_StreamPredictionBoxRadius</b><br/>
+<pre>
+Radius of stream prediction box
+</pre></div></div>
+
+{anchor:AnchorESTREAMPREDICTIONDISTANCEFAR}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_StreamPredictionDistanceFar</b><br/>
+<pre>
+Prediction distance for streaming, affects far objects
+</pre></div></div>
+
+{anchor:AnchorESTREAMPREDICTIONDISTANCENEAR}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_StreamPredictionDistanceNear</b><br/>
+<pre>
+Prediction distance for streaming, affets LOD of objects
+</pre></div></div>
+
+{anchor:AnchorESTREAMPREDICTIONMAXVISAREARECURSION}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_StreamPredictionMaxVisAreaRecursion</b><br/>
+<pre>
+Maximum number visareas and portals to traverse.
+</pre></div></div>
+
+{anchor:AnchorESTREAMPREDICTIONMINFARZONEDISTANCE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_StreamPredictionMinFarZoneDistance</b><br/>
+<pre>
+Debug
+</pre></div></div>
+
+{anchor:AnchorESTREAMPREDICTIONMINREPORTDISTANCE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_StreamPredictionMinReportDistance</b><br/>
+<pre>
+Debug
+</pre></div></div>
+
+{anchor:AnchorESTREAMPREDICTIONTEXELDENSITY}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_StreamPredictionTexelDensity</b><br/>
+<pre>
+Use mesh texture mapping density info for textures streaming
+</pre></div></div>
+
+{anchor:AnchorESTREAMPREDICTIONUPDATETIMESLICE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_StreamPredictionUpdateTimeSlice</b><br/>
+<pre>
+Maximum amount of time to spend for scene streaming priority update in milliseconds
+</pre></div></div>
+
+{anchor:AnchorESTREAMSAVESTARTUPRESULTSINTOXML}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_StreamSaveStartupResultsIntoXML</b><br/>
+<pre>
+Save basic information about streaming performance on level start into XML
+</pre></div></div>
+
+{anchor:AnchorESUN}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_Sun</b><br/>
+<pre>
+Activates sun light source
+</pre></div></div>
+
+{anchor:AnchorESUNANGLESNAPDOT}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_SunAngleSnapDot</b><br/>
+<pre>
+Sun dir snap control
+</pre></div></div>
+
+{anchor:AnchorESUNANGLESNAPSEC}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_SunAngleSnapSec</b><br/>
+<pre>
+Sun dir snap control
+</pre></div></div>
+
+{anchor:AnchorESVODEBUG}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoDebug</b><br/>
+<pre>
+6 = Visualize voxels, different colors shows different LOD
+7 = Visualize postponed nodes and not ready meshes
+</pre></div></div>
+
+{anchor:AnchorESVODISPATCHX}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoDispatchX</b><br/>
+<pre>
+Controls parameters of SVO compute shaders execution
+</pre></div></div>
+
+{anchor:AnchorESVODISPATCHY}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoDispatchY</b><br/>
+<pre>
+Controls parameters of SVO compute shaders execution
+</pre></div></div>
+
+{anchor:AnchorESVODVR}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoDVR</b><br/>
+<pre>
+Activate Direct Volume Rendering of SVO (trace and output results to the screen)
+</pre></div></div>
+
+{anchor:AnchorESVODVRDISTRATIO}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoDVR_DistRatio</b><br/>
+<pre>
+Controls voxels LOD ratio for streaming and tracing
+</pre></div></div>
+
+{anchor:AnchorESVOENABLED}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoEnabled</b><br/>
+<pre>
+Activates SVO subsystem
+</pre></div></div>
+
+{anchor:AnchorESVOLOADTREE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoLoadTree</b><br/>
+<pre>
+Start SVO generation or loading from disk
+</pre></div></div>
+
+{anchor:AnchorESVOMAXAREAMESHSIZEKB}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoMaxAreaMeshSizeKB</b><br/>
+<pre>
+Maximum number of KB per area allowed to allocate for voxelization mesh
+</pre></div></div>
+
+{anchor:AnchorESVOMAXAREASIZE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoMaxAreaSize</b><br/>
+<pre>
+Maximum SVO node size for detailed voxelization
+</pre></div></div>
+
+{anchor:AnchorESVOMAXBRICKSONCPU}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoMaxBricksOnCPU</b><br/>
+<pre>
+Maximum number of voxel bricks allowed to cache on CPU side
+</pre></div></div>
+
+{anchor:AnchorESVOMAXBRICKUPDATES}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoMaxBrickUpdates</b><br/>
+<pre>
+Limits the number of bricks uploaded from CPU to GPU per frame
+</pre></div></div>
+
+{anchor:AnchorESVOMAXNODESIZE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoMaxNodeSize</b><br/>
+<pre>
+Maximum SVO node size for voxelization (bigger nodes stays empty)
+</pre></div></div>
+
+{anchor:AnchorESVOMAXSTREAMREQUESTS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoMaxStreamRequests</b><br/>
+<pre>
+Limits the number of brick streaming or building requests per frame
+</pre></div></div>
+
+{anchor:AnchorESVOMINNODESIZE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoMinNodeSize</b><br/>
+<pre>
+Smallest SVO node allowed to create during level voxelization
+Smaller values helps getting more detailed lighting but may work slower and use more memory in pool
+It may be necessary to increase VoxelPoolResolution in order to prevent running out of voxel pool
+</pre></div></div>
+
+{anchor:AnchorESVORENDER}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoRender</b><br/>
+<pre>
+Enables CPU side (every frame) SVO traversing and update
+</pre></div></div>
+
+{anchor:AnchorESVOROOTLESS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoRootless</b><br/>
+<pre>
+Limits the area covered by SVO. Limits number of tree levels and speedup the tracing.
+</pre></div></div>
+
+{anchor:AnchorESVOSTREAMVOXELS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoStreamVoxels</b><br/>
+<pre>
+Enable steaming of voxel data from disk instead of run-time voxelization
+Steaming used only in launcher, in the editor voxels are always run-time generated
+If enabled, level export will include voxels pre-computation process which may take up to one hour for big complex levels
+</pre></div></div>
+
+{anchor:AnchorESVOTIACTIVE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoTI_Active</b><br/>
+<pre>
+Activates voxel GI for the level
+</pre></div></div>
+
+{anchor:AnchorESVOTIANALYTICALGI}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoTI_AnalyticalGI</b><br/>
+<pre>
+Completely replace voxel tracing with analytical shapes tracing
+Light bouncing is supported only in integration mode 0
+</pre></div></div>
+
+{anchor:AnchorESVOTIANALYTICALOCCLUDERS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoTI_AnalyticalOccluders</b><br/>
+<pre>
+Enable basic support for hand-placed occlusion shapes like box, cylinder and capsule
+This also enables indirect shadows from characters (shadow capsules are defined in .chrparams file)
+</pre></div></div>
+
+{anchor:AnchorESVOTIANALYTICALOCCLUDERSRANGE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoTI_AnalyticalOccludersRange</b><br/>
+<pre>
+Shadow length
+</pre></div></div>
+
+{anchor:AnchorESVOTIANALYTICALOCCLUDERSSOFTNESS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoTI_AnalyticalOccludersSoftness</b><br/>
+<pre>
+Shadow softness
+</pre></div></div>
+
+{anchor:AnchorESVOTIAPPLY}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoTI_Apply</b><br/>
+<pre>
+Allows to temporary deactivate GI for debug purposes
+</pre></div></div>
+
+{anchor:AnchorESVOTIASYNCCOMPUTE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoTI_AsyncCompute</b><br/>
+<pre>
+Use asynchronous compute for SVO updates
+</pre></div></div>
+
+{anchor:AnchorESVOTICONEMAXLENGTH}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoTI_ConeMaxLength</b><br/>
+<pre>
+Maximum length of the tracing rays (in meters)
+Shorter rays work faster
+</pre></div></div>
+
+{anchor:AnchorESVOTICONSTANTAMBIENTDEBUG}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoTI_ConstantAmbientDebug</b><br/>
+<pre>
+Replace GI computations with constant ambient color for GI debugging
+</pre></div></div>
+
+{anchor:AnchorESVOTIDIFFUSECACHE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoTI_Diffuse_Cache</b><br/>
+<pre>
+Pre-bake lighting in SVO and use it instead of cone tracing
+</pre></div></div>
+
+{anchor:AnchorESVOTIDIFFUSESPR}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoTI_Diffuse_Spr</b><br/>
+<pre>
+Adjusts the kernel of diffuse tracing; big value will merge all cones into single vector
+</pre></div></div>
+
+{anchor:AnchorESVOTIDIFFUSEAMPLIFIER}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoTI_DiffuseAmplifier</b><br/>
+<pre>
+Adjusts the output brightness of cone traced indirect diffuse component
+</pre></div></div>
+
+{anchor:AnchorESVOTIDIFFUSEBIAS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoTI_DiffuseBias</b><br/>
+<pre>
+Constant ambient value added to GI
+Helps preventing completely black areas
+If negative - modulate ambient with near range AO (prevents constant ambient in completely occluded indoor areas)
+</pre></div></div>
+
+{anchor:AnchorESVOTIDIFFUSECONEWIDTH}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoTI_DiffuseConeWidth</b><br/>
+<pre>
+Controls wideness of diffuse cones
+Wider cones work faster but may cause over-occlusion and more light leaking
+Narrow cones are slower and may bring more noise
+</pre></div></div>
+
+{anchor:AnchorESVOTIDISTANTSSAOAMOUNT}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoTI_DistantSsaoAmount</b><br/>
+<pre>
+Large scale SSAO intensity in the distance
+</pre></div></div>
+
+{anchor:AnchorESVOTIDUALTRACING}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoTI_DualTracing</b><br/>
+<pre>
+Double the number of rays per fragment
+1 = Always ON; 2 = Active only in multi-GPU mode
+</pre></div></div>
+
+{anchor:AnchorESVOTIDYNLIGHTS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoTI_DynLights</b><br/>
+<pre>
+Allow single real-time indirect bounce from marked dynamic lights
+</pre></div></div>
+
+{anchor:AnchorESVOTIEMISSIVEMULTIPLIER}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoTI_EmissiveMultiplier</b><br/>
+<pre>
+Modulates emissive materials light injection
+Allows controlling emission separately from post process glow
+</pre></div></div>
+
+{anchor:AnchorESVOTIFORCEGIFORALLLIGHTS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoTI_ForceGIForAllLights</b><br/>
+<pre>
+Force dynamic GI for all lights except ambient lights and sun
+This allows to quickly get dynamic GI working in unprepared scenes
+</pre></div></div>
+
+{anchor:AnchorESVOTIGSMCASCADELOD}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoTI_GsmCascadeLod</b><br/>
+<pre>
+Sun shadow cascade LOD for RSM GI
+</pre></div></div>
+
+{anchor:AnchorESVOTIHALFRESKERNELPRIMARY}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoTI_HalfresKernelPrimary</b><br/>
+<pre>
+Use less rays for first bounce and AO
+This gives faster frame rate and sharper lighting but may increase noise and GI aliasing
+</pre></div></div>
+
+{anchor:AnchorESVOTIHALFRESKERNELSECONDARY}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoTI_HalfresKernelSecondary</b><br/>
+<pre>
+Use less rays for secondary bounce
+This gives faster update of cached lighting but may reduce the precision of secondary bounce
+Difference is only visible with number of bounces more than 1
+</pre></div></div>
+
+{anchor:AnchorESVOTIHIGHGLOSSOCCLUSION}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoTI_HighGlossOcclusion</b><br/>
+<pre>
+Normally specular contribution of env probes is corrected by diffuse GI
+This parameter controls amount of correction (usually darkening) for very glossy and reflective surfaces
+</pre></div></div>
+
+{anchor:AnchorESVOTIINJECTIONMULTIPLIER}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoTI_InjectionMultiplier</b><br/>
+<pre>
+Modulates light injection (controls the intensity of bounce light)
+</pre></div></div>
+
+{anchor:AnchorESVOTIINTEGRATIONMODE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoTI_IntegrationMode</b><br/>
+<pre>
+GI computations may be used in several ways:
+0 = Basic diffuse GI mode
+      GI completely replaces default diffuse ambient lighting
+      Single light bounce (fully real-time) is supported for sun and projectors (use '_TI_DYN' in light name)
+      Default ambient specular (usually coming from env probes) is modulated by intensity of diffuse GI
+      This mode takes less memory (only opacity is voxelized) and works acceptable on consoles
+      Optionally this mode may be converted into low cost AO-only mode: set InjectionMultiplier=0 and UseLightProbes=true
+1 = Advanced diffuse GI mode (experimental)
+      GI completely replaces default diffuse ambient lighting
+      Two indirect light bounces are supported for sun and semi-static lights (use '_TI' in light name)
+      Single fully dynamic light bounce is supported for projectors (use '_TI_DYN' in light name)
+      Default ambient specular is modulated by intensity of diffuse GI
+      Please perform scene re-voxelization if IntegrationMode was changed (use UpdateGeometry)
+2 = Full GI mode (very experimental)
+      Both ambient diffuse and ambient specular lighting is computed by voxel cone tracing
+      This mode works fine only on good modern PC
+</pre></div></div>
+
+{anchor:AnchorESVOTILOWSPECMODE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoTI_LowSpecMode</b><br/>
+<pre>
+Set low spec mode
+Values greater than 0 scale down internal render targets and simplify shaders
+If set to -2 it will be initialized by value specified in sys_spec_Shading.cfg (on level load or on spec change)
+</pre></div></div>
+
+{anchor:AnchorESVOTIMAXSYNCUPDATETIME}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoTI_MaxSyncUpdateTime</b><br/>
+<pre>
+Limit the time (in seconds) allowed for synchronous voxelization (usually happens on level start)
+</pre></div></div>
+
+{anchor:AnchorESVOTIMINREFLECTANCE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoTI_MinReflectance</b><br/>
+<pre>
+Controls light bouncing from very dark surfaces (and from surfaces missing in RSM)
+</pre></div></div>
+
+{anchor:AnchorESVOTIMINVOXELOPACITY}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoTI_MinVoxelOpacity</b><br/>
+<pre>
+Voxelize only geometry with opacity higher than specified value
+</pre></div></div>
+
+{anchor:AnchorESVOTINUMBEROFBOUNCES}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoTI_NumberOfBounces</b><br/>
+<pre>
+Maximum number of indirect bounces (from 0 to 2)
+First indirect bounce is completely dynamic
+The rest of the bounces are cached in SVO and mostly static
+</pre></div></div>
+
+{anchor:AnchorESVOTINUMSTREAMINGTHREADS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoTI_NumStreamingThreads</b><br/>
+<pre>
+Set number of voxelization data streaming threads
+</pre></div></div>
+
+{anchor:AnchorESVOTIOBJECTSLOD}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoTI_ObjectsLod</b><br/>
+<pre>
+Mesh LOD used for voxelization
+Changes are visible only after re-voxelization (click <Update geometry> or restart)
+</pre></div></div>
+
+{anchor:AnchorESVOTIOBJECTSMAXVIEWDISTANCE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoTI_ObjectsMaxViewDistance</b><br/>
+<pre>
+Voxelize only objects with maximum view distance greater than this value (only big and important objects)
+If set to 0 - disable this check and also disable skipping of too small triangles
+Changes are visible after full re-voxelization (click <Update geometry> or restart)
+</pre></div></div>
+
+{anchor:AnchorESVOTIOBJECTSMAXVIEWDISTANCESCALE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoTI_ObjectsMaxViewDistanceScale</b><br/>
+<pre>
+Scales e_svoTI_ObjectsMaxViewDistance, so it can be different on consoles.
+</pre></div></div>
+
+{anchor:AnchorESVOTIPOINTLIGHTSBIAS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoTI_PointLightsBias</b><br/>
+<pre>
+Modulates non shadowed injection from point light (helps simulating multiple bounces)
+</pre></div></div>
+
+{anchor:AnchorESVOTIPOINTLIGHTSMAXDISTANCE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoTI_PointLightsMaxDistance</b><br/>
+<pre>
+Maximum distance at which point lights produce light bounces
+</pre></div></div>
+
+{anchor:AnchorESVOTIPOINTLIGHTSMULTIPLIER}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoTI_PointLightsMultiplier</b><br/>
+<pre>
+Modulates point light injection (controls the intensity of bounce light)
+</pre></div></div>
+
+{anchor:AnchorESVOTIPORTALSDEFORM}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoTI_PortalsDeform</b><br/>
+<pre>
+Adjusts the sky light tracing kernel so that more rays are cast in direction of portals
+This helps getting more detailed sky light indoor but may cause distortion of all other indirect lighting
+</pre></div></div>
+
+{anchor:AnchorESVOTIPORTALSINJECT}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoTI_PortalsInject</b><br/>
+<pre>
+Inject portal lighting into SVO
+This helps getting better indoor sky light even with single bounce
+</pre></div></div>
+
+{anchor:AnchorESVOTIPROPAGATIONBOOSTER}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoTI_PropagationBooster</b><br/>
+<pre>
+Controls fading of the light during in-SVO propagation
+Values greater than 1 help propagating light further but may bring more light leaking artifacts
+</pre></div></div>
+
+{anchor:AnchorESVOTIREFLECTVOXMAX}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoTI_Reflect_Vox_Max</b><br/>
+<pre>
+Controls amount of voxels allowed to refresh every frame
+</pre></div></div>
+
+{anchor:AnchorESVOTIREFLECTVOXMAXOVERHEAD}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoTI_Reflect_Vox_Max_Overhead</b><br/>
+<pre>
+Controls amount of voxels allowed to refresh every frame
+</pre></div></div>
+
+{anchor:AnchorESVOTIREFLECTVOXMAXEDIT}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoTI_Reflect_Vox_MaxEdit</b><br/>
+<pre>
+Controls amount of voxels allowed to refresh every frame during lights editing
+</pre></div></div>
+
+{anchor:AnchorESVOTIRESSCALEAIR}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoTI_ResScaleAir</b><br/>
+<pre>
+Defines resolution of GI cone-tracing targets; 2=half res
+</pre></div></div>
+
+{anchor:AnchorESVOTIRESSCALEBASE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoTI_ResScaleBase</b><br/>
+<pre>
+Defines resolution of GI cone-tracing targets; 2=half res
+</pre></div></div>
+
+{anchor:AnchorESVOTIRESSCALESPECULAR}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoTI_ResScaleSpecular</b><br/>
+<pre>
+Defines resolution of specular targets; 2=half res
+</pre></div></div>
+
+{anchor:AnchorESVOTIRSMCONEMAXLENGTH}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoTI_RsmConeMaxLength</b><br/>
+<pre>
+Maximum length of the RSM rays (in meters)
+Shorter rays work faster
+</pre></div></div>
+
+{anchor:AnchorESVOTIRSMUSECOLORS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoTI_RsmUseColors</b><br/>
+<pre>
+Render also albedo colors and normals during RSM generation and use it in cone tracing
+</pre></div></div>
+
+{anchor:AnchorESVOTIRTACTIVE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoTI_RT_Active</b><br/>
+<pre>
+Activates mesh ray tracing for reflections
+It is necessary to re-voxelize the scene after activation
+</pre></div></div>
+
+{anchor:AnchorESVOTIRTMAXDISTCAM}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoTI_RT_MaxDistCam</b><br/>
+<pre>
+Maximum camera distance for mesh tracing
+</pre></div></div>
+
+{anchor:AnchorESVOTIRTMAXDISTRAY}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoTI_RT_MaxDistRay</b><br/>
+<pre>
+Maximum ray distance for mesh tracing
+</pre></div></div>
+
+{anchor:AnchorESVOTIRTMAXTEXRES}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoTI_RT_MaxTexRes</b><br/>
+<pre>
+Maximum texture size for GPU tracing
+</pre></div></div>
+
+{anchor:AnchorESVOTIRTMAXTRISPERVOXEL}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoTI_RT_MaxTrisPerVoxel</b><br/>
+<pre>
+Maximum number of triangles registered per voxel
+</pre></div></div>
+
+{anchor:AnchorESVOTIRTMINGLOSS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoTI_RT_MinGloss</b><br/>
+<pre>
+Minimum surface glossiness for mesh tracing
+</pre></div></div>
+
+{anchor:AnchorESVOTIRTMINREFL}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoTI_RT_MinRefl</b><br/>
+<pre>
+Minimum surface reflectance for mesh tracing
+</pre></div></div>
+
+{anchor:AnchorESVOTIRTSAFETYBORDER}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoTI_RT_SafetyBorder</b><br/>
+<pre>
+Extend the area of voxel to triangle intersection. This makes sure the ray finds all necessary triangles
+</pre></div></div>
+
+{anchor:AnchorESVOTISATURATION}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoTI_Saturation</b><br/>
+<pre>
+Controls color saturation of propagated light
+</pre></div></div>
+
+{anchor:AnchorESVOTISHADOWSFROMHEIGHTMAP}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoTI_ShadowsFromHeightmap</b><br/>
+<pre>
+Include terrain heightmap (whole level) into ray-traced sun shadows
+</pre></div></div>
+
+{anchor:AnchorESVOTISHADOWSFROMSUN}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoTI_ShadowsFromSun</b><br/>
+<pre>
+Calculate sun shadows using SVO ray tracing
+Normally supposed to be used in combination with normal shadow maps and screen space shadows
+</pre></div></div>
+
+{anchor:AnchorESVOTISHADOWSSOFTNESS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoTI_ShadowsSoftness</b><br/>
+<pre>
+Controls softness of ray traced shadows
+</pre></div></div>
+
+{anchor:AnchorESVOTISKIPNONGILIGHTS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoTI_SkipNonGILights</b><br/>
+<pre>
+Disable all lights except sun and lights marked to be used for GI
+This mode ignores all local environment probes and ambient lights
+</pre></div></div>
+
+{anchor:AnchorESVOTISKYCOLORMULTIPLIER}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoTI_SkyColorMultiplier</b><br/>
+<pre>
+Controls amount of the sky light
+This value may be multiplied with TOD fog color
+</pre></div></div>
+
+{anchor:AnchorESVOTISKYLIGHTBOTTOMMULTIPLIER}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoTI_SkyLightBottomMultiplier</b><br/>
+<pre>
+Modulates sky light coming from the bottom
+</pre></div></div>
+
+{anchor:AnchorESVOTISPECULARSEV}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoTI_Specular_Sev</b><br/>
+<pre>
+Controls severity of specular cones; this value limits the material glossiness
+</pre></div></div>
+
+{anchor:AnchorESVOTISPECULARAMPLIFIER}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoTI_SpecularAmplifier</b><br/>
+<pre>
+Adjusts the output brightness of specular component
+</pre></div></div>
+
+{anchor:AnchorESVOTISPECULARFROMDIFFUSE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoTI_SpecularFromDiffuse</b><br/>
+<pre>
+Compute simplified specular lighting using intermediate results of diffuse SVO tracing
+In this mode environment probes are not used. It works fine for materials with low smoothness but works wrong for mirrors
+</pre></div></div>
+
+{anchor:AnchorESVOTISSAOAMOUNT}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoTI_SSAOAmount</b><br/>
+<pre>
+Allows to scale down SSAO (SSDO) amount and radius when GI is active
+</pre></div></div>
+
+{anchor:AnchorESVOTISSDEPTHTRACE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoTI_SSDepthTrace</b><br/>
+<pre>
+Use SS depth tracing together with voxel tracing
+</pre></div></div>
+
+{anchor:AnchorESVOTISUNRSMINJECT}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoTI_SunRSMInject</b><br/>
+<pre>
+Enable additional RSM sun injection
+Helps getting sun bounces in over-occluded areas where primary injection methods are not able to inject enough sun light
+</pre></div></div>
+
+{anchor:AnchorESVOTITEMPORALFILTERINGBASE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoTI_TemporalFilteringBase</b><br/>
+<pre>
+Controls amount of temporal smoothing
+0 = less noise and aliasing, 1 = less ghosting
+</pre></div></div>
+
+{anchor:AnchorESVOTITRACEVOXELS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoTI_TraceVoxels</b><br/>
+<pre>
+Include voxels into tracing
+Allows to exclude voxel tracing if only proxies are needed
+</pre></div></div>
+
+{anchor:AnchorESVOTITRANSLUCENTBRIGHTNESS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoTI_TranslucentBrightness</b><br/>
+<pre>
+Adjusts the brightness of semi translucent surfaces
+Affects mostly vegetation leaves and grass
+Setting this parameter to zero disables custom GI processing for translucent surfaces
+</pre></div></div>
+
+{anchor:AnchorESVOTITROPOSPHEREACTIVE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoTI_Troposphere_Active</b><br/>
+<pre>
+Activates SVO atmospheric effects (completely replaces default fog computations)
+It is necessary to re-voxelize the scene after activation
+</pre></div></div>
+
+{anchor:AnchorESVOTITROPOSPHEREBRIGHTNESS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoTI_Troposphere_Brightness</b><br/>
+<pre>
+Controls intensity of atmospheric effects.
+</pre></div></div>
+
+{anchor:AnchorESVOTITROPOSPHERECLOUDGENFREQ}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoTI_Troposphere_CloudGen_Freq</b><br/>
+<pre>
+CloudsGen magic number
+</pre></div></div>
+
+{anchor:AnchorESVOTITROPOSPHERECLOUDGENFREQSTEP}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoTI_Troposphere_CloudGen_FreqStep</b><br/>
+<pre>
+CloudsGen magic number
+</pre></div></div>
+
+{anchor:AnchorESVOTITROPOSPHERECLOUDGENHEIGHT}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoTI_Troposphere_CloudGen_Height</b><br/>
+<pre>
+Maximum height for atmospheric effects
+</pre></div></div>
+
+{anchor:AnchorESVOTITROPOSPHERECLOUDGENSCALE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoTI_Troposphere_CloudGen_Scale</b><br/>
+<pre>
+CloudsGen magic number
+</pre></div></div>
+
+{anchor:AnchorESVOTITROPOSPHERECLOUDGENTURBFREQ}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoTI_Troposphere_CloudGenTurb_Freq</b><br/>
+<pre>
+CloudsGen magic number
+</pre></div></div>
+
+{anchor:AnchorESVOTITROPOSPHERECLOUDGENTURBSCALE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoTI_Troposphere_CloudGenTurb_Scale</b><br/>
+<pre>
+CloudsGen magic number
+</pre></div></div>
+
+{anchor:AnchorESVOTITROPOSPHEREDENSITY}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoTI_Troposphere_Density</b><br/>
+<pre>
+Density of the atmosphere
+</pre></div></div>
+
+{anchor:AnchorESVOTITROPOSPHEREGROUNDHEIGHT}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoTI_Troposphere_Ground_Height</b><br/>
+<pre>
+Minimum height for atmospheric effects
+</pre></div></div>
+
+{anchor:AnchorESVOTITROPOSPHERELAYER0DENS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoTI_Troposphere_Layer0_Dens</b><br/>
+<pre>
+Layered fog Density
+</pre></div></div>
+
+{anchor:AnchorESVOTITROPOSPHERELAYER0HEIGHT}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoTI_Troposphere_Layer0_Height</b><br/>
+<pre>
+Layered fog level
+</pre></div></div>
+
+{anchor:AnchorESVOTITROPOSPHERELAYER0RAND}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoTI_Troposphere_Layer0_Rand</b><br/>
+<pre>
+Layered fog randomness
+</pre></div></div>
+
+{anchor:AnchorESVOTITROPOSPHERELAYER1DENS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoTI_Troposphere_Layer1_Dens</b><br/>
+<pre>
+Layered fog Density
+</pre></div></div>
+
+{anchor:AnchorESVOTITROPOSPHERELAYER1HEIGHT}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoTI_Troposphere_Layer1_Height</b><br/>
+<pre>
+Layered fog level
+</pre></div></div>
+
+{anchor:AnchorESVOTITROPOSPHERELAYER1RAND}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoTI_Troposphere_Layer1_Rand</b><br/>
+<pre>
+Layered fog randomness
+</pre></div></div>
+
+{anchor:AnchorESVOTITROPOSPHERESNOWHEIGHT}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoTI_Troposphere_Snow_Height</b><br/>
+<pre>
+Snow on objects height
+</pre></div></div>
+
+{anchor:AnchorESVOTITROPOSPHERESUBDIVIDE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoTI_Troposphere_Subdivide</b><br/>
+<pre>
+Build detailed SVO also in areas not filled by geometry
+</pre></div></div>
+
+{anchor:AnchorESVOTIUPDATEGEOMETRY}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoTI_UpdateGeometry</b><br/>
+<pre>
+When switched from OFF to ON - forces single complete re-voxelization of the scene
+This is needed if terrain, brushes or vegetation were modified
+</pre></div></div>
+
+{anchor:AnchorESVOTIUPDATELIGHTING}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoTI_UpdateLighting</b><br/>
+<pre>
+When switched from OFF to ON - forces single full update of cached lighting
+If stays enabled - automatically updates lighting if some light source was modified
+</pre></div></div>
+
+{anchor:AnchorESVOTIUSELIGHTPROBES}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoTI_UseLightProbes</b><br/>
+<pre>
+If enabled - environment probes lighting is multiplied with GI
+If disabled - diffuse contribution of environment probes is replaced with GI
+In modes 1-2 it enables usage of global env probe for sky light instead of TOD fog color
+</pre></div></div>
+
+{anchor:AnchorESVOTIUSETODSKYCOLOR}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoTI_UseTODSkyColor</b><br/>
+<pre>
+if non 0 - modulate sky light with TOD fog color (top)
+Values between 0 and 1 controls the color saturation
+</pre></div></div>
+
+{anchor:AnchorESVOTIVEGETATIONMAXOPACITY}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoTI_VegetationMaxOpacity</b><br/>
+<pre>
+Limits the opacity of vegetation voxels
+</pre></div></div>
+
+{anchor:AnchorESVOTIVOXELIZATIONLODRATIO}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoTI_VoxelizationLODRatio</b><br/>
+<pre>
+Controls distance LOD ratio for voxelization
+Bigger value helps getting more detailed lighting at distance but may work slower and will use more memory in pool
+It may be necessary to increase VoxelPoolResolution parameter in order to prevent running out of voxel pool
+</pre></div></div>
+
+{anchor:AnchorESVOTIVOXELIZATIONMAPBORDER}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoTI_VoxelizationMapBorder</b><br/>
+<pre>
+Skip voxelization of geometry close to the edges of the map
+In case of offline voxelization this will speedup the export process and reduce data size on disk.
+</pre></div></div>
+
+{anchor:AnchorESVOTIVOXELIZATIONPOSTPONE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoTI_VoxelizationPostpone</b><br/>
+<pre>
+1 - Postpone voxelization until all needed meshes are streamed in
+2 - Postpone voxelization and request streaming of missing meshes
+Use e_svoDebug = 7 to visualize postponed nodes and not ready meshes
+</pre></div></div>
+
+{anchor:AnchorESVOTIVOXELIZEHIDDENOBJECTS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoTI_VoxelizeHiddenObjects</b><br/>
+<pre>
+0 = Skip hidden objects during voxelization
+</pre></div></div>
+
+{anchor:AnchorESVOTIVOXELIZEUNDERTERRAIN}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoTI_VoxelizeUnderTerrain</b><br/>
+<pre>
+0 = Skip underground triangles during voxelization
+</pre></div></div>
+
+{anchor:AnchorESVOTIVOXELOPACITYMULTIPLIER}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoTI_VoxelOpacityMultiplier</b><br/>
+<pre>
+Allows making voxels more opaque, helps reducing light leaks
+</pre></div></div>
+
+{anchor:AnchorESVOVOXDISTRATIO}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoVoxDistRatio</b><br/>
+<pre>
+Limits the distance where real-time GPU voxelization used
+</pre></div></div>
+
+{anchor:AnchorESVOVOXELPOOLRESOLUTION}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoVoxelPoolResolution</b><br/>
+<pre>
+Size of volume textures (x,y,z dimensions) used for SVO data storage
+Valid values are 128 and 256
+Engine has to be restarted if this value was modified
+Too big pool size may cause long stalls when some GI parameter was changed
+</pre></div></div>
+
+{anchor:AnchorESVOVOXGENRES}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoVoxGenRes</b><br/>
+<pre>
+GPU voxelization dummy render target resolution
+</pre></div></div>
+
+{anchor:AnchorESVOVOXNODERATIO}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoVoxNodeRatio</b><br/>
+<pre>
+Limits the real-time GPU voxelization only to leaf SVO nodes
+</pre></div></div>
+
+{anchor:AnchorETERRAIN}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_Terrain</b><br/>
+<pre>
+Activates drawing of terrain ground
+</pre></div></div>
+
+{anchor:AnchorETERRAINAUTOGENERATEBASETEXTURE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_TerrainAutoGenerateBaseTexture</b><br/>
+<pre>
+Instead of manually painting the base texture - just build it automatically based on terrain materials info painted
+</pre></div></div>
+
+{anchor:AnchorETERRAINAUTOGENERATEBASETEXTURETILING}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_TerrainAutoGenerateBaseTextureTiling</b><br/>
+<pre>
+Controls tiling of baked diffuse textures
+</pre></div></div>
+
+{anchor:AnchorETERRAINBBOXES}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_TerrainBBoxes</b><br/>
+<pre>
+Show terrain nodes bboxes
+</pre></div></div>
+
+{anchor:AnchorETERRAINBLENDINGDEBUG}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_TerrainBlendingDebug</b><br/>
+<pre>
+Options:
+0 = Only blend objects that have FOB_ALLOW_TERRAIN_LAYER_BLEND set (default)
+1 = Disable blending on all objects
+2 = Enable blending on all objects
+</pre></div></div>
+
+{anchor:AnchorETERRAINDEFORMATIONS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_TerrainDeformations</b><br/>
+<pre>
+Allows in-game terrain surface deformations
+</pre></div></div>
+
+{anchor:AnchorETERRAINDETAILMATERIALS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_TerrainDetailMaterials</b><br/>
+<pre>
+Activates drawing of detail materials on terrain ground
+</pre></div></div>
+
+{anchor:AnchorETERRAINDETAILMATERIALSDEBUG}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_TerrainDetailMaterialsDebug</b><br/>
+<pre>
+Shows number of materials in use per terrain sector
+</pre></div></div>
+
+{anchor:AnchorETERRAINDETAILMATERIALSVIEWDISTXY}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_TerrainDetailMaterialsViewDistXY</b><br/>
+<pre>
+Max view distance of terrain XY materials
+</pre></div></div>
+
+{anchor:AnchorETERRAINDETAILMATERIALSVIEWDISTZ}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_TerrainDetailMaterialsViewDistZ</b><br/>
+<pre>
+Max view distance of terrain Z materials
+</pre></div></div>
+
+{anchor:AnchorETERRAINDETAILMATERIALSWEIGHTEDBLENDING}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_TerrainDetailMaterialsWeightedBlending</b><br/>
+<pre>
+Enable advanced weighted blending between terrain detail materials
+</pre></div></div>
+
+{anchor:AnchorETERRAINDRAWTHISSECTORONLY}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_TerrainDrawThisSectorOnly</b><br/>
+<pre>
+1 - render only sector where camera is and objects registered in sector 00
+2 - render only sector where camera is
+</pre></div></div>
+
+{anchor:AnchorETERRAINEDITPOSTPONETEXTURESUPDATE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_TerrainEditPostponeTexturesUpdate</b><br/>
+<pre>
+Controls the postpone of terrain normal and elevation textures update during terrain sculpting in the editor
+</pre></div></div>
+
+{anchor:AnchorETERRAININTEGRATEOBJECTSMAXHEIGHT}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_TerrainIntegrateObjectsMaxHeight</b><br/>
+<pre>
+Take only trianglses close to terrain for objects integration
+</pre></div></div>
+
+{anchor:AnchorETERRAININTEGRATEOBJECTSMAXVERTICES}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_TerrainIntegrateObjectsMaxVertices</b><br/>
+<pre>
+Preallocate specified number of vertices to be used for objects integration into terrain (per terrain sector)
+0 - disable the feature completelly
+</pre></div></div>
+
+{anchor:AnchorETERRAINLODDISTANCERATIO}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_TerrainLodDistanceRatio</b><br/>
+<pre>
+Controls heightmap LOD by comparing sector distance with a sector size
+</pre></div></div>
+
+{anchor:AnchorETERRAINLODERRORRATIO}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_TerrainLodErrorRatio</b><br/>
+<pre>
+Controls heightmap LOD by comparing sector distance with the maximum elevation difference between the sector and its childs
+</pre></div></div>
+
+{anchor:AnchorETERRAINMESHINSTANCINGMINLOD}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_TerrainMeshInstancingMinLod</b><br/>
+<pre>
+Mesh instancing is used for distant terrain sectors and for shadow map generation
+</pre></div></div>
+
+{anchor:AnchorETERRAINMESHINSTANCINGSHADOWBIAS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_TerrainMeshInstancingShadowBias</b><br/>
+<pre>
+During shadow map generation render distant terrain sectors little lower for less problems with terrain self-shadowing
+</pre></div></div>
+
+{anchor:AnchorETERRAINMESHINSTANCINGSHADOWLODRATIO}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_TerrainMeshInstancingShadowLodRatio</b><br/>
+<pre>
+Smaller values produce less draw calls and less polygons for terrain shadow map generation
+</pre></div></div>
+
+{anchor:AnchorETERRAINOCCLUSIONCULLING}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_TerrainOcclusionCulling</b><br/>
+<pre>
+heightmap occlusion culling with time coherency 0=off, 1=on
+</pre></div></div>
+
+{anchor:AnchorETERRAINOCCLUSIONCULLINGDEBUG}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_TerrainOcclusionCullingDebug</b><br/>
+<pre>
+Draw sphere on every terrain height sample
+</pre></div></div>
+
+{anchor:AnchorETERRAINOCCLUSIONCULLINGMAXDIST}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_TerrainOcclusionCullingMaxDist</b><br/>
+<pre>
+Max length of ray (for version 1)
+</pre></div></div>
+
+{anchor:AnchorETERRAINOCCLUSIONCULLINGMAXSTEPS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_TerrainOcclusionCullingMaxSteps</b><br/>
+<pre>
+Max number of tests per ray (for version 0)
+</pre></div></div>
+
+{anchor:AnchorETERRAINOCCLUSIONCULLINGPRECISION}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_TerrainOcclusionCullingPrecision</b><br/>
+<pre>
+Density of rays
+</pre></div></div>
+
+{anchor:AnchorETERRAINOCCLUSIONCULLINGPRECISIONDISTRATIO}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_TerrainOcclusionCullingPrecisionDistRatio</b><br/>
+<pre>
+Controls density of rays depending on distance to the object
+</pre></div></div>
+
+{anchor:AnchorETERRAINOCCLUSIONCULLINGSTEPSIZE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_TerrainOcclusionCullingStepSize</b><br/>
+<pre>
+Initial size of single step (in heightmap units)
+</pre></div></div>
+
+{anchor:AnchorETERRAINOCCLUSIONCULLINGSTEPSIZEDELTA}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_TerrainOcclusionCullingStepSizeDelta</b><br/>
+<pre>
+Step size scale on every next step (for version 1)
+</pre></div></div>
+
+{anchor:AnchorETERRAINTEXTURELODRATIO}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_TerrainTextureLodRatio</b><br/>
+<pre>
+Adjust terrain base texture resolution on distance
+</pre></div></div>
+
+{anchor:AnchorETERRAINTEXTURESTREAMINGDEBUG}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_TerrainTextureStreamingDebug</b><br/>
+<pre>
+Debug
+</pre></div></div>
+
+{anchor:AnchorETERRAINTEXTURESTREAMINGPOOLITEMSNUM}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_TerrainTextureStreamingPoolItemsNum</b><br/>
+<font color="#808080">REQUIRE_LEVEL_RELOAD</font></p>
+<pre>
+Specifies number of textures in terrain base texture streaming pool
+</pre></div></div>
+
+{anchor:AnchorETESSELLATION}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_Tessellation</b><br/>
+<pre>
+HW geometry tessellation  0 = not allowed, 1 = allowed
+</pre></div></div>
+
+{anchor:AnchorETESSELLATIONMAXDISTANCE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_TessellationMaxDistance</b><br/>
+<pre>
+Maximum distance from camera in meters to allow tessellation, also affects distance-based displacement fadeout
+</pre></div></div>
+
+{anchor:AnchorETIMEOFDAY}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_TimeOfDay</b><br/>
+<pre>
+Current Time of Day
+</pre></div></div>
+
+{anchor:AnchorETIMEOFDAYDEBUG}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_TimeOfDayDebug</b><br/>
+<pre>
+Display time of day current values on screen
+</pre></div></div>
+
+{anchor:AnchorETIMEOFDAYSPEED}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_TimeOfDaySpeed</b><br/>
+<pre>
+Time of Day change speed
+</pre></div></div>
+
+{anchor:AnchorEVEGETATION}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_Vegetation</b><br/>
+<pre>
+Activates drawing of distributed objects like trees
+</pre></div></div>
+
+{anchor:AnchorEVEGETATIONBENDING}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_VegetationBending</b><br/>
+<pre>
+Enable vegetation bending (does not affect merged grass)
+</pre></div></div>
+
+{anchor:AnchorEVEGETATIONBILLBOARDS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_VegetationBillboards</b><br/>
+<pre>
+Allow replacing distant vegetation with billboards
+Billboard textures must be prepared by ed_GenerateBillboardTextures command in the editor
+</pre></div></div>
+
+{anchor:AnchorEVEGETATIONBONEINFO}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_VegetationBoneInfo</b><br/>
+<pre>
+Logs information about number of bones in each vegetation object loaded
+</pre></div></div>
+
+{anchor:AnchorEVEGETATIONMINSIZE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_VegetationMinSize</b><br/>
+<font color="#808080">REQUIRE_LEVEL_RELOAD</font></p>
+<pre>
+Minimal size of static object, smaller objects will be not rendered
+</pre></div></div>
+
+{anchor:AnchorEVEGETATIONSPRITES}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_VegetationSprites</b><br/>
+<font color="#808080">DEPRECATED</font></p>
+<pre>
+[DEPRECATED] Activates drawing of sprites instead of distributed objects at far distance
+</pre></div></div>
+
+{anchor:AnchorEVEGETATIONSPRITESBATCHING}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_VegetationSpritesBatching</b><br/>
+<font color="#808080">DEPRECATED</font></p>
+<pre>
+[DEPRECATED] Activates batch processing for sprites, optimizes CPU usage in case of dense vegetation
+</pre></div></div>
+
+{anchor:AnchorEVEGETATIONSPRITESDISTANCECUSTOMRATIOMIN}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_VegetationSpritesDistanceCustomRatioMin</b><br/>
+<font color="#808080">DEPRECATED</font></p>
+<pre>
+[DEPRECATED] Clamps SpriteDistRatio setting in vegetation properties
+</pre></div></div>
+
+{anchor:AnchorEVEGETATIONSPRITESDISTANCERATIO}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_VegetationSpritesDistanceRatio</b><br/>
+<font color="#808080">DEPRECATED</font></p>
+<pre>
+[DEPRECATED] Allows changing distance on what vegetation switch into sprite
+</pre></div></div>
+
+{anchor:AnchorEVEGETATIONSPRITESMINDISTANCE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_VegetationSpritesMinDistance</b><br/>
+<font color="#808080">DEPRECATED</font></p>
+<pre>
+[DEPRECATED] Sets minimal distance when distributed object can be replaced with sprite
+</pre></div></div>
+
+{anchor:AnchorEVEGETATIONSPRITESSCALEFACTOR}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_VegetationSpritesScaleFactor</b><br/>
+<font color="#808080">DEPRECATED</font></p>
+<pre>
+[DEPRECATED] [0-1] amount to factor in scale of sprites in sprite switch distance.
+</pre></div></div>
+
+{anchor:AnchorEVEGETATIONUSETERRAINCOLOR}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_VegetationUseTerrainColor</b><br/>
+<pre>
+Allow blend with terrain color for vegetations
+</pre></div></div>
+
+{anchor:AnchorEVEGETATIONUSETERRAINCOLORDISTANCE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_VegetationUseTerrainColorDistance</b><br/>
+<pre>
+Controls distance of fading into terrain color
+ 0 = Use 30% of maximum view distance of each vegetation instance (old default way)
+<0 = Maximum view distance value is calculated using vegetation mesh size (non scaled CGF size) and then multiplied by this cvar
+>0 = This value used directly as fading distance for all vegetations
+</pre></div></div>
+
+{anchor:AnchorEVIEWDISTCOMPMAXSIZE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_ViewDistCompMaxSize</b><br/>
+<pre>
+Affects max view distance for big objects, small number will render less objects
+</pre></div></div>
+
+{anchor:AnchorEVIEWDISTMIN}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_ViewDistMin</b><br/>
+<pre>
+Min distance on what far objects will be culled out
+</pre></div></div>
+
+{anchor:AnchorEVIEWDISTRATIO}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_ViewDistRatio</b><br/>
+<pre>
+View distance ratio for objects
+</pre></div></div>
+
+{anchor:AnchorEVIEWDISTRATIOCUSTOM}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_ViewDistRatioCustom</b><br/>
+<pre>
+View distance ratio for special marked objects (Players,AI,Vehicles)
+</pre></div></div>
+
+{anchor:AnchorEVIEWDISTRATIODETAIL}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_ViewDistRatioDetail</b><br/>
+<pre>
+View distance ratio for detail objects
+</pre></div></div>
+
+{anchor:AnchorEVIEWDISTRATIOLIGHTS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_ViewDistRatioLights</b><br/>
+<pre>
+View distance ratio for light sources
+</pre></div></div>
+
+{anchor:AnchorEVIEWDISTRATIOMODIFIERGAMEDECALS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_ViewDistRatioModifierGameDecals</b><br/>
+<pre>
+View distance ratio for dynamically generated decalsThis will be applied on top of e_ViewDistRatio
+</pre></div></div>
+
+{anchor:AnchorEVIEWDISTRATIOPORTALS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_ViewDistRatioPortals</b><br/>
+<pre>
+View distance ratio for portals
+</pre></div></div>
+
+{anchor:AnchorEVIEWDISTRATIOVEGETATION}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_ViewDistRatioVegetation</b><br/>
+<pre>
+View distance ratio for vegetation
+</pre></div></div>
+
+{anchor:AnchorEVOLOBJSHADOWSTRENGTH}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_VolObjShadowStrength</b><br/>
+<pre>
+Self shadow intensity of volume objects [0..1].
+</pre></div></div>
+
+{anchor:AnchorEVOLUMETRICFOG}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_VolumetricFog</b><br/>
+<font color="#808080">REQUIRE_APP_RESTART</font></p>
+<pre>
+Activates volumetric fog
+</pre></div></div>
+
+{anchor:AnchorEWATEROCEAN}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_WaterOcean</b><br/>
+<pre>
+Activates drawing of ocean. 
+1: use usual rendering path
+2: use fast rendering path with merged fog
+</pre></div></div>
+
+{anchor:AnchorEWATEROCEANBOTTOM}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_WaterOceanBottom</b><br/>
+<pre>
+Activates drawing bottom of ocean
+</pre></div></div>
+
+{anchor:AnchorEWATEROCEANFFT}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_WaterOceanFFT</b><br/>
+<pre>
+Activates fft based ocean
+</pre></div></div>
+
+{anchor:AnchorEWATERRIPPLESDEBUG}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_WaterRipplesDebug</b><br/>
+<pre>
+Draw water hits that affect water ripple simulation
+</pre></div></div>
+
+{anchor:AnchorEWATERTESSELLATIONAMOUNT}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_WaterTessellationAmount</b><br/>
+<pre>
+Set tessellation amount
+</pre></div></div>
+
+{anchor:AnchorEWATERTESSELLATIONAMOUNTX}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_WaterTessellationAmountX</b><br/>
+<pre>
+Set tessellation on x axis - 0 means not used
+</pre></div></div>
+
+{anchor:AnchorEWATERTESSELLATIONAMOUNTY}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_WaterTessellationAmountY</b><br/>
+<pre>
+Set tessellation on y axis - 0 means not used
+</pre></div></div>
+
+{anchor:AnchorEWATERTESSELLATIONSWATHWIDTH}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_WaterTessellationSwathWidth</b><br/>
+<pre>
+Set the swath width for the boustrophedonic mesh stripping
+</pre></div></div>
+
+{anchor:AnchorEWATERVOLUMES}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_WaterVolumes</b><br/>
+<pre>
+Activates drawing of water volumes
+1: use usual rendering path
+2: use fast rendering path with merged fog
+</pre></div></div>
+
+{anchor:AnchorEWATERWAVES}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_WaterWaves</b><br/>
+<pre>
+Activates drawing of water waves
+</pre></div></div>
+
+{anchor:AnchorEWATERWAVESTESSELLATIONAMOUNT}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_WaterWavesTessellationAmount</b><br/>
+<pre>
+Sets water waves tessellation amount
+</pre></div></div>
+
+{anchor:AnchorEWIND}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_Wind</b><br/>
+<pre>
+Enable global wind calculations, affects vegetations bending animations
+</pre></div></div>
+
+{anchor:AnchorEWINDAREAS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_WindAreas</b><br/>
+<pre>
+Debug
+</pre></div></div>
+
+{anchor:AnchorEWINDBENDINGAREASTRENGTH}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_WindBendingAreaStrength</b><br/>
+<pre>
+Minimal size of static object, smaller objects will be not rendered
+</pre></div></div>
+
+{anchor:AnchorEWINDBENDINGDISTRATIO}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_WindBendingDistRatio</b><br/>
+<pre>
+Wind cutoff distance for bending (linearly attentuated to that distance)
+</pre></div></div>
+
+{anchor:AnchorEWINDBENDINGSTRENGTH}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_WindBendingStrength</b><br/>
+<pre>
+Minimal size of static object, smaller objects will be not rendered
+</pre></div></div>
+

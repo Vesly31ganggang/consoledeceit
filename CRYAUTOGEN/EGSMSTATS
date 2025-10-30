@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_GsmStats</b><br/>
+<pre>
+Show GSM statistics 0=off, 1=enable debug to the screens
+</pre></div></div>
+

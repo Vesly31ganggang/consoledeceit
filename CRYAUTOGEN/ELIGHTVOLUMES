@@ -1,0 +1,10 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_LightVolumes</b><br/>
+<pre>
+Allows deferred lighting for registered alpha blended geometry
+0 = Off
+1 = Enabled
+2 = Enabled just for sun light
+
+</pre></div></div>
+

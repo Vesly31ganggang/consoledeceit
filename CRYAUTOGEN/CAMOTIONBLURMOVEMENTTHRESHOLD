@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_MotionBlurMovementThreshold</b><br/>
+<pre>
+"advanced" Set motion blur movement threshold for discarding skinned object
+</pre></div></div>
+

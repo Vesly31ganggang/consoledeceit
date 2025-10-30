@@ -1,0 +1,7 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_flash_debugdraw</b><br/>
+<pre>
+Enables debug drawing of Flash assets (1). Canvas area is drawn in bright green.
+Also draw masks (2).
+</pre></div></div>
+

@@ -1,0 +1,7 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>v_draw_suspension</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Enables/disables display of wheel suspension, for the vehicle that has v_profileMovement enabled
+</pre></div></div>
+

@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ai_IntersectionTesterQuota</b><br/>
+<pre>
+Amount of deferred intersection tests allowed to be cast per frame!
+</pre></div></div>
+

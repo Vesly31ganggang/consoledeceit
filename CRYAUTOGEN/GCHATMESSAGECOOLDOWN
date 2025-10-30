@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>g_chat_messageCooldown</b><br/>
+<pre>
+The minimum time allowed between two individual chat messages
+</pre></div></div>
+

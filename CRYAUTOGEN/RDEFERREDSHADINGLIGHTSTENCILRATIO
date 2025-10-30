@@ -1,0 +1,9 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_DeferredShadingLightStencilRatio</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Sets screen ratio for deferred lights to use stencil (eg: 0.2 - 20% of screen).
+Usage: r_DeferredShadingLightStencilRatio [value]
+Default is 0.2
+</pre></div></div>
+

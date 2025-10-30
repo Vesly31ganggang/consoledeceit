@@ -1,0 +1,402 @@
+<h1>Console Commands and Variables with Prefix ES_</h1>
+<blockquote></blockquote><br>
+<br>
+<b>Possible Flags:</b> READONLY, DEPRECATED, DUMPTODISK, REQUIRE_LEVEL_RELOAD, REQUIRE_APP_RESTART, RESTRICTEDMODE<br>
+<h3>Alphabetically Sorted</h3><ul>
+<li><a href="#AnchorESBBOXES">es_bboxes</a></li>
+<li><a href="#AnchorESCOMPILEAREAGRID">es_compile_area_grid</a></li>
+<li><a href="#AnchorESDEBRISLIFETIMESCALE">es_DebrisLifetimeScale</a></li>
+<li><a href="#AnchorESDEBUGANIM">es_debugAnim</a></li>
+<li><a href="#AnchorESDEBUGCONTAINERS">es_debugContainers</a></li>
+<li><a href="#AnchorESDEBUGDRAW">es_DebugDraw</a></li>
+<li><a href="#AnchorESDEBUGDRAWENTITYIDS">es_debugDrawEntityIDs</a></li>
+<li><a href="#AnchorESDEBUGENTITYLIFETIME">es_debugEntityLifetime</a></li>
+<li><a href="#AnchorESDEBUGENTITYUSAGE">es_DebugEntityUsage</a></li>
+<li><a href="#AnchorESDEBUGENTITYUSAGEFILTER">es_DebugEntityUsageFilter</a></li>
+<li><a href="#AnchorESDEBUGENTITYUSAGESORTMODE">es_DebugEntityUsageSortMode</a></li>
+<li><a href="#AnchorESDEBUGFINDENTITY">es_DebugFindEntity</a></li>
+<li><a href="#AnchorESDRAWAREADEBUG">es_DrawAreaDebug</a></li>
+<li><a href="#AnchorESDRAWAREAGRID">es_DrawAreaGrid</a></li>
+<li><a href="#AnchorESDRAWAREAGRIDCELLS">es_DrawAreaGridCells</a></li>
+<li><a href="#AnchorESDRAWAREAS">es_DrawAreas</a></li>
+<li><a href="#AnchorESDUMPENTITIES">es_dump_entities</a></li>
+<li><a href="#AnchorESDUMPENTITYCLASSESINUSE">es_dump_entity_classes_in_use</a></li>
+<li><a href="#AnchorESENABLEFULLSCRIPTSAVE">es_enable_full_script_save</a></li>
+<li><a href="#AnchorESENABLEFLOWGRAPHCOMPONENTS">es_EnableFlowgraphComponents</a></li>
+<li><a href="#AnchorESENTITYUPDATEPOSDELTA">es_EntityUpdatePosDelta</a></li>
+<li><a href="#AnchorESFARPHYSTIMEOUT">es_FarPhysTimeout</a></li>
+<li><a href="#AnchorESHITCHARACTERS">es_HitCharacters</a></li>
+<li><a href="#AnchorESHITDEADBODIES">es_HitDeadBodies</a></li>
+<li><a href="#AnchorESIMPULSESCALE">es_ImpulseScale</a></li>
+<li><a href="#AnchorESLAYERDEBUGINFO">es_LayerDebugInfo</a></li>
+<li><a href="#AnchorESLAYERSAVELOADSERIALIZATION">es_LayerSaveLoadSerialization</a></li>
+<li><a href="#AnchorESLOGCOLLISIONS">es_log_collisions</a></li>
+<li><a href="#AnchorESLOGAREADEBUG">es_LogAreaDebug</a></li>
+<li><a href="#AnchorESMAXIMPULSEADJMASS">es_MaxImpulseAdjMass</a></li>
+<li><a href="#AnchorESMAXJOINTFX">es_MaxJointFx</a></li>
+<li><a href="#AnchorESMAXPHYSDIST">es_MaxPhysDist</a></li>
+<li><a href="#AnchorESMAXPHYSDISTCLOTH">es_MaxPhysDistCloth</a></li>
+<li><a href="#AnchorESMAXPHYSDISTINVISIBLE">es_MaxPhysDistInvisible</a></li>
+<li><a href="#AnchorESMINIMPULSEVEL">es_MinImpulseVel</a></li>
+<li><a href="#AnchorESPROFILECOMPONENTUPDATES">es_profileComponentUpdates</a></li>
+<li><a href="#AnchorESREMOVEENTITY">es_removeEntity</a></li>
+<li><a href="#AnchorESSAVELOADUSELUANOSAVEFLAG">es_SaveLoadUseLUANoSaveFlag</a></li>
+<li><a href="#AnchorESTOGGLELAYER">es_togglelayer</a></li>
+<li><a href="#AnchorESUPDATEAREAS">es_UpdateAreas</a></li>
+<li><a href="#AnchorESUPDATEENTITIES">es_UpdateEntities</a></li>
+<li><a href="#AnchorESUPDATESCRIPT">es_UpdateScript</a></li>
+<li><a href="#AnchorESUSEPHYSVISIBILITYCHECKS">es_UsePhysVisibilityChecks</a></li>
+<li><a href="#AnchorESUSEPROXIMITYTRIGGERSYSTEM">es_UseProximityTriggerSystem</a></li>
+</ul>
+<h3>Console Variables and Commands</h3><ul>
+<a name="AnchorESBBOXES"></a>
+<h3>es_bboxes</h3><ul>
+<blockquote><pre><verbatim><tt>
+[Deprecated: Use es_DebugDraw 1 instead]
+Toggles entity bounding boxes.
+Usage: es_bboxes [0/1]
+Default is 0 (off). Set to 1 to display bounding boxes.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorESCOMPILEAREAGRID"></a>
+<h3>es_compile_area_grid</h3><ul>
+<blockquote><pre><verbatim><tt>
+Trigger a recompile of the area grid
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorESDEBRISLIFETIMESCALE"></a>
+<h3>es_DebrisLifetimeScale</h3><ul>
+<blockquote><pre><verbatim><tt>
+Usage: es_DebrisLifetimeScale 1.0
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorESDEBUGANIM"></a>
+<h3>es_debugAnim</h3><ul>
+<blockquote><pre><verbatim><tt>
+Debug entity animation (toggle on off)
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorESDEBUGCONTAINERS"></a>
+<h3>es_debugContainers</h3><ul>
+<blockquote><pre><verbatim><tt>
+Entity Container Debugger
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorESDEBUGDRAW"></a>
+<h3>es_DebugDraw</h3><ul>
+<blockquote><pre><verbatim><tt>
+Provides different debug display options of the entity system
+0 - Off
+1 - Draw entities bbox with name
+2 - Draw entities bbox with world position and physical state
+3 - Draw entities bbox with entity id
+4 - Draw hierarchies between entities. Red = parent -> blue = child
+5 - Draw entity links
+6 - Draw entities with components. Red = component receives updates every frame, Yellow = component receives pre physics update
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorESDEBUGDRAWENTITYIDS"></a>
+<h3>es_debugDrawEntityIDs</h3><ul>
+<blockquote><pre><verbatim><tt>
+[Deprecated: Use es_DebugDraw 3 instead]
+Displays the EntityId of all entities.
+Default is 0 (off), any other number enables it.
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorESDEBUGENTITYLIFETIME"></a>
+<h3>es_debugEntityLifetime</h3><ul>
+<blockquote><pre><verbatim><tt>
+Debug entities creation and deletion time
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorESDEBUGENTITYUSAGE"></a>
+<h3>es_DebugEntityUsage</h3><ul>
+<blockquote><pre><verbatim><tt>
+Draws information to the screen to show how entities are being used, per class, including total, active and hidden counts and memory usage
+Usage: es_DebugEntityUsage update_rate
+update_rate - Time in ms to refresh memory usage calculation or 0 to disable
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorESDEBUGENTITYUSAGEFILTER"></a>
+<h3>es_DebugEntityUsageFilter</h3><ul>
+<blockquote><pre><verbatim><tt>
+Filter entity usage debugging to classes which have this string in their name
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorESDEBUGENTITYUSAGESORTMODE"></a>
+<h3>es_DebugEntityUsageSortMode</h3><ul>
+<blockquote><pre><verbatim><tt>
+Determines how es_DebugEntityUsage sorts the visual output
+0 = unsorted
+1 = sort by number of active instances
+2 = sort by memory usage
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorESDEBUGFINDENTITY"></a>
+<h3>es_DebugFindEntity</h3><ul>
+<blockquote></b>*TODO*</b></blockquote>
+</ul>
+<hr>
+<a name="AnchorESDRAWAREADEBUG"></a>
+<h3>es_DrawAreaDebug</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enables debug drawing of Areas, set 2 for log details
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorESDRAWAREAGRID"></a>
+<h3>es_DrawAreaGrid</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enables drawing of Area Grid
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorESDRAWAREAGRIDCELLS"></a>
+<h3>es_DrawAreaGridCells</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enables drawing of Area Grid Cells' number and coordinates. Requires "es_DrawAreaGrid" to be enabled!
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorESDRAWAREAS"></a>
+<h3>es_DrawAreas</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enables drawing of Areas
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorESDUMPENTITIES"></a>
+<h3>es_dump_entities</h3><ul>
+<blockquote><pre><verbatim><tt>
+Dumps current entities and their states!
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorESDUMPENTITYCLASSESINUSE"></a>
+<h3>es_dump_entity_classes_in_use</h3><ul>
+<blockquote><pre><verbatim><tt>
+Dumps all used entity classes
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorESENABLEFULLSCRIPTSAVE"></a>
+<h3>es_enable_full_script_save</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+Enable (experimental) full script save functionality
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorESENABLEFLOWGRAPHCOMPONENTS"></a>
+<h3>es_EnableFlowgraphComponents</h3><ul>
+<blockquote><pre><verbatim><tt>
+Toggles flowgraph components. Requires restart of the engine.
+Usage: es_UpdateEntities [0/1]
+Default is 0 (off). Set to 1 to enable flowgraph components.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorESENTITYUPDATEPOSDELTA"></a>
+<h3>es_EntityUpdatePosDelta</h3><ul>
+<blockquote><pre><verbatim><tt>
+Indicates the position delta by which an entity must move before the AreaManager updates position relevant data.
+Default: 0.1 (10 cm)
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorESFARPHYSTIMEOUT"></a>
+<h3>es_FarPhysTimeout</h3><ul>
+<blockquote><pre><verbatim><tt>
+Timeout for faraway physics forceful deactivation
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorESHITCHARACTERS"></a>
+<h3>es_HitCharacters</h3><ul>
+<blockquote><pre><verbatim><tt>
+specifies whether alive characters are affected by bullet hits (0 or 1)
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorESHITDEADBODIES"></a>
+<h3>es_HitDeadBodies</h3><ul>
+<blockquote><pre><verbatim><tt>
+specifies whether dead bodies are affected by bullet hits (0 or 1)
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorESIMPULSESCALE"></a>
+<h3>es_ImpulseScale</h3><ul>
+<blockquote><pre><verbatim><tt>
+Usage: es_ImpulseScale 0.0
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorESLAYERDEBUGINFO"></a>
+<h3>es_LayerDebugInfo</h3><ul>
+<blockquote><pre><verbatim><tt>
+Render debug info on active layers: 
+0 - inactive 
+1 - active brush layers 
+2 - all layers 
+3 - all layers and memory info 
+4 - all layers without folders
+5 - layer activation info
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorESLAYERSAVELOADSERIALIZATION"></a>
+<h3>es_LayerSaveLoadSerialization</h3><ul>
+<blockquote><pre><verbatim><tt>
+Switches layer entity serialization: 
+0 - serialize all 
+1 - automatically ignore entities on disabled layers 
+2 - only ignore entities on non-save layers.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorESLOGCOLLISIONS"></a>
+<h3>es_log_collisions</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enables collision events logging
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorESLOGAREADEBUG"></a>
+<h3>es_LogAreaDebug</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enables debug drawing of Areas, set 2 for log details
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorESMAXIMPULSEADJMASS"></a>
+<h3>es_MaxImpulseAdjMass</h3><ul>
+<blockquote><pre><verbatim><tt>
+Usage: es_MaxImpulseAdjMass 2000.0
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorESMAXJOINTFX"></a>
+<h3>es_MaxJointFx</h3><ul>
+<blockquote><pre><verbatim><tt>
+Sets the maximum number of joint break fx per frame
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorESMAXPHYSDIST"></a>
+<h3>es_MaxPhysDist</h3><ul>
+<blockquote><pre><verbatim><tt>
+Physical entities farther from the camera than this are forcefully deactivated
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorESMAXPHYSDISTCLOTH"></a>
+<h3>es_MaxPhysDistCloth</h3><ul>
+<blockquote><pre><verbatim><tt>
+Cloth entities farther from the camera than this are forcefully deactivated
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorESMAXPHYSDISTINVISIBLE"></a>
+<h3>es_MaxPhysDistInvisible</h3><ul>
+<blockquote><pre><verbatim><tt>
+Invisible physical entities farther from the camera than this are forcefully deactivated
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorESMINIMPULSEVEL"></a>
+<h3>es_MinImpulseVel</h3><ul>
+<blockquote><pre><verbatim><tt>
+Usage: es_MinImpulseVel 0.0
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorESPROFILECOMPONENTUPDATES"></a>
+<h3>es_profileComponentUpdates</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enables profiling of components that are updated per frame.
+Default: 0 (off)
+1 - Simple profiling, shows cost of all components per frame
+2 - Component type cost breakdown, shows cost of each component type per frame
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorESREMOVEENTITY"></a>
+<h3>es_removeEntity</h3><ul>
+<blockquote><pre><verbatim><tt>
+Removes an entity
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorESSAVELOADUSELUANOSAVEFLAG"></a>
+<h3>es_SaveLoadUseLUANoSaveFlag</h3><ul>
+<blockquote><pre><verbatim><tt>
+Save&Load optimization : use lua flag to not serialize entities, for example rigid bodies.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorESTOGGLELAYER"></a>
+<h3>es_togglelayer</h3><ul>
+<blockquote><pre><verbatim><tt>
+Toggles a layer (on/off)
+ Usage: es_togglelayer LAYER_NAME
+Please bear in mind that layer names are case-sensitive
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorESUPDATEAREAS"></a>
+<h3>es_UpdateAreas</h3><ul>
+<blockquote><pre><verbatim><tt>
+Toggles area updating.
+Usage: es_UpdateAreas [0/1]
+Default is 1 (on). Set to 0 to prevent all areas from updating.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorESUPDATEENTITIES"></a>
+<h3>es_UpdateEntities</h3><ul>
+<blockquote><pre><verbatim><tt>
+Toggles entity updating.
+Usage: es_UpdateEntities [0/1]
+Default is 1 (on). Set to 0 to prevent all entities from updating.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorESUPDATESCRIPT"></a>
+<h3>es_UpdateScript</h3><ul>
+<blockquote><pre><verbatim><tt>
+Usage: es_UpdateScript [0/1]
+Default is 1 (on).
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorESUSEPHYSVISIBILITYCHECKS"></a>
+<h3>es_UsePhysVisibilityChecks</h3><ul>
+<blockquote><pre><verbatim><tt>
+Activates physics quality degradation and forceful sleeping for invisible and faraway entities
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorESUSEPROXIMITYTRIGGERSYSTEM"></a>
+<h3>es_UseProximityTriggerSystem</h3><ul>
+REQUIRE_LEVEL_RELOAD<br>
+<blockquote><pre><verbatim><tt>
+Whether to register entities in the partition grid used for the proximity trigger system.
+0 - Entities will not be registered in the partition grid and can not be found by proximity queries.1 - Entities can be registered in the partition grid and could then be found by proximity queries.
+</tt></verbatim></pre></blockquote>
+</ul>
+</ul>
+<br>

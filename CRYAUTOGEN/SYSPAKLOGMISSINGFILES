@@ -1,0 +1,9 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_PakLogMissingFiles</b><br/>
+<pre>
+If non-0, missing file names go to mastercd/MissingFilesX.log.
+1) only resulting report
+2) run-time report is ON, one entry per file
+3) full run-time report
+</pre></div></div>
+

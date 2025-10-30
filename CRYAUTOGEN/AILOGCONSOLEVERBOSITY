@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ai_LogConsoleVerbosity</b><br/>
+<pre>
+None = 0, progress/errors/warnings = 1, event = 2, comment = 3
+</pre></div></div>
+

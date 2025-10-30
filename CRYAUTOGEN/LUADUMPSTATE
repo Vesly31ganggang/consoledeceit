@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>lua_dump_state</b><br/>
+<pre>
+Dumps the current state of the lua memory (defined symbols and values) into the file LuaState.txt
+</pre></div></div>
+

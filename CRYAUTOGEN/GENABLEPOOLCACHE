@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>g_enablePoolCache</b><br/>
+<pre>
+Enable the caching of data associated with entities pooled e.g., equipment pack, body damage, etc.
+</pre></div></div>
+

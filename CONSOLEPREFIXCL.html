@@ -1,0 +1,728 @@
+<h1>Console Commands and Variables with Prefix CL_</h1>
+<blockquote></blockquote><br>
+<br>
+<b>Possible Flags:</b> READONLY, DEPRECATED, DUMPTODISK, REQUIRE_LEVEL_RELOAD, REQUIRE_APP_RESTART, RESTRICTEDMODE<br>
+<h3>Alphabetically Sorted</h3><ul>
+<li><a href="#AnchorCLAISYSTEM">cl_AISystem</a></li>
+<li><a href="#AnchorCLANGLELIMITTRANSITIONTIME">cl_angleLimitTransitionTime</a></li>
+<li><a href="#AnchorCLBANDWIDTH">cl_bandwidth</a></li>
+<li><a href="#AnchorCLBOBHEIGHT">cl_bobHeight</a></li>
+<li><a href="#AnchorCLBOBMAXHEIGHT">cl_bobMaxHeight</a></li>
+<li><a href="#AnchorCLBOBSPRINTMULTIPLIER">cl_bobSprintMultiplier</a></li>
+<li><a href="#AnchorCLBOBVERTICALMULTIPLIER">cl_bobVerticalMultiplier</a></li>
+<li><a href="#AnchorCLBOBWIDTH">cl_bobWidth</a></li>
+<li><a href="#AnchorCLCAMERANOISE">cl_camera_noise</a></li>
+<li><a href="#AnchorCLCAMERANOISEFREQ">cl_camera_noise_freq</a></li>
+<li><a href="#AnchorCLCOMMENT">cl_comment</a></li>
+<li><a href="#AnchorCLCONTROLLERYAWSNAPANGLE">cl_controllerYawSnapAngle</a></li>
+<li><a href="#AnchorCLCONTROLLERYAWSNAPENABLE">cl_controllerYawSnapEnable</a></li>
+<li><a href="#AnchorCLCONTROLLERYAWSNAPMAX">cl_controllerYawSnapMax</a></li>
+<li><a href="#AnchorCLCONTROLLERYAWSNAPMIN">cl_controllerYawSnapMin</a></li>
+<li><a href="#AnchorCLCONTROLLERYAWSNAPTIME">cl_controllerYawSnapTime</a></li>
+<li><a href="#AnchorCLCROSSHAIRSTYLE">cl_crosshairStyle</a></li>
+<li><a href="#AnchorCLCROUCHTOGGLE">cl_crouchToggle</a></li>
+<li><a href="#AnchorCLDEBUGSWIMMING">cl_debugSwimming</a></li>
+<li><a href="#AnchorCLDEFAULTNEARPLANE">cl_DefaultNearPlane</a></li>
+<li><a href="#AnchorCLDISABLEHUDTEXT">cl_DisableHUDText</a></li>
+<li><a href="#AnchorCLETCOLOROVERRIDEB">cl_ETColorOverrideB</a></li>
+<li><a href="#AnchorCLETCOLOROVERRIDEENABLE">cl_ETColorOverrideEnable</a></li>
+<li><a href="#AnchorCLETCOLOROVERRIDEG">cl_ETColorOverrideG</a></li>
+<li><a href="#AnchorCLETCOLOROVERRIDER">cl_ETColorOverrideR</a></li>
+<li><a href="#AnchorCLETFONTSIZEMULTIPLIER">cl_ETFontSizeMultiplier</a></li>
+<li><a href="#AnchorCLETHIDEAIDEBUG">cl_ETHideAIDebug</a></li>
+<li><a href="#AnchorCLETHIDEALL">cl_ETHideAll</a></li>
+<li><a href="#AnchorCLETHIDEBEHAVIOUR">cl_ETHideBehaviour</a></li>
+<li><a href="#AnchorCLETHIDEFLOWGRAPH">cl_ETHideFlowgraph</a></li>
+<li><a href="#AnchorCLETHIDEREADABILITY">cl_ETHideReadability</a></li>
+<li><a href="#AnchorCLETHIDESCRIPTBIND">cl_ETHideScriptBind</a></li>
+<li><a href="#AnchorCLETLOG">cl_ETLog</a></li>
+<li><a href="#AnchorCLETMAXDISPLAYDISTANCE">cl_ETMaxDisplayDistance</a></li>
+<li><a href="#AnchorCLFOV">cl_fov</a></li>
+<li><a href="#AnchorCLFOVADJUSTMENTRATE">cl_fovAdjustmentRate</a></li>
+<li><a href="#AnchorCLIDLEBREAKSDELAYTIME">cl_idleBreaksDelayTime</a></li>
+<li><a href="#AnchorCLINVERTAIRVEHICLEINPUT">cl_invertAirVehicleInput</a></li>
+<li><a href="#AnchorCLINVERTCONTROLLER">cl_invertController</a></li>
+<li><a href="#AnchorCLINVERTLANDVEHICLEINPUT">cl_invertLandVehicleInput</a></li>
+<li><a href="#AnchorCLINVERTMOUSE">cl_invertMouse</a></li>
+<li><a href="#AnchorCLLOGASSERTS">cl_logAsserts</a></li>
+<li><a href="#AnchorCLMAXFOV">cl_maxFov</a></li>
+<li><a href="#AnchorCLMINFOV">cl_minFov</a></li>
+<li><a href="#AnchorCLMOTIONBLURVECTORSCALE">cl_motionBlurVectorScale</a></li>
+<li><a href="#AnchorCLMOTIONBLURVECTORSCALESPRINT">cl_motionBlurVectorScaleSprint</a></li>
+<li><a href="#AnchorCLMPFOVSCALAR">cl_mp_fov_scalar</a></li>
+<li><a href="#AnchorCLNICKNAME">cl_nickname</a></li>
+<li><a href="#AnchorCLPACKETRATE">cl_packetRate</a></li>
+<li><a href="#AnchorCLPOSTUPDATECAMERA">cl_postUpdateCamera</a></li>
+<li><a href="#AnchorCLPROFILE">cl_profile</a></li>
+<li><a href="#AnchorCLSENSITIVITY">cl_sensitivity</a></li>
+<li><a href="#AnchorCLSENSITIVITYADS">cl_sensitivityAds</a></li>
+<li><a href="#AnchorCLSENSITIVITYCONTROLLER">cl_sensitivityController</a></li>
+<li><a href="#AnchorCLSENSITIVITYCONTROLLERMP">cl_sensitivityControllerMP</a></li>
+<li><a href="#AnchorCLSERVERADDR">cl_serveraddr</a></li>
+<li><a href="#AnchorCLSERVERPASSWORD">cl_serverpassword</a></li>
+<li><a href="#AnchorCLSERVERPORT">cl_serverport</a></li>
+<li><a href="#AnchorCLSHALLOWWATERDEPTHHI">cl_shallowWaterDepthHi</a></li>
+<li><a href="#AnchorCLSHALLOWWATERDEPTHLO">cl_shallowWaterDepthLo</a></li>
+<li><a href="#AnchorCLSHALLOWWATERSPEEDMULAI">cl_shallowWaterSpeedMulAI</a></li>
+<li><a href="#AnchorCLSHALLOWWATERSPEEDMULPLAYER">cl_shallowWaterSpeedMulPlayer</a></li>
+<li><a href="#AnchorCLSLIDINGBLURAMOUNT">cl_slidingBlurAmount</a></li>
+<li><a href="#AnchorCLSLIDINGBLURBLENDSPEED">cl_slidingBlurBlendSpeed</a></li>
+<li><a href="#AnchorCLSLIDINGBLURRADIUS">cl_slidingBlurRadius</a></li>
+<li><a href="#AnchorCLSPEEDTOBOBFACTOR">cl_speedToBobFactor</a></li>
+<li><a href="#AnchorCLSPRINTTOGGLE">cl_sprintToggle</a></li>
+<li><a href="#AnchorCLSTRAFEHORZSCALE">cl_strafeHorzScale</a></li>
+<li><a href="#AnchorCLTIPSYSTEM">cl_tipSystem</a></li>
+<li><a href="#AnchorCLTOKENID">cl_tokenid</a></li>
+<li><a href="#AnchorCLTPVCAMERACOLLISION">cl_tpvCameraCollision</a></li>
+<li><a href="#AnchorCLTPVCAMERACOLLISIONOFFSET">cl_tpvCameraCollisionOffset</a></li>
+<li><a href="#AnchorCLTPVDEBUGAIM">cl_tpvDebugAim</a></li>
+<li><a href="#AnchorCLTPVDIST">cl_tpvDist</a></li>
+<li><a href="#AnchorCLTPVDISTHORIZONTAL">cl_tpvDistHorizontal</a></li>
+<li><a href="#AnchorCLTPVDISTVERTICAL">cl_tpvDistVertical</a></li>
+<li><a href="#AnchorCLTPVINTERPOLATIONSPEED">cl_tpvInterpolationSpeed</a></li>
+<li><a href="#AnchorCLTPVMAXAIMDIST">cl_tpvMaxAimDist</a></li>
+<li><a href="#AnchorCLTPVMINDIST">cl_tpvMinDist</a></li>
+<li><a href="#AnchorCLTPVYAW">cl_tpvYaw</a></li>
+<li><a href="#AnchorCLUSECURRENTUSERNAMEASDEFAULT">cl_useCurrentUserNameAsDefault</a></li>
+<li><a href="#AnchorCLVIEWAPPLYHMDOFFSET">cl_ViewApplyHmdOffset</a></li>
+<li><a href="#AnchorCLVIEWSYSTEMDEBUG">cl_ViewSystemDebug</a></li>
+<li><a href="#AnchorCLVOICERECORDING">cl_voice_recording</a></li>
+<li><a href="#AnchorCLVOICEVOLUME">cl_voice_volume</a></li>
+<li><a href="#AnchorCLZOOMTOGGLE">cl_zoomToggle</a></li>
+</ul>
+<h3>Console Variables and Commands</h3><ul>
+<a name="AnchorCLAISYSTEM"></a>
+<h3>cl_AISystem</h3><ul>
+REQUIRE_APP_RESTART<br>
+<blockquote><pre><verbatim><tt>
+Load and use the AI system on the client
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorCLANGLELIMITTRANSITIONTIME"></a>
+<h3>cl_angleLimitTransitionTime</h3><ul>
+<blockquote><pre><verbatim><tt>
+Transition time when applying up/down angle limits
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorCLBANDWIDTH"></a>
+<h3>cl_bandwidth</h3><ul>
+<blockquote><pre><verbatim><tt>
+Bit rate on client
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorCLBOBHEIGHT"></a>
+<h3>cl_bobHeight</h3><ul>
+<blockquote><pre><verbatim><tt>
+Desired amount of vertical camera movement while the player is moving. Value cannot be larger than cl_bobMaxHeight
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorCLBOBMAXHEIGHT"></a>
+<h3>cl_bobMaxHeight</h3><ul>
+<blockquote><pre><verbatim><tt>
+Clamps the maximum amount of vertical camera movement while the player is moving at maximum speed
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorCLBOBSPRINTMULTIPLIER"></a>
+<h3>cl_bobSprintMultiplier</h3><ul>
+<blockquote><pre><verbatim><tt>
+Multiplier to add additional camera bobbing while player is sprinting
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorCLBOBVERTICALMULTIPLIER"></a>
+<h3>cl_bobVerticalMultiplier</h3><ul>
+<blockquote><pre><verbatim><tt>
+Multiplier to add additional camera bobbing while the player is moving vertically
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorCLBOBWIDTH"></a>
+<h3>cl_bobWidth</h3><ul>
+<blockquote><pre><verbatim><tt>
+Desired amount of horizontal camera movement while the player is moving
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorCLCAMERANOISE"></a>
+<h3>cl_camera_noise</h3><ul>
+<blockquote><pre><verbatim><tt>
+Adds hand-held like camera noise to the camera view. 
+ The higher the value, the higher the noise.
+ A value <= 0 disables it.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorCLCAMERANOISEFREQ"></a>
+<h3>cl_camera_noise_freq</h3><ul>
+<blockquote><pre><verbatim><tt>
+Defines camera noise frequency for the camera view. 
+ The higher the value, the higher the noise.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorCLCOMMENT"></a>
+<h3>cl_comment</h3><ul>
+<blockquote><pre><verbatim><tt>
+Hide/Unhide comments in game-mode
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorCLCONTROLLERYAWSNAPANGLE"></a>
+<h3>cl_controllerYawSnapAngle</h3><ul>
+<blockquote><pre><verbatim><tt>
+Snap amount in degrees
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorCLCONTROLLERYAWSNAPENABLE"></a>
+<h3>cl_controllerYawSnapEnable</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enable snap rotation with controller/mouse when using a head mounted display
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorCLCONTROLLERYAWSNAPMAX"></a>
+<h3>cl_controllerYawSnapMax</h3><ul>
+<blockquote><pre><verbatim><tt>
+Input threshold that must be reached to trigger snapping
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorCLCONTROLLERYAWSNAPMIN"></a>
+<h3>cl_controllerYawSnapMin</h3><ul>
+<blockquote><pre><verbatim><tt>
+Input threshold that must be reached to reset snapping
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorCLCONTROLLERYAWSNAPTIME"></a>
+<h3>cl_controllerYawSnapTime</h3><ul>
+<blockquote><pre><verbatim><tt>
+Snap time in seconds
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorCLCROSSHAIRSTYLE"></a>
+<h3>cl_crosshairStyle</h3><ul>
+<blockquote><pre><verbatim><tt>
+Crosshair style to use. 0 = default, 1 = classic, 2 = alternative
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorCLCROUCHTOGGLE"></a>
+<h3>cl_crouchToggle</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+To make the crouch key work as a toggle
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorCLDEBUGSWIMMING"></a>
+<h3>cl_debugSwimming</h3><ul>
+<blockquote><pre><verbatim><tt>
+enable swimming debugging
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorCLDEFAULTNEARPLANE"></a>
+<h3>cl_DefaultNearPlane</h3><ul>
+<blockquote><pre><verbatim><tt>
+The default camera near plane. 
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorCLDISABLEHUDTEXT"></a>
+<h3>cl_DisableHUDText</h3><ul>
+<blockquote><pre><verbatim><tt>
+Force disable all output from HUD Debug text nodes
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorCLETCOLOROVERRIDEB"></a>
+<h3>cl_ETColorOverrideB</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+Global color override (BLUE)
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorCLETCOLOROVERRIDEENABLE"></a>
+<h3>cl_ETColorOverrideEnable</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+Global color override
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorCLETCOLOROVERRIDEG"></a>
+<h3>cl_ETColorOverrideG</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+Global color override (GREEN)
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorCLETCOLOROVERRIDER"></a>
+<h3>cl_ETColorOverrideR</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+Global color override (RED)
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorCLETFONTSIZEMULTIPLIER"></a>
+<h3>cl_ETFontSizeMultiplier</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+Global font size multiplier
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorCLETHIDEAIDEBUG"></a>
+<h3>cl_ETHideAIDebug</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+Hide AI debug tags
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorCLETHIDEALL"></a>
+<h3>cl_ETHideAll</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+Hide all tags (overrides all other options)
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorCLETHIDEBEHAVIOUR"></a>
+<h3>cl_ETHideBehaviour</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+Hide AI behavior tags
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorCLETHIDEFLOWGRAPH"></a>
+<h3>cl_ETHideFlowgraph</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+Hide tags created by flowgraph
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorCLETHIDEREADABILITY"></a>
+<h3>cl_ETHideReadability</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+Hide AI readability tags
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorCLETHIDESCRIPTBIND"></a>
+<h3>cl_ETHideScriptBind</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+Hide tags created by Lua script
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorCLETLOG"></a>
+<h3>cl_ETLog</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+Logging (0=off, 1=editor.log
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorCLETMAXDISPLAYDISTANCE"></a>
+<h3>cl_ETMaxDisplayDistance</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+Max display distance
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorCLFOV"></a>
+<h3>cl_fov</h3><ul>
+<blockquote><pre><verbatim><tt>
+Default FOV
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorCLFOVADJUSTMENTRATE"></a>
+<h3>cl_fovAdjustmentRate</h3><ul>
+<blockquote><pre><verbatim><tt>
+The rate per second that the FOV adjusts
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorCLIDLEBREAKSDELAYTIME"></a>
+<h3>cl_idleBreaksDelayTime</h3><ul>
+<blockquote><pre><verbatim><tt>
+Time delay between idle breaks
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorCLINVERTAIRVEHICLEINPUT"></a>
+<h3>cl_invertAirVehicleInput</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+Controller Look Up-Down invert for flying vehicles
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorCLINVERTCONTROLLER"></a>
+<h3>cl_invertController</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+Controller Look Up-Down invert
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorCLINVERTLANDVEHICLEINPUT"></a>
+<h3>cl_invertLandVehicleInput</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+Controller Look Up-Down invert for land vehicles (and amphibious vehicles)
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorCLINVERTMOUSE"></a>
+<h3>cl_invertMouse</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+mouse invert?
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorCLLOGASSERTS"></a>
+<h3>cl_logAsserts</h3><ul>
+<blockquote><pre><verbatim><tt>
+1 = log assert only. 2 = log assert and callstack
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorCLMAXFOV"></a>
+<h3>cl_maxFov</h3><ul>
+<blockquote><pre><verbatim><tt>
+The maximum FOV value
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorCLMINFOV"></a>
+<h3>cl_minFov</h3><ul>
+<blockquote><pre><verbatim><tt>
+The minimum FOV value
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorCLMOTIONBLURVECTORSCALE"></a>
+<h3>cl_motionBlurVectorScale</h3><ul>
+<blockquote><pre><verbatim><tt>
+Default motion blur vector scale
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorCLMOTIONBLURVECTORSCALESPRINT"></a>
+<h3>cl_motionBlurVectorScaleSprint</h3><ul>
+<blockquote><pre><verbatim><tt>
+Motion blur vector scale while sprinting
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorCLMPFOVSCALAR"></a>
+<h3>cl_mp_fov_scalar</h3><ul>
+<blockquote><pre><verbatim><tt>
+field of view scale (multiplayer)
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorCLNICKNAME"></a>
+<h3>cl_nickname</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+Nickname for player on connect.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorCLPACKETRATE"></a>
+<h3>cl_packetRate</h3><ul>
+<blockquote><pre><verbatim><tt>
+Packet rate on client
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorCLPOSTUPDATECAMERA"></a>
+<h3>cl_postUpdateCamera</h3><ul>
+<blockquote><pre><verbatim><tt>
+Apply post animation updates to the camera (0 = none, 1 = position, 2 = position&rotation)
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorCLPROFILE"></a>
+<h3>cl_profile</h3><ul>
+<blockquote><pre><verbatim><tt>
+Profile id expected from client player during connection
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorCLSENSITIVITY"></a>
+<h3>cl_sensitivity</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+Set mouse sensitivity!
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorCLSENSITIVITYADS"></a>
+<h3>cl_sensitivityAds</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+Set mouse sensitivity in ADS!
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorCLSENSITIVITYCONTROLLER"></a>
+<h3>cl_sensitivityController</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+Set controller sensitivity! Expecting 0.0f to 2.0f
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorCLSENSITIVITYCONTROLLERMP"></a>
+<h3>cl_sensitivityControllerMP</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+Set controller sensitivity! Expecting 0.0f to 2.0f
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorCLSERVERADDR"></a>
+<h3>cl_serveraddr</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+Server address
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorCLSERVERPASSWORD"></a>
+<h3>cl_serverpassword</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+Server password
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorCLSERVERPORT"></a>
+<h3>cl_serverport</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+Server port
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorCLSHALLOWWATERDEPTHHI"></a>
+<h3>cl_shallowWaterDepthHi</h3><ul>
+<blockquote><pre><verbatim><tt>
+Shallow water depth high (above has full slowdown)
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorCLSHALLOWWATERDEPTHLO"></a>
+<h3>cl_shallowWaterDepthLo</h3><ul>
+<blockquote><pre><verbatim><tt>
+Shallow water depth low (below has zero slowdown)
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorCLSHALLOWWATERSPEEDMULAI"></a>
+<h3>cl_shallowWaterSpeedMulAI</h3><ul>
+<blockquote><pre><verbatim><tt>
+Shallow water speed multiplier (AI only)
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorCLSHALLOWWATERSPEEDMULPLAYER"></a>
+<h3>cl_shallowWaterSpeedMulPlayer</h3><ul>
+<blockquote><pre><verbatim><tt>
+shallow water speed multiplier (Players only)
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorCLSLIDINGBLURAMOUNT"></a>
+<h3>cl_slidingBlurAmount</h3><ul>
+<blockquote><pre><verbatim><tt>
+Blur amount during slide
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorCLSLIDINGBLURBLENDSPEED"></a>
+<h3>cl_slidingBlurBlendSpeed</h3><ul>
+<blockquote><pre><verbatim><tt>
+Blur blend-in time during slide
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorCLSLIDINGBLURRADIUS"></a>
+<h3>cl_slidingBlurRadius</h3><ul>
+<blockquote><pre><verbatim><tt>
+Blur radius during slide (proportion of the screen)
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorCLSPEEDTOBOBFACTOR"></a>
+<h3>cl_speedToBobFactor</h3><ul>
+<blockquote><pre><verbatim><tt>
+Frequency of bobbing effect based on players speed
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorCLSPRINTTOGGLE"></a>
+<h3>cl_sprintToggle</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+To make the sprint key work as a toggle
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorCLSTRAFEHORZSCALE"></a>
+<h3>cl_strafeHorzScale</h3><ul>
+<blockquote><pre><verbatim><tt>
+Desired amount of horizontal camera movement while the player is strafing
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorCLTIPSYSTEM"></a>
+<h3>cl_tipSystem</h3><ul>
+<blockquote><pre><verbatim><tt>
+Tip System to use. 0 = default, 1 = always, 2 = never
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorCLTOKENID"></a>
+<h3>cl_tokenid</h3><ul>
+<blockquote><pre><verbatim><tt>
+Token id expected from client player during connection
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorCLTPVCAMERACOLLISION"></a>
+<h3>cl_tpvCameraCollision</h3><ul>
+<blockquote><pre><verbatim><tt>
+enable camera collision in 3rd person view
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorCLTPVCAMERACOLLISIONOFFSET"></a>
+<h3>cl_tpvCameraCollisionOffset</h3><ul>
+<blockquote><pre><verbatim><tt>
+offset that is used to move the 3rd person camera out of collisions
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorCLTPVDEBUGAIM"></a>
+<h3>cl_tpvDebugAim</h3><ul>
+<blockquote><pre><verbatim><tt>
+show aim debug helpers in 3rd person view
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorCLTPVDIST"></a>
+<h3>cl_tpvDist</h3><ul>
+<blockquote><pre><verbatim><tt>
+camera distance in 3rd person view
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorCLTPVDISTHORIZONTAL"></a>
+<h3>cl_tpvDistHorizontal</h3><ul>
+<blockquote><pre><verbatim><tt>
+horizontal camera distance in 3rd person view
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorCLTPVDISTVERTICAL"></a>
+<h3>cl_tpvDistVertical</h3><ul>
+<blockquote><pre><verbatim><tt>
+vertical camera distance in 3rd person view
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorCLTPVINTERPOLATIONSPEED"></a>
+<h3>cl_tpvInterpolationSpeed</h3><ul>
+<blockquote><pre><verbatim><tt>
+interpolation speed used when the camera hits an object
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorCLTPVMAXAIMDIST"></a>
+<h3>cl_tpvMaxAimDist</h3><ul>
+<blockquote><pre><verbatim><tt>
+maximum range in which the player can aim at an object
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorCLTPVMINDIST"></a>
+<h3>cl_tpvMinDist</h3><ul>
+<blockquote><pre><verbatim><tt>
+minimum distance in 3rd person view
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorCLTPVYAW"></a>
+<h3>cl_tpvYaw</h3><ul>
+<blockquote><pre><verbatim><tt>
+camera angle offset in 3rd person view
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorCLUSECURRENTUSERNAMEASDEFAULT"></a>
+<h3>cl_useCurrentUserNameAsDefault</h3><ul>
+<blockquote><pre><verbatim><tt>
+Use the current user name instead of the default profile's name
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorCLVIEWAPPLYHMDOFFSET"></a>
+<h3>cl_ViewApplyHmdOffset</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enables default engine HMD positional / rotational offset
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorCLVIEWSYSTEMDEBUG"></a>
+<h3>cl_ViewSystemDebug</h3><ul>
+<blockquote><pre><verbatim><tt>
+Sets Debug information of the ViewSystem.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorCLVOICERECORDING"></a>
+<h3>cl_voice_recording</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enable client voice recording
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorCLVOICEVOLUME"></a>
+<h3>cl_voice_volume</h3><ul>
+<blockquote><pre><verbatim><tt>
+Set VOIP playback volume: 0-1
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorCLZOOMTOGGLE"></a>
+<h3>cl_zoomToggle</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+To make the zoom key work as a toggle
+</tt></verbatim></pre></blockquote>
+</ul>
+</ul>
+<br>

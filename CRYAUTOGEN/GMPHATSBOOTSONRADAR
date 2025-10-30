@@ -1,0 +1,7 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>g_mpHatsBootsOnRadar</b><br/>
+<font color="#808080">READONLY</font></p>
+<pre>
+specifies if players will see any hats/boots (indicating higher/lower positioning) on radar
+</pre></div></div>
+

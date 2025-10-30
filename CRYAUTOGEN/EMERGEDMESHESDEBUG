@@ -1,0 +1,13 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_MergedMeshesDebug</b><br/>
+<pre>
+enable debug drawing of runtime merged meshes
+2: Show AABB + debug info (position, state, size, visibility)
+64: Show the calculated wind
+256: Draw colliders of objects influencing the merged meshes
+544: Draw spines
+1056: Draw simulated spines
+2080: Draw spines with LOD info (red/blue)
+
+</pre></div></div>
+

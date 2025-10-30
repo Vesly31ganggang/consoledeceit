@@ -1,0 +1,7 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ParticlesHalfResAmount</b><br/>
+<pre>
+Sets particle half-res buffer to half (0) or quarter (1) screen size.
+Usage: r_ParticlesHalfResForce [0/1]
+</pre></div></div>
+

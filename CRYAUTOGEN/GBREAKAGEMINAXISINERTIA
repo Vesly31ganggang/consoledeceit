@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>g_breakageMinAxisInertia</b><br/>
+<pre>
+Set this to 1.0 to force broken trees to have spherical inertia
+</pre></div></div>
+

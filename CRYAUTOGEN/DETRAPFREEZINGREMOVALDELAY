@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>de_trap_freezing_removalDelay</b><br/>
+<pre>
+The delay before the Trap is removed after its final activation
+</pre></div></div>
+

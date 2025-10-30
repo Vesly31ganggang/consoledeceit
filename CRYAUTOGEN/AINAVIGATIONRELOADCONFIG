@@ -1,0 +1,8 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ai_NavigationReloadConfig</b><br/>
+<pre>
+Usage: ai_NavigationReloadConfig
+Reloads navigation config file. May lead to broken subsystems and weird bugs. For DEBUG purposes ONLY!
+
+</pre></div></div>
+

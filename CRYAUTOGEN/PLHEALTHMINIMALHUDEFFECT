@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_health.minimalHudEffect</b><br/>
+<pre>
+only shows a bit of blood on screen when player is hit. Use this with g_godMode on.
+</pre></div></div>
+

@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_DecalsOverlapping</b><br/>
+<pre>
+If zero - new decals will not be spawned if the distance to nearest decals less than X
+</pre></div></div>
+

@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>p_wireframe_distance</b><br/>
+<pre>
+Maximum distance at which wireframe is drawn on physics helpers
+</pre></div></div>
+

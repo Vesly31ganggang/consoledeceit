@@ -1,0 +1,8 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ShadowsParticleNormalEffect</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Shadow taps on particles affected by normal and intensity (breaks lines and uniformity of shadows).
+Usage: r_ShadowsParticleNormalEffect [x], 1. is default
+</pre></div></div>
+

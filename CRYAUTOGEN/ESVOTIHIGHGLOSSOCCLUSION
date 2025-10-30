@@ -1,0 +1,7 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoTI_HighGlossOcclusion</b><br/>
+<pre>
+Normally specular contribution of env probes is corrected by diffuse GI
+This parameter controls amount of correction (usually darkening) for very glossy and reflective surfaces
+</pre></div></div>
+

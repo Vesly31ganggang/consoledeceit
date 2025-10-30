@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_DebugADIKTargets</b><br/>
+<pre>
+If 1, then it will show if there are animation-driven IK-Targets for this model.
+</pre></div></div>
+

@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>v_clientPredictAdditionalTime</b><br/>
+<pre>
+Additional time offset to calibrate client prediction, will be added to ping and p_net_interp cvar
+</pre></div></div>
+

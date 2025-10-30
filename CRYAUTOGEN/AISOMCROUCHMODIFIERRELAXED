@@ -1,0 +1,8 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ai_SOMCrouchModifierRelaxed</b><br/>
+<pre>
+Modifier applied to time before the AI will see the enemy if the enemy is crouched while relaxed.
+Usage: ai_SOMCrouchModifierRelaxed 1.0
+Default is 1.0. A higher value will cause the AI to not see the enemy for a longer period of time while the enemy is crouched.
+</pre></div></div>
+

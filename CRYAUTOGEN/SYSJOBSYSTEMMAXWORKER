@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_job_system_max_worker</b><br/>
+<pre>
+Sets the number of threads to use for the job systemDefaults to 4 on consoles and 8 threads an PCSet to 0 to create as many threads as cores are available
+</pre></div></div>
+

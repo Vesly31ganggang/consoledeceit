@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_health.enableNewHUDEffect</b><br/>
+<pre>
+Enables new Health/Hits HUD effect (only on level reload)
+</pre></div></div>
+

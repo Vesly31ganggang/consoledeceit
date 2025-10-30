@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_ParticlesDumpMemoryAfterMapLoad</b><br/>
+<pre>
+Set to 1 to dump particle memory informations after map load
+</pre></div></div>
+

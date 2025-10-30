@@ -1,0 +1,10 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_VolumetricFogDownscaledSunShadowRatio</b><br/>
+<pre>
+Set downscale ratio for sun shadow maps
+0: 1/4 downscaled sun shadow maps
+1: 1/8 downscaled sun shadow maps
+2: 1/16 downscaled sun shadow maps
+
+</pre></div></div>
+

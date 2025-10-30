@@ -1,0 +1,15 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>s_FmodRolloffScale</b><br/>
+<font color="#808080">REQUIRE_APP_RESTART</font></p>
+<pre>
+Sets the scaling factor for 3D sound rolloff or attenuation for FMOD_3D_INVERSEROLLOFF based sounds only (which is the default type).
+Volume for a sound set to FMOD_3D_INVERSEROLLOFF will scale at mindistance / distance.
+This gives an inverse attenuation of volume as the source gets further away (or closer).
+Setting this value makes the sound drop off faster or slower.
+The higher the value, the faster volume will attenuate, and conversely the lower the value, the slower it will attenuate.
+For example a rolloff factor of 1 will simulate the real world, where as a value of 2 will make sounds attenuate 2 times quicker.
+Usage: s_FmodRolloffScale [0/...]
+Default: 1
+
+</pre></div></div>
+

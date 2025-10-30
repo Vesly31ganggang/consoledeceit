@@ -1,0 +1,10 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_StaticInstancing</b><br/>
+<pre>
+Prepare and cache instancing info (mostly for vegetation)
+2 = Show only instanced objects
+3 = Show only instanced objects and bounding boxes
+4 = Show only non instanced objects
+
+</pre></div></div>
+

@@ -1,0 +1,9 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_VolumetricClouds</b><br/>
+<pre>
+Enables procedural volumetric clouds (experimental feature, data compatibility may break in a future release.).
+0 - Disabled.
+1 - Enabled (1/2x Res).
+2 - Enabled (1/4x Res).
+</pre></div></div>
+

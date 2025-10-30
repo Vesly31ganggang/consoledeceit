@@ -1,0 +1,8 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_RC_AutoInvoke</b><br/>
+<pre>
+Enable calling the resource compiler (rc.exe) to compile assets at run-time if the date check
+shows that the destination is older or does not exist.
+Usage: r_RC_AutoInvoke 0 (default is 1)
+</pre></div></div>
+

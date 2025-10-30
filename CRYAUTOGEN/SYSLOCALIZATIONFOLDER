@@ -1,0 +1,10 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_localization_folder</b><br/>
+<pre>
+Sets the folder where to look for localized data.
+This cvar allows for backwards compatibility so localized data under the game folder can still be found.
+Usage: sys_localization_folder <folder name>
+Default: Localization
+
+</pre></div></div>
+

@@ -1,0 +1,11 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_DeferredShadingTiledHairQuality</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Tiled shading hair quality
+0 - Regular forward shading
+1 - Tiled shading on selected assets and more accurate probe blending
+2 - Full tiled shading with high quality shadow filter
+
+</pre></div></div>
+

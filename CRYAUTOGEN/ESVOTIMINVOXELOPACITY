@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoTI_MinVoxelOpacity</b><br/>
+<pre>
+Voxelize only geometry with opacity higher than specified value
+</pre></div></div>
+

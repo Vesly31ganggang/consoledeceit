@@ -1,0 +1,8 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_WindowType</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Changes the type of window for the rendered viewport.
+Usage: r_WindowType [0=normal window/1=borderless window/2=borderless full screen/3=exclusive full screen]
+</pre></div></div>
+

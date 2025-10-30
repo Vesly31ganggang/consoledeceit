@@ -1,0 +1,7 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_Width</b><br/>
+<pre>
+Sets the display width, in pixels.
+Usage: r_Width [800/1024/..]
+</pre></div></div>
+

@@ -1,0 +1,7 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>q_ShaderHDR</b><br/>
+<pre>
+Defines the shader quality of HDR
+Usage: q_ShaderHDR 0=low/1=med/2=high/3=very high (default)
+</pre></div></div>
+

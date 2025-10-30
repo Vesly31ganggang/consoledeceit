@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_movement.ground_timeInAirToFall</b><br/>
+<pre>
+Amount of time (in seconds) the player/ai can be in the air and still be considered on ground
+</pre></div></div>
+

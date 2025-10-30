@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>drs_dialogEntityRtpcName</b><br/>
+<pre>
+name of the rtpc on the entity to set to 1 when it is speaking
+</pre></div></div>
+

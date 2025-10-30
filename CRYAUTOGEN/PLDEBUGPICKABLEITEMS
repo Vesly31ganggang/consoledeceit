@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_debug_pickable_items</b><br/>
+<pre>
+Display information about pickable item at which the player is about to interact with
+</pre></div></div>
+

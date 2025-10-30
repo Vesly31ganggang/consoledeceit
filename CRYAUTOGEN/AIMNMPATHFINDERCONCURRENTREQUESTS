@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ai_MNMPathfinderConcurrentRequests</b><br/>
+<pre>
+Defines the amount of concurrent pathfinder requests that can be served at the same time.
+</pre></div></div>
+

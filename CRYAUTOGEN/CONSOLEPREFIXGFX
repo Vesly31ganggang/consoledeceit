@@ -1,0 +1,110 @@
+h1. Console Commands and Variables with Prefix GFX_
+
+
+| *Possible Flags:* | READONLY, DEPRECATED, DUMPTODISK, REQUIRE_LEVEL_RELOAD, REQUIRE_APP_RESTART, RESTRICTEDMODE |
+
+h3. Alphabetically Sorted
+* [gfx_ampserver|#AnchorGFXAMPSERVER]
+* [gfx_debugdraw|#AnchorGFXDEBUGDRAW]
+* [gfx_draw|#AnchorGFXDRAW]
+* [gfx_enabled|#AnchorGFXENABLED]
+* [gfx_inputevents_triggerrepeat|#AnchorGFXINPUTEVENTSTRIGGERREPEAT]
+* [gfx_inputevents_triggerstart|#AnchorGFXINPUTEVENTSTRIGGERSTART]
+* [gfx_loadtimethread|#AnchorGFXLOADTIMETHREAD]
+* [gfx_reload_all|#AnchorGFXRELOADALL]
+* [gfx_reloadonlanguagechange|#AnchorGFXRELOADONLANGUAGECHANGE]
+* [gfx_uiaction_enable|#AnchorGFXUIACTIONENABLE]
+* [gfx_uiaction_folder|#AnchorGFXUIACTIONFOLDER]
+* [gfx_uiaction_log|#AnchorGFXUIACTIONLOG]
+* [gfx_uiaction_log_filter|#AnchorGFXUIACTIONLOGFILTER]
+* [gfx_uievents_editorenabled|#AnchorGFXUIEVENTSEDITORENABLED]
+
+h3. Console Variables and Commands
+{anchor:AnchorGFXAMPSERVER}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>gfx_ampserver</b><br/>
+<pre>
+Enables AMP flash profiling
+</pre></div></div>
+
+{anchor:AnchorGFXDEBUGDRAW}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>gfx_debugdraw</b><br/>
+<pre>
+Display UI Elements debug info.
+0=Disabled1=UIElements2=UIActions4=UIActions12=UIStack per UI FG
+</pre></div></div>
+
+{anchor:AnchorGFXDRAW}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>gfx_draw</b><br/>
+<pre>
+Draw UI Elements
+</pre></div></div>
+
+{anchor:AnchorGFXENABLED}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>gfx_enabled</b><br/>
+<pre>
+Enables the general FlashUI.
+</pre></div></div>
+
+{anchor:AnchorGFXINPUTEVENTSTRIGGERREPEAT}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>gfx_inputevents_triggerrepeat</b><br/>
+<pre>
+Time in seconds to wait between each input key trigger
+</pre></div></div>
+
+{anchor:AnchorGFXINPUTEVENTSTRIGGERSTART}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>gfx_inputevents_triggerstart</b><br/>
+<pre>
+Time in seconds to wait until input key triggering starts
+</pre></div></div>
+
+{anchor:AnchorGFXLOADTIMETHREAD}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>gfx_loadtimethread</b><br/>
+<pre>
+Enables threaded rendering while loading
+</pre></div></div>
+
+{anchor:AnchorGFXRELOADALL}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>gfx_reload_all</b><br/>
+<pre>
+Reloads all UI Elements
+</pre></div></div>
+
+{anchor:AnchorGFXRELOADONLANGUAGECHANGE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>gfx_reloadonlanguagechange</b><br/>
+<pre>
+Automatically reloads all UIElements on language change
+</pre></div></div>
+
+{anchor:AnchorGFXUIACTIONENABLE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>gfx_uiaction_enable</b><br/>
+<pre>
+Enables UI Actions
+</pre></div></div>
+
+{anchor:AnchorGFXUIACTIONFOLDER}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>gfx_uiaction_folder</b><br/>
+<pre>
+Default folder for UIActions
+</pre></div></div>
+
+{anchor:AnchorGFXUIACTIONLOG}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>gfx_uiaction_log</b><br/>
+<pre>
+Log UI Actions
+</pre></div></div>
+
+{anchor:AnchorGFXUIACTIONLOGFILTER}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>gfx_uiaction_log_filter</b><br/>
+<pre>
+Filter for logging
+<string> only log messages
+-<string> don't log message
+<filter1>|<filter2> to use more filters
+</pre></div></div>
+
+{anchor:AnchorGFXUIEVENTSEDITORENABLED}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>gfx_uievents_editorenabled</b><br/>
+<pre>
+Enabled UI->System events in editor (Disabled per default! handle with care!)
+</pre></div></div>
+

@@ -1,0 +1,7 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_TerrainIntegrateObjectsMaxVertices</b><br/>
+<pre>
+Preallocate specified number of vertices to be used for objects integration into terrain (per terrain sector)
+0 - disable the feature completelly
+</pre></div></div>
+

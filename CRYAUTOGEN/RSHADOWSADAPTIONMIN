@@ -1,0 +1,8 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ShadowsAdaptionMin</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+starting kernel size, to avoid blocky shadows.
+Usage: r_ShadowsAdaptionMin [0.0 for blocky - 1.0 for blury], 0.35 is default
+</pre></div></div>
+

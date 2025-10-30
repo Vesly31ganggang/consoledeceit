@@ -1,0 +1,7 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ai_DrawStats</b><br/>
+<pre>
+Toggles drawing stats (in a table on top left of screen) for AI objects within specified range.
+Will display attention target, goal pipe and current goal.
+</pre></div></div>
+

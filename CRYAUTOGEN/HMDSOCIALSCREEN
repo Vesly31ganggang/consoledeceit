@@ -1,0 +1,12 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>hmd_social_screen</b><br/>
+<pre>
+Selects the social screen mode: 
+-1- Off
+0 - Distorted dual image
+1 - Undistorted dual image
+2 - Undistorted left eye
+3 - Undistorted right eye
+
+</pre></div></div>
+

@@ -1,0 +1,11 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ZPassDepthSorting</b><br/>
+<pre>
+Toggles Z pass depth sorting.
+Usage: r_ZPassDepthSorting [0/1/2]
+0: No depth sorting
+1: Sort by depth layers (default)
+2: Sort by distance
+
+</pre></div></div>
+

@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>g_MicrowaveBeamStaticObjectMaxChunkThreshold</b><br/>
+<pre>
+The microwave beam will ignore static geometry with more sub-parts than this value (To help limit worst case performance)
+</pre></div></div>
+

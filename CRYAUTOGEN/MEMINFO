@@ -1,0 +1,7 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>MemInfo</b><br/>
+<pre>
+Display memory information by modules
+1=on, 0=off
+</pre></div></div>
+

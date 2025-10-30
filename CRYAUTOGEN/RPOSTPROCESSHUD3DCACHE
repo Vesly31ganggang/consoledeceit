@@ -1,0 +1,8 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_PostProcessHUD3DCache</b><br/>
+<pre>
+Enables 3d hud caching overframes.
+Usage: r_PostProcessHUD3DCache [0/1/2/3]
+Default is 0 (disabled). 1 Cache every 1 frame. 2 Every 2 frames. Etc
+</pre></div></div>
+

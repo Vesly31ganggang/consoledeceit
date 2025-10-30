@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>g_hitDeathReactions_useLuaDefaultFunctions</b><br/>
+<pre>
+If enabled, it'll use the default lua methods inside HitDeathReactions script instead of the default c++ version
+</pre></div></div>
+

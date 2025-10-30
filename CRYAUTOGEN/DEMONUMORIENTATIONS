@@ -1,0 +1,8 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>demo_num_orientations</b><br/>
+<pre>
+Number of horizontal orientations to play the demo using
+e.g. 3 will play: looking ahead, 120deg left, 120deg right
+default/min: 1
+</pre></div></div>
+

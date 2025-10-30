@@ -1,0 +1,9 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ShadowsCache</b><br/>
+<pre>
+Replace all sun cascades above cvar value with cached (static) shadow map:
+0=no cached shadows,
+1=replace first cascade and up
+2=replace second cascade and up,...
+</pre></div></div>
+

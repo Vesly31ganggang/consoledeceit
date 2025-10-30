@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>hud_colour_squaddie</b><br/>
+<pre>
+A friend on local player's squad specific hex code colour string. Used in tagnames, battlelog etc.
+</pre></div></div>
+

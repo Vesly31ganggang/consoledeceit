@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>p_mass_decay</b><br/>
+<pre>
+Per depth level mass decay in rigidbody solver (improves tall stack stability). <0 - stabilizing decay, 1 = no decay, >1 - negative decay (mass increase)
+</pre></div></div>
+

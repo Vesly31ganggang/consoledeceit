@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>g_telemetry_serialize_method</b><br/>
+<pre>
+method used to convert telemetry data structures to xml, 1 = chunked telemetry serializer (new), 2 = class build xml tree (mem hungry), 3 = both (for comparison)
+</pre></div></div>
+

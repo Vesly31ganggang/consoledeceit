@@ -1,0 +1,8 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_ParticlesProfile</b><br/>
+<pre>
+PFx1 only:
+1 - always show statistics about particle pools usage
+2 - disable the warning message when running out of pool memory
+</pre></div></div>
+

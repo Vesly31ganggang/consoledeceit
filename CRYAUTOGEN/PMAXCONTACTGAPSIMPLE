@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>p_max_contact_gap_simple</b><br/>
+<pre>
+Specifies the maximum contact gap for objects that use the simple solver
+</pre></div></div>
+

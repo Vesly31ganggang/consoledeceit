@@ -1,0 +1,8 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ai_DrawPerceptionHandlerModifiers</b><br/>
+<pre>
+Draws perception handler modifiers on a specific AI
+Usage: ai_DrawPerceptionHandlerModifiers AIName
+Default is 'none'. AIName is the name of the AI
+</pre></div></div>
+

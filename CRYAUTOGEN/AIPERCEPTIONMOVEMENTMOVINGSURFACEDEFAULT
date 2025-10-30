@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ai_perception.movement_movingSurfaceDefault</b><br/>
+<pre>
+Default value for movement speed effect on footstep radius (overridden by surface type)
+</pre></div></div>
+

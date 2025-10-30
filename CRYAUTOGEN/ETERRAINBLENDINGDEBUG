@@ -1,0 +1,9 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_TerrainBlendingDebug</b><br/>
+<pre>
+Options:
+0 = Only blend objects that have FOB_ALLOW_TERRAIN_LAYER_BLEND set (default)
+1 = Disable blending on all objects
+2 = Enable blending on all objects
+</pre></div></div>
+

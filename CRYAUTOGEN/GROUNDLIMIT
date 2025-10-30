@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>g_roundlimit</b><br/>
+<pre>
+Maximum numbers of rounds to be played. Default is 0, 0 means no limit.
+</pre></div></div>
+

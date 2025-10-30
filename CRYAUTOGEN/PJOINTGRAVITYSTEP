@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>p_joint_gravity_step</b><br/>
+<pre>
+Time step used for gravity in breakable joints (larger = stronger gravity effects)
+</pre></div></div>
+

@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>de_trap_freezing_maxSlow</b><br/>
+<pre>
+The max slow per tick applied by the freezing trap
+</pre></div></div>
+

@@ -1,0 +1,8 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoTI_UseLightProbes</b><br/>
+<pre>
+If enabled - environment probes lighting is multiplied with GI
+If disabled - diffuse contribution of environment probes is replaced with GI
+In modes 1-2 it enables usage of global env probe for sky light instead of TOD fog color
+</pre></div></div>
+

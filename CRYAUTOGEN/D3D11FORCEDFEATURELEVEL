@@ -1,0 +1,11 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>d3d11_forcedFeatureLevel</b><br/>
+<font color="#808080">REQUIRE_APP_RESTART</font></p>
+<pre>
+Forces the Direct3D device to target a specific feature level - supported values are:
+ 10_0
+ 10_1
+ 11_0
+ 11_1
+</pre></div></div>
+

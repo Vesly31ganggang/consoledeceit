@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>gl_findGamePingScale</b><br/>
+<pre>
+Amount to divide the ping by before clamping to 0->1
+</pre></div></div>
+

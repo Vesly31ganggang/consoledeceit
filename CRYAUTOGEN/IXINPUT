@@ -1,0 +1,8 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>i_xinput</b><br/>
+<pre>
+Number of XInput controllers to process
+Usage: i_xinput [0/1/2/3/4]
+Default is 1.
+</pre></div></div>
+

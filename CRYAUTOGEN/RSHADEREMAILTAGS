@@ -1,0 +1,8 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ShaderEmailTags</b><br/>
+<pre>
+Adds optional tags to shader error emails e.g. own name or build run
+Usage: r_ShaderEmailTags "some set of tags or text" 
+Default is build version 
+</pre></div></div>
+

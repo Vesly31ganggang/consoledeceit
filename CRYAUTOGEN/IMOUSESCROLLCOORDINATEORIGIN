@@ -1,0 +1,7 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>i_mouse_scroll_coordinate_origin</b><br/>
+<pre>
+Controls the origin of mouse coordinates sent for mouse wheel scrolling events.
+0 = Top-left of screen space (Windows default behavior), 1 = Top-left of client area, 2 = Top-left of client area, clamped to client area
+</pre></div></div>
+

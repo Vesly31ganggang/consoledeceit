@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_GraphicsPipelinePassScheduler</b><br/>
+<pre>
+Toggles render pass scheduler that submits passes in a deferred way, allowing improved multithreading and barrier scheduling.
+</pre></div></div>
+

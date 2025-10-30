@@ -1,0 +1,7 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoTI_AnalyticalGI</b><br/>
+<pre>
+Completely replace voxel tracing with analytical shapes tracing
+Light bouncing is supported only in integration mode 0
+</pre></div></div>
+

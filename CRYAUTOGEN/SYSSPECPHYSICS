@@ -1,0 +1,29 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_spec_physics</b><br/>
+<pre>
+Console variable group to apply settings to multiple variables
+
+sys_spec_physics [1/3/5/6/7/8/default] [current]:
+ ... e_CullVegActivation = 30/50/30/30/30/30/50 [50]
+ ... e_FoliageWindActivationDist = 10/25/10/10/10/10/25 [25]
+ ... e_PhysOceanCell = 1/0.5/1/1/1/1/0.5 [0.5]
+ ... e_PhysProxyTriLimit = 10000/10000/10000/10000/10000/10000/10000 [10000]
+ ... es_MaxPhysDist = 50/100/50/50/50/50/100 [100]
+ ... es_MaxPhysDistInvisible = 15/25/15/15/15/15/25 [25]
+ ... g_breakage_particles_limit = 80/160/80/80/80/80/160 [160]
+ ... g_tree_cut_reuse_dist = 0.35/0/0.35/0.35/0.35/0.35/0 [0]
+ ... p_max_MC_iters = 4000/6000/4000/4000/4000/4000/6000 [6000]
+ ... p_max_object_splashes = 3/3/3/3/3/3/3 [3]
+ ... p_max_substeps = 2/5/2/2/2/2/5 [5]
+ ... p_max_substeps_large_group = 5/5/5/5/5/5/5 [5]
+ ... p_num_bodies_large_group = 100/100/100/100/100/100/100 [100]
+ ... p_splash_dist0 = 7/7/7/7/7/7/7 [7]
+ ... p_splash_dist1 = 30/30/30/30/30/30/30 [30]
+ ... p_splash_force0 = 10/10/10/10/10/10/10 [10]
+ ... p_splash_force1 = 100/100/100/100/100/100/100 [100]
+ ... p_splash_vel0 = 4.5/4.5/4.5/4.5/4.5/4.5/4.5 [0.5]
+ ... p_splash_vel1 = 10/10/10/10/10/10/10 [10]
+ ... v_vehicle_quality = 4/4/4/4/4/4/4 [4]
+
+</pre></div></div>
+

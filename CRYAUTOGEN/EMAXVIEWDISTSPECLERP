@@ -1,0 +1,8 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_MaxViewDistSpecLerp</b><br/>
+<pre>
+1 - use max view distance set by designer for very high spec
+0 - for very low spec
+Values between 0 and 1 - will lerp between high and low spec max view distances
+</pre></div></div>
+

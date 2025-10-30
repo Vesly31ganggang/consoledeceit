@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>lua_stackonmalloc</b><br/>
+<pre>
+Enables/disables logging of the called lua functions and respective callstacks, whenever a new lua object is instantiated.
+</pre></div></div>
+

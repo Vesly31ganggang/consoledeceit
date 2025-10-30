@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_streaming_max_finalize_per_frame</b><br/>
+<pre>
+Maximum stream finalizing calls per frame to reduce the CPU impact on main thread (0 to disable)
+</pre></div></div>
+

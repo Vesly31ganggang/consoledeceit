@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>g_cloakFlickerOnRun</b><br/>
+<pre>
+Use cloak flickering effect when running, 1=always, 2=mp only
+</pre></div></div>
+

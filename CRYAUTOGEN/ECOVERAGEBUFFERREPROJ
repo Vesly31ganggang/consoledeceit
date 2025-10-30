@@ -1,0 +1,10 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_CoverageBufferReproj</b><br/>
+<pre>
+Selects occlusion culling mode
+  1 - Simple reprojection
+  2 - Reprojection with hole filling
+  4 - Rasterized occlusion meshes
+  6 - Reprojection and occlusion meshes
+</pre></div></div>
+

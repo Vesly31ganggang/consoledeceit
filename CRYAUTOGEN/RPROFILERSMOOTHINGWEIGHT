@@ -1,0 +1,8 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_profilerSmoothingWeight</b><br/>
+<pre>
+Set how much the current time measurement weights into the previous one.
+  Single Exponential Smoothing -> (1-a)*oldVal + a*newVal
+  Range: [0.0, 1.0]
+</pre></div></div>
+

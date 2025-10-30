@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>de_mapTipStartTime</b><br/>
+<pre>
+Time after inital spawn when the minimap tip should appear
+</pre></div></div>
+

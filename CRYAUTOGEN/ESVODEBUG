@@ -1,0 +1,7 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoDebug</b><br/>
+<pre>
+6 = Visualize voxels, different colors shows different LOD
+7 = Visualize postponed nodes and not ready meshes
+</pre></div></div>
+

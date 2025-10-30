@@ -1,0 +1,14 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_AntialiasingMode</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Enables post process based anti-aliasing modes.
+Usage: r_AntialiasingMode [n]
+0: NO AA
+1: SMAA 1X
+2: SMAA 1TX
+3: SMAA 2TX
+4: TSAA
+
+</pre></div></div>
+

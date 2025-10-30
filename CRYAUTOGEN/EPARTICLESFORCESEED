@@ -1,0 +1,7 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_ParticlesForceSeed</b><br/>
+<pre>
+0 - every emitter is random unless a seed is specified
+n - uses this value as seed for all emitters without specified seed
+</pre></div></div>
+

@@ -1,0 +1,8 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_enable_budgetmonitoring</b><br/>
+<pre>
+Enables budget monitoring. Use #System.SetBudget( sysMemLimitInMB, videoMemLimitInMB,
+frameTimeLimitInMS, soundChannelsPlaying ) or sys_budget_sysmem, sys_budget_videomem
+or sys_budget_fps to set budget limits.
+</pre></div></div>
+

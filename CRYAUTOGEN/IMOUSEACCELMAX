@@ -1,0 +1,9 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>i_mouse_accel_max</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Set mouse max mouse delta when using acceleration.
+Usage: i_mouse_accel_max [float number]
+Default is 100.0
+</pre></div></div>
+

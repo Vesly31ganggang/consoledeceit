@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoTI_SSAOAmount</b><br/>
+<pre>
+Allows to scale down SSAO (SSDO) amount and radius when GI is active
+</pre></div></div>
+

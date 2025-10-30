@@ -1,0 +1,8 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sv_DedicatedMaxRate</b><br/>
+<pre>
+Sets the maximum update rate when running as a dedicated server.
+Usage: sv_DedicatedMaxRate [5..500]
+Default is 30.
+</pre></div></div>
+

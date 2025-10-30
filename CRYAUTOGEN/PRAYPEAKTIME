@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>p_ray_peak_time</b><br/>
+<pre>
+Rays that take longer then this (in ms) will use different color
+</pre></div></div>
+

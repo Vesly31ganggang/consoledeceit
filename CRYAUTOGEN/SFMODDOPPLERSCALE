@@ -1,0 +1,15 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>s_FmodDopplerScale</b><br/>
+<font color="#808080">REQUIRE_APP_RESTART</font></p>
+<pre>
+Sets the scaling factor for doppler shift.
+The doppler scale is a general scaling factor for how much the pitch varies due to doppler shifting in 3D sound.
+Doppler is the pitch bending effect when a sound comes towards the listener or moves away from it,
+much like the effect you hear when a train goes past you with its horn sounding.
+With "dopplerscale" you can exaggerate or diminish the effect.
+FMOD's effective speed of sound at a doppler factor of 1.0 is 340 m/s.
+Usage: s_FmodDopplerScale [0/...]
+Default: 1
+
+</pre></div></div>
+

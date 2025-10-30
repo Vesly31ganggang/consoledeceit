@@ -1,0 +1,10 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_D3D12BatchResourceBarriers</b><br/>
+<pre>
+Enables batching of resource barriers.
+0=Off,
+1=On,
+2=On + actively rewrite redundant barriers
+Usage: r_D3D12BatchResourceBarriers [0-2]
+</pre></div></div>
+

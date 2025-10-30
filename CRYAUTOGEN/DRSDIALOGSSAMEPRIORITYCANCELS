@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>drs_dialogsSamePriorityCancels</b><br/>
+<pre>
+If a new line is started with the same priority as a already running line, that line will be canceled.
+</pre></div></div>
+

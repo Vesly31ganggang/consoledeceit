@@ -1,0 +1,8 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ai_resetCommStats</b><br/>
+<pre>
+Resets current communication statistics.
+Usage: ai_resetCommStats
+
+</pre></div></div>
+

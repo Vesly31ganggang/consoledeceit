@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_StoreAnimNamesOnLoad</b><br/>
+<pre>
+stores the names of animations during load to allow name lookup for debugging
+</pre></div></div>
+

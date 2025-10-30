@@ -1,0 +1,7 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ai_MinActorDynamicObstacleAvoidanceRadius</b><br/>
+<pre>
+Minimum value in meters to be added to the obstacle's own size for actors
+(pathRadius property can override it if bigger)
+</pre></div></div>
+

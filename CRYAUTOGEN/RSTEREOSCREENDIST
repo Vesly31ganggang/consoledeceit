@@ -1,0 +1,7 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_StereoScreenDist</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Distance to plane where stereo parallax converges to zero.
+</pre></div></div>
+

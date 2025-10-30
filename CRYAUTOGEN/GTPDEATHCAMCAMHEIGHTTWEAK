@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>g_tpdeathcam_camHeightTweak</b><br/>
+<pre>
+By default the third-person death cam's height is at the centre-height of the player dying, but this variable can be used to tweak it up (+) or down (-)
+</pre></div></div>
+

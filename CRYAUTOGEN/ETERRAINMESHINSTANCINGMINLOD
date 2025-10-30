@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_TerrainMeshInstancingMinLod</b><br/>
+<pre>
+Mesh instancing is used for distant terrain sectors and for shadow map generation
+</pre></div></div>
+

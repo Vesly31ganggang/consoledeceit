@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>p_rope_collider_size_limit</b><br/>
+<pre>
+Disables rope collisions with meshes having more triangles than this (0-skip the check)
+</pre></div></div>
+

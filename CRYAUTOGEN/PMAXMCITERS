@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>p_max_MC_iters</b><br/>
+<pre>
+Specifies the maximum number of microcontact solver iterations *per contact*
+</pre></div></div>
+

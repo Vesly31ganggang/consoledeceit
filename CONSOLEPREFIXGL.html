@@ -1,0 +1,342 @@
+<h1>Console Commands and Variables with Prefix GL_</h1>
+<blockquote></blockquote><br>
+<br>
+<b>Possible Flags:</b> READONLY, DEPRECATED, DUMPTODISK, REQUIRE_LEVEL_RELOAD, REQUIRE_APP_RESTART, RESTRICTEDMODE<br>
+<h3>Alphabetically Sorted</h3><ul>
+<li><a href="#AnchorGLALLOWENSUREBESTHOSTCALLS">gl_allowEnsureBestHostCalls</a></li>
+<li><a href="#AnchorGLALLOWLOBBYMERGING">gl_allowLobbyMerging</a></li>
+<li><a href="#AnchorGLCHECKDLCBEFORESTARTTIME">gl_checkDLCBeforeStartTime</a></li>
+<li><a href="#AnchorGLENABLEPLAYLISTVOTING">gl_enablePlaylistVoting</a></li>
+<li><a href="#AnchorGLEXPERIMENTALPLAYLISTROTATIONADVANCE">gl_experimentalPlaylistRotationAdvance</a></li>
+<li><a href="#AnchorGLFINDGAMEIDEALPLAYERCOUNT">gl_findGameIdealPlayerCount</a></li>
+<li><a href="#AnchorGLFINDGAMELANGUAGEMULTIPLIER">gl_findGameLanguageMultiplier</a></li>
+<li><a href="#AnchorGLFINDGAMELOBBYMULTIPLIER">gl_findGameLobbyMultiplier</a></li>
+<li><a href="#AnchorGLFINDGAMENUMJOINRETRIES">gl_findGameNumJoinRetries</a></li>
+<li><a href="#AnchorGLFINDGAMEPINGMULTIPLIER">gl_findGamePingMultiplier</a></li>
+<li><a href="#AnchorGLFINDGAMEPINGSCALE">gl_findGamePingScale</a></li>
+<li><a href="#AnchorGLFINDGAMEPLAYERMULTIPLIER">gl_findGamePlayerMultiplier</a></li>
+<li><a href="#AnchorGLFINDGAMERANDOMMULTIPLIER">gl_findGameRandomMultiplier</a></li>
+<li><a href="#AnchorGLFINDGAMESKILLMULTIPLIER">gl_findGameSkillMultiplier</a></li>
+<li><a href="#AnchorGLFINDGAMESTANDARDVARIANTMULTIPLIER">gl_findGameStandardVariantMultiplier</a></li>
+<li><a href="#AnchorGLFINDGAMETIMEOUTBASE">gl_findGameTimeoutBase</a></li>
+<li><a href="#AnchorGLFINDGAMETIMEOUTPERPLAYER">gl_findGameTimeoutPerPlayer</a></li>
+<li><a href="#AnchorGLFINDGAMETIMEOUTRANDOMRANGE">gl_findGameTimeoutRandomRange</a></li>
+<li><a href="#AnchorGLGAMETIMEREMAININGRESTRICTLOAD">gl_gameTimeRemainingRestrictLoad</a></li>
+<li><a href="#AnchorGLGETSERVERFROMDEDICATEDSERVERARBITRATOR">gl_getServerFromDedicatedServerArbitrator</a></li>
+<li><a href="#AnchorGLHOSTMIGRATIONENSUREBESTHOSTDELAYTIME">gl_hostMigrationEnsureBestHostDelayTime</a></li>
+<li><a href="#AnchorGLHOSTMIGRATIONENSUREBESTHOSTGAMESTARTMINIMUMTIME">gl_hostMigrationEnsureBestHostGameStartMinimumTime</a></li>
+<li><a href="#AnchorGLHOSTMIGRATIONENSUREBESTHOSTONRETURNTOLOBBYDELAYTIME">gl_hostMigrationEnsureBestHostOnReturnToLobbyDelayTime</a></li>
+<li><a href="#AnchorGLHOSTMIGRATIONENSUREBESTHOSTONSTARTCOUNTDOWNDELAYTIME">gl_hostMigrationEnsureBestHostOnStartCountdownDelayTime</a></li>
+<li><a href="#AnchorGLIGNOREBADSERVERS">gl_ignoreBadServers</a></li>
+<li><a href="#AnchorGLINITIALTIME">gl_initialTime</a></li>
+<li><a href="#AnchorGLLEAVEGAMETIMEOUT">gl_leaveGameTimeout</a></li>
+<li><a href="#AnchorGLMAXSESSIONNAMETIMEWITHOUTCONNECTION">gl_maxSessionNameTimeWithoutConnection</a></li>
+<li><a href="#AnchorGLMINPLAYLISTSIZETOENABLEVOTING">gl_minPlaylistSizeToEnableVoting</a></li>
+<li><a href="#AnchorGLNAMEUPDATETIME">gl_nameUpdateTime</a></li>
+<li><a href="#AnchorGLPRECACHEPAKS">gl_precachePaks</a></li>
+<li><a href="#AnchorGLSERVERISALLOCATEDFROMDEDICATEDSERVERARBITRATOR">gl_serverIsAllocatedFromDedicatedServerArbitrator</a></li>
+<li><a href="#AnchorGLSKILLCHANGEUPDATEDELAYTIME">gl_skillChangeUpdateDelayTime</a></li>
+<li><a href="#AnchorGLSKIP">gl_skip</a></li>
+<li><a href="#AnchorGLSLOTRESERVATIONTIMEOUT">gl_slotReservationTimeout</a></li>
+<li><a href="#AnchorGLSTARTTIMERMAXPLAYERJOINRESETS">gl_startTimerMaxPlayerJoinResets</a></li>
+<li><a href="#AnchorGLSTARTTIMERMINTIMEAFTERPLAYERJOINED">gl_startTimerMinTimeAfterPlayerJoined</a></li>
+<li><a href="#AnchorGLTIME">gl_time</a></li>
+<li><a href="#AnchorGLTIMEBEFORESTARTOFGAMEFORNOMATCHMAKING">gl_timeBeforeStartOfGameForNoMatchMaking</a></li>
+<li><a href="#AnchorGLTIMETILLENDOFGAMEFORNOMATCHMAKING">gl_timeTillEndOfGameForNoMatchMaking</a></li>
+<li><a href="#AnchorGLVOTINGCLOSETIMEBEFORESTART">gl_votingCloseTimeBeforeStart</a></li>
+<li><a href="#AnchorGLWAITFORBALANCEDGAMETIME">gl_waitForBalancedGameTime</a></li>
+</ul>
+<h3>Console Variables and Commands</h3><ul>
+<a name="AnchorGLALLOWENSUREBESTHOSTCALLS"></a>
+<h3>gl_allowEnsureBestHostCalls</h3><ul>
+<blockquote><pre><verbatim><tt>
+Set to 0 to stop the game doing pushed lobby-migrations
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorGLALLOWLOBBYMERGING"></a>
+<h3>gl_allowLobbyMerging</h3><ul>
+<blockquote><pre><verbatim><tt>
+Set to 0 to stop matchmaking games from attempting to merge
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorGLCHECKDLCBEFORESTARTTIME"></a>
+<h3>gl_checkDLCBeforeStartTime</h3><ul>
+<blockquote><pre><verbatim><tt>
+When the server game start countdown gets to this time between games it will do DLC checks to make sure it has the DLC needed for both the levels being voted on
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorGLENABLEPLAYLISTVOTING"></a>
+<h3>gl_enablePlaylistVoting</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enabled voting on which level to play next within playlists that support it. Currently also needs gl_experimentalPlaylistRotationAdvance
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorGLEXPERIMENTALPLAYLISTROTATIONADVANCE"></a>
+<h3>gl_experimentalPlaylistRotationAdvance</h3><ul>
+<blockquote><pre><verbatim><tt>
+Testing code that gets the first level from the playlist and advances it when the server enters the lobby. Here so can be easily disabled! Currently needed for gl_enablePlaylistVoting
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorGLFINDGAMEIDEALPLAYERCOUNT"></a>
+<h3>gl_findGameIdealPlayerCount</h3><ul>
+<blockquote><pre><verbatim><tt>
+Minimum number of players required for full score in the player submetric
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorGLFINDGAMELANGUAGEMULTIPLIER"></a>
+<h3>gl_findGameLanguageMultiplier</h3><ul>
+<blockquote><pre><verbatim><tt>
+Multiplier for language submetric
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorGLFINDGAMELOBBYMULTIPLIER"></a>
+<h3>gl_findGameLobbyMultiplier</h3><ul>
+<blockquote><pre><verbatim><tt>
+Multiplier for lobby state submetric
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorGLFINDGAMENUMJOINRETRIES"></a>
+<h3>gl_findGameNumJoinRetries</h3><ul>
+<blockquote><pre><verbatim><tt>
+Number of times to retry joining before creating our own game
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorGLFINDGAMEPINGMULTIPLIER"></a>
+<h3>gl_findGamePingMultiplier</h3><ul>
+<blockquote><pre><verbatim><tt>
+Multiplier for ping submetric
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorGLFINDGAMEPINGSCALE"></a>
+<h3>gl_findGamePingScale</h3><ul>
+<blockquote><pre><verbatim><tt>
+Amount to divide the ping by before clamping to 0->1
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorGLFINDGAMEPLAYERMULTIPLIER"></a>
+<h3>gl_findGamePlayerMultiplier</h3><ul>
+<blockquote><pre><verbatim><tt>
+Multiplier for player submetric
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorGLFINDGAMERANDOMMULTIPLIER"></a>
+<h3>gl_findGameRandomMultiplier</h3><ul>
+<blockquote><pre><verbatim><tt>
+Multiplier for random submetric
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorGLFINDGAMESKILLMULTIPLIER"></a>
+<h3>gl_findGameSkillMultiplier</h3><ul>
+<blockquote><pre><verbatim><tt>
+Multiplier for skill submetric
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorGLFINDGAMESTANDARDVARIANTMULTIPLIER"></a>
+<h3>gl_findGameStandardVariantMultiplier</h3><ul>
+<blockquote><pre><verbatim><tt>
+Multiplier for variant submetric if standard variant
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorGLFINDGAMETIMEOUTBASE"></a>
+<h3>gl_findGameTimeoutBase</h3><ul>
+<blockquote><pre><verbatim><tt>
+How long to wait for results when finding a game
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorGLFINDGAMETIMEOUTPERPLAYER"></a>
+<h3>gl_findGameTimeoutPerPlayer</h3><ul>
+<blockquote><pre><verbatim><tt>
+Extension to findGameTimeout for each player in session
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorGLFINDGAMETIMEOUTRANDOMRANGE"></a>
+<h3>gl_findGameTimeoutRandomRange</h3><ul>
+<blockquote><pre><verbatim><tt>
+Randomization for the findGameTimeout
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorGLGAMETIMEREMAININGRESTRICTLOAD"></a>
+<h3>gl_gameTimeRemainingRestrictLoad</h3><ul>
+<blockquote><pre><verbatim><tt>
+Don't start loading a level if there's only a limited amount of time remaining
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorGLGETSERVERFROMDEDICATEDSERVERARBITRATOR"></a>
+<h3>gl_getServerFromDedicatedServerArbitrator</h3><ul>
+<blockquote><pre><verbatim><tt>
+Should game lobby request server from dedicated server arbitrator
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorGLHOSTMIGRATIONENSUREBESTHOSTDELAYTIME"></a>
+<h3>gl_hostMigrationEnsureBestHostDelayTime</h3><ul>
+<blockquote><pre><verbatim><tt>
+Time after a player joins before we call ensurebesthost
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorGLHOSTMIGRATIONENSUREBESTHOSTGAMESTARTMINIMUMTIME"></a>
+<h3>gl_hostMigrationEnsureBestHostGameStartMinimumTime</h3><ul>
+<blockquote><pre><verbatim><tt>
+Minimum amount of time before the game starts that we're allowed to check for a better host
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorGLHOSTMIGRATIONENSUREBESTHOSTONRETURNTOLOBBYDELAYTIME"></a>
+<h3>gl_hostMigrationEnsureBestHostOnReturnToLobbyDelayTime</h3><ul>
+<blockquote><pre><verbatim><tt>
+Time after the game countdown starts before we call ensurebesthost
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorGLHOSTMIGRATIONENSUREBESTHOSTONSTARTCOUNTDOWNDELAYTIME"></a>
+<h3>gl_hostMigrationEnsureBestHostOnStartCountdownDelayTime</h3><ul>
+<blockquote><pre><verbatim><tt>
+Time after the game countdown starts before we call ensurebesthost
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorGLIGNOREBADSERVERS"></a>
+<h3>gl_ignoreBadServers</h3><ul>
+<blockquote><pre><verbatim><tt>
+Don't ignore bad servers (ones we have failed to connect to before)
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorGLINITIALTIME"></a>
+<h3>gl_initialTime</h3><ul>
+<blockquote><pre><verbatim><tt>
+How long you spend in the lobby on a newly created lobby
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorGLLEAVEGAMETIMEOUT"></a>
+<h3>gl_leaveGameTimeout</h3><ul>
+<blockquote><pre><verbatim><tt>
+Timeout for waiting for other players to leave the game before leaving ourselves
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorGLMAXSESSIONNAMETIMEWITHOUTCONNECTION"></a>
+<h3>gl_maxSessionNameTimeWithoutConnection</h3><ul>
+<blockquote><pre><verbatim><tt>
+Time a session name is allowed to persist before being removed
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorGLMINPLAYLISTSIZETOENABLEVOTING"></a>
+<h3>gl_minPlaylistSizeToEnableVoting</h3><ul>
+<blockquote><pre><verbatim><tt>
+A playlist must contain at least this many levels for voting to be enabled, even when gl_enablePlaylistVoting is set. Note that setting it to 1 and having a playlist with 1 level in it will still work, but it'll present a vote with the same level as both voting candidates
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorGLNAMEUPDATETIME"></a>
+<h3>gl_nameUpdateTime</h3><ul>
+<blockquote></b>*TODO*</b></blockquote>
+</ul>
+<hr>
+<a name="AnchorGLPRECACHEPAKS"></a>
+<h3>gl_precachePaks</h3><ul>
+<blockquote><pre><verbatim><tt>
+Precache pak files in lobby
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorGLSERVERISALLOCATEDFROMDEDICATEDSERVERARBITRATOR"></a>
+<h3>gl_serverIsAllocatedFromDedicatedServerArbitrator</h3><ul>
+<blockquote><pre><verbatim><tt>
+Indicates if this server should be allocated by the dedicated arbitrator
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorGLSKILLCHANGEUPDATEDELAYTIME"></a>
+<h3>gl_skillChangeUpdateDelayTime</h3><ul>
+<blockquote><pre><verbatim><tt>
+Amount of time after detecting a change in skill ranking, before we call SessionUpdate
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorGLSKIP"></a>
+<h3>gl_skip</h3><ul>
+<blockquote><pre><verbatim><tt>
+Skips the game lobby
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorGLSLOTRESERVATIONTIMEOUT"></a>
+<h3>gl_slotReservationTimeout</h3><ul>
+<blockquote><pre><verbatim><tt>
+How long it takes for slot reservations to time out
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorGLSTARTTIMERMAXPLAYERJOINRESETS"></a>
+<h3>gl_startTimerMaxPlayerJoinResets</h3><ul>
+<blockquote><pre><verbatim><tt>
+Amount of times the start timer can be reset due to players joining before they are ignored
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorGLSTARTTIMERMINTIMEAFTERPLAYERJOINED"></a>
+<h3>gl_startTimerMinTimeAfterPlayerJoined</h3><ul>
+<blockquote><pre><verbatim><tt>
+Minimum time before a game can start after a player has joined
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorGLTIME"></a>
+<h3>gl_time</h3><ul>
+<blockquote><pre><verbatim><tt>
+Time in lobby between games
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorGLTIMEBEFORESTARTOFGAMEFORNOMATCHMAKING"></a>
+<h3>gl_timeBeforeStartOfGameForNoMatchMaking</h3><ul>
+<blockquote><pre><verbatim><tt>
+Amount of time at the end of the start countdown before we disable matchmaking (enabled after InGame is hit)
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorGLTIMETILLENDOFGAMEFORNOMATCHMAKING"></a>
+<h3>gl_timeTillEndOfGameForNoMatchMaking</h3><ul>
+<blockquote><pre><verbatim><tt>
+Amount of game time remaining in which no matchmaking should occur
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorGLVOTINGCLOSETIMEBEFORESTART"></a>
+<h3>gl_votingCloseTimeBeforeStart</h3><ul>
+<blockquote><pre><verbatim><tt>
+Playlist voting will close this many secs before game start countdown finishes
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorGLWAITFORBALANCEDGAMETIME"></a>
+<h3>gl_waitForBalancedGameTime</h3><ul>
+<blockquote><pre><verbatim><tt>
+Time to wait for enough players to make a balanced game before splitting squads and starting
+</tt></verbatim></pre></blockquote>
+</ul>
+</ul>
+<br>

@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>gl_votingCloseTimeBeforeStart</b><br/>
+<pre>
+Playlist voting will close this many secs before game start countdown finishes
+</pre></div></div>
+

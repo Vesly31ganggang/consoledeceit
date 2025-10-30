@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_melee.melee_snap_blend_speed</b><br/>
+<pre>
+Smooths transition to target direction. Range[0.0 - 1.0f]. Set to 1 for instant alignment
+</pre></div></div>
+

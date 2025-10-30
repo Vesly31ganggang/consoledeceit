@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoTI_Diffuse_Spr</b><br/>
+<pre>
+Adjusts the kernel of diffuse tracing; big value will merge all cones into single vector
+</pre></div></div>
+

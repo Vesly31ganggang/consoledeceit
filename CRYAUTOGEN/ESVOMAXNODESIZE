@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoMaxNodeSize</b><br/>
+<pre>
+Maximum SVO node size for voxelization (bigger nodes stays empty)
+</pre></div></div>
+

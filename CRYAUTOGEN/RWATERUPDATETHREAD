@@ -1,0 +1,8 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_WaterUpdateThread</b><br/>
+<pre>
+Enables water updating on separate thread (when MT supported).
+Usage: r_WaterUpdateThread [0/1/2/3/4/n]
+Default is 5 (enabled and on 5 hw thread).
+</pre></div></div>
+

@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>gl_timeBeforeStartOfGameForNoMatchMaking</b><br/>
+<pre>
+Amount of time at the end of the start countdown before we disable matchmaking (enabled after InGame is hit)
+</pre></div></div>
+

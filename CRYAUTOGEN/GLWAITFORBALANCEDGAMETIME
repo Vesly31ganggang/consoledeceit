@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>gl_waitForBalancedGameTime</b><br/>
+<pre>
+Time to wait for enough players to make a balanced game before splitting squads and starting
+</pre></div></div>
+

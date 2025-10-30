@@ -1,0 +1,9 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_GpuPhysicsFluidDynamicsDebug</b><br/>
+<pre>
+Draw GPU Fluid Particles for debugging purposes. This drastically decreases simulation performance. (Default: 1).
+0 - Don't draw any debug information.
+1 - Draw acceleration structure bounds and fluid particle positions.
+
+</pre></div></div>
+

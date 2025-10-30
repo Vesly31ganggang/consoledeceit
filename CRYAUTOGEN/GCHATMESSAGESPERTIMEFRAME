@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>g_chat_messagesPerTimeFrame</b><br/>
+<pre>
+The message cap to use to rate limit messages. A player can message g_chat_messagesPerTimeFrame times per g_chat_messageTimeFrame.
+</pre></div></div>
+

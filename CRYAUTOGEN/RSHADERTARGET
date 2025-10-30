@@ -1,0 +1,8 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ShaderTarget</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Shader cache generation only CVar.Sets the shader generation target ( Orbis/Durango/D3D11/D3D12/Vulkan ).
+Specify in system.cfg like this: r_ShaderTarget = "D3D11"
+</pre></div></div>
+

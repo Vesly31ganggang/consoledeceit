@@ -1,0 +1,12 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_TexLog</b><br/>
+<pre>
+Configures texture information logging.
+Usage:	r_TexLog #
+where # represents:
+	0: Texture logging off
+	1: Texture information logged to screen
+	2: All loaded textures logged to 'UsedTextures.txt'
+	3: Missing textures logged to 'MissingTextures.txt
+</pre></div></div>
+

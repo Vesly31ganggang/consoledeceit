@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>capture_file_prefix</b><br/>
+<pre>
+If set, specifies the prefix to use for the captured frame instead of the default 'Frame'.
+</pre></div></div>
+

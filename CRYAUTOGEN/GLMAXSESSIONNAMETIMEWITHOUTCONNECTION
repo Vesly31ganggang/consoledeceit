@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>gl_maxSessionNameTimeWithoutConnection</b><br/>
+<pre>
+Time a session name is allowed to persist before being removed
+</pre></div></div>
+

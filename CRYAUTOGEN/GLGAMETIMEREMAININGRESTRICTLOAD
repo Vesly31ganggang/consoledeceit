@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>gl_gameTimeRemainingRestrictLoad</b><br/>
+<pre>
+Don't start loading a level if there's only a limited amount of time remaining
+</pre></div></div>
+

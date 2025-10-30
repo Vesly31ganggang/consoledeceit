@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_TacticalScanDuration</b><br/>
+<pre>
+Time in seconds it takes to scan a interest point object using the visor.
+</pre></div></div>
+

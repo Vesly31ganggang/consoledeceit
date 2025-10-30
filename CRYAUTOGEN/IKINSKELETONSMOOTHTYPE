@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>i_kinSkeletonSmoothType</b><br/>
+<pre>
+Kinect skeleton tracking smooth type: 0 = not smoothed, 1 = using Double Exponential Smoothing
+</pre></div></div>
+

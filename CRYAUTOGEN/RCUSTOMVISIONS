@@ -1,0 +1,8 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_CustomVisions</b><br/>
+<pre>
+Enables custom visions, like heatvision, binocular view, etc.
+Usage: r_CustomVisions [0/1/2/3]
+Default is 0 (disabled). 1 enables. 2 - cheaper version, no post processing. 3 - cheaper post version
+</pre></div></div>
+

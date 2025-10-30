@@ -1,0 +1,37 @@
+h1. Console Commands and Variables with Prefix PP_
+
+
+| *Possible Flags:* | READONLY, DEPRECATED, DUMPTODISK, REQUIRE_LEVEL_RELOAD, REQUIRE_APP_RESTART, RESTRICTEDMODE |
+
+h3. Alphabetically Sorted
+* [pp_LoadOnlineAttributes|#AnchorPPLOADONLINEATTRIBUTES]
+* [pp_RichSaveGames|#AnchorPPRICHSAVEGAMES]
+* [pp_RSFDebugWrite|#AnchorPPRSFDEBUGWRITE]
+* [pp_RSFDebugWriteOnLoad|#AnchorPPRSFDEBUGWRITEONLOAD]
+
+h3. Console Variables and Commands
+{anchor:AnchorPPLOADONLINEATTRIBUTES}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pp_LoadOnlineAttributes</b><br/>
+<font color="#808080">REQUIRE_APP_RESTART</font></p>
+<pre>
+Load online attributes
+</pre></div></div>
+
+{anchor:AnchorPPRICHSAVEGAMES}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pp_RichSaveGames</b><br/>
+<pre>
+Enable RichSaveGame Format for SaveGames
+</pre></div></div>
+
+{anchor:AnchorPPRSFDEBUGWRITE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pp_RSFDebugWrite</b><br/>
+<pre>
+When RichSaveGames are enabled, save plain XML Data alongside for debugging
+</pre></div></div>
+
+{anchor:AnchorPPRSFDEBUGWRITEONLOAD}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pp_RSFDebugWriteOnLoad</b><br/>
+<pre>
+When RichSaveGames are enabled, save plain XML Data alongside for debugging when loading a savegame
+</pre></div></div>
+

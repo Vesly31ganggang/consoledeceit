@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>g_glassForceTimeout</b><br/>
+<pre>
+Make all glass break after a given time, overrides art settings
+</pre></div></div>
+

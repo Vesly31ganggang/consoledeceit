@@ -1,0 +1,7 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoTI_UpdateGeometry</b><br/>
+<pre>
+When switched from OFF to ON - forces single complete re-voxelization of the scene
+This is needed if terrain, brushes or vegetation were modified
+</pre></div></div>
+

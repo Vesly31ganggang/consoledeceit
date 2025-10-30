@@ -1,0 +1,7 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>fg_debugmodules</b><br/>
+<pre>
+Display Flowgraph Modules debug information.
+0=Disabled1=Modules only2=Modules + Module Instances
+</pre></div></div>
+

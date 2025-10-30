@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>p_max_contacts</b><br/>
+<pre>
+Maximum contact number, after which contact reduction mode is activated
+</pre></div></div>
+

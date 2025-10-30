@@ -1,0 +1,8 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_PostProcessEffects</b><br/>
+<pre>
+Enables post processing special effects.
+Usage: r_PostProcessEffects [0/1/2]
+Default is 1 (enabled). 2 enables and displays active effects
+</pre></div></div>
+

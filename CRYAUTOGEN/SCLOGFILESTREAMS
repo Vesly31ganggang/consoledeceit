@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sc_LogFileStreams</b><br/>
+<pre>
+CrySchematyc - Set which streams should be sent to log file
+</pre></div></div>
+

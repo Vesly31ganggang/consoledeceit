@@ -1,0 +1,8 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>i_kinectDebug</b><br/>
+<pre>
+1 = Draws skeleton on screen 
+2 = Draws colour + depth buffers on screen 
+3 = Draws both skeleton and buffers
+</pre></div></div>
+

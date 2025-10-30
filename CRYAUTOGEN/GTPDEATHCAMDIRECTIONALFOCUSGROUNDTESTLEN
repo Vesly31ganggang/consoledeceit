@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>g_tpdeathcam_directionalFocusGroundTestLen</b><br/>
+<pre>
+Alternative method to find ground for focus pos, using directional test from the direction of the camera. This is the length of that test. Needs to be small, to avoid penetrating walls
+</pre></div></div>
+

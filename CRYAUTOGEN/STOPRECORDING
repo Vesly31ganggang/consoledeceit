@@ -1,0 +1,8 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>stoprecording</b><br/>
+<pre>
+Stops recording of a time demo.
+Usage: stoprecording
+File 'demoname.?' will be saved.
+</pre></div></div>
+

@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>g_terrorSwipeOnDownedGain</b><br/>
+<pre>
+The base gain (multiplied by terror level) in terror strength when a downed innocent is swiped by a terror.
+</pre></div></div>
+

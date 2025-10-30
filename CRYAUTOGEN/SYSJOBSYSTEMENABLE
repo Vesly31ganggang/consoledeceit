@@ -1,0 +1,9 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_job_system_enable</b><br/>
+<pre>
+Enable the JobSystem.
+Usage: sys_job_system_enable 0/1
+0: The Jobsystem is disabled, each job is executed in its invoking thread.
+1: The JobSystem is enabled, each job is invoked in one of the worker threads.
+</pre></div></div>
+

@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>udr_debugDrawDuration</b><br/>
+<pre>
+Overwrites the duration of all primitives drawn by the Debug Renderer with the provided value. Default value is 0.0f which does nothing. If set, the value of this Cvar overwrites 'udr_debugDrawMinimumDuration' and 'udr_debugDrawMaximumDuration'.
+</pre></div></div>
+

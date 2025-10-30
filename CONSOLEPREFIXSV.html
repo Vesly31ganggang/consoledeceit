@@ -1,0 +1,330 @@
+<h1>Console Commands and Variables with Prefix SV_</h1>
+<blockquote></blockquote><br>
+<br>
+<b>Possible Flags:</b> READONLY, DEPRECATED, DUMPTODISK, REQUIRE_LEVEL_RELOAD, REQUIRE_APP_RESTART, RESTRICTEDMODE<br>
+<h3>Alphabetically Sorted</h3><ul>
+<li><a href="#AnchorSVAISYSTEM">sv_AISystem</a></li>
+<li><a href="#AnchorSVAITEAMNAME">sv_aiTeamName</a></li>
+<li><a href="#AnchorSVAUTOCONFIGURL">sv_autoconfigurl</a></li>
+<li><a href="#AnchorSVBANDWIDTH">sv_bandwidth</a></li>
+<li><a href="#AnchorSVBIND">sv_bind</a></li>
+<li><a href="#AnchorSVDEDICATEDCPUPERCENT">sv_DedicatedCPUPercent</a></li>
+<li><a href="#AnchorSVDEDICATEDCPUVARIANCE">sv_DedicatedCPUVariance</a></li>
+<li><a href="#AnchorSVDEDICATEDMAXRATE">sv_DedicatedMaxRate</a></li>
+<li><a href="#AnchorSVDUMPSTATS">sv_dumpstats</a></li>
+<li><a href="#AnchorSVDUMPSTATSPERIOD">sv_dumpstatsperiod</a></li>
+<li><a href="#AnchorSVGAMERULES">sv_gamerules</a></li>
+<li><a href="#AnchorSVGAMERULESDEFAULT">sv_gamerulesdefault</a></li>
+<li><a href="#AnchorSVINPUTTIMEOUT">sv_input_timeout</a></li>
+<li><a href="#AnchorSVLANONLY">sv_lanonly</a></li>
+<li><a href="#AnchorSVLEVELROTATION">sv_levelrotation</a></li>
+<li><a href="#AnchorSVLOADALLLAYERSFORRESLIST">sv_LoadAllLayersForResList</a></li>
+<li><a href="#AnchorSVMAP">sv_map</a></li>
+<li><a href="#AnchorSVMAXPLAYERS">sv_maxplayers</a></li>
+<li><a href="#AnchorSVMAXSPECTATORS">sv_maxspectators</a></li>
+<li><a href="#AnchorSVNETLIMBOTIMEOUT">sv_netLimboTimeout</a></li>
+<li><a href="#AnchorSVPACIFIST">sv_pacifist</a></li>
+<li><a href="#AnchorSVPACKETRATE">sv_packetRate</a></li>
+<li><a href="#AnchorSVPASSWORD">sv_password</a></li>
+<li><a href="#AnchorSVPORT">sv_port</a></li>
+<li><a href="#AnchorSVREQUIREINPUTDEVICE">sv_requireinputdevice</a></li>
+<li><a href="#AnchorSVRESTART">sv_restart</a></li>
+<li><a href="#AnchorSVSENDCONSOLECOMMAND">sv_sendConsoleCommand</a></li>
+<li><a href="#AnchorSVSERVERNAME">sv_servername</a></li>
+<li><a href="#AnchorSVTIMEOFDAYENABLE">sv_timeofdayenable</a></li>
+<li><a href="#AnchorSVTIMEOFDAYLENGTH">sv_timeofdaylength</a></li>
+<li><a href="#AnchorSVTIMEOFDAYSTART">sv_timeofdaystart</a></li>
+<li><a href="#AnchorSVTIMEOUTDISCONNECT">sv_timeout_disconnect</a></li>
+<li><a href="#AnchorSVVOTINGBANTIME">sv_votingBanTime</a></li>
+<li><a href="#AnchorSVVOTINGCOOLDOWN">sv_votingCooldown</a></li>
+<li><a href="#AnchorSVVOTINGENABLE">sv_votingEnable</a></li>
+<li><a href="#AnchorSVVOTINGMINVOTES">sv_votingMinVotes</a></li>
+<li><a href="#AnchorSVVOTINGRATIO">sv_votingRatio</a></li>
+<li><a href="#AnchorSVVOTINGTIMEOUT">sv_votingTimeout</a></li>
+</ul>
+<h3>Console Variables and Commands</h3><ul>
+<a name="AnchorSVAISYSTEM"></a>
+<h3>sv_AISystem</h3><ul>
+REQUIRE_APP_RESTART<br>
+<blockquote><pre><verbatim><tt>
+Load and use the AI system on the server
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSVAITEAMNAME"></a>
+<h3>sv_aiTeamName</h3><ul>
+<blockquote><pre><verbatim><tt>
+Team name for AIs
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSVAUTOCONFIGURL"></a>
+<h3>sv_autoconfigurl</h3><ul>
+<blockquote><pre><verbatim><tt>
+Automatically download configuration data from a URL
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSVBANDWIDTH"></a>
+<h3>sv_bandwidth</h3><ul>
+<blockquote><pre><verbatim><tt>
+Bit rate on server
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSVBIND"></a>
+<h3>sv_bind</h3><ul>
+REQUIRE_LEVEL_RELOAD<br>
+<blockquote><pre><verbatim><tt>
+Bind the server to a specific IP address
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSVDEDICATEDCPUPERCENT"></a>
+<h3>sv_DedicatedCPUPercent</h3><ul>
+<blockquote><pre><verbatim><tt>
+Sets the target CPU usage when running as a dedicated server, or disable this feature if it's zero.
+Usage: sv_DedicatedCPUPercent [0..100]
+Default is 0 (disabled).
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSVDEDICATEDCPUVARIANCE"></a>
+<h3>sv_DedicatedCPUVariance</h3><ul>
+<blockquote><pre><verbatim><tt>
+Sets how much the CPU can vary from sv_DedicateCPU (up or down) without adjusting the framerate.
+Usage: sv_DedicatedCPUVariance [5..50]
+Default is 10.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSVDEDICATEDMAXRATE"></a>
+<h3>sv_DedicatedMaxRate</h3><ul>
+<blockquote><pre><verbatim><tt>
+Sets the maximum update rate when running as a dedicated server.
+Usage: sv_DedicatedMaxRate [5..500]
+Default is 30.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSVDUMPSTATS"></a>
+<h3>sv_dumpstats</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enables/disables dumping of level and player statistics, positions, etc. to files
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSVDUMPSTATSPERIOD"></a>
+<h3>sv_dumpstatsperiod</h3><ul>
+<blockquote><pre><verbatim><tt>
+Time period of statistics dumping in milliseconds
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSVGAMERULES"></a>
+<h3>sv_gamerules</h3><ul>
+<blockquote><pre><verbatim><tt>
+The game rules that the server should use
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSVGAMERULESDEFAULT"></a>
+<h3>sv_gamerulesdefault</h3><ul>
+<blockquote><pre><verbatim><tt>
+The game rules that the server default to when disconnecting
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSVINPUTTIMEOUT"></a>
+<h3>sv_input_timeout</h3><ul>
+<blockquote><pre><verbatim><tt>
+Experimental timeout in ms to stop interpolating client inputs since last update.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSVLANONLY"></a>
+<h3>sv_lanonly</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+Set for LAN games
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSVLEVELROTATION"></a>
+<h3>sv_levelrotation</h3><ul>
+<blockquote><pre><verbatim><tt>
+Sequence of levels to load after each game ends
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSVLOADALLLAYERSFORRESLIST"></a>
+<h3>sv_LoadAllLayersForResList</h3><ul>
+<blockquote><pre><verbatim><tt>
+Bypasses game object layer filtering to load all layers of objects for a multiplayer level
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSVMAP"></a>
+<h3>sv_map</h3><ul>
+<blockquote><pre><verbatim><tt>
+The map the server should load
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSVMAXPLAYERS"></a>
+<h3>sv_maxplayers</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+Maximum number of players allowed to join server.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSVMAXSPECTATORS"></a>
+<h3>sv_maxspectators</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+Maximum number of players allowed to be spectators during the game.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSVNETLIMBOTIMEOUT"></a>
+<h3>sv_netLimboTimeout</h3><ul>
+<blockquote><pre><verbatim><tt>
+Time to wait before considering a channel stalled
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSVPACIFIST"></a>
+<h3>sv_pacifist</h3><ul>
+<blockquote><pre><verbatim><tt>
+Pacifist mode (only works on dedicated server)
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSVPACKETRATE"></a>
+<h3>sv_packetRate</h3><ul>
+<blockquote><pre><verbatim><tt>
+Packet rate on server
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSVPASSWORD"></a>
+<h3>sv_password</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+Server password
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSVPORT"></a>
+<h3>sv_port</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+Server address
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSVREQUIREINPUTDEVICE"></a>
+<h3>sv_requireinputdevice</h3><ul>
+DUMPTODISK, REQUIRE_LEVEL_RELOAD<br>
+<blockquote><pre><verbatim><tt>
+Which input devices to require at connection (dontcare, none, gamepad, keyboard)
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSVRESTART"></a>
+<h3>sv_restart</h3><ul>
+<blockquote><pre><verbatim><tt>
+Restarts the round.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSVSENDCONSOLECOMMAND"></a>
+<h3>sv_sendConsoleCommand</h3><ul>
+<blockquote><pre><verbatim><tt>
+Makes all other connected machines execute a console command.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSVSERVERNAME"></a>
+<h3>sv_servername</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+Server name will be displayed in server list. If empty, machine name will be used.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSVTIMEOFDAYENABLE"></a>
+<h3>sv_timeofdayenable</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+Enables time of day simulation.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSVTIMEOFDAYLENGTH"></a>
+<h3>sv_timeofdaylength</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+Sets time of day changing speed.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSVTIMEOFDAYSTART"></a>
+<h3>sv_timeofdaystart</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+Sets time of day start time.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSVTIMEOUTDISCONNECT"></a>
+<h3>sv_timeout_disconnect</h3><ul>
+<blockquote><pre><verbatim><tt>
+Timeout for fully disconnecting timeout connections
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSVVOTINGBANTIME"></a>
+<h3>sv_votingBanTime</h3><ul>
+<blockquote><pre><verbatim><tt>
+The duration of the kickban in minutes.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSVVOTINGCOOLDOWN"></a>
+<h3>sv_votingCooldown</h3><ul>
+<blockquote><pre><verbatim><tt>
+Voting cooldown
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSVVOTINGENABLE"></a>
+<h3>sv_votingEnable</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enable voting system. Vote kicking is for dedicated servers only
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSVVOTINGMINVOTES"></a>
+<h3>sv_votingMinVotes</h3><ul>
+<blockquote><pre><verbatim><tt>
+The minimum number of votes required, on top of sv_votingRatio. Set to 0 to not use
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSVVOTINGRATIO"></a>
+<h3>sv_votingRatio</h3><ul>
+<blockquote><pre><verbatim><tt>
+Part of player's votes needed for successful vote.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSVVOTINGTIMEOUT"></a>
+<h3>sv_votingTimeout</h3><ul>
+<blockquote><pre><verbatim><tt>
+Voting timeout
+</tt></verbatim></pre></blockquote>
+</ul>
+</ul>
+<br>

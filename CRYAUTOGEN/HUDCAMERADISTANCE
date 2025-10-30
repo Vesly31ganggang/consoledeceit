@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>hud_cameraDistance</b><br/>
+<pre>
+used when hud_cameraOverride is enabled - the higher this value the further the HUD is pushed away
+</pre></div></div>
+

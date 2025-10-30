@@ -1,0 +1,9 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_HDRRangeAdaptMaxRange</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Set HDR range adaptation max adaptation (improve precision - minimize banding) 
+Usage: r_HDRRangeAdaptMaxRange [Value]
+Default is 4.0f
+</pre></div></div>
+

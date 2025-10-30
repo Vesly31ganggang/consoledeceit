@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>g_telemetry_mp_upload_delay</b><br/>
+<pre>
+How long to wait in seconds before uploading the statslog after the game ends in multiplayer
+</pre></div></div>
+

@@ -1,0 +1,7 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>p_max_LCPCG_microiters</b><br/>
+<pre>
+Limits the total number of per-contact iterations during one LCP CG iteration
+(number of microiters = number of subiters * number of contacts)
+</pre></div></div>
+

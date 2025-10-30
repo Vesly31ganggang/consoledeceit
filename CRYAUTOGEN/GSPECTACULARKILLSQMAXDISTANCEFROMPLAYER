@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>g_spectacularKill.sqMaxDistanceFromPlayer</b><br/>
+<pre>
+Square of the maximum distance in meters allowed between the target of the spectacular kill and the player. If set to a negative number is ignored
+</pre></div></div>
+

@@ -1,0 +1,784 @@
+h1. Console Commands and Variables with Prefix P_
+
+
+| *Possible Flags:* | READONLY, DEPRECATED, DUMPTODISK, REQUIRE_LEVEL_RELOAD, REQUIRE_APP_RESTART, RESTRICTEDMODE |
+
+h3. Alphabetically Sorted
+* [p_accuracy_LCPCG|#AnchorPACCURACYLCPCG]
+* [p_accuracy_LCPCG_no_improvement|#AnchorPACCURACYLCPCGNOIMPROVEMENT]
+* [p_accuracy_MC|#AnchorPACCURACYMC]
+* [p_approx_caps_len|#AnchorPAPPROXCAPSLEN]
+* [p_break_on_awake_ent_id|#AnchorPBREAKONAWAKEENTID]
+* [p_break_on_validation|#AnchorPBREAKONVALIDATION]
+* [p_check_out_of_bounds|#AnchorPCHECKOUTOFBOUNDS]
+* [p_collclassdebug|#AnchorPCOLLCLASSDEBUG]
+* [p_collision_mode|#AnchorPCOLLISIONMODE]
+* [p_cull_distance|#AnchorPCULLDISTANCE]
+* [p_damping_group_size|#AnchorPDAMPINGGROUPSIZE]
+* [p_debug_explosions|#AnchorPDEBUGEXPLOSIONS]
+* [p_debug_joints|#AnchorPDEBUGJOINTS]
+* [p_do_step|#AnchorPDOSTEP]
+* [p_draw_helpers|#AnchorPDRAWHELPERS]
+* [p_draw_helpers_num|#AnchorPDRAWHELPERSNUM]
+* [p_draw_helpers_opacity|#AnchorPDRAWHELPERSOPACITY]
+* [p_enforce_contacts|#AnchorPENFORCECONTACTS]
+* [p_ent_grid_use_obb|#AnchorPENTGRIDUSEOBB]
+* [p_fixed_timestep|#AnchorPFIXEDTIMESTEP]
+* [p_fly_mode|#AnchorPFLYMODE]
+* [p_force_sync|#AnchorPFORCESYNC]
+* [p_GEB_max_cells|#AnchorPGEBMAXCELLS]
+* [p_gravity_z|#AnchorPGRAVITYZ]
+* [p_group_damping|#AnchorPGROUPDAMPING]
+* [p_joint_damage_accum|#AnchorPJOINTDAMAGEACCUM]
+* [p_joint_damage_accum_threshold|#AnchorPJOINTDAMAGEACCUMTHRESHOLD]
+* [p_joint_gravity_step|#AnchorPJOINTGRAVITYSTEP]
+* [p_jump_to_profile_ent|#AnchorPJUMPTOPROFILEENT]
+* [p_lattice_max_iters|#AnchorPLATTICEMAXITERS]
+* [p_limit_simple_solver_energy|#AnchorPLIMITSIMPLESOLVERENERGY]
+* [p_list_active_objects|#AnchorPLISTACTIVEOBJECTS]
+* [p_log_lattice_tension|#AnchorPLOGLATTICETENSION]
+* [p_mass_decay|#AnchorPMASSDECAY]
+* [p_mass_decay_heavy_threshold|#AnchorPMASSDECAYHEAVYTHRESHOLD]
+* [p_mass_decay_max_level|#AnchorPMASSDECAYMAXLEVEL]
+* [p_mass_decay_min_level|#AnchorPMASSDECAYMINLEVEL]
+* [p_mass_decay_prepasses|#AnchorPMASSDECAYPREPASSES]
+* [p_max_approx_caps|#AnchorPMAXAPPROXCAPS]
+* [p_max_bone_velocity|#AnchorPMAXBONEVELOCITY]
+* [p_max_contact_gap|#AnchorPMAXCONTACTGAP]
+* [p_max_contact_gap_player|#AnchorPMAXCONTACTGAPPLAYER]
+* [p_max_contact_gap_simple|#AnchorPMAXCONTACTGAPSIMPLE]
+* [p_max_contacts|#AnchorPMAXCONTACTS]
+* [p_max_debris_mass|#AnchorPMAXDEBRISMASS]
+* [p_max_entity_cells|#AnchorPMAXENTITYCELLS]
+* [p_max_LCPCG_contacts|#AnchorPMAXLCPCGCONTACTS]
+* [p_max_LCPCG_fruitless_iters|#AnchorPMAXLCPCGFRUITLESSITERS]
+* [p_max_LCPCG_iters|#AnchorPMAXLCPCGITERS]
+* [p_max_LCPCG_microiters|#AnchorPMAXLCPCGMICROITERS]
+* [p_max_LCPCG_microiters_final|#AnchorPMAXLCPCGMICROITERSFINAL]
+* [p_max_LCPCG_subiters|#AnchorPMAXLCPCGSUBITERS]
+* [p_max_LCPCG_subiters_final|#AnchorPMAXLCPCGSUBITERSFINAL]
+* [p_max_MC_iters|#AnchorPMAXMCITERS]
+* [p_max_MC_mass_ratio|#AnchorPMAXMCMASSRATIO]
+* [p_max_MC_vel|#AnchorPMAXMCVEL]
+* [p_max_object_splashes|#AnchorPMAXOBJECTSPLASHES]
+* [p_max_plane_contacts|#AnchorPMAXPLANECONTACTS]
+* [p_max_plane_contacts_distress|#AnchorPMAXPLANECONTACTSDISTRESS]
+* [p_max_player_velocity|#AnchorPMAXPLAYERVELOCITY]
+* [p_max_substeps|#AnchorPMAXSUBSTEPS]
+* [p_max_substeps_large_group|#AnchorPMAXSUBSTEPSLARGEGROUP]
+* [p_max_unproj_vel|#AnchorPMAXUNPROJVEL]
+* [p_max_velocity|#AnchorPMAXVELOCITY]
+* [p_max_world_step|#AnchorPMAXWORLDSTEP]
+* [p_meridian_distance|#AnchorPMERIDIANDISTANCE]
+* [p_min_LCPCG_improvement|#AnchorPMINLCPCGIMPROVEMENT]
+* [p_min_MC_iters|#AnchorPMINMCITERS]
+* [p_min_separation_speed|#AnchorPMINSEPARATIONSPEED]
+* [p_net_debugDraw|#AnchorPNETDEBUGDRAW]
+* [p_net_extrapmax|#AnchorPNETEXTRAPMAX]
+* [p_net_interp|#AnchorPNETINTERP]
+* [p_net_sequencefrequency|#AnchorPNETSEQUENCEFREQUENCY]
+* [p_num_bodies_large_group|#AnchorPNUMBODIESLARGEGROUP]
+* [p_num_startup_overload_checks|#AnchorPNUMSTARTUPOVERLOADCHECKS]
+* [p_num_threads|#AnchorPNUMTHREADS]
+* [p_penalty_scale|#AnchorPPENALTYSCALE]
+* [p_physics_library|#AnchorPPHYSICSLIBRARY]
+* [p_players_can_break|#AnchorPPLAYERSCANBREAK]
+* [p_profile|#AnchorPPROFILE]
+* [p_profile_entities|#AnchorPPROFILEENTITIES]
+* [p_profile_functions|#AnchorPPROFILEFUNCTIONS]
+* [p_prohibit_unprojection|#AnchorPPROHIBITUNPROJECTION]
+* [p_proxy_highlight_range|#AnchorPPROXYHIGHLIGHTRANGE]
+* [p_proxy_highlight_threshold|#AnchorPPROXYHIGHLIGHTTHRESHOLD]
+* [p_ray_fadeout|#AnchorPRAYFADEOUT]
+* [p_ray_peak_time|#AnchorPRAYPEAKTIME]
+* [p_rope_collider_size_limit|#AnchorPROPECOLLIDERSIZELIMIT]
+* [p_single_step_mode|#AnchorPSINGLESTEPMODE]
+* [p_skip_redundant_colldet|#AnchorPSKIPREDUNDANTCOLLDET]
+* [p_splash_dist0|#AnchorPSPLASHDIST0]
+* [p_splash_dist1|#AnchorPSPLASHDIST1]
+* [p_splash_force0|#AnchorPSPLASHFORCE0]
+* [p_splash_force1|#AnchorPSPLASHFORCE1]
+* [p_splash_vel0|#AnchorPSPLASHVEL0]
+* [p_splash_vel1|#AnchorPSPLASHVEL1]
+* [p_tick_breakable|#AnchorPTICKBREAKABLE]
+* [p_time_granularity|#AnchorPTIMEGRANULARITY]
+* [p_unproj_vel_scale|#AnchorPUNPROJVELSCALE]
+* [p_use_distance_contacts|#AnchorPUSEDISTANCECONTACTS]
+* [p_use_unproj_vel|#AnchorPUSEUNPROJVEL]
+* [p_wireframe_distance|#AnchorPWIREFRAMEDISTANCE]
+
+h3. Console Variables and Commands
+{anchor:AnchorPACCURACYLCPCG}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>p_accuracy_LCPCG</b><br/>
+<pre>
+Desired accuracy of LCP CG solver (velocity-related, m/s)
+</pre></div></div>
+
+{anchor:AnchorPACCURACYLCPCGNOIMPROVEMENT}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>p_accuracy_LCPCG_no_improvement</b><br/>
+<pre>
+Required LCP CG accuracy that allows to stop if there was no improvement after p_max_LCPCG_fruitless_iters
+</pre></div></div>
+
+{anchor:AnchorPACCURACYMC}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>p_accuracy_MC</b><br/>
+<pre>
+Desired accuracy of microcontact solver (velocity-related, m/s)
+</pre></div></div>
+
+{anchor:AnchorPAPPROXCAPSLEN}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>p_approx_caps_len</b><br/>
+<pre>
+Breakable trees are approximated with capsules of this length (0 disables approximation)
+</pre></div></div>
+
+{anchor:AnchorPBREAKONAWAKEENTID}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>p_break_on_awake_ent_id</b><br/>
+<pre>
+Sets the id of the entity that will trigger debug break if awoken
+</pre></div></div>
+
+{anchor:AnchorPBREAKONVALIDATION}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>p_break_on_validation</b><br/>
+<pre>
+Toggles break on validation error.
+Usage: p_break_on_validation [0/1]
+Default is 0 (off). Issues CryDebugBreak() call in case of
+a physics parameter validation error.
+</pre></div></div>
+
+{anchor:AnchorPCHECKOUTOFBOUNDS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>p_check_out_of_bounds</b><br/>
+<pre>
+Check for physics entities outside world (terrain) grid:
+1 - Enable raycasts; 2 - Enable proximity checks; 3 - Both
+</pre></div></div>
+
+{anchor:AnchorPCOLLCLASSDEBUG}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>p_collclassdebug</b><br/>
+<pre>
+Show debug info about CollisionClass data for physics objects.
+</pre></div></div>
+
+{anchor:AnchorPCOLLISIONMODE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>p_collision_mode</b><br/>
+<pre>
+This variable is obsolete.
+</pre></div></div>
+
+{anchor:AnchorPCULLDISTANCE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>p_cull_distance</b><br/>
+<pre>
+Culling distance for physics helpers rendering
+</pre></div></div>
+
+{anchor:AnchorPDAMPINGGROUPSIZE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>p_damping_group_size</b><br/>
+<pre>
+Sets contacting objects group size
+before group damping is used.Usage: p_damping_group_size 3
+Used for internal tweaking only.
+</pre></div></div>
+
+{anchor:AnchorPDEBUGEXPLOSIONS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>p_debug_explosions</b><br/>
+<pre>
+Turns on explosions debug mode
+</pre></div></div>
+
+{anchor:AnchorPDEBUGJOINTS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>p_debug_joints</b><br/>
+<pre>
+If set, breakable objects will log tensions at the weakest spots
+</pre></div></div>
+
+{anchor:AnchorPDOSTEP}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>p_do_step</b><br/>
+<pre>
+Steps physics system forward when in single step mode.
+Usage: p_do_step 1
+Default is 0 (off). Each 'p_do_step 1' instruction allows
+the physics system to advance a single step.
+</pre></div></div>
+
+{anchor:AnchorPDRAWHELPERS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>p_draw_helpers</b><br/>
+<pre>
+Same as p_draw_helpers_num, but encoded in letters
+Usage [Entity_Types]_[Helper_Types] - [t|s|r|R|l|i|g|a|y|e]_[g|c|b|l|t(#)]
+Entity Types:
+t - show terrain
+s - show static entities
+r - show sleeping rigid bodies
+R - show active rigid bodies
+l - show living entities
+i - show independent entities
+g - show triggers
+a - show areas
+y - show rays in RayWorldIntersection
+e - show explosion occlusion maps
+Helper Types
+g - show geometry
+c - show contact points
+b - show bounding boxes
+l - show tetrahedra lattices for breakable objects
+j - show structural joints (will force translucency on the main geometry)
+t(#) - show bounding volume trees up to the level #
+f(#) - only show geometries with this bit flag set (multiple f's stack)
+Example: p_draw_helpers larRis_g - show geometry for static, sleeping, active, independent entities and areas
+</pre></div></div>
+
+{anchor:AnchorPDRAWHELPERSNUM}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>p_draw_helpers_num</b><br/>
+<pre>
+Toggles display of various physical helpers. The value is a bitmask:
+bit 0  - show contact points
+bit 1  - show physical geometry
+bit 8  - show helpers for static objects
+bit 9  - show helpers for sleeping physicalized objects (rigid bodies, ragdolls)
+bit 10 - show helpers for active physicalized objects
+bit 11 - show helpers for players
+bit 12 - show helpers for independent entities (alive physical skeletons,particles,ropes)
+bits 16-31 - level of bounding volume trees to display (if 0, it just shows geometry)
+Examples: show static objects - 258, show active rigid bodies - 1026, show players - 2050
+</pre></div></div>
+
+{anchor:AnchorPDRAWHELPERSOPACITY}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>p_draw_helpers_opacity</b><br/>
+<pre>
+Opacity of physical helpers (see p_draw_helpers).
+Usage: p_draw_helpers_opacity [0..1]
+0.0 indicates full transparency, 1.0 full opacity (default) - e.g., 0.5 indicates half transparency.
+</pre></div></div>
+
+{anchor:AnchorPENFORCECONTACTS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>p_enforce_contacts</b><br/>
+<pre>
+This variable is obsolete.
+</pre></div></div>
+
+{anchor:AnchorPENTGRIDUSEOBB}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>p_ent_grid_use_obb</b><br/>
+<pre>
+Whether to use OBBs rather than AABBs for the entity grid setup for brushes
+</pre></div></div>
+
+{anchor:AnchorPFIXEDTIMESTEP}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>p_fixed_timestep</b><br/>
+<pre>
+Toggles fixed time step mode.Usage: p_fixed_timestep [0/1]
+Forces fixed time step when set to 1. When set to 0, the
+time step is variable, based on the frame rate.
+</pre></div></div>
+
+{anchor:AnchorPFLYMODE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>p_fly_mode</b><br/>
+<pre>
+Toggles fly mode.
+Usage: p_fly_mode [0/1]
+</pre></div></div>
+
+{anchor:AnchorPFORCESYNC}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>p_force_sync</b><br/>
+<pre>
+Forces main thread to wait on physics if not completed in time
+</pre></div></div>
+
+{anchor:AnchorPGEBMAXCELLS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>p_GEB_max_cells</b><br/>
+<pre>
+Specifies the cell number threshold after which GetEntitiesInBox issues a warning
+</pre></div></div>
+
+{anchor:AnchorPGRAVITYZ}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>p_gravity_z</b><br/>
+{warning}TODO{warning}
+</div></div>
+
+{anchor:AnchorPGROUPDAMPING}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>p_group_damping</b><br/>
+<pre>
+Toggles damping for object groups.
+Usage: p_group_damping [0/1]
+Default is 1 (on). Used for internal tweaking only.
+</pre></div></div>
+
+{anchor:AnchorPJOINTDAMAGEACCUM}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>p_joint_damage_accum</b><br/>
+<pre>
+Default fraction of damage (tension) accumulated on a breakable joint
+</pre></div></div>
+
+{anchor:AnchorPJOINTDAMAGEACCUMTHRESHOLD}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>p_joint_damage_accum_threshold</b><br/>
+<pre>
+Default damage threshold (0..1) for p_joint_damage_accum
+</pre></div></div>
+
+{anchor:AnchorPJOINTGRAVITYSTEP}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>p_joint_gravity_step</b><br/>
+<pre>
+Time step used for gravity in breakable joints (larger = stronger gravity effects)
+</pre></div></div>
+
+{anchor:AnchorPJUMPTOPROFILEENT}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>p_jump_to_profile_ent</b><br/>
+<pre>
+Move the local player next to the corresponding entity in the p_profile_entities list
+</pre></div></div>
+
+{anchor:AnchorPLATTICEMAXITERS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>p_lattice_max_iters</b><br/>
+<pre>
+Limits the number of iterations of lattice tension solver
+</pre></div></div>
+
+{anchor:AnchorPLIMITSIMPLESOLVERENERGY}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>p_limit_simple_solver_energy</b><br/>
+<pre>
+Specifies whether the energy added by the simple solver is limited (0 or 1)
+</pre></div></div>
+
+{anchor:AnchorPLISTACTIVEOBJECTS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>p_list_active_objects</b><br/>
+<pre>
+1 - list normal objects, 2 - list independent objects, 3 - both
+</pre></div></div>
+
+{anchor:AnchorPLOGLATTICETENSION}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>p_log_lattice_tension</b><br/>
+<pre>
+If set, breakable objects will log tensions at the weakest spots
+</pre></div></div>
+
+{anchor:AnchorPMASSDECAY}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>p_mass_decay</b><br/>
+<pre>
+Per depth level mass decay in rigidbody solver (improves tall stack stability). <0 - stabilizing decay, 1 = no decay, >1 - negative decay (mass increase)
+</pre></div></div>
+
+{anchor:AnchorPMASSDECAYHEAVYTHRESHOLD}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>p_mass_decay_heavy_threshold</b><br/>
+<pre>
+Mass difference for assigning objects 0 depth level for mass decay purposes
+</pre></div></div>
+
+{anchor:AnchorPMASSDECAYMAXLEVEL}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>p_mass_decay_max_level</b><br/>
+<pre>
+Maximum group 'depth', after which mass decay is no longer applied
+</pre></div></div>
+
+{anchor:AnchorPMASSDECAYMINLEVEL}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>p_mass_decay_min_level</b><br/>
+<pre>
+Minimum required group 'depth' to trigger mass decay
+</pre></div></div>
+
+{anchor:AnchorPMASSDECAYPREPASSES}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>p_mass_decay_prepasses</b><br/>
+<pre>
+Number of solver passes over all contacts before mass decay is considered
+</pre></div></div>
+
+{anchor:AnchorPMAXAPPROXCAPS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>p_max_approx_caps</b><br/>
+<pre>
+Maximum number of capsule approximation levels for breakable trees
+</pre></div></div>
+
+{anchor:AnchorPMAXBONEVELOCITY}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>p_max_bone_velocity</b><br/>
+<pre>
+Clamps character bone velocities estimated from animations
+</pre></div></div>
+
+{anchor:AnchorPMAXCONTACTGAP}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>p_max_contact_gap</b><br/>
+<pre>
+Sets the gap, enforced whenever possible, between
+contacting physical objects.Usage: p_max_contact_gap 0.01
+This variable is used for internal tweaking only.
+</pre></div></div>
+
+{anchor:AnchorPMAXCONTACTGAPPLAYER}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>p_max_contact_gap_player</b><br/>
+<pre>
+Sets the safe contact gap for player collisions with
+the physical environment.Usage: p_max_contact_gap_player 0.01
+This variable is used for internal tweaking only.
+</pre></div></div>
+
+{anchor:AnchorPMAXCONTACTGAPSIMPLE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>p_max_contact_gap_simple</b><br/>
+<pre>
+Specifies the maximum contact gap for objects that use the simple solver
+</pre></div></div>
+
+{anchor:AnchorPMAXCONTACTS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>p_max_contacts</b><br/>
+<pre>
+Maximum contact number, after which contact reduction mode is activated
+</pre></div></div>
+
+{anchor:AnchorPMAXDEBRISMASS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>p_max_debris_mass</b><br/>
+<pre>
+Broken pieces with mass<=this limit use debris collision settings
+</pre></div></div>
+
+{anchor:AnchorPMAXENTITYCELLS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>p_max_entity_cells</b><br/>
+<pre>
+Limits the number of entity grid cells an entity can occupy
+</pre></div></div>
+
+{anchor:AnchorPMAXLCPCGCONTACTS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>p_max_LCPCG_contacts</b><br/>
+<pre>
+Maximum number of contacts that LCPCG solver is allowed to handle
+</pre></div></div>
+
+{anchor:AnchorPMAXLCPCGFRUITLESSITERS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>p_max_LCPCG_fruitless_iters</b><br/>
+<pre>
+Maximum number of LCP CG iterations w/o improvement (defined by p_min_LCPCGimprovement)
+</pre></div></div>
+
+{anchor:AnchorPMAXLCPCGITERS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>p_max_LCPCG_iters</b><br/>
+<pre>
+Maximum number of LCP CG iterations
+</pre></div></div>
+
+{anchor:AnchorPMAXLCPCGMICROITERS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>p_max_LCPCG_microiters</b><br/>
+<pre>
+Limits the total number of per-contact iterations during one LCP CG iteration
+(number of microiters = number of subiters * number of contacts)
+</pre></div></div>
+
+{anchor:AnchorPMAXLCPCGMICROITERSFINAL}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>p_max_LCPCG_microiters_final</b><br/>
+<pre>
+Same as p_max_LCPCG_microiters, but for the final LCP CG iteration
+</pre></div></div>
+
+{anchor:AnchorPMAXLCPCGSUBITERS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>p_max_LCPCG_subiters</b><br/>
+<pre>
+Limits the number of LCP CG solver inner iterations (should be of the order of the number of contacts)
+</pre></div></div>
+
+{anchor:AnchorPMAXLCPCGSUBITERSFINAL}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>p_max_LCPCG_subiters_final</b><br/>
+<pre>
+Limits the number of LCP CG solver inner iterations during the final iteration (should be of the order of the number of contacts)
+</pre></div></div>
+
+{anchor:AnchorPMAXMCITERS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>p_max_MC_iters</b><br/>
+<pre>
+Specifies the maximum number of microcontact solver iterations *per contact*
+</pre></div></div>
+
+{anchor:AnchorPMAXMCMASSRATIO}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>p_max_MC_mass_ratio</b><br/>
+<pre>
+Maximum mass ratio between objects in an island that MC solver is considered safe to handle
+</pre></div></div>
+
+{anchor:AnchorPMAXMCVEL}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>p_max_MC_vel</b><br/>
+<pre>
+Maximum object velocity in an island that MC solver is considered safe to handle
+</pre></div></div>
+
+{anchor:AnchorPMAXOBJECTSPLASHES}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>p_max_object_splashes</b><br/>
+<pre>
+Specifies how many splash events one entity is allowed to generate
+</pre></div></div>
+
+{anchor:AnchorPMAXPLANECONTACTS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>p_max_plane_contacts</b><br/>
+<pre>
+Maximum number of contacts lying in one plane between two rigid bodies
+(the system tries to remove the least important contacts to get to this value)
+</pre></div></div>
+
+{anchor:AnchorPMAXPLANECONTACTSDISTRESS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>p_max_plane_contacts_distress</b><br/>
+<pre>
+Same as p_max_plane_contacts, but is effective if total number of contacts is above p_max_contacts
+</pre></div></div>
+
+{anchor:AnchorPMAXPLAYERVELOCITY}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>p_max_player_velocity</b><br/>
+<pre>
+Clamps players' velocities to this value
+</pre></div></div>
+
+{anchor:AnchorPMAXSUBSTEPS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>p_max_substeps</b><br/>
+<pre>
+Limits the number of substeps allowed in variable time step mode.
+Usage: p_max_substeps 5
+Objects that are not allowed to perform time steps
+beyond some value make several substeps.
+</pre></div></div>
+
+{anchor:AnchorPMAXSUBSTEPSLARGEGROUP}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>p_max_substeps_large_group</b><br/>
+<pre>
+Limits the number of substeps large groups of objects can make
+</pre></div></div>
+
+{anchor:AnchorPMAXUNPROJVEL}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>p_max_unproj_vel</b><br/>
+<pre>
+Limits the maximum unprojection velocity request
+</pre></div></div>
+
+{anchor:AnchorPMAXVELOCITY}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>p_max_velocity</b><br/>
+<pre>
+Clamps physicalized objects' velocities to this value
+</pre></div></div>
+
+{anchor:AnchorPMAXWORLDSTEP}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>p_max_world_step</b><br/>
+<pre>
+Specifies the maximum step physical world can make (larger steps will be truncated)
+</pre></div></div>
+
+{anchor:AnchorPMERIDIANDISTANCE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>p_meridian_distance</b><br/>
+<pre>
+Maximum distance at which meridians/parallels are drawn on physics helpers for primitives with round parts
+</pre></div></div>
+
+{anchor:AnchorPMINLCPCGIMPROVEMENT}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>p_min_LCPCG_improvement</b><br/>
+<pre>
+Defines a required residual squared length improvement, in fractions of 1
+</pre></div></div>
+
+{anchor:AnchorPMINMCITERS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>p_min_MC_iters</b><br/>
+<pre>
+Specifies the minmum number of microcontact solver iterations *per contact set* (this has precedence over p_max_mc_iters)
+</pre></div></div>
+
+{anchor:AnchorPMINSEPARATIONSPEED}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>p_min_separation_speed</b><br/>
+<pre>
+Used a threshold in some places (namely, to determine when a particle
+goes to rest, and a sliding condition in microcontact solver)
+</pre></div></div>
+
+{anchor:AnchorPNETDEBUGDRAW}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>p_net_debugDraw</b><br/>
+<pre>
+Draw some debug graphics to help diagnose issues (requires p_draw_helpers to be switch on to work, e.g. p_draw_helpers rR_b)
+</pre></div></div>
+
+{anchor:AnchorPNETEXTRAPMAX}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>p_net_extrapmax</b><br/>
+<pre>
+The maximum amount of time the client is allowed to extrapolate the position based on last received packet.
+</pre></div></div>
+
+{anchor:AnchorPNETINTERP}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>p_net_interp</b><br/>
+<pre>
+The amount of time which the client will lag behind received packet updates. High values result in smoother movement but introduces additional lag as a trade-off.
+</pre></div></div>
+
+{anchor:AnchorPNETSEQUENCEFREQUENCY}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>p_net_sequencefrequency</b><br/>
+<pre>
+The frequency at which sequence numbers increase per second, higher values add accuracy but go too high and the sequence numbers will wrap round too fast
+</pre></div></div>
+
+{anchor:AnchorPNUMBODIESLARGEGROUP}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>p_num_bodies_large_group</b><br/>
+<pre>
+Group size to be used with p_max_substeps_large_group, in bodies
+</pre></div></div>
+
+{anchor:AnchorPNUMSTARTUPOVERLOADCHECKS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>p_num_startup_overload_checks</b><br/>
+<pre>
+For this many frames after loading a level, check if the physics gets overloaded and freezes non-player physicalized objects that are slow enough
+</pre></div></div>
+
+{anchor:AnchorPNUMTHREADS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>p_num_threads</b><br/>
+<pre>
+The number of internal physics threads
+</pre></div></div>
+
+{anchor:AnchorPPENALTYSCALE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>p_penalty_scale</b><br/>
+<pre>
+Scales the penalty impulse for objects that use the simple solver
+</pre></div></div>
+
+{anchor:AnchorPPHYSICSLIBRARY}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>p_physics_library</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Sets the physics library to be used. Default is 'CryPhysics'Specify in system.cfg like this: p_physics_library = "CryPhysics"
+</pre></div></div>
+
+{anchor:AnchorPPLAYERSCANBREAK}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>p_players_can_break</b><br/>
+<pre>
+Whether living entities are allowed to break static objects with breakable joints
+</pre></div></div>
+
+{anchor:AnchorPPROFILE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>p_profile</b><br/>
+<pre>
+Enables group profiling of physical entities
+</pre></div></div>
+
+{anchor:AnchorPPROFILEENTITIES}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>p_profile_entities</b><br/>
+<pre>
+Enables per-entity time step profiling
+</pre></div></div>
+
+{anchor:AnchorPPROFILEFUNCTIONS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>p_profile_functions</b><br/>
+<pre>
+Enables detailed profiling of physical environment-sampling functions
+</pre></div></div>
+
+{anchor:AnchorPPROHIBITUNPROJECTION}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>p_prohibit_unprojection</b><br/>
+<pre>
+This variable is obsolete.
+</pre></div></div>
+
+{anchor:AnchorPPROXYHIGHLIGHTRANGE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>p_proxy_highlight_range</b><br/>
+<pre>
+Physics proxies with triangle counts >= p_proxy_highlight_threshold+p_proxy_highlight_range will get the maximum highlight
+</pre></div></div>
+
+{anchor:AnchorPPROXYHIGHLIGHTTHRESHOLD}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>p_proxy_highlight_threshold</b><br/>
+<pre>
+Physics proxies with triangle counts large than this will be highlighted
+</pre></div></div>
+
+{anchor:AnchorPRAYFADEOUT}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>p_ray_fadeout</b><br/>
+<pre>
+Fade-out time for ray physics helpers
+</pre></div></div>
+
+{anchor:AnchorPRAYPEAKTIME}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>p_ray_peak_time</b><br/>
+<pre>
+Rays that take longer then this (in ms) will use different color
+</pre></div></div>
+
+{anchor:AnchorPROPECOLLIDERSIZELIMIT}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>p_rope_collider_size_limit</b><br/>
+<pre>
+Disables rope collisions with meshes having more triangles than this (0-skip the check)
+</pre></div></div>
+
+{anchor:AnchorPSINGLESTEPMODE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>p_single_step_mode</b><br/>
+<pre>
+Toggles physics system 'single step' mode.Usage: p_single_step_mode [0/1]
+Default is 0 (off). Set to 1 to switch physics system (except
+players) to single step mode. Each step must be explicitly
+requested with a 'p_do_step' instruction.
+</pre></div></div>
+
+{anchor:AnchorPSKIPREDUNDANTCOLLDET}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>p_skip_redundant_colldet</b><br/>
+<pre>
+Specifies whether to skip furher collision checks between two convex objects using the simple solver
+when they have enough contacts between them
+</pre></div></div>
+
+{anchor:AnchorPSPLASHDIST0}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>p_splash_dist0</b><br/>
+<pre>
+Range start for splash event distance culling
+</pre></div></div>
+
+{anchor:AnchorPSPLASHDIST1}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>p_splash_dist1</b><br/>
+<pre>
+Range end for splash event distance culling
+</pre></div></div>
+
+{anchor:AnchorPSPLASHFORCE0}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>p_splash_force0</b><br/>
+<pre>
+Minimum water hit force to generate splash events at p_splash_dist0
+</pre></div></div>
+
+{anchor:AnchorPSPLASHFORCE1}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>p_splash_force1</b><br/>
+<pre>
+Minimum water hit force to generate splash events at p_splash_dist1
+</pre></div></div>
+
+{anchor:AnchorPSPLASHVEL0}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>p_splash_vel0</b><br/>
+<pre>
+Minimum water hit velocity to generate splash events at p_splash_dist0
+</pre></div></div>
+
+{anchor:AnchorPSPLASHVEL1}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>p_splash_vel1</b><br/>
+<pre>
+Minimum water hit velocity to generate splash events at p_splash_dist1
+</pre></div></div>
+
+{anchor:AnchorPTICKBREAKABLE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>p_tick_breakable</b><br/>
+<pre>
+Sets the breakable objects structure update interval
+</pre></div></div>
+
+{anchor:AnchorPTIMEGRANULARITY}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>p_time_granularity</b><br/>
+<pre>
+Sets physical time step granularity.
+Usage: p_time_granularity [0..0.1]
+Used for internal tweaking only.
+</pre></div></div>
+
+{anchor:AnchorPUNPROJVELSCALE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>p_unproj_vel_scale</b><br/>
+<pre>
+Requested unprojection velocity is set equal to penetration depth multiplied by this number
+</pre></div></div>
+
+{anchor:AnchorPUSEDISTANCECONTACTS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>p_use_distance_contacts</b><br/>
+<pre>
+Allows to use distance-based contacts (is forced off in multiplayer)
+</pre></div></div>
+
+{anchor:AnchorPUSEUNPROJVEL}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>p_use_unproj_vel</b><br/>
+<pre>
+internal solver tweak
+</pre></div></div>
+
+{anchor:AnchorPWIREFRAMEDISTANCE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>p_wireframe_distance</b><br/>
+<pre>
+Maximum distance at which wireframe is drawn on physics helpers
+</pre></div></div>
+

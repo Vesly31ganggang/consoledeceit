@@ -1,0 +1,8 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_SSReflSamples</b><br/>
+<pre>
+Maximum number of samples taken within allowed distance, in addition to 4 always taken samples.
+Usage: r_SSReflSamples [0...inf]
+Default is 4+28, which is about 1 sample every 15m (with default distance of 500m)
+</pre></div></div>
+

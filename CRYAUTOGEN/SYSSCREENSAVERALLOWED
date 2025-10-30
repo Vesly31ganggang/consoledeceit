@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_screensaver_allowed</b><br/>
+<pre>
+Specifies if screen saver is allowed to start up while the game is running.
+</pre></div></div>
+

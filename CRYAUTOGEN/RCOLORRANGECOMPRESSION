@@ -1,0 +1,9 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ColorRangeCompression</b><br/>
+<pre>
+Enables color range compression to account for the limited RGB range of TVs.
+  0: Disabled (full extended range)
+  1: Range 16-235
+
+</pre></div></div>
+

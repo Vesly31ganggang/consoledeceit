@@ -1,0 +1,292 @@
+h1. Console Commands and Variables with Prefix SV_
+
+
+| *Possible Flags:* | READONLY, DEPRECATED, DUMPTODISK, REQUIRE_LEVEL_RELOAD, REQUIRE_APP_RESTART, RESTRICTEDMODE |
+
+h3. Alphabetically Sorted
+* [sv_AISystem|#AnchorSVAISYSTEM]
+* [sv_aiTeamName|#AnchorSVAITEAMNAME]
+* [sv_autoconfigurl|#AnchorSVAUTOCONFIGURL]
+* [sv_bandwidth|#AnchorSVBANDWIDTH]
+* [sv_bind|#AnchorSVBIND]
+* [sv_DedicatedCPUPercent|#AnchorSVDEDICATEDCPUPERCENT]
+* [sv_DedicatedCPUVariance|#AnchorSVDEDICATEDCPUVARIANCE]
+* [sv_DedicatedMaxRate|#AnchorSVDEDICATEDMAXRATE]
+* [sv_dumpstats|#AnchorSVDUMPSTATS]
+* [sv_dumpstatsperiod|#AnchorSVDUMPSTATSPERIOD]
+* [sv_gamerules|#AnchorSVGAMERULES]
+* [sv_gamerulesdefault|#AnchorSVGAMERULESDEFAULT]
+* [sv_input_timeout|#AnchorSVINPUTTIMEOUT]
+* [sv_lanonly|#AnchorSVLANONLY]
+* [sv_levelrotation|#AnchorSVLEVELROTATION]
+* [sv_LoadAllLayersForResList|#AnchorSVLOADALLLAYERSFORRESLIST]
+* [sv_map|#AnchorSVMAP]
+* [sv_maxplayers|#AnchorSVMAXPLAYERS]
+* [sv_maxspectators|#AnchorSVMAXSPECTATORS]
+* [sv_netLimboTimeout|#AnchorSVNETLIMBOTIMEOUT]
+* [sv_pacifist|#AnchorSVPACIFIST]
+* [sv_packetRate|#AnchorSVPACKETRATE]
+* [sv_password|#AnchorSVPASSWORD]
+* [sv_port|#AnchorSVPORT]
+* [sv_requireinputdevice|#AnchorSVREQUIREINPUTDEVICE]
+* [sv_restart|#AnchorSVRESTART]
+* [sv_sendConsoleCommand|#AnchorSVSENDCONSOLECOMMAND]
+* [sv_servername|#AnchorSVSERVERNAME]
+* [sv_timeofdayenable|#AnchorSVTIMEOFDAYENABLE]
+* [sv_timeofdaylength|#AnchorSVTIMEOFDAYLENGTH]
+* [sv_timeofdaystart|#AnchorSVTIMEOFDAYSTART]
+* [sv_timeout_disconnect|#AnchorSVTIMEOUTDISCONNECT]
+* [sv_votingBanTime|#AnchorSVVOTINGBANTIME]
+* [sv_votingCooldown|#AnchorSVVOTINGCOOLDOWN]
+* [sv_votingEnable|#AnchorSVVOTINGENABLE]
+* [sv_votingMinVotes|#AnchorSVVOTINGMINVOTES]
+* [sv_votingRatio|#AnchorSVVOTINGRATIO]
+* [sv_votingTimeout|#AnchorSVVOTINGTIMEOUT]
+
+h3. Console Variables and Commands
+{anchor:AnchorSVAISYSTEM}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sv_AISystem</b><br/>
+<font color="#808080">REQUIRE_APP_RESTART</font></p>
+<pre>
+Load and use the AI system on the server
+</pre></div></div>
+
+{anchor:AnchorSVAITEAMNAME}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sv_aiTeamName</b><br/>
+<pre>
+Team name for AIs
+</pre></div></div>
+
+{anchor:AnchorSVAUTOCONFIGURL}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sv_autoconfigurl</b><br/>
+<pre>
+Automatically download configuration data from a URL
+</pre></div></div>
+
+{anchor:AnchorSVBANDWIDTH}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sv_bandwidth</b><br/>
+<pre>
+Bit rate on server
+</pre></div></div>
+
+{anchor:AnchorSVBIND}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sv_bind</b><br/>
+<font color="#808080">REQUIRE_LEVEL_RELOAD</font></p>
+<pre>
+Bind the server to a specific IP address
+</pre></div></div>
+
+{anchor:AnchorSVDEDICATEDCPUPERCENT}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sv_DedicatedCPUPercent</b><br/>
+<pre>
+Sets the target CPU usage when running as a dedicated server, or disable this feature if it's zero.
+Usage: sv_DedicatedCPUPercent [0..100]
+Default is 0 (disabled).
+</pre></div></div>
+
+{anchor:AnchorSVDEDICATEDCPUVARIANCE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sv_DedicatedCPUVariance</b><br/>
+<pre>
+Sets how much the CPU can vary from sv_DedicateCPU (up or down) without adjusting the framerate.
+Usage: sv_DedicatedCPUVariance [5..50]
+Default is 10.
+</pre></div></div>
+
+{anchor:AnchorSVDEDICATEDMAXRATE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sv_DedicatedMaxRate</b><br/>
+<pre>
+Sets the maximum update rate when running as a dedicated server.
+Usage: sv_DedicatedMaxRate [5..500]
+Default is 30.
+</pre></div></div>
+
+{anchor:AnchorSVDUMPSTATS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sv_dumpstats</b><br/>
+<pre>
+Enables/disables dumping of level and player statistics, positions, etc. to files
+</pre></div></div>
+
+{anchor:AnchorSVDUMPSTATSPERIOD}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sv_dumpstatsperiod</b><br/>
+<pre>
+Time period of statistics dumping in milliseconds
+</pre></div></div>
+
+{anchor:AnchorSVGAMERULES}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sv_gamerules</b><br/>
+<pre>
+The game rules that the server should use
+</pre></div></div>
+
+{anchor:AnchorSVGAMERULESDEFAULT}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sv_gamerulesdefault</b><br/>
+<pre>
+The game rules that the server default to when disconnecting
+</pre></div></div>
+
+{anchor:AnchorSVINPUTTIMEOUT}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sv_input_timeout</b><br/>
+<pre>
+Experimental timeout in ms to stop interpolating client inputs since last update.
+</pre></div></div>
+
+{anchor:AnchorSVLANONLY}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sv_lanonly</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Set for LAN games
+</pre></div></div>
+
+{anchor:AnchorSVLEVELROTATION}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sv_levelrotation</b><br/>
+<pre>
+Sequence of levels to load after each game ends
+</pre></div></div>
+
+{anchor:AnchorSVLOADALLLAYERSFORRESLIST}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sv_LoadAllLayersForResList</b><br/>
+<pre>
+Bypasses game object layer filtering to load all layers of objects for a multiplayer level
+</pre></div></div>
+
+{anchor:AnchorSVMAP}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sv_map</b><br/>
+<pre>
+The map the server should load
+</pre></div></div>
+
+{anchor:AnchorSVMAXPLAYERS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sv_maxplayers</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Maximum number of players allowed to join server.
+</pre></div></div>
+
+{anchor:AnchorSVMAXSPECTATORS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sv_maxspectators</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Maximum number of players allowed to be spectators during the game.
+</pre></div></div>
+
+{anchor:AnchorSVNETLIMBOTIMEOUT}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sv_netLimboTimeout</b><br/>
+<pre>
+Time to wait before considering a channel stalled
+</pre></div></div>
+
+{anchor:AnchorSVPACIFIST}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sv_pacifist</b><br/>
+<pre>
+Pacifist mode (only works on dedicated server)
+</pre></div></div>
+
+{anchor:AnchorSVPACKETRATE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sv_packetRate</b><br/>
+<pre>
+Packet rate on server
+</pre></div></div>
+
+{anchor:AnchorSVPASSWORD}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sv_password</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Server password
+</pre></div></div>
+
+{anchor:AnchorSVPORT}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sv_port</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Server address
+</pre></div></div>
+
+{anchor:AnchorSVREQUIREINPUTDEVICE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sv_requireinputdevice</b><br/>
+<font color="#808080">DUMPTODISK, REQUIRE_LEVEL_RELOAD</font></p>
+<pre>
+Which input devices to require at connection (dontcare, none, gamepad, keyboard)
+</pre></div></div>
+
+{anchor:AnchorSVRESTART}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sv_restart</b><br/>
+<pre>
+Restarts the round.
+</pre></div></div>
+
+{anchor:AnchorSVSENDCONSOLECOMMAND}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sv_sendConsoleCommand</b><br/>
+<pre>
+Makes all other connected machines execute a console command.
+</pre></div></div>
+
+{anchor:AnchorSVSERVERNAME}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sv_servername</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Server name will be displayed in server list. If empty, machine name will be used.
+</pre></div></div>
+
+{anchor:AnchorSVTIMEOFDAYENABLE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sv_timeofdayenable</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Enables time of day simulation.
+</pre></div></div>
+
+{anchor:AnchorSVTIMEOFDAYLENGTH}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sv_timeofdaylength</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Sets time of day changing speed.
+</pre></div></div>
+
+{anchor:AnchorSVTIMEOFDAYSTART}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sv_timeofdaystart</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Sets time of day start time.
+</pre></div></div>
+
+{anchor:AnchorSVTIMEOUTDISCONNECT}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sv_timeout_disconnect</b><br/>
+<pre>
+Timeout for fully disconnecting timeout connections
+</pre></div></div>
+
+{anchor:AnchorSVVOTINGBANTIME}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sv_votingBanTime</b><br/>
+<pre>
+The duration of the kickban in minutes.
+</pre></div></div>
+
+{anchor:AnchorSVVOTINGCOOLDOWN}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sv_votingCooldown</b><br/>
+<pre>
+Voting cooldown
+</pre></div></div>
+
+{anchor:AnchorSVVOTINGENABLE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sv_votingEnable</b><br/>
+<pre>
+Enable voting system. Vote kicking is for dedicated servers only
+</pre></div></div>
+
+{anchor:AnchorSVVOTINGMINVOTES}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sv_votingMinVotes</b><br/>
+<pre>
+The minimum number of votes required, on top of sv_votingRatio. Set to 0 to not use
+</pre></div></div>
+
+{anchor:AnchorSVVOTINGRATIO}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sv_votingRatio</b><br/>
+<pre>
+Part of player's votes needed for successful vote.
+</pre></div></div>
+
+{anchor:AnchorSVVOTINGTIMEOUT}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sv_votingTimeout</b><br/>
+<pre>
+Voting timeout
+</pre></div></div>
+

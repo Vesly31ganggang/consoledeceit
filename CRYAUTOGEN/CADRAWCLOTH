@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_DrawCloth</b><br/>
+<pre>
+bitfield: 2 shows particles, 4 shows proxies, 6 shows both
+</pre></div></div>
+

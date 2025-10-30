@@ -1,0 +1,9 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_job_system_filter</b><br/>
+<pre>
+Filters a Job.
+Usage: sys_job_system_filter name1,name2,..
+Where 'name' refers to the exact name of the job, 0 disables it
+More than one job can be specified by using a comma separated list
+</pre></div></div>
+

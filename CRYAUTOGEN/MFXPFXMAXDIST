@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>mfx_pfx_maxDist</b><br/>
+<pre>
+Max dist (how far away before scale is clamped)
+</pre></div></div>
+

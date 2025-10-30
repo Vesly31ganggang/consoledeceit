@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_MergedMeshesPool</b><br/>
+<pre>
+amount of mainmeory (in kb) that merged meshes are allowed to sustain
+</pre></div></div>
+

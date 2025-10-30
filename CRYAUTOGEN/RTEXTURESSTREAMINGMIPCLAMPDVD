@@ -1,0 +1,8 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_TexturesStreamingMipClampDVD</b><br/>
+<pre>
+Clamp the texture mip level to certain value when streaming from DVD. 1 will never allow highest mips to be loaded for example.
+Usage: r_TexturesStreamingMipClampDVD [0..4]
+Default is 1.
+</pre></div></div>
+

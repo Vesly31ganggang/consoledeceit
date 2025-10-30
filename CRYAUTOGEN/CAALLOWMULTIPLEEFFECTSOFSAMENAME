@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_AllowMultipleEffectsOfSameName</b><br/>
+<pre>
+Allow a skeleton animation to spawn more than one instance of an effect with the same name on the same instance.
+</pre></div></div>
+

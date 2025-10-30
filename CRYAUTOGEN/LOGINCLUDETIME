@@ -1,0 +1,14 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>log_IncludeTime</b><br/>
+<pre>
+Toggles time stamping of log entries.
+Usage: log_IncludeTime [0/1/2/3/4/5]
+  0=off (default)
+  1=current time
+  2=relative time
+  3=current+relative time
+  4=absolute time in seconds since this mode was started
+  5=current time+server time
+  6=ISO8601 time formatting
+</pre></div></div>
+

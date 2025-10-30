@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>g_VTOLDeadStateRemovalTime</b><br/>
+<pre>
+Once a VTOL has been destroyed and crash lands it will hang around for x seconds
+</pre></div></div>
+

@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>p_accuracy_LCPCG_no_improvement</b><br/>
+<pre>
+Required LCP CG accuracy that allows to stop if there was no improvement after p_max_LCPCG_fruitless_iters
+</pre></div></div>
+

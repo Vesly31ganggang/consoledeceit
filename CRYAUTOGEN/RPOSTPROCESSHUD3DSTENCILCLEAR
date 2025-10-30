@@ -1,0 +1,8 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_PostProcessHUD3DStencilClear</b><br/>
+<pre>
+Enables stencil clears for flash masks when rendering HUD in 3D post process.
+Usage: r_PostProcessHUD3DNoStencilClear [0/1]
+Default is 1 (enabled), 0 disabled
+</pre></div></div>
+

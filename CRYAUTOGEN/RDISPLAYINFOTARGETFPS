@@ -1,0 +1,8 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_displayinfoTargetFPS</b><br/>
+<font color="#808080">DUMPTODISK, RESTRICTEDMODE</font></p>
+<pre>
+Specifies the aimed number of FPS that is considered ideal for the game.
+The value must be positive and is used to display budgeting information with r_DisplayInfo=3
+</pre></div></div>
+

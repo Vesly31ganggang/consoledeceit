@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>mov_overrideCam</b><br/>
+<pre>
+Set the camera used for the sequence which overrides the camera track info in the sequence.
+</pre></div></div>
+

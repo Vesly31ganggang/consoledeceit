@@ -1,0 +1,9 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_FlaresTessellationRatio</b><br/>
+<pre>
+Set the tessellation rate of flares. 1 is the original mesh.
+Usage : r_FlaresTessellationRatio 0.5
+Default is 1.0
+Range is from 0 to 1
+</pre></div></div>
+

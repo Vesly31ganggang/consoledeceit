@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_filesystemCaseSensitivity</b><br/>
+<pre>
+0 = Ignore letter casing mismatches, 1 = Show warning on mismatch, 2 = Show error on mismatch
+</pre></div></div>
+

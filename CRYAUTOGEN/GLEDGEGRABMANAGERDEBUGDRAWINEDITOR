@@ -1,0 +1,7 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>g_LedgeGrabManager_DebugDrawInEditor</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Toggles debug rendering on ledges in editor: 0 - Disabled / 1 - Enabled in editing mode / 2 - Enabled in game mode / 3 - Visualize only deprecated ledge entities
+</pre></div></div>
+

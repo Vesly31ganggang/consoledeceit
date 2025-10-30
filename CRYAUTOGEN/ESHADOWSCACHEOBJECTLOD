@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_ShadowsCacheObjectLod</b><br/>
+<pre>
+The lod used for rendering objects into the shadow cache. Set to -1 to disable
+</pre></div></div>
+

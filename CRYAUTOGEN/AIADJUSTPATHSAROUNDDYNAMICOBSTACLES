@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ai_AdjustPathsAroundDynamicObstacles</b><br/>
+<pre>
+Set to 1/0 to enable/disable AI path adjustment around dynamic obstacles
+</pre></div></div>
+

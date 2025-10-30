@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>p_penalty_scale</b><br/>
+<pre>
+Scales the penalty impulse for objects that use the simple solver
+</pre></div></div>
+

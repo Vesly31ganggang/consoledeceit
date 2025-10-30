@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>spawnActor</b><br/>
+<pre>
+(<actorName>, [<x>,<y>,<z>]) Spawn an actor of class <actorName>, at position (<x>,<y>,<z>). If position is not provided it will be spawned in front of the camera.
+</pre></div></div>
+

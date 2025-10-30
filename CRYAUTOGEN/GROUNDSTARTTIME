@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>g_roundStartTime</b><br/>
+<pre>
+Time between the round scoreboard being removed and the next round starting (in seconds).
+</pre></div></div>
+

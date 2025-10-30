@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>hud_stereo_minDist</b><br/>
+<pre>
+This is the minimum distance an icon will have (in case the icon_depth_multiplier is not strong enough)
+</pre></div></div>
+

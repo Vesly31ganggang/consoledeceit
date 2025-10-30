@@ -1,0 +1,9 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ColorGradingChartImage</b><br/>
+<pre>
+If called with a parameter it loads the color chart immediately.
+This image will overwrite all current loaded layers.
+To reset to a neutral color chart, call r_ColorGradingChartImage 0.
+Usage: r_ColorGradingChartImage [path of color chart image/ '0']
+</pre></div></div>
+

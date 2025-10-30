@@ -1,0 +1,349 @@
+<h1>Console Commands and Variables with Prefix S_</h1>
+<blockquote></blockquote><br>
+<br>
+<b>Possible Flags:</b> READONLY, DEPRECATED, DUMPTODISK, REQUIRE_LEVEL_RELOAD, REQUIRE_APP_RESTART, RESTRICTEDMODE<br>
+<h3>Alphabetically Sorted</h3><ul>
+<li><a href="#AnchorSFMODDISTANCEFACTOR">s_FmodDistanceFactor</a></li>
+<li><a href="#AnchorSFMODDOPPLERSCALE">s_FmodDopplerScale</a></li>
+<li><a href="#AnchorSFMODENABLESYNCHRONOUSUPDATE">s_FmodEnableSynchronousUpdate</a></li>
+<li><a href="#AnchorSFMODEVENTPOOLSIZE">s_FmodEventPoolSize</a></li>
+<li><a href="#AnchorSFMODLOWPASSMINCUTOFFFREQUENCY">s_FmodLowpassMinCutoffFrequency</a></li>
+<li><a href="#AnchorSFMODMAXCHANNELS">s_FmodMaxChannels</a></li>
+<li><a href="#AnchorSFMODPOSITIONUPDATETHRESHOLDMULTIPLIER">s_FmodPositionUpdateThresholdMultiplier</a></li>
+<li><a href="#AnchorSFMODROLLOFFSCALE">s_FmodRolloffScale</a></li>
+<li><a href="#AnchorSFMODVELOCITYTRACKINGTHRESHOLD">s_FmodVelocityTrackingThreshold</a></li>
+<li><a href="#AnchorSIGNOREWINDOWFOCUS">s_IgnoreWindowFocus</a></li>
+<li><a href="#AnchorSIMPLNAME">s_ImplName</a></li>
+<li><a href="#AnchorSLISTENERS">s_Listeners</a></li>
+<li><a href="#AnchorSOBJECTPOOLSIZE">s_ObjectPoolSize</a></li>
+<li><a href="#AnchorSOCCLUSIONACCUMULATE">s_OcclusionAccumulate</a></li>
+<li><a href="#AnchorSOCCLUSIONCOLLISIONTYPES">s_OcclusionCollisionTypes</a></li>
+<li><a href="#AnchorSOCCLUSIONHIGHDISTANCE">s_OcclusionHighDistance</a></li>
+<li><a href="#AnchorSOCCLUSIONINITIALRAYCASTMODE">s_OcclusionInitialRayCastMode</a></li>
+<li><a href="#AnchorSOCCLUSIONLISTENERPLANESIZE">s_OcclusionListenerPlaneSize</a></li>
+<li><a href="#AnchorSOCCLUSIONMAXDISTANCE">s_OcclusionMaxDistance</a></li>
+<li><a href="#AnchorSOCCLUSIONMAXSYNCDISTANCE">s_OcclusionMaxSyncDistance</a></li>
+<li><a href="#AnchorSOCCLUSIONMEDIUMDISTANCE">s_OcclusionMediumDistance</a></li>
+<li><a href="#AnchorSOCCLUSIONMINDISTANCE">s_OcclusionMinDistance</a></li>
+<li><a href="#AnchorSOCCLUSIONSETFULLONMAXHITS">s_OcclusionSetFullOnMaxHits</a></li>
+<li><a href="#AnchorSPOOLALLOCATIONMODE">s_PoolAllocationMode</a></li>
+<li><a href="#AnchorSSETDIALOGUEVOLUME">s_setDialogueVolume</a></li>
+<li><a href="#AnchorSSETMASTERVOLUME">s_setMasterVolume</a></li>
+<li><a href="#AnchorSSETMUSICVOLUME">s_setMusicVolume</a></li>
+<li><a href="#AnchorSSETSFXVOLUME">s_setSFXVolume</a></li>
+<li><a href="#AnchorSTRIGGERINSTANCEPOOLSIZE">s_TriggerInstancePoolSize</a></li>
+</ul>
+<h3>Console Variables and Commands</h3><ul>
+<a name="AnchorSFMODDISTANCEFACTOR"></a>
+<h3>s_FmodDistanceFactor</h3><ul>
+REQUIRE_APP_RESTART<br>
+<blockquote><pre><verbatim><tt>
+Sets the relative distance factor to FMOD's units.
+The distance factor is the FMOD 3D engine relative distance factor, compared to 1.0 meters.
+Another way to put it is that it equates to "how many units per meter does your engine have".
+For example, if you are using feet then "scale" would equal 3.28.
+Usage: s_FmodDistanceFactor [0/...]
+Default: 1
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSFMODDOPPLERSCALE"></a>
+<h3>s_FmodDopplerScale</h3><ul>
+REQUIRE_APP_RESTART<br>
+<blockquote><pre><verbatim><tt>
+Sets the scaling factor for doppler shift.
+The doppler scale is a general scaling factor for how much the pitch varies due to doppler shifting in 3D sound.
+Doppler is the pitch bending effect when a sound comes towards the listener or moves away from it,
+much like the effect you hear when a train goes past you with its horn sounding.
+With "dopplerscale" you can exaggerate or diminish the effect.
+FMOD's effective speed of sound at a doppler factor of 1.0 is 340 m/s.
+Usage: s_FmodDopplerScale [0/...]
+Default: 1
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSFMODENABLESYNCHRONOUSUPDATE"></a>
+<h3>s_FmodEnableSynchronousUpdate</h3><ul>
+REQUIRE_APP_RESTART<br>
+<blockquote><pre><verbatim><tt>
+Enable synchronous processing and perform all processing on the calling thread instead.
+Usage: s_FmodEnableSynchronousUpdate [0/1]
+Default: 1
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSFMODEVENTPOOLSIZE"></a>
+<h3>s_FmodEventPoolSize</h3><ul>
+REQUIRE_APP_RESTART<br>
+<blockquote><pre><verbatim><tt>
+Sets the number of preallocated events.
+Usage: s_FmodEventPoolSize [0/...]
+Default: 256
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSFMODLOWPASSMINCUTOFFFREQUENCY"></a>
+<h3>s_FmodLowpassMinCutoffFrequency</h3><ul>
+REQUIRE_APP_RESTART<br>
+<blockquote><pre><verbatim><tt>
+Sets the minimum LPF cutoff frequency upon full object occlusion.
+Usage: s_FmodLowpassMinCutoffFrequency [10/...]
+Default: 10
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSFMODMAXCHANNELS"></a>
+<h3>s_FmodMaxChannels</h3><ul>
+REQUIRE_APP_RESTART<br>
+<blockquote><pre><verbatim><tt>
+Sets the maximum number of channels.
+Usage: s_FmodMaxChannels [0/...]
+Default: 512,
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSFMODPOSITIONUPDATETHRESHOLDMULTIPLIER"></a>
+<h3>s_FmodPositionUpdateThresholdMultiplier</h3><ul>
+<blockquote><pre><verbatim><tt>
+An object's distance to the listener is multiplied by this value to determine the position update threshold.
+Usage: s_FmodPositionUpdateThresholdMultiplier [0/...]
+Default: 0.02
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSFMODROLLOFFSCALE"></a>
+<h3>s_FmodRolloffScale</h3><ul>
+REQUIRE_APP_RESTART<br>
+<blockquote><pre><verbatim><tt>
+Sets the scaling factor for 3D sound rolloff or attenuation for FMOD_3D_INVERSEROLLOFF based sounds only (which is the default type).
+Volume for a sound set to FMOD_3D_INVERSEROLLOFF will scale at mindistance / distance.
+This gives an inverse attenuation of volume as the source gets further away (or closer).
+Setting this value makes the sound drop off faster or slower.
+The higher the value, the faster volume will attenuate, and conversely the lower the value, the slower it will attenuate.
+For example a rolloff factor of 1 will simulate the real world, where as a value of 2 will make sounds attenuate 2 times quicker.
+Usage: s_FmodRolloffScale [0/...]
+Default: 1
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSFMODVELOCITYTRACKINGTHRESHOLD"></a>
+<h3>s_FmodVelocityTrackingThreshold</h3><ul>
+<blockquote><pre><verbatim><tt>
+An object has to change its velocity by at least this amount to issue an "absolute_velocity" parameter update request to the audio system.
+Usage: s_FmodVelocityTrackingThreshold [0/...]
+Default: 0.1 (10 cm/s)
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSIGNOREWINDOWFOCUS"></a>
+<h3>s_IgnoreWindowFocus</h3><ul>
+<blockquote><pre><verbatim><tt>
+If set to 1, the audio system will not execute the "lose_focus" and "get_focus" triggers when the application window focus changes.
+Usage: s_IgnoreWindowFocus [0/1]
+Default: 0 (off)
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSIMPLNAME"></a>
+<h3>s_ImplName</h3><ul>
+<blockquote><pre><verbatim><tt>
+Holds the name of the audio implementation library to be used.
+Usage: s_ImplName <name of the library without extension>
+Default: CryAudioImplSDLMixer
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSLISTENERS"></a>
+<h3>s_Listeners</h3><ul>
+READONLY<br>
+<blockquote><pre><verbatim><tt>
+Specifies the names of listeners that should get constructed when the audio system gets initialized.
+Usage: s_Listeners Listener1,Listener2,..
+More than one listener can be specified by using a comma separated list
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSOBJECTPOOLSIZE"></a>
+<h3>s_ObjectPoolSize</h3><ul>
+REQUIRE_APP_RESTART<br>
+<blockquote><pre><verbatim><tt>
+Sets the number of preallocated audio objects and corresponding audio proxies.
+Usage: s_ObjectPoolSize [0/...]
+Default: 256
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSOCCLUSIONACCUMULATE"></a>
+<h3>s_OcclusionAccumulate</h3><ul>
+<blockquote><pre><verbatim><tt>
+Sets whether occlusion values encountered by a ray cast will be accumulated or only the highest value will be used.
+Usage: s_OcclusionAccumulate [0/1] (off/on)
+Default: 1
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSOCCLUSIONCOLLISIONTYPES"></a>
+<h3>s_OcclusionCollisionTypes</h3><ul>
+<blockquote><pre><verbatim><tt>
+Sets which types of ray casting collision hits are used to calculate occlusion.
+Usage: s_OcclusionCollisionTypes [0ab...] (flags can be combined)
+Default: abcd
+0: No collisions.
+a: Collisions with static objects.
+b: Collisions with rigid entities.
+c: Collisions with water.
+d: Collisions with terrain.
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSOCCLUSIONHIGHDISTANCE"></a>
+<h3>s_OcclusionHighDistance</h3><ul>
+<blockquote><pre><verbatim><tt>
+Within this distance occlusion calculation uses the most sample points for highest granularity.
+Usage: s_OcclusionHighDistance [0/...]
+Default: 10 m
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSOCCLUSIONINITIALRAYCASTMODE"></a>
+<h3>s_OcclusionInitialRayCastMode</h3><ul>
+<blockquote><pre><verbatim><tt>
+Sets the ray cast mode of the initial occlusion check when a trigger gets executed.
+Usage: s_OcclusionInitialRayCastMode [0/...]
+Default: 1
+0: No initial occlusion check.
+1: Initial occlusion check uses 1 ray from the center of the listener occlusion plane.
+2: Initial occlusion check uses 5 rays. The center ray and one at each corner of the listener occlusion plane.
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSOCCLUSIONLISTENERPLANESIZE"></a>
+<h3>s_OcclusionListenerPlaneSize</h3><ul>
+<blockquote><pre><verbatim><tt>
+Sets the size of the plane at listener position against which occlusion is calculated.
+Usage: s_OcclusionListenerPlaneSize [0/...]
+Default: 1.0 (100 cm)
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSOCCLUSIONMAXDISTANCE"></a>
+<h3>s_OcclusionMaxDistance</h3><ul>
+<blockquote><pre><verbatim><tt>
+Occlusion is not calculated for audio objects, whose distance to the listener is greater than this value. Setting this value to 0 disables obstruction/occlusion calculations.
+Usage: s_OcclusionMaxDistance [0/...]
+Default: 500 m
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSOCCLUSIONMAXSYNCDISTANCE"></a>
+<h3>s_OcclusionMaxSyncDistance</h3><ul>
+<blockquote><pre><verbatim><tt>
+Physics rays are processed synchronously for the sounds that are closer to the listener than this value, and asynchronously for the rest (possible performance optimization).
+Usage: s_OcclusionMaxSyncDistance [0/...]
+Default: 10 m
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSOCCLUSIONMEDIUMDISTANCE"></a>
+<h3>s_OcclusionMediumDistance</h3><ul>
+<blockquote><pre><verbatim><tt>
+Between end of high and this distance occlusion calculation uses a medium amount of sample points for medium granularity.
+Usage: s_OcclusionMediumDistance [0/...]
+Default: 80 m
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSOCCLUSIONMINDISTANCE"></a>
+<h3>s_OcclusionMinDistance</h3><ul>
+<blockquote><pre><verbatim><tt>
+Occlusion is not calculated for audio objects, whose distance to the listener is smaller than this value.
+Usage: s_OcclusionMinDistance [0/...]
+Default: 0.1 m
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSOCCLUSIONSETFULLONMAXHITS"></a>
+<h3>s_OcclusionSetFullOnMaxHits</h3><ul>
+<blockquote><pre><verbatim><tt>
+If set to 1, the occlusion value will be set to 1 (max) when a ray cast reaches its max hit limit.
+Usage: s_OcclusionSetFullOnMaxHits [0/1] (off/on)
+Default: 0 (off)
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSPOOLALLOCATIONMODE"></a>
+<h3>s_PoolAllocationMode</h3><ul>
+REQUIRE_APP_RESTART<br>
+<blockquote><pre><verbatim><tt>
+Defines how pool sizes for audio controls are accumulated. The pool sizes are determined by the amount of controls that exist in a context.
+Usage: s_PoolAllocationMode [0/...]
+Default: 0
+0: Accumulate pool sizes of all contexts.
+1: Accumulate pool sizes of the global context and the largest pool size for each control in any other context.
+This option may be used if maximum one other context besides the global context will be active at any time.
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSSETDIALOGUEVOLUME"></a>
+<h3>s_setDialogueVolume</h3><ul>
+<blockquote><pre><verbatim><tt>
+Sets the game volume
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSSETMASTERVOLUME"></a>
+<h3>s_setMasterVolume</h3><ul>
+<blockquote><pre><verbatim><tt>
+Sets the game volume
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSSETMUSICVOLUME"></a>
+<h3>s_setMusicVolume</h3><ul>
+<blockquote><pre><verbatim><tt>
+Sets the game volume
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSSETSFXVOLUME"></a>
+<h3>s_setSFXVolume</h3><ul>
+<blockquote><pre><verbatim><tt>
+Sets the game volume
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSTRIGGERINSTANCEPOOLSIZE"></a>
+<h3>s_TriggerInstancePoolSize</h3><ul>
+REQUIRE_APP_RESTART<br>
+<blockquote><pre><verbatim><tt>
+Sets the number of preallocated trigger instances.
+Usage: s_TriggerInstancePoolSize [0/...]
+Default: 512
+
+</tt></verbatim></pre></blockquote>
+</ul>
+</ul>
+<br>

@@ -1,0 +1,9 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>Screenshot</b><br/>
+<pre>
+Create a screenshot with annotation
+e.g. Screenshot beach scene with shark
+Supported filetypes are .jpg and .tga; default is .jpg
+Usage: Screenshot <annotation text>
+</pre></div></div>
+

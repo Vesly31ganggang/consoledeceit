@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_GeomCachePreferredDiskRequestSize</b><br/>
+<pre>
+Preferred disk request size for geometry cache streaming in KB. Default: 1024
+</pre></div></div>
+

@@ -1,0 +1,10 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_D3D12HardwareCopyQueue</b><br/>
+<pre>
+Selects the hardware queue on which copy tasks run.
+0=Direct Queue,
+1=Compute Queue,
+2=Copy Queue
+Usage: r_D3D12HardwareCopyQueue [0-2]
+</pre></div></div>
+

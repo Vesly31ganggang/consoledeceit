@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_levelStartupFrameDelay</b><br/>
+<pre>
+Set to number of frames to wait after level load before beginning fps measuring
+</pre></div></div>
+

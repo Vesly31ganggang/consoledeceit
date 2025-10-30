@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ai_RODLowHealthMercyTime</b><br/>
+<pre>
+The amount of time the AI will not hit the target when the target crosses the low health threshold.
+</pre></div></div>
+

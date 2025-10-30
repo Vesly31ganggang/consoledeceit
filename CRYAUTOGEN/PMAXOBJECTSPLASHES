@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>p_max_object_splashes</b><br/>
+<pre>
+Specifies how many splash events one entity is allowed to generate
+</pre></div></div>
+

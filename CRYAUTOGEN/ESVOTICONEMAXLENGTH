@@ -1,0 +1,7 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoTI_ConeMaxLength</b><br/>
+<pre>
+Maximum length of the tracing rays (in meters)
+Shorter rays work faster
+</pre></div></div>
+

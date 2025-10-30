@@ -1,0 +1,359 @@
+h1. Console Commands and Variables with Prefix ES_
+
+
+| *Possible Flags:* | READONLY, DEPRECATED, DUMPTODISK, REQUIRE_LEVEL_RELOAD, REQUIRE_APP_RESTART, RESTRICTEDMODE |
+
+h3. Alphabetically Sorted
+* [es_bboxes|#AnchorESBBOXES]
+* [es_compile_area_grid|#AnchorESCOMPILEAREAGRID]
+* [es_DebrisLifetimeScale|#AnchorESDEBRISLIFETIMESCALE]
+* [es_debugAnim|#AnchorESDEBUGANIM]
+* [es_debugContainers|#AnchorESDEBUGCONTAINERS]
+* [es_DebugDraw|#AnchorESDEBUGDRAW]
+* [es_debugDrawEntityIDs|#AnchorESDEBUGDRAWENTITYIDS]
+* [es_debugEntityLifetime|#AnchorESDEBUGENTITYLIFETIME]
+* [es_DebugEntityUsage|#AnchorESDEBUGENTITYUSAGE]
+* [es_DebugEntityUsageFilter|#AnchorESDEBUGENTITYUSAGEFILTER]
+* [es_DebugEntityUsageSortMode|#AnchorESDEBUGENTITYUSAGESORTMODE]
+* [es_DebugFindEntity|#AnchorESDEBUGFINDENTITY]
+* [es_DrawAreaDebug|#AnchorESDRAWAREADEBUG]
+* [es_DrawAreaGrid|#AnchorESDRAWAREAGRID]
+* [es_DrawAreaGridCells|#AnchorESDRAWAREAGRIDCELLS]
+* [es_DrawAreas|#AnchorESDRAWAREAS]
+* [es_dump_entities|#AnchorESDUMPENTITIES]
+* [es_dump_entity_classes_in_use|#AnchorESDUMPENTITYCLASSESINUSE]
+* [es_enable_full_script_save|#AnchorESENABLEFULLSCRIPTSAVE]
+* [es_EnableFlowgraphComponents|#AnchorESENABLEFLOWGRAPHCOMPONENTS]
+* [es_EntityUpdatePosDelta|#AnchorESENTITYUPDATEPOSDELTA]
+* [es_FarPhysTimeout|#AnchorESFARPHYSTIMEOUT]
+* [es_HitCharacters|#AnchorESHITCHARACTERS]
+* [es_HitDeadBodies|#AnchorESHITDEADBODIES]
+* [es_ImpulseScale|#AnchorESIMPULSESCALE]
+* [es_LayerDebugInfo|#AnchorESLAYERDEBUGINFO]
+* [es_LayerSaveLoadSerialization|#AnchorESLAYERSAVELOADSERIALIZATION]
+* [es_log_collisions|#AnchorESLOGCOLLISIONS]
+* [es_LogAreaDebug|#AnchorESLOGAREADEBUG]
+* [es_MaxImpulseAdjMass|#AnchorESMAXIMPULSEADJMASS]
+* [es_MaxJointFx|#AnchorESMAXJOINTFX]
+* [es_MaxPhysDist|#AnchorESMAXPHYSDIST]
+* [es_MaxPhysDistCloth|#AnchorESMAXPHYSDISTCLOTH]
+* [es_MaxPhysDistInvisible|#AnchorESMAXPHYSDISTINVISIBLE]
+* [es_MinImpulseVel|#AnchorESMINIMPULSEVEL]
+* [es_profileComponentUpdates|#AnchorESPROFILECOMPONENTUPDATES]
+* [es_removeEntity|#AnchorESREMOVEENTITY]
+* [es_SaveLoadUseLUANoSaveFlag|#AnchorESSAVELOADUSELUANOSAVEFLAG]
+* [es_togglelayer|#AnchorESTOGGLELAYER]
+* [es_UpdateAreas|#AnchorESUPDATEAREAS]
+* [es_UpdateEntities|#AnchorESUPDATEENTITIES]
+* [es_UpdateScript|#AnchorESUPDATESCRIPT]
+* [es_UsePhysVisibilityChecks|#AnchorESUSEPHYSVISIBILITYCHECKS]
+* [es_UseProximityTriggerSystem|#AnchorESUSEPROXIMITYTRIGGERSYSTEM]
+
+h3. Console Variables and Commands
+{anchor:AnchorESBBOXES}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>es_bboxes</b><br/>
+<pre>
+[Deprecated: Use es_DebugDraw 1 instead]
+Toggles entity bounding boxes.
+Usage: es_bboxes [0/1]
+Default is 0 (off). Set to 1 to display bounding boxes.
+</pre></div></div>
+
+{anchor:AnchorESCOMPILEAREAGRID}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>es_compile_area_grid</b><br/>
+<pre>
+Trigger a recompile of the area grid
+</pre></div></div>
+
+{anchor:AnchorESDEBRISLIFETIMESCALE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>es_DebrisLifetimeScale</b><br/>
+<pre>
+Usage: es_DebrisLifetimeScale 1.0
+</pre></div></div>
+
+{anchor:AnchorESDEBUGANIM}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>es_debugAnim</b><br/>
+<pre>
+Debug entity animation (toggle on off)
+</pre></div></div>
+
+{anchor:AnchorESDEBUGCONTAINERS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>es_debugContainers</b><br/>
+<pre>
+Entity Container Debugger
+</pre></div></div>
+
+{anchor:AnchorESDEBUGDRAW}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>es_DebugDraw</b><br/>
+<pre>
+Provides different debug display options of the entity system
+0 - Off
+1 - Draw entities bbox with name
+2 - Draw entities bbox with world position and physical state
+3 - Draw entities bbox with entity id
+4 - Draw hierarchies between entities. Red = parent -> blue = child
+5 - Draw entity links
+6 - Draw entities with components. Red = component receives updates every frame, Yellow = component receives pre physics update
+
+</pre></div></div>
+
+{anchor:AnchorESDEBUGDRAWENTITYIDS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>es_debugDrawEntityIDs</b><br/>
+<pre>
+[Deprecated: Use es_DebugDraw 3 instead]
+Displays the EntityId of all entities.
+Default is 0 (off), any other number enables it.
+
+</pre></div></div>
+
+{anchor:AnchorESDEBUGENTITYLIFETIME}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>es_debugEntityLifetime</b><br/>
+<pre>
+Debug entities creation and deletion time
+</pre></div></div>
+
+{anchor:AnchorESDEBUGENTITYUSAGE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>es_DebugEntityUsage</b><br/>
+<pre>
+Draws information to the screen to show how entities are being used, per class, including total, active and hidden counts and memory usage
+Usage: es_DebugEntityUsage update_rate
+update_rate - Time in ms to refresh memory usage calculation or 0 to disable
+</pre></div></div>
+
+{anchor:AnchorESDEBUGENTITYUSAGEFILTER}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>es_DebugEntityUsageFilter</b><br/>
+<pre>
+Filter entity usage debugging to classes which have this string in their name
+</pre></div></div>
+
+{anchor:AnchorESDEBUGENTITYUSAGESORTMODE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>es_DebugEntityUsageSortMode</b><br/>
+<pre>
+Determines how es_DebugEntityUsage sorts the visual output
+0 = unsorted
+1 = sort by number of active instances
+2 = sort by memory usage
+</pre></div></div>
+
+{anchor:AnchorESDEBUGFINDENTITY}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>es_DebugFindEntity</b><br/>
+{warning}TODO{warning}
+</div></div>
+
+{anchor:AnchorESDRAWAREADEBUG}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>es_DrawAreaDebug</b><br/>
+<pre>
+Enables debug drawing of Areas, set 2 for log details
+</pre></div></div>
+
+{anchor:AnchorESDRAWAREAGRID}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>es_DrawAreaGrid</b><br/>
+<pre>
+Enables drawing of Area Grid
+</pre></div></div>
+
+{anchor:AnchorESDRAWAREAGRIDCELLS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>es_DrawAreaGridCells</b><br/>
+<pre>
+Enables drawing of Area Grid Cells' number and coordinates. Requires "es_DrawAreaGrid" to be enabled!
+</pre></div></div>
+
+{anchor:AnchorESDRAWAREAS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>es_DrawAreas</b><br/>
+<pre>
+Enables drawing of Areas
+</pre></div></div>
+
+{anchor:AnchorESDUMPENTITIES}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>es_dump_entities</b><br/>
+<pre>
+Dumps current entities and their states!
+</pre></div></div>
+
+{anchor:AnchorESDUMPENTITYCLASSESINUSE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>es_dump_entity_classes_in_use</b><br/>
+<pre>
+Dumps all used entity classes
+</pre></div></div>
+
+{anchor:AnchorESENABLEFULLSCRIPTSAVE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>es_enable_full_script_save</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Enable (experimental) full script save functionality
+</pre></div></div>
+
+{anchor:AnchorESENABLEFLOWGRAPHCOMPONENTS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>es_EnableFlowgraphComponents</b><br/>
+<pre>
+Toggles flowgraph components. Requires restart of the engine.
+Usage: es_UpdateEntities [0/1]
+Default is 0 (off). Set to 1 to enable flowgraph components.
+</pre></div></div>
+
+{anchor:AnchorESENTITYUPDATEPOSDELTA}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>es_EntityUpdatePosDelta</b><br/>
+<pre>
+Indicates the position delta by which an entity must move before the AreaManager updates position relevant data.
+Default: 0.1 (10 cm)
+</pre></div></div>
+
+{anchor:AnchorESFARPHYSTIMEOUT}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>es_FarPhysTimeout</b><br/>
+<pre>
+Timeout for faraway physics forceful deactivation
+</pre></div></div>
+
+{anchor:AnchorESHITCHARACTERS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>es_HitCharacters</b><br/>
+<pre>
+specifies whether alive characters are affected by bullet hits (0 or 1)
+</pre></div></div>
+
+{anchor:AnchorESHITDEADBODIES}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>es_HitDeadBodies</b><br/>
+<pre>
+specifies whether dead bodies are affected by bullet hits (0 or 1)
+</pre></div></div>
+
+{anchor:AnchorESIMPULSESCALE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>es_ImpulseScale</b><br/>
+<pre>
+Usage: es_ImpulseScale 0.0
+</pre></div></div>
+
+{anchor:AnchorESLAYERDEBUGINFO}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>es_LayerDebugInfo</b><br/>
+<pre>
+Render debug info on active layers: 
+0 - inactive 
+1 - active brush layers 
+2 - all layers 
+3 - all layers and memory info 
+4 - all layers without folders
+5 - layer activation info
+</pre></div></div>
+
+{anchor:AnchorESLAYERSAVELOADSERIALIZATION}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>es_LayerSaveLoadSerialization</b><br/>
+<pre>
+Switches layer entity serialization: 
+0 - serialize all 
+1 - automatically ignore entities on disabled layers 
+2 - only ignore entities on non-save layers.
+</pre></div></div>
+
+{anchor:AnchorESLOGCOLLISIONS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>es_log_collisions</b><br/>
+<pre>
+Enables collision events logging
+</pre></div></div>
+
+{anchor:AnchorESLOGAREADEBUG}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>es_LogAreaDebug</b><br/>
+<pre>
+Enables debug drawing of Areas, set 2 for log details
+</pre></div></div>
+
+{anchor:AnchorESMAXIMPULSEADJMASS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>es_MaxImpulseAdjMass</b><br/>
+<pre>
+Usage: es_MaxImpulseAdjMass 2000.0
+</pre></div></div>
+
+{anchor:AnchorESMAXJOINTFX}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>es_MaxJointFx</b><br/>
+<pre>
+Sets the maximum number of joint break fx per frame
+</pre></div></div>
+
+{anchor:AnchorESMAXPHYSDIST}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>es_MaxPhysDist</b><br/>
+<pre>
+Physical entities farther from the camera than this are forcefully deactivated
+</pre></div></div>
+
+{anchor:AnchorESMAXPHYSDISTCLOTH}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>es_MaxPhysDistCloth</b><br/>
+<pre>
+Cloth entities farther from the camera than this are forcefully deactivated
+</pre></div></div>
+
+{anchor:AnchorESMAXPHYSDISTINVISIBLE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>es_MaxPhysDistInvisible</b><br/>
+<pre>
+Invisible physical entities farther from the camera than this are forcefully deactivated
+</pre></div></div>
+
+{anchor:AnchorESMINIMPULSEVEL}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>es_MinImpulseVel</b><br/>
+<pre>
+Usage: es_MinImpulseVel 0.0
+</pre></div></div>
+
+{anchor:AnchorESPROFILECOMPONENTUPDATES}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>es_profileComponentUpdates</b><br/>
+<pre>
+Enables profiling of components that are updated per frame.
+Default: 0 (off)
+1 - Simple profiling, shows cost of all components per frame
+2 - Component type cost breakdown, shows cost of each component type per frame
+</pre></div></div>
+
+{anchor:AnchorESREMOVEENTITY}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>es_removeEntity</b><br/>
+<pre>
+Removes an entity
+</pre></div></div>
+
+{anchor:AnchorESSAVELOADUSELUANOSAVEFLAG}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>es_SaveLoadUseLUANoSaveFlag</b><br/>
+<pre>
+Save&Load optimization : use lua flag to not serialize entities, for example rigid bodies.
+</pre></div></div>
+
+{anchor:AnchorESTOGGLELAYER}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>es_togglelayer</b><br/>
+<pre>
+Toggles a layer (on/off)
+ Usage: es_togglelayer LAYER_NAME
+Please bear in mind that layer names are case-sensitive
+</pre></div></div>
+
+{anchor:AnchorESUPDATEAREAS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>es_UpdateAreas</b><br/>
+<pre>
+Toggles area updating.
+Usage: es_UpdateAreas [0/1]
+Default is 1 (on). Set to 0 to prevent all areas from updating.
+</pre></div></div>
+
+{anchor:AnchorESUPDATEENTITIES}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>es_UpdateEntities</b><br/>
+<pre>
+Toggles entity updating.
+Usage: es_UpdateEntities [0/1]
+Default is 1 (on). Set to 0 to prevent all entities from updating.
+</pre></div></div>
+
+{anchor:AnchorESUPDATESCRIPT}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>es_UpdateScript</b><br/>
+<pre>
+Usage: es_UpdateScript [0/1]
+Default is 1 (on).
+</pre></div></div>
+
+{anchor:AnchorESUSEPHYSVISIBILITYCHECKS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>es_UsePhysVisibilityChecks</b><br/>
+<pre>
+Activates physics quality degradation and forceful sleeping for invisible and faraway entities
+</pre></div></div>
+
+{anchor:AnchorESUSEPROXIMITYTRIGGERSYSTEM}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>es_UseProximityTriggerSystem</b><br/>
+<font color="#808080">REQUIRE_LEVEL_RELOAD</font></p>
+<pre>
+Whether to register entities in the partition grid used for the proximity trigger system.
+0 - Entities will not be registered in the partition grid and can not be found by proximity queries.1 - Entities can be registered in the partition grid and could then be found by proximity queries.
+</pre></div></div>
+

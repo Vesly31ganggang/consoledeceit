@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>g_hitDeathReactions_disable_ai</b><br/>
+<pre>
+If enabled, it'll not allow to execute any AI instruction during the hit/death reaction
+</pre></div></div>
+

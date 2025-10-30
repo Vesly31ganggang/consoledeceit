@@ -1,0 +1,8 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_GraphicsPipelineMobile</b><br/>
+<pre>
+Run limited pipeline specifically optimized for mobile devices.
+  1: Using compressed micro GBuffer
+  2: Using standard GBuffer
+</pre></div></div>
+

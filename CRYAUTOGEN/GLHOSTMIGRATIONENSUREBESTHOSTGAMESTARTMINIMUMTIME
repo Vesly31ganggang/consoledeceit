@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>gl_hostMigrationEnsureBestHostGameStartMinimumTime</b><br/>
+<pre>
+Minimum amount of time before the game starts that we're allowed to check for a better host
+</pre></div></div>
+

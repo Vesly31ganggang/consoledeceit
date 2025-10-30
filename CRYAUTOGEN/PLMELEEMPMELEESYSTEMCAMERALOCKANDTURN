@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_melee.mp_melee_system_camera_lock_and_turn</b><br/>
+<pre>
+When meleeing with the 3-part system the camera will lock and face the target during the intro phase
+</pre></div></div>
+

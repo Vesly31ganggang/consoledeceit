@@ -1,0 +1,8 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_flash_address_space</b><br/>
+<font color="#808080">REQUIRE_APP_RESTART</font></p>
+<pre>
+Specifies the size (in kilo bytes) of the address space used for flash objects.
+
+</pre></div></div>
+

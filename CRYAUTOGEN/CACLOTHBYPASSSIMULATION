@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_ClothBypassSimulation</b><br/>
+<pre>
+if this is 0 actual cloth simulation is disabled (wrap skinning still works)
+</pre></div></div>
+

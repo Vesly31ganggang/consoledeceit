@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>p_min_MC_iters</b><br/>
+<pre>
+Specifies the minmum number of microcontact solver iterations *per contact set* (this has precedence over p_max_mc_iters)
+</pre></div></div>
+

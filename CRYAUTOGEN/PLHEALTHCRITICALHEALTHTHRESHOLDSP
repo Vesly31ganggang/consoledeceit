@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_health.critical_health_thresholdSP</b><br/>
+<pre>
+If player health percentage drops below this threshold it's considered critical.
+</pre></div></div>
+

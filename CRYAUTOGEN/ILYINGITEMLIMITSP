@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>i_lying_item_limit_sp</b><br/>
+<pre>
+Max number of items lying around in a level (<= 0 means no limit). Only works in singleplayer.
+</pre></div></div>
+

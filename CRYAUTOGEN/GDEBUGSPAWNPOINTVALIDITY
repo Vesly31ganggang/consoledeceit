@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>g_debugSpawnPointValidity</b><br/>
+<pre>
+Fatal error if a client is requesting an initial spawn point that is in the wrong spawn group
+</pre></div></div>
+

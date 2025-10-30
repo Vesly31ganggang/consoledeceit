@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_UseAssetDefinedLod</b><br/>
+<pre>
+Lowers render LODs for characters with respect to "consoles_lod0" UDP. Requires characters to be reloaded.
+</pre></div></div>
+

@@ -1,0 +1,7 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ai_DebugDrawVisionMapObserversFOV</b><br/>
+<pre>
+Enables the debug drawing of the AI VisionMap to draw representations of the observers FOV.
+
+</pre></div></div>
+

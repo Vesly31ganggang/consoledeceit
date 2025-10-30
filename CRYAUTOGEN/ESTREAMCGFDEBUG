@@ -1,0 +1,10 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_StreamCgfDebug</b><br/>
+<pre>
+Draw helpers and other debug information about CGF streaming
+ 1: Draw color coded boxes for objects taking more than e_StreamCgfDebugMinObjSize,
+    also shows are the LOD's stored in single CGF or were split into several CGF's
+ 2: Trace into console every loading and unloading operation
+ 3: Print list of currently active objects taking more than e_StreamCgfDebugMinObjSize KB
+</pre></div></div>
+

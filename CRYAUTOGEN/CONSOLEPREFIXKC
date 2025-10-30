@@ -1,0 +1,16 @@
+h1. Console Commands and Variables with Prefix KC_
+
+
+| *Possible Flags:* | READONLY, DEPRECATED, DUMPTODISK, REQUIRE_LEVEL_RELOAD, REQUIRE_APP_RESTART, RESTRICTEDMODE |
+
+h3. Alphabetically Sorted
+* [kc_enable|#AnchorKCENABLE]
+
+h3. Console Variables and Commands
+{anchor:AnchorKCENABLE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>kc_enable</b><br/>
+<font color="#808080">REQUIRE_APP_RESTART</font></p>
+<pre>
+Enables the KillCam
+</pre></div></div>
+

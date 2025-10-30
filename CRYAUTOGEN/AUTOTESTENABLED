@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>autotest_enabled</b><br/>
+<pre>
+1 = enabled autotesting, 2 = enabled autotesting with no output results written.
+</pre></div></div>
+

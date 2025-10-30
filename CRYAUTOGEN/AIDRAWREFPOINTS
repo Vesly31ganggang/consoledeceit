@@ -1,0 +1,9 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ai_DrawRefPoints</b><br/>
+<pre>
+Toggles reference points and beacon view for debugging AI.
+Usage: ai_DrawRefPoints "all", agent name, group id 
+Default is the empty string (off). Indicates the AI reference points by drawing
+balls at their positions.
+</pre></div></div>
+

@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sv_votingMinVotes</b><br/>
+<pre>
+The minimum number of votes required, on top of sv_votingRatio. Set to 0 to not use
+</pre></div></div>
+

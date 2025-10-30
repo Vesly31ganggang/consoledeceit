@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>g_gameRules_startTimerLength</b><br/>
+<pre>
+The N in 'Game will start in N seconds' (triggered once there are enough players)
+</pre></div></div>
+

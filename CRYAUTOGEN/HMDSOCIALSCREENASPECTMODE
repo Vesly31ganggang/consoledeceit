@@ -1,0 +1,10 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>hmd_social_screen_aspect_mode</b><br/>
+<pre>
+Rendering mode when displaying social screen: 
+0 - Stretch
+1 - Keep aspect ratio and center
+2 - Keep aspect ratio and fill (default)
+
+</pre></div></div>
+

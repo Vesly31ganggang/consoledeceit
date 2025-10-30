@@ -1,0 +1,7 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_usePlatformSavingAPI</b><br/>
+<font color="#808080">REQUIRE_APP_RESTART</font></p>
+<pre>
+Use the platform APIs for saving and loading (complies with TRCs, but allocates lots of memory)
+</pre></div></div>
+

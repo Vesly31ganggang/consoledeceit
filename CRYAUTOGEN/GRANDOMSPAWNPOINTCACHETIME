@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>g_randomSpawnPointCacheTime</b><br/>
+<pre>
+Time to cache a spawn point for when picking random spawns, if you are the only one in the level.
+</pre></div></div>
+

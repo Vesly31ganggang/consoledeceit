@@ -1,0 +1,7 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_GetScreenShot</b><br/>
+<pre>
+To capture one screenshot (variable is set to 0 after capturing)
+0=do not take a screenshot (default), 1=save a screenshot (together with .HDR if enabled), 2=save a screenshot
+</pre></div></div>
+

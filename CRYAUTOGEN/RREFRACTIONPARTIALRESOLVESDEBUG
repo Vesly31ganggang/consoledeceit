@@ -1,0 +1,11 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_RefractionPartialResolvesDebug</b><br/>
+<pre>
+Toggle refraction partial resolves debug display
+Usage: r_RefractionPartialResolvesDebug
+0: disable 
+1: Statistics 
+2: Bounding boxes 
+
+</pre></div></div>
+

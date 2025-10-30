@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>cl_tipSystem</b><br/>
+<pre>
+Tip System to use. 0 = default, 1 = always, 2 = never
+</pre></div></div>
+

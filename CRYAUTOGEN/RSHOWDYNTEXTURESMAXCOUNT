@@ -1,0 +1,8 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ShowDynTexturesMaxCount</b><br/>
+<pre>
+Allows to adjust number of textures shown on the screen
+Usage: r_ShowDynTexturesMaxCount [1...36]
+Default is 36
+</pre></div></div>
+

@@ -1,0 +1,7 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ParticlesHalfResBlendMode</b><br/>
+<pre>
+Specifies which particles can be rendered in half resolution.
+Usage: r_ParticlesHalfResBlendMode [0=alpha / 1=additive]
+</pre></div></div>
+

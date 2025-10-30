@@ -1,0 +1,7 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_RefractionPartialResolveMaxResolveCount</b><br/>
+<pre>
+Provides an upper limit on partial screen resolves per render-items list.
+(Unlimited if a non-positive integer is provided)
+</pre></div></div>
+

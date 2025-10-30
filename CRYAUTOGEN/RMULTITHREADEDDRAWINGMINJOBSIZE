@@ -1,0 +1,9 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_MultiThreadedDrawingMinJobSize</b><br/>
+<pre>
+Specifies threshold for creation of recording jobs.
+  0: no threshold
+  N: minimum number of render items per job
+
+</pre></div></div>
+

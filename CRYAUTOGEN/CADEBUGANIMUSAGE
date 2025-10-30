@@ -1,0 +1,11 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_DebugAnimUsage</b><br/>
+<pre>
+shows what animation assets are used in the level (bitmask)
+ BIT 0 - Display general information
+ BIT 1 - Display CAF files used
+ BIT 2 - Dump CAF files used to console (bit will be reset after use)
+ BIT 3 - Display BlendSpaces used
+ BIT 4 - Dump BlendSpaces used to console (bit will be reset after use)
+</pre></div></div>
+

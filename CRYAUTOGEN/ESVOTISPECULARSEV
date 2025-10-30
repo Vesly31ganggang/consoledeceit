@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoTI_Specular_Sev</b><br/>
+<pre>
+Controls severity of specular cones; this value limits the material glossiness
+</pre></div></div>
+

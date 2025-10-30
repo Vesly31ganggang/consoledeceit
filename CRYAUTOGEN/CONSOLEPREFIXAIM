@@ -1,0 +1,176 @@
+h1. Console Commands and Variables with Prefix AIM_
+
+
+| *Possible Flags:* | READONLY, DEPRECATED, DUMPTODISK, REQUIRE_LEVEL_RELOAD, REQUIRE_APP_RESTART, RESTRICTEDMODE |
+
+h3. Alphabetically Sorted
+* [aim_altNormalization.enable|#AnchorAIMALTNORMALIZATIONENABLE]
+* [aim_altNormalization.hud_ctrl_Coeff_Unified|#AnchorAIMALTNORMALIZATIONHUDCTRLCOEFFUNIFIED]
+* [aim_altNormalization.hud_ctrl_Curve_Unified|#AnchorAIMALTNORMALIZATIONHUDCTRLCURVEUNIFIED]
+* [aim_assistFalloffDistance|#AnchorAIMASSISTFALLOFFDISTANCE]
+* [aim_assistInputForFullFollow_Ironsight|#AnchorAIMASSISTINPUTFORFULLFOLLOWIRONSIGHT]
+* [aim_assistMaxDistance|#AnchorAIMASSISTMAXDISTANCE]
+* [aim_assistMaxDistance_IronSight|#AnchorAIMASSISTMAXDISTANCEIRONSIGHT]
+* [aim_assistMaxDistance_SniperScope|#AnchorAIMASSISTMAXDISTANCESNIPERSCOPE]
+* [aim_assistMaxDistanceTagged|#AnchorAIMASSISTMAXDISTANCETAGGED]
+* [aim_assistMinDistance|#AnchorAIMASSISTMINDISTANCE]
+* [aim_assistMinTurnScale|#AnchorAIMASSISTMINTURNSCALE]
+* [aim_assistMinTurnScale_IronSight|#AnchorAIMASSISTMINTURNSCALEIRONSIGHT]
+* [aim_assistMinTurnScale_SniperScope|#AnchorAIMASSISTMINTURNSCALESNIPERSCOPE]
+* [aim_assistSlowDisableDistance|#AnchorAIMASSISTSLOWDISABLEDISTANCE]
+* [aim_assistSlowDistanceModifier|#AnchorAIMASSISTSLOWDISTANCEMODIFIER]
+* [aim_assistSlowFalloffStartDistance|#AnchorAIMASSISTSLOWFALLOFFSTARTDISTANCE]
+* [aim_assistSlowStartFadeinDistance|#AnchorAIMASSISTSLOWSTARTFADEINDISTANCE]
+* [aim_assistSlowStopFadeinDistance|#AnchorAIMASSISTSLOWSTOPFADEINDISTANCE]
+* [aim_assistSlowThresholdOuter|#AnchorAIMASSISTSLOWTHRESHOLDOUTER]
+* [aim_assistSnapRadiusScale|#AnchorAIMASSISTSNAPRADIUSSCALE]
+* [aim_assistSnapRadiusTaggedScale|#AnchorAIMASSISTSNAPRADIUSTAGGEDSCALE]
+* [aim_assistStrength|#AnchorAIMASSISTSTRENGTH]
+* [aim_assistStrength_IronSight|#AnchorAIMASSISTSTRENGTHIRONSIGHT]
+* [aim_assistStrength_SniperScope|#AnchorAIMASSISTSTRENGTHSNIPERSCOPE]
+
+h3. Console Variables and Commands
+{anchor:AnchorAIMALTNORMALIZATIONENABLE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>aim_altNormalization.enable</b><br/>
+<pre>
+Enables/disables alternative input code
+</pre></div></div>
+
+{anchor:AnchorAIMALTNORMALIZATIONHUDCTRLCOEFFUNIFIED}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>aim_altNormalization.hud_ctrl_Coeff_Unified</b><br/>
+<pre>
+Analog controller rotation scale
+</pre></div></div>
+
+{anchor:AnchorAIMALTNORMALIZATIONHUDCTRLCURVEUNIFIED}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>aim_altNormalization.hud_ctrl_Curve_Unified</b><br/>
+<pre>
+Analog controller rotation curve
+</pre></div></div>
+
+{anchor:AnchorAIMASSISTFALLOFFDISTANCE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>aim_assistFalloffDistance</b><br/>
+<pre>
+The range at which follow autoaim starts to fall off. Set this as the same value as aim_assistMinDistance for the old behaviour
+</pre></div></div>
+
+{anchor:AnchorAIMASSISTINPUTFORFULLFOLLOWIRONSIGHT}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>aim_assistInputForFullFollow_Ironsight</b><br/>
+<pre>
+The required deflection on the analogue stick for maximum follow autoaim to be applied
+</pre></div></div>
+
+{anchor:AnchorAIMASSISTMAXDISTANCE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>aim_assistMaxDistance</b><br/>
+<pre>
+The maximum range at which autoaim operates
+</pre></div></div>
+
+{anchor:AnchorAIMASSISTMAXDISTANCEIRONSIGHT}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>aim_assistMaxDistance_IronSight</b><br/>
+<pre>
+The maximum range at which autoaim operates
+</pre></div></div>
+
+{anchor:AnchorAIMASSISTMAXDISTANCESNIPERSCOPE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>aim_assistMaxDistance_SniperScope</b><br/>
+<pre>
+The maximum range at which autoaim operates
+</pre></div></div>
+
+{anchor:AnchorAIMASSISTMAXDISTANCETAGGED}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>aim_assistMaxDistanceTagged</b><br/>
+<pre>
+The maximum range at which autoaim operates for tagged AI
+</pre></div></div>
+
+{anchor:AnchorAIMASSISTMINDISTANCE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>aim_assistMinDistance</b><br/>
+<pre>
+The minimum range at which autoaim operates
+</pre></div></div>
+
+{anchor:AnchorAIMASSISTMINTURNSCALE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>aim_assistMinTurnScale</b><br/>
+<pre>
+The minimum turn speed as a fraction when aimed right at a target.
+</pre></div></div>
+
+{anchor:AnchorAIMASSISTMINTURNSCALEIRONSIGHT}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>aim_assistMinTurnScale_IronSight</b><br/>
+<pre>
+The minimum turn speed as a fraction when aimed right at a target.
+</pre></div></div>
+
+{anchor:AnchorAIMASSISTMINTURNSCALESNIPERSCOPE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>aim_assistMinTurnScale_SniperScope</b><br/>
+<pre>
+The minimum turn speed as a fraction when aimed right at a target.
+</pre></div></div>
+
+{anchor:AnchorAIMASSISTSLOWDISABLEDISTANCE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>aim_assistSlowDisableDistance</b><br/>
+<pre>
+The maximum range at which autoaim operates
+</pre></div></div>
+
+{anchor:AnchorAIMASSISTSLOWDISTANCEMODIFIER}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>aim_assistSlowDistanceModifier</b><br/>
+<pre>
+Modify the distance for slowing by this amount.
+</pre></div></div>
+
+{anchor:AnchorAIMASSISTSLOWFALLOFFSTARTDISTANCE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>aim_assistSlowFalloffStartDistance</b><br/>
+<pre>
+The minimum range at which autoaim operates
+</pre></div></div>
+
+{anchor:AnchorAIMASSISTSLOWSTARTFADEINDISTANCE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>aim_assistSlowStartFadeinDistance</b><br/>
+<pre>
+The distance at which the aiming slowdown starts to fade in
+</pre></div></div>
+
+{anchor:AnchorAIMASSISTSLOWSTOPFADEINDISTANCE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>aim_assistSlowStopFadeinDistance</b><br/>
+<pre>
+The distance at which the aiming slowdown is fully faded in
+</pre></div></div>
+
+{anchor:AnchorAIMASSISTSLOWTHRESHOLDOUTER}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>aim_assistSlowThresholdOuter</b><br/>
+<pre>
+The distance in meters from the line the player is aiming along at which a target starts to slow the player's aim.
+</pre></div></div>
+
+{anchor:AnchorAIMASSISTSNAPRADIUSSCALE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>aim_assistSnapRadiusScale</b><br/>
+<pre>
+Scales globally snap radius (for difficulty settings)
+</pre></div></div>
+
+{anchor:AnchorAIMASSISTSNAPRADIUSTAGGEDSCALE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>aim_assistSnapRadiusTaggedScale</b><br/>
+<pre>
+Scales globally snap radius on tagged enemies (for difficulty settings)
+</pre></div></div>
+
+{anchor:AnchorAIMASSISTSTRENGTH}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>aim_assistStrength</b><br/>
+<pre>
+A multiplier to the additional rotation added based upon controller input
+</pre></div></div>
+
+{anchor:AnchorAIMASSISTSTRENGTHIRONSIGHT}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>aim_assistStrength_IronSight</b><br/>
+<pre>
+A multiplier to the additional rotation added based upon controller input
+</pre></div></div>
+
+{anchor:AnchorAIMASSISTSTRENGTHSNIPERSCOPE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>aim_assistStrength_SniperScope</b><br/>
+<pre>
+A multiplier to the additional rotation added based upon controller input
+</pre></div></div>
+

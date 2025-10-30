@@ -1,0 +1,7 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_dofMinZ</b><br/>
+<pre>
+Set dof min z distance, anything behind this distance will get out focus. (good default value 0.4) 
+
+</pre></div></div>
+

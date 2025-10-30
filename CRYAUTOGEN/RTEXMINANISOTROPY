@@ -1,0 +1,8 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_TexMinAnisotropy</b><br/>
+<font color="#808080">REQUIRE_LEVEL_RELOAD</font></p>
+<pre>
+Specifies the minimum level allowed for anisotropic texture filtering.
+0(default) means abiding by the filtering setting in each material, except possibly being capped by r_TexMaxAnisotropy.
+</pre></div></div>
+

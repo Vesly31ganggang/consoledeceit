@@ -1,0 +1,17 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_crashtest</b><br/>
+<pre>
+Make the game crash
+ 0=off
+ 1=null pointer exception
+ 2=floating point exception
+ 3=memory allocation exception
+ 4=cry fatal error is called
+ 5=memory allocation for small blocks
+ 6=assert
+ 7=debugbreak
+ 8=10min sleep
+ 9=invalid argument passed
+10=pure virtual function call
+</pre></div></div>
+

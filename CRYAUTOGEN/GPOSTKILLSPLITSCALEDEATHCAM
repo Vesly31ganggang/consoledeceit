@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>g_postkill_splitScaleDeathCam</b><br/>
+<pre>
+Percentage (0-1) of the remaining post-kill time to be used to display the DeathCam when the time available to show the screens is less than the chosen amount. The other percent will be used for the KillerCam. (0.25 with a total of 4 seconds to display the screens would show DeathCam for 1sec(25%) and KillerCam for 3secs(75%))
+</pre></div></div>
+

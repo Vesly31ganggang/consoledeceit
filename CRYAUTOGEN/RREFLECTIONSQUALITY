@@ -1,0 +1,9 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ReflectionsQuality</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Toggles reflections quality.
+Usage: r_ReflectionsQuality [0/1/2/3]
+Default is 0 (terrain only), 1 (terrain + particles), 2 (terrain + particles + brushes), 3 (everything)
+</pre></div></div>
+

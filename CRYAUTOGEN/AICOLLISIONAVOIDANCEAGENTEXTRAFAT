@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ai_CollisionAvoidanceAgentExtraFat</b><br/>
+<pre>
+Extra radius to use in Collision Avoidance calculations as a buffer.
+</pre></div></div>
+

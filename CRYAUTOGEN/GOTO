@@ -1,0 +1,10 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>goto</b><br/>
+<pre>
+Get or set the current position and orientation for the player
+Usage: goto
+Usage: goto x y z
+Usage: goto x y z wx wy wz
+
+</pre></div></div>
+

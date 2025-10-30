@@ -1,0 +1,9 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ai_IgnorePlayer</b><br/>
+<pre>
+Makes AI ignore the player.
+Usage: ai_IgnorePlayer [0/1]
+Default is 0 (off). Set to 1 to make AI ignore the player.
+Used with ai_DebugDraw enabled.
+</pre></div></div>
+

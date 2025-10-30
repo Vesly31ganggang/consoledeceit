@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>es_HitDeadBodies</b><br/>
+<pre>
+specifies whether dead bodies are affected by bullet hits (0 or 1)
+</pre></div></div>
+

@@ -1,0 +1,7 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>p_physics_library</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Sets the physics library to be used. Default is 'CryPhysics'Specify in system.cfg like this: p_physics_library = "CryPhysics"
+</pre></div></div>
+

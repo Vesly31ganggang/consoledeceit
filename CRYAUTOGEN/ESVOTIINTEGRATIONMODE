@@ -1,0 +1,21 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoTI_IntegrationMode</b><br/>
+<pre>
+GI computations may be used in several ways:
+0 = Basic diffuse GI mode
+      GI completely replaces default diffuse ambient lighting
+      Single light bounce (fully real-time) is supported for sun and projectors (use '_TI_DYN' in light name)
+      Default ambient specular (usually coming from env probes) is modulated by intensity of diffuse GI
+      This mode takes less memory (only opacity is voxelized) and works acceptable on consoles
+      Optionally this mode may be converted into low cost AO-only mode: set InjectionMultiplier=0 and UseLightProbes=true
+1 = Advanced diffuse GI mode (experimental)
+      GI completely replaces default diffuse ambient lighting
+      Two indirect light bounces are supported for sun and semi-static lights (use '_TI' in light name)
+      Single fully dynamic light bounce is supported for projectors (use '_TI_DYN' in light name)
+      Default ambient specular is modulated by intensity of diffuse GI
+      Please perform scene re-voxelization if IntegrationMode was changed (use UpdateGeometry)
+2 = Full GI mode (very experimental)
+      Both ambient diffuse and ambient specular lighting is computed by voxel cone tracing
+      This mode works fine only on good modern PC
+</pre></div></div>
+

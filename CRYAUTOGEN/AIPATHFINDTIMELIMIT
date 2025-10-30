@@ -1,0 +1,9 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ai_PathfindTimeLimit</b><br/>
+<pre>
+Specifies how many seconds an individual AI can hold the pathfinder blocked
+Usage: ai_PathfindTimeLimit 0.15
+Default is 0.08. A lower value will result in more path requests that end in NOPATH -
+although the path may actually exist.
+</pre></div></div>
+

@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>v_tankReverseInvertYaw</b><br/>
+<pre>
+When a tank goes in reverse, if this is enabled then the left/right controls will be inverted (same as with a wheeled vehicle)
+</pre></div></div>
+

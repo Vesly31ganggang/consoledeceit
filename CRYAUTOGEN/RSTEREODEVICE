@@ -1,0 +1,12 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_StereoDevice</b><br/>
+<font color="#808080">DUMPTODISK, REQUIRE_APP_RESTART</font></p>
+<pre>
+Sets stereo device (only possible before app start)
+Usage: r_StereoDevice [0/1/2/3/4]
+0: No stereo support (default)
+1: Frame compatible formats (side-by-side, interlaced, anaglyph)
+2: Stereo driver (PC only, NVidia or AMD)
+100: Auto-detect device for platform
+</pre></div></div>
+

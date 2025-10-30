@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>v_clientPredictMaxTime</b><br/>
+<pre>
+The maximum time the client can predict ahead of the server position (should be roughly equal to the maximum ping we expect in the real world)
+</pre></div></div>
+

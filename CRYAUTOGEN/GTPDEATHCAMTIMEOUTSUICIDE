@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>g_tpdeathcam_timeOutSuicide</b><br/>
+<pre>
+Died by suicide, swap to the next mode after this amount of time. May be reduced or not used if g_autorevivetime is too small.
+</pre></div></div>
+

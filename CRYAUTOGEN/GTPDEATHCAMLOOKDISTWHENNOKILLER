@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>g_tpdeathcam_lookDistWhenNoKiller</b><br/>
+<pre>
+When watching a third-person death but have no valid killer, an artificial look-at pos is created at this distance away
+</pre></div></div>
+

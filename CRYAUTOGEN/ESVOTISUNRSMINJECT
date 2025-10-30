@@ -1,0 +1,7 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoTI_SunRSMInject</b><br/>
+<pre>
+Enable additional RSM sun injection
+Helps getting sun bounces in over-occluded areas where primary injection methods are not able to inject enough sun light
+</pre></div></div>
+

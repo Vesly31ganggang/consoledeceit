@@ -1,0 +1,11 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>i_mouse_smooth</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Set mouse smoothing value, also if 0 (disabled) there will be a simple average
+between the old and the actual input.
+Usage: i_mouse_smooth [float number]
+(1.0 = very very smooth, 30 = almost instant)
+Default is 0.0
+</pre></div></div>
+

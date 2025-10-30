@@ -1,0 +1,10 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ai_MovementSystemPathReplanningEnabled</b><br/>
+<pre>
+Enable/disable path-replanning of moving actors in the MovementSystem every time
+a navigation-mesh change at runtime affects their current path.
+Ignores designer-placed paths.
+0 - disabled (default)
+1 - enabled
+</pre></div></div>
+

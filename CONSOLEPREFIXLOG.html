@@ -1,0 +1,113 @@
+<h1>Console Commands and Variables with Prefix LOG_</h1>
+<blockquote></blockquote><br>
+<br>
+<b>Possible Flags:</b> READONLY, DEPRECATED, DUMPTODISK, REQUIRE_LEVEL_RELOAD, REQUIRE_APP_RESTART, RESTRICTEDMODE<br>
+<h3>Alphabetically Sorted</h3><ul>
+<li><a href="#AnchorLOGFLUSH">log_flush</a></li>
+<li><a href="#AnchorLOGINCLUDETIME">log_IncludeTime</a></li>
+<li><a href="#AnchorLOGMODULE">log_Module</a></li>
+<li><a href="#AnchorLOGSPAMDELAY">log_SpamDelay</a></li>
+<li><a href="#AnchorLOGTICK">log_tick</a></li>
+<li><a href="#AnchorLOGUSELOGTHREAD">log_UseLogThread</a></li>
+<li><a href="#AnchorLOGVERBOSITY">log_Verbosity</a></li>
+<li><a href="#AnchorLOGVERBOSITYOVERRIDESWRITETOFILE">log_VerbosityOverridesWriteToFile</a></li>
+<li><a href="#AnchorLOGWRITETOFILE">log_WriteToFile</a></li>
+<li><a href="#AnchorLOGWRITETOFILEVERBOSITY">log_WriteToFileVerbosity</a></li>
+</ul>
+<h3>Console Variables and Commands</h3><ul>
+<a name="AnchorLOGFLUSH"></a>
+<h3>log_flush</h3><ul>
+<blockquote><pre><verbatim><tt>
+Flush the log file
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorLOGINCLUDETIME"></a>
+<h3>log_IncludeTime</h3><ul>
+<blockquote><pre><verbatim><tt>
+Toggles time stamping of log entries.
+Usage: log_IncludeTime [0/1/2/3/4/5]
+  0=off (default)
+  1=current time
+  2=relative time
+  3=current+relative time
+  4=absolute time in seconds since this mode was started
+  5=current time+server time
+  6=ISO8601 time formatting
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorLOGMODULE"></a>
+<h3>log_Module</h3><ul>
+<blockquote><pre><verbatim><tt>
+Only show warnings from specified module
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorLOGSPAMDELAY"></a>
+<h3>log_SpamDelay</h3><ul>
+<blockquote><pre><verbatim><tt>
+Sets the minimum time interval between messages classified as spam
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorLOGTICK"></a>
+<h3>log_tick</h3><ul>
+<blockquote><pre><verbatim><tt>
+When not 0, writes tick log entry into the log file, every N seconds
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorLOGUSELOGTHREAD"></a>
+<h3>log_UseLogThread</h3><ul>
+<blockquote><pre><verbatim><tt>
+When enabled, OutputDebugString will be done on a seperate thread to 
+reduce main thread time on platforms where logging is expensive
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorLOGVERBOSITY"></a>
+<h3>log_Verbosity</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+defines the verbosity level for log messages written to console
+-1=suppress all logs (including eAlways)
+0=suppress all logs(except eAlways)
+1=additional errors
+2=additional warnings
+3=additional messages
+4=additional comments
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorLOGVERBOSITYOVERRIDESWRITETOFILE"></a>
+<h3>log_VerbosityOverridesWriteToFile</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+when enabled, setting log_verbosity to 0 will stop all logging including writing to file
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorLOGWRITETOFILE"></a>
+<h3>log_WriteToFile</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+toggle whether to write log to file (game.log)
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorLOGWRITETOFILEVERBOSITY"></a>
+<h3>log_WriteToFileVerbosity</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+defines the verbosity level for log messages written to files
+-1=suppress all logs (including eAlways)
+0=suppress all logs(except eAlways)
+1=additional errors
+2=additional warnings
+3=additional messages
+4=additional comments
+</tt></verbatim></pre></blockquote>
+</ul>
+</ul>
+<br>

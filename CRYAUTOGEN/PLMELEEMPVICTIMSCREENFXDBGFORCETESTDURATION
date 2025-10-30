@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_melee.mp_victim_screenfx_dbg_force_test_duration</b><br/>
+<pre>
+MP DEBUG Only. Setting this to X will immediately trigger a full-screen melee hit effect for X secs, useful for testing the effect with just 1 player
+</pre></div></div>
+

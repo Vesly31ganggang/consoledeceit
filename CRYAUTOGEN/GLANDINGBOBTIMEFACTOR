@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>g_landingBobTimeFactor</b><br/>
+<pre>
+Fraction of the bob time to release full compression
+</pre></div></div>
+

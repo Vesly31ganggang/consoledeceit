@@ -1,0 +1,642 @@
+h1. Console Commands and Variables with Prefix CL_
+
+
+| *Possible Flags:* | READONLY, DEPRECATED, DUMPTODISK, REQUIRE_LEVEL_RELOAD, REQUIRE_APP_RESTART, RESTRICTEDMODE |
+
+h3. Alphabetically Sorted
+* [cl_AISystem|#AnchorCLAISYSTEM]
+* [cl_angleLimitTransitionTime|#AnchorCLANGLELIMITTRANSITIONTIME]
+* [cl_bandwidth|#AnchorCLBANDWIDTH]
+* [cl_bobHeight|#AnchorCLBOBHEIGHT]
+* [cl_bobMaxHeight|#AnchorCLBOBMAXHEIGHT]
+* [cl_bobSprintMultiplier|#AnchorCLBOBSPRINTMULTIPLIER]
+* [cl_bobVerticalMultiplier|#AnchorCLBOBVERTICALMULTIPLIER]
+* [cl_bobWidth|#AnchorCLBOBWIDTH]
+* [cl_camera_noise|#AnchorCLCAMERANOISE]
+* [cl_camera_noise_freq|#AnchorCLCAMERANOISEFREQ]
+* [cl_comment|#AnchorCLCOMMENT]
+* [cl_controllerYawSnapAngle|#AnchorCLCONTROLLERYAWSNAPANGLE]
+* [cl_controllerYawSnapEnable|#AnchorCLCONTROLLERYAWSNAPENABLE]
+* [cl_controllerYawSnapMax|#AnchorCLCONTROLLERYAWSNAPMAX]
+* [cl_controllerYawSnapMin|#AnchorCLCONTROLLERYAWSNAPMIN]
+* [cl_controllerYawSnapTime|#AnchorCLCONTROLLERYAWSNAPTIME]
+* [cl_crosshairStyle|#AnchorCLCROSSHAIRSTYLE]
+* [cl_crouchToggle|#AnchorCLCROUCHTOGGLE]
+* [cl_debugSwimming|#AnchorCLDEBUGSWIMMING]
+* [cl_DefaultNearPlane|#AnchorCLDEFAULTNEARPLANE]
+* [cl_DisableHUDText|#AnchorCLDISABLEHUDTEXT]
+* [cl_ETColorOverrideB|#AnchorCLETCOLOROVERRIDEB]
+* [cl_ETColorOverrideEnable|#AnchorCLETCOLOROVERRIDEENABLE]
+* [cl_ETColorOverrideG|#AnchorCLETCOLOROVERRIDEG]
+* [cl_ETColorOverrideR|#AnchorCLETCOLOROVERRIDER]
+* [cl_ETFontSizeMultiplier|#AnchorCLETFONTSIZEMULTIPLIER]
+* [cl_ETHideAIDebug|#AnchorCLETHIDEAIDEBUG]
+* [cl_ETHideAll|#AnchorCLETHIDEALL]
+* [cl_ETHideBehaviour|#AnchorCLETHIDEBEHAVIOUR]
+* [cl_ETHideFlowgraph|#AnchorCLETHIDEFLOWGRAPH]
+* [cl_ETHideReadability|#AnchorCLETHIDEREADABILITY]
+* [cl_ETHideScriptBind|#AnchorCLETHIDESCRIPTBIND]
+* [cl_ETLog|#AnchorCLETLOG]
+* [cl_ETMaxDisplayDistance|#AnchorCLETMAXDISPLAYDISTANCE]
+* [cl_fov|#AnchorCLFOV]
+* [cl_fovAdjustmentRate|#AnchorCLFOVADJUSTMENTRATE]
+* [cl_idleBreaksDelayTime|#AnchorCLIDLEBREAKSDELAYTIME]
+* [cl_invertAirVehicleInput|#AnchorCLINVERTAIRVEHICLEINPUT]
+* [cl_invertController|#AnchorCLINVERTCONTROLLER]
+* [cl_invertLandVehicleInput|#AnchorCLINVERTLANDVEHICLEINPUT]
+* [cl_invertMouse|#AnchorCLINVERTMOUSE]
+* [cl_logAsserts|#AnchorCLLOGASSERTS]
+* [cl_maxFov|#AnchorCLMAXFOV]
+* [cl_minFov|#AnchorCLMINFOV]
+* [cl_motionBlurVectorScale|#AnchorCLMOTIONBLURVECTORSCALE]
+* [cl_motionBlurVectorScaleSprint|#AnchorCLMOTIONBLURVECTORSCALESPRINT]
+* [cl_mp_fov_scalar|#AnchorCLMPFOVSCALAR]
+* [cl_nickname|#AnchorCLNICKNAME]
+* [cl_packetRate|#AnchorCLPACKETRATE]
+* [cl_postUpdateCamera|#AnchorCLPOSTUPDATECAMERA]
+* [cl_profile|#AnchorCLPROFILE]
+* [cl_sensitivity|#AnchorCLSENSITIVITY]
+* [cl_sensitivityAds|#AnchorCLSENSITIVITYADS]
+* [cl_sensitivityController|#AnchorCLSENSITIVITYCONTROLLER]
+* [cl_sensitivityControllerMP|#AnchorCLSENSITIVITYCONTROLLERMP]
+* [cl_serveraddr|#AnchorCLSERVERADDR]
+* [cl_serverpassword|#AnchorCLSERVERPASSWORD]
+* [cl_serverport|#AnchorCLSERVERPORT]
+* [cl_shallowWaterDepthHi|#AnchorCLSHALLOWWATERDEPTHHI]
+* [cl_shallowWaterDepthLo|#AnchorCLSHALLOWWATERDEPTHLO]
+* [cl_shallowWaterSpeedMulAI|#AnchorCLSHALLOWWATERSPEEDMULAI]
+* [cl_shallowWaterSpeedMulPlayer|#AnchorCLSHALLOWWATERSPEEDMULPLAYER]
+* [cl_slidingBlurAmount|#AnchorCLSLIDINGBLURAMOUNT]
+* [cl_slidingBlurBlendSpeed|#AnchorCLSLIDINGBLURBLENDSPEED]
+* [cl_slidingBlurRadius|#AnchorCLSLIDINGBLURRADIUS]
+* [cl_speedToBobFactor|#AnchorCLSPEEDTOBOBFACTOR]
+* [cl_sprintToggle|#AnchorCLSPRINTTOGGLE]
+* [cl_strafeHorzScale|#AnchorCLSTRAFEHORZSCALE]
+* [cl_tipSystem|#AnchorCLTIPSYSTEM]
+* [cl_tokenid|#AnchorCLTOKENID]
+* [cl_tpvCameraCollision|#AnchorCLTPVCAMERACOLLISION]
+* [cl_tpvCameraCollisionOffset|#AnchorCLTPVCAMERACOLLISIONOFFSET]
+* [cl_tpvDebugAim|#AnchorCLTPVDEBUGAIM]
+* [cl_tpvDist|#AnchorCLTPVDIST]
+* [cl_tpvDistHorizontal|#AnchorCLTPVDISTHORIZONTAL]
+* [cl_tpvDistVertical|#AnchorCLTPVDISTVERTICAL]
+* [cl_tpvInterpolationSpeed|#AnchorCLTPVINTERPOLATIONSPEED]
+* [cl_tpvMaxAimDist|#AnchorCLTPVMAXAIMDIST]
+* [cl_tpvMinDist|#AnchorCLTPVMINDIST]
+* [cl_tpvYaw|#AnchorCLTPVYAW]
+* [cl_useCurrentUserNameAsDefault|#AnchorCLUSECURRENTUSERNAMEASDEFAULT]
+* [cl_ViewApplyHmdOffset|#AnchorCLVIEWAPPLYHMDOFFSET]
+* [cl_ViewSystemDebug|#AnchorCLVIEWSYSTEMDEBUG]
+* [cl_voice_recording|#AnchorCLVOICERECORDING]
+* [cl_voice_volume|#AnchorCLVOICEVOLUME]
+* [cl_zoomToggle|#AnchorCLZOOMTOGGLE]
+
+h3. Console Variables and Commands
+{anchor:AnchorCLAISYSTEM}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>cl_AISystem</b><br/>
+<font color="#808080">REQUIRE_APP_RESTART</font></p>
+<pre>
+Load and use the AI system on the client
+</pre></div></div>
+
+{anchor:AnchorCLANGLELIMITTRANSITIONTIME}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>cl_angleLimitTransitionTime</b><br/>
+<pre>
+Transition time when applying up/down angle limits
+</pre></div></div>
+
+{anchor:AnchorCLBANDWIDTH}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>cl_bandwidth</b><br/>
+<pre>
+Bit rate on client
+</pre></div></div>
+
+{anchor:AnchorCLBOBHEIGHT}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>cl_bobHeight</b><br/>
+<pre>
+Desired amount of vertical camera movement while the player is moving. Value cannot be larger than cl_bobMaxHeight
+</pre></div></div>
+
+{anchor:AnchorCLBOBMAXHEIGHT}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>cl_bobMaxHeight</b><br/>
+<pre>
+Clamps the maximum amount of vertical camera movement while the player is moving at maximum speed
+</pre></div></div>
+
+{anchor:AnchorCLBOBSPRINTMULTIPLIER}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>cl_bobSprintMultiplier</b><br/>
+<pre>
+Multiplier to add additional camera bobbing while player is sprinting
+</pre></div></div>
+
+{anchor:AnchorCLBOBVERTICALMULTIPLIER}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>cl_bobVerticalMultiplier</b><br/>
+<pre>
+Multiplier to add additional camera bobbing while the player is moving vertically
+</pre></div></div>
+
+{anchor:AnchorCLBOBWIDTH}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>cl_bobWidth</b><br/>
+<pre>
+Desired amount of horizontal camera movement while the player is moving
+</pre></div></div>
+
+{anchor:AnchorCLCAMERANOISE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>cl_camera_noise</b><br/>
+<pre>
+Adds hand-held like camera noise to the camera view. 
+ The higher the value, the higher the noise.
+ A value <= 0 disables it.
+</pre></div></div>
+
+{anchor:AnchorCLCAMERANOISEFREQ}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>cl_camera_noise_freq</b><br/>
+<pre>
+Defines camera noise frequency for the camera view. 
+ The higher the value, the higher the noise.
+</pre></div></div>
+
+{anchor:AnchorCLCOMMENT}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>cl_comment</b><br/>
+<pre>
+Hide/Unhide comments in game-mode
+</pre></div></div>
+
+{anchor:AnchorCLCONTROLLERYAWSNAPANGLE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>cl_controllerYawSnapAngle</b><br/>
+<pre>
+Snap amount in degrees
+</pre></div></div>
+
+{anchor:AnchorCLCONTROLLERYAWSNAPENABLE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>cl_controllerYawSnapEnable</b><br/>
+<pre>
+Enable snap rotation with controller/mouse when using a head mounted display
+</pre></div></div>
+
+{anchor:AnchorCLCONTROLLERYAWSNAPMAX}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>cl_controllerYawSnapMax</b><br/>
+<pre>
+Input threshold that must be reached to trigger snapping
+</pre></div></div>
+
+{anchor:AnchorCLCONTROLLERYAWSNAPMIN}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>cl_controllerYawSnapMin</b><br/>
+<pre>
+Input threshold that must be reached to reset snapping
+</pre></div></div>
+
+{anchor:AnchorCLCONTROLLERYAWSNAPTIME}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>cl_controllerYawSnapTime</b><br/>
+<pre>
+Snap time in seconds
+</pre></div></div>
+
+{anchor:AnchorCLCROSSHAIRSTYLE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>cl_crosshairStyle</b><br/>
+<pre>
+Crosshair style to use. 0 = default, 1 = classic, 2 = alternative
+</pre></div></div>
+
+{anchor:AnchorCLCROUCHTOGGLE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>cl_crouchToggle</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+To make the crouch key work as a toggle
+</pre></div></div>
+
+{anchor:AnchorCLDEBUGSWIMMING}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>cl_debugSwimming</b><br/>
+<pre>
+enable swimming debugging
+</pre></div></div>
+
+{anchor:AnchorCLDEFAULTNEARPLANE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>cl_DefaultNearPlane</b><br/>
+<pre>
+The default camera near plane. 
+</pre></div></div>
+
+{anchor:AnchorCLDISABLEHUDTEXT}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>cl_DisableHUDText</b><br/>
+<pre>
+Force disable all output from HUD Debug text nodes
+</pre></div></div>
+
+{anchor:AnchorCLETCOLOROVERRIDEB}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>cl_ETColorOverrideB</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Global color override (BLUE)
+</pre></div></div>
+
+{anchor:AnchorCLETCOLOROVERRIDEENABLE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>cl_ETColorOverrideEnable</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Global color override
+</pre></div></div>
+
+{anchor:AnchorCLETCOLOROVERRIDEG}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>cl_ETColorOverrideG</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Global color override (GREEN)
+</pre></div></div>
+
+{anchor:AnchorCLETCOLOROVERRIDER}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>cl_ETColorOverrideR</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Global color override (RED)
+</pre></div></div>
+
+{anchor:AnchorCLETFONTSIZEMULTIPLIER}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>cl_ETFontSizeMultiplier</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Global font size multiplier
+</pre></div></div>
+
+{anchor:AnchorCLETHIDEAIDEBUG}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>cl_ETHideAIDebug</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Hide AI debug tags
+</pre></div></div>
+
+{anchor:AnchorCLETHIDEALL}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>cl_ETHideAll</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Hide all tags (overrides all other options)
+</pre></div></div>
+
+{anchor:AnchorCLETHIDEBEHAVIOUR}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>cl_ETHideBehaviour</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Hide AI behavior tags
+</pre></div></div>
+
+{anchor:AnchorCLETHIDEFLOWGRAPH}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>cl_ETHideFlowgraph</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Hide tags created by flowgraph
+</pre></div></div>
+
+{anchor:AnchorCLETHIDEREADABILITY}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>cl_ETHideReadability</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Hide AI readability tags
+</pre></div></div>
+
+{anchor:AnchorCLETHIDESCRIPTBIND}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>cl_ETHideScriptBind</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Hide tags created by Lua script
+</pre></div></div>
+
+{anchor:AnchorCLETLOG}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>cl_ETLog</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Logging (0=off, 1=editor.log
+</pre></div></div>
+
+{anchor:AnchorCLETMAXDISPLAYDISTANCE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>cl_ETMaxDisplayDistance</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Max display distance
+</pre></div></div>
+
+{anchor:AnchorCLFOV}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>cl_fov</b><br/>
+<pre>
+Default FOV
+</pre></div></div>
+
+{anchor:AnchorCLFOVADJUSTMENTRATE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>cl_fovAdjustmentRate</b><br/>
+<pre>
+The rate per second that the FOV adjusts
+</pre></div></div>
+
+{anchor:AnchorCLIDLEBREAKSDELAYTIME}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>cl_idleBreaksDelayTime</b><br/>
+<pre>
+Time delay between idle breaks
+</pre></div></div>
+
+{anchor:AnchorCLINVERTAIRVEHICLEINPUT}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>cl_invertAirVehicleInput</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Controller Look Up-Down invert for flying vehicles
+</pre></div></div>
+
+{anchor:AnchorCLINVERTCONTROLLER}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>cl_invertController</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Controller Look Up-Down invert
+</pre></div></div>
+
+{anchor:AnchorCLINVERTLANDVEHICLEINPUT}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>cl_invertLandVehicleInput</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Controller Look Up-Down invert for land vehicles (and amphibious vehicles)
+</pre></div></div>
+
+{anchor:AnchorCLINVERTMOUSE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>cl_invertMouse</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+mouse invert?
+</pre></div></div>
+
+{anchor:AnchorCLLOGASSERTS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>cl_logAsserts</b><br/>
+<pre>
+1 = log assert only. 2 = log assert and callstack
+</pre></div></div>
+
+{anchor:AnchorCLMAXFOV}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>cl_maxFov</b><br/>
+<pre>
+The maximum FOV value
+</pre></div></div>
+
+{anchor:AnchorCLMINFOV}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>cl_minFov</b><br/>
+<pre>
+The minimum FOV value
+</pre></div></div>
+
+{anchor:AnchorCLMOTIONBLURVECTORSCALE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>cl_motionBlurVectorScale</b><br/>
+<pre>
+Default motion blur vector scale
+</pre></div></div>
+
+{anchor:AnchorCLMOTIONBLURVECTORSCALESPRINT}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>cl_motionBlurVectorScaleSprint</b><br/>
+<pre>
+Motion blur vector scale while sprinting
+</pre></div></div>
+
+{anchor:AnchorCLMPFOVSCALAR}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>cl_mp_fov_scalar</b><br/>
+<pre>
+field of view scale (multiplayer)
+</pre></div></div>
+
+{anchor:AnchorCLNICKNAME}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>cl_nickname</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Nickname for player on connect.
+</pre></div></div>
+
+{anchor:AnchorCLPACKETRATE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>cl_packetRate</b><br/>
+<pre>
+Packet rate on client
+</pre></div></div>
+
+{anchor:AnchorCLPOSTUPDATECAMERA}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>cl_postUpdateCamera</b><br/>
+<pre>
+Apply post animation updates to the camera (0 = none, 1 = position, 2 = position&rotation)
+</pre></div></div>
+
+{anchor:AnchorCLPROFILE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>cl_profile</b><br/>
+<pre>
+Profile id expected from client player during connection
+</pre></div></div>
+
+{anchor:AnchorCLSENSITIVITY}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>cl_sensitivity</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Set mouse sensitivity!
+</pre></div></div>
+
+{anchor:AnchorCLSENSITIVITYADS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>cl_sensitivityAds</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Set mouse sensitivity in ADS!
+</pre></div></div>
+
+{anchor:AnchorCLSENSITIVITYCONTROLLER}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>cl_sensitivityController</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Set controller sensitivity! Expecting 0.0f to 2.0f
+</pre></div></div>
+
+{anchor:AnchorCLSENSITIVITYCONTROLLERMP}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>cl_sensitivityControllerMP</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Set controller sensitivity! Expecting 0.0f to 2.0f
+</pre></div></div>
+
+{anchor:AnchorCLSERVERADDR}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>cl_serveraddr</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Server address
+</pre></div></div>
+
+{anchor:AnchorCLSERVERPASSWORD}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>cl_serverpassword</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Server password
+</pre></div></div>
+
+{anchor:AnchorCLSERVERPORT}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>cl_serverport</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Server port
+</pre></div></div>
+
+{anchor:AnchorCLSHALLOWWATERDEPTHHI}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>cl_shallowWaterDepthHi</b><br/>
+<pre>
+Shallow water depth high (above has full slowdown)
+</pre></div></div>
+
+{anchor:AnchorCLSHALLOWWATERDEPTHLO}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>cl_shallowWaterDepthLo</b><br/>
+<pre>
+Shallow water depth low (below has zero slowdown)
+</pre></div></div>
+
+{anchor:AnchorCLSHALLOWWATERSPEEDMULAI}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>cl_shallowWaterSpeedMulAI</b><br/>
+<pre>
+Shallow water speed multiplier (AI only)
+</pre></div></div>
+
+{anchor:AnchorCLSHALLOWWATERSPEEDMULPLAYER}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>cl_shallowWaterSpeedMulPlayer</b><br/>
+<pre>
+shallow water speed multiplier (Players only)
+</pre></div></div>
+
+{anchor:AnchorCLSLIDINGBLURAMOUNT}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>cl_slidingBlurAmount</b><br/>
+<pre>
+Blur amount during slide
+</pre></div></div>
+
+{anchor:AnchorCLSLIDINGBLURBLENDSPEED}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>cl_slidingBlurBlendSpeed</b><br/>
+<pre>
+Blur blend-in time during slide
+</pre></div></div>
+
+{anchor:AnchorCLSLIDINGBLURRADIUS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>cl_slidingBlurRadius</b><br/>
+<pre>
+Blur radius during slide (proportion of the screen)
+</pre></div></div>
+
+{anchor:AnchorCLSPEEDTOBOBFACTOR}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>cl_speedToBobFactor</b><br/>
+<pre>
+Frequency of bobbing effect based on players speed
+</pre></div></div>
+
+{anchor:AnchorCLSPRINTTOGGLE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>cl_sprintToggle</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+To make the sprint key work as a toggle
+</pre></div></div>
+
+{anchor:AnchorCLSTRAFEHORZSCALE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>cl_strafeHorzScale</b><br/>
+<pre>
+Desired amount of horizontal camera movement while the player is strafing
+</pre></div></div>
+
+{anchor:AnchorCLTIPSYSTEM}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>cl_tipSystem</b><br/>
+<pre>
+Tip System to use. 0 = default, 1 = always, 2 = never
+</pre></div></div>
+
+{anchor:AnchorCLTOKENID}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>cl_tokenid</b><br/>
+<pre>
+Token id expected from client player during connection
+</pre></div></div>
+
+{anchor:AnchorCLTPVCAMERACOLLISION}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>cl_tpvCameraCollision</b><br/>
+<pre>
+enable camera collision in 3rd person view
+</pre></div></div>
+
+{anchor:AnchorCLTPVCAMERACOLLISIONOFFSET}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>cl_tpvCameraCollisionOffset</b><br/>
+<pre>
+offset that is used to move the 3rd person camera out of collisions
+</pre></div></div>
+
+{anchor:AnchorCLTPVDEBUGAIM}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>cl_tpvDebugAim</b><br/>
+<pre>
+show aim debug helpers in 3rd person view
+</pre></div></div>
+
+{anchor:AnchorCLTPVDIST}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>cl_tpvDist</b><br/>
+<pre>
+camera distance in 3rd person view
+</pre></div></div>
+
+{anchor:AnchorCLTPVDISTHORIZONTAL}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>cl_tpvDistHorizontal</b><br/>
+<pre>
+horizontal camera distance in 3rd person view
+</pre></div></div>
+
+{anchor:AnchorCLTPVDISTVERTICAL}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>cl_tpvDistVertical</b><br/>
+<pre>
+vertical camera distance in 3rd person view
+</pre></div></div>
+
+{anchor:AnchorCLTPVINTERPOLATIONSPEED}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>cl_tpvInterpolationSpeed</b><br/>
+<pre>
+interpolation speed used when the camera hits an object
+</pre></div></div>
+
+{anchor:AnchorCLTPVMAXAIMDIST}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>cl_tpvMaxAimDist</b><br/>
+<pre>
+maximum range in which the player can aim at an object
+</pre></div></div>
+
+{anchor:AnchorCLTPVMINDIST}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>cl_tpvMinDist</b><br/>
+<pre>
+minimum distance in 3rd person view
+</pre></div></div>
+
+{anchor:AnchorCLTPVYAW}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>cl_tpvYaw</b><br/>
+<pre>
+camera angle offset in 3rd person view
+</pre></div></div>
+
+{anchor:AnchorCLUSECURRENTUSERNAMEASDEFAULT}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>cl_useCurrentUserNameAsDefault</b><br/>
+<pre>
+Use the current user name instead of the default profile's name
+</pre></div></div>
+
+{anchor:AnchorCLVIEWAPPLYHMDOFFSET}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>cl_ViewApplyHmdOffset</b><br/>
+<pre>
+Enables default engine HMD positional / rotational offset
+</pre></div></div>
+
+{anchor:AnchorCLVIEWSYSTEMDEBUG}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>cl_ViewSystemDebug</b><br/>
+<pre>
+Sets Debug information of the ViewSystem.
+</pre></div></div>
+
+{anchor:AnchorCLVOICERECORDING}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>cl_voice_recording</b><br/>
+<pre>
+Enable client voice recording
+</pre></div></div>
+
+{anchor:AnchorCLVOICEVOLUME}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>cl_voice_volume</b><br/>
+<pre>
+Set VOIP playback volume: 0-1
+</pre></div></div>
+
+{anchor:AnchorCLZOOMTOGGLE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>cl_zoomToggle</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+To make the zoom key work as a toggle
+</pre></div></div>
+

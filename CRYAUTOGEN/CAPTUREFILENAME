@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>capture_file_name</b><br/>
+<pre>
+If set, specifies the path and name to use for the captured frame
+</pre></div></div>
+

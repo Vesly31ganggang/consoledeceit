@@ -1,0 +1,8 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ai_DrawPathAdjustment</b><br/>
+<pre>
+Draws the path adjustment for the AI agents.
+Usage: ai_DrawPathAdjustment [name]
+Default is none (nobody).
+</pre></div></div>
+

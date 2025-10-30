@@ -1,0 +1,10 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ai_DrawType</b><br/>
+<pre>
+Display all AI object of specified type. If object is enabled it will be displayed.
+with blue ball, otherwise with red ball. Yellow line will represent forward direction of the object.
+ <0 - off
+ 0 - display all the dummy objects
+ >0 - type of AI objects to display
+</pre></div></div>
+

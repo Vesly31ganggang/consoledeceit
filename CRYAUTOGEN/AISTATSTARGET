@@ -1,0 +1,12 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ai_StatsTarget</b><br/>
+<pre>
+Focus debugging information on a specific AI
+Display current goal pipe, current goal, subpipes and agentstats information for the selected AI agent.
+Long green line will represent the AI forward direction (game forward).
+Long red/blue (if AI firing on/off) line will represent the AI view direction.
+Usage: ai_StatsTarget AIName
+Default is 'none'. AIName is the name of the AI
+on which to focus.
+</pre></div></div>
+

@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>de_objectiveAssignmentType</b><br/>
+<pre>
+0 - Objective assigned one at a time. 1 - All objectives are assigned at once. 2 - No assignment, objectives require activating.
+</pre></div></div>
+

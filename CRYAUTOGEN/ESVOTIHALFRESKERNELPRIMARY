@@ -1,0 +1,7 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoTI_HalfresKernelPrimary</b><br/>
+<pre>
+Use less rays for first bounce and AO
+This gives faster frame rate and sharper lighting but may increase noise and GI aliasing
+</pre></div></div>
+

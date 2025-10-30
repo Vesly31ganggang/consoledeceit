@@ -1,0 +1,10 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_SnowHalfRes</b><br/>
+<pre>
+When enabled, snow renders at half resolution to conserve fill rate.
+Usage: r_SnowHalfRes [0/1]
+0 - disabled
+1 - enabled
+
+</pre></div></div>
+

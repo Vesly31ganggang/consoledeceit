@@ -1,0 +1,13 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ai_NavGenThreadJobs</b><br/>
+<pre>
+Number of tile generation jobs per thread per frame.
+Usage: ai_NavGenThreadJobs [1+]
+Default is 1. The more you have, the faster it will go but the frame rate will drop while it works.
+Recommendations:
+ Fast machine [10]
+ Slow machine [4]
+ Smooth [1]
+
+</pre></div></div>
+

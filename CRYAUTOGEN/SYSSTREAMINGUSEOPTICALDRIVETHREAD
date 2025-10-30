@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_streaming_use_optical_drive_thread</b><br/>
+<pre>
+Allow usage of an extra optical drive thread for faster streaming from 2 medias
+</pre></div></div>
+

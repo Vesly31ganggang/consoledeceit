@@ -1,0 +1,11 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_VrProjectionType</b><br/>
+<font color="#808080">REQUIRE_APP_RESTART</font></p>
+<pre>
+Selects which modified projection to use for rendering
+Usage: r_VrProjectionType [0/1/2]
+0: none/planar (default)
+1: Nvidia Multi-Res Shading
+2: NVidia Lens-Matched Shading
+</pre></div></div>
+

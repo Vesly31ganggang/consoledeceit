@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>g_jumpDelay</b><br/>
+<pre>
+Length of time required to be on the ground before jumping again
+</pre></div></div>
+

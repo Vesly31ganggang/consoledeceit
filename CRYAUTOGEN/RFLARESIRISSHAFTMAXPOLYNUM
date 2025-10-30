@@ -1,0 +1,9 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_FlaresIrisShaftMaxPolyNum</b><br/>
+<pre>
+Set the maximum number of polygon of IrisShaft.
+Usage : r_FlaresIrisShaftMaxPolyNum [n]
+Default is 200
+0 Infinite
+</pre></div></div>
+

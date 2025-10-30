@@ -1,0 +1,323 @@
+h1. Console Commands and Variables with Prefix HUD_
+
+
+| *Possible Flags:* | READONLY, DEPRECATED, DUMPTODISK, REQUIRE_LEVEL_RELOAD, REQUIRE_APP_RESTART, RESTRICTEDMODE |
+
+h3. Alphabetically Sorted
+* [hud_allowMouseInput|#AnchorHUDALLOWMOUSEINPUT]
+* [hud_aspectCorrection|#AnchorHUDASPECTCORRECTION]
+* [hud_bobHud|#AnchorHUDBOBHUD]
+* [hud_cameraDistance|#AnchorHUDCAMERADISTANCE]
+* [hud_cameraOffsetZ|#AnchorHUDCAMERAOFFSETZ]
+* [hud_cameraOverride|#AnchorHUDCAMERAOVERRIDE]
+* [hud_canvas_width_adjustment|#AnchorHUDCANVASWIDTHADJUSTMENT]
+* [hud_cgf_positionRightScale|#AnchorHUDCGFPOSITIONRIGHTSCALE]
+* [hud_cgf_positionScaleFOV|#AnchorHUDCGFPOSITIONSCALEFOV]
+* [hud_colorLine|#AnchorHUDCOLORLINE]
+* [hud_colorOver|#AnchorHUDCOLOROVER]
+* [hud_colorText|#AnchorHUDCOLORTEXT]
+* [hud_colour_enemy|#AnchorHUDCOLOURENEMY]
+* [hud_colour_friend|#AnchorHUDCOLOURFRIEND]
+* [hud_colour_localclient|#AnchorHUDCOLOURLOCALCLIENT]
+* [hud_colour_squaddie|#AnchorHUDCOLOURSQUADDIE]
+* [hud_ContextualHealthIndicator|#AnchorHUDCONTEXTUALHEALTHINDICATOR]
+* [hud_Crosshair_ironsight_fadeInDelay|#AnchorHUDCROSSHAIRIRONSIGHTFADEINDELAY]
+* [hud_Crosshair_ironsight_fadeInTime|#AnchorHUDCROSSHAIRIRONSIGHTFADEINTIME]
+* [hud_Crosshair_ironsight_fadeOutTime|#AnchorHUDCROSSHAIRIRONSIGHTFADEOUTTIME]
+* [hud_Crosshair_laser_fadeInTime|#AnchorHUDCROSSHAIRLASERFADEINTIME]
+* [hud_Crosshair_laser_fadeOutTime|#AnchorHUDCROSSHAIRLASERFADEOUTTIME]
+* [hud_Crosshair_shotgun_spreadMultiplier|#AnchorHUDCROSSHAIRSHOTGUNSPREADMULTIPLIER]
+* [hud_ctrlZoomMode|#AnchorHUDCTRLZOOMMODE]
+* [hud_debug3dpos|#AnchorHUDDEBUG3DPOS]
+* [hud_detach|#AnchorHUDDETACH]
+* [hud_double_taptime|#AnchorHUDDOUBLETAPTIME]
+* [hud_faderDebug|#AnchorHUDFADERDEBUG]
+* [hud_hide|#AnchorHUDHIDE]
+* [hud_inputprompts_dropPromptTime|#AnchorHUDINPUTPROMPTSDROPPROMPTTIME]
+* [hud_InterestPointsAtActorsHeads|#AnchorHUDINTERESTPOINTSATACTORSHEADS]
+* [hud_objectiveIcons_flashTime|#AnchorHUDOBJECTIVEICONSFLASHTIME]
+* [hud_overscanBorder_depthScale|#AnchorHUDOVERSCANBORDERDEPTHSCALE]
+* [hud_psychoPsycho|#AnchorHUDPSYCHOPSYCHO]
+* [HUD_setCustomSafeArea|#AnchorHUDSETCUSTOMSAFEAREA]
+* [hud_startPaused|#AnchorHUDSTARTPAUSED]
+* [hud_stereo_icon_depth_multiplier|#AnchorHUDSTEREOICONDEPTHMULTIPLIER]
+* [hud_stereo_minDist|#AnchorHUDSTEREOMINDIST]
+* [hud_subtitles|#AnchorHUDSUBTITLES]
+* [hud_tagging_duration|#AnchorHUDTAGGINGDURATION]
+* [hud_tagging_duration_assaultDefenders|#AnchorHUDTAGGINGDURATIONASSAULTDEFENDERS]
+* [hud_tagging_enabled|#AnchorHUDTAGGINGENABLED]
+* [hud_tagnames_EnemyTimeUntilLockObtained|#AnchorHUDTAGNAMESENEMYTIMEUNTILLOCKOBTAINED]
+* [hud_warningDisplayTimeMP|#AnchorHUDWARNINGDISPLAYTIMEMP]
+* [hud_warningDisplayTimeSP|#AnchorHUDWARNINGDISPLAYTIMESP]
+
+h3. Console Variables and Commands
+{anchor:AnchorHUDALLOWMOUSEINPUT}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>hud_allowMouseInput</b><br/>
+<pre>
+Allows mouse input on menus and special hud objects.
+</pre></div></div>
+
+{anchor:AnchorHUDASPECTCORRECTION}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>hud_aspectCorrection</b><br/>
+<pre>
+Aspect ratio corrections for controller rotation: 0-off, 1-direct, 2-inverse
+</pre></div></div>
+
+{anchor:AnchorHUDBOBHUD}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>hud_bobHud</b><br/>
+<pre>
+Hud bobbing distance
+</pre></div></div>
+
+{anchor:AnchorHUDCAMERADISTANCE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>hud_cameraDistance</b><br/>
+<pre>
+used when hud_cameraOverride is enabled - the higher this value the further the HUD is pushed away
+</pre></div></div>
+
+{anchor:AnchorHUDCAMERAOFFSETZ}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>hud_cameraOffsetZ</b><br/>
+<pre>
+used when hud_cameraOverride is enabled - the higher this value, the higher the hud is placed in the world (0 = in front of camera)
+</pre></div></div>
+
+{anchor:AnchorHUDCAMERAOVERRIDE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>hud_cameraOverride</b><br/>
+<pre>
+1=override hud position with values from hud_cameraDistance and hud_cameraOffsetZ
+</pre></div></div>
+
+{anchor:AnchorHUDCANVASWIDTHADJUSTMENT}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>hud_canvas_width_adjustment</b><br/>
+<pre>
+MP only. Multiplies the width of the HUD's virtual canvas in cases where it may overlap monitor boundaries in multi-monitor setups. Not that, before this multiplier is applied, the HUD clamps itself to a 16:9 res.
+</pre></div></div>
+
+{anchor:AnchorHUDCGFPOSITIONRIGHTSCALE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>hud_cgf_positionRightScale</b><br/>
+<pre>
+Changing this value will scale the position over the right vector (move the entire hud to the right)
+</pre></div></div>
+
+{anchor:AnchorHUDCGFPOSITIONSCALEFOV}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>hud_cgf_positionScaleFOV</b><br/>
+<pre>
+Scales the FOV only for the HUD3D cgfs
+</pre></div></div>
+
+{anchor:AnchorHUDCOLORLINE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>hud_colorLine</b><br/>
+<pre>
+HUD line color.
+</pre></div></div>
+
+{anchor:AnchorHUDCOLOROVER}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>hud_colorOver</b><br/>
+<pre>
+HUD hovered color.
+</pre></div></div>
+
+{anchor:AnchorHUDCOLORTEXT}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>hud_colorText</b><br/>
+<pre>
+HUD text color.
+</pre></div></div>
+
+{anchor:AnchorHUDCOLOURENEMY}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>hud_colour_enemy</b><br/>
+<pre>
+An enemy specific hex code colour string. Used in tagnames, battlelog etc.
+</pre></div></div>
+
+{anchor:AnchorHUDCOLOURFRIEND}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>hud_colour_friend</b><br/>
+<pre>
+A friend specific hex code colour string. Used in tagnames, battlelog etc..
+</pre></div></div>
+
+{anchor:AnchorHUDCOLOURLOCALCLIENT}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>hud_colour_localclient</b><br/>
+<pre>
+A local player specific hex code colour string. Used in tagnames, battlelog etc..
+</pre></div></div>
+
+{anchor:AnchorHUDCOLOURSQUADDIE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>hud_colour_squaddie</b><br/>
+<pre>
+A friend on local player's squad specific hex code colour string. Used in tagnames, battlelog etc.
+</pre></div></div>
+
+{anchor:AnchorHUDCONTEXTUALHEALTHINDICATOR}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>hud_ContextualHealthIndicator</b><br/>
+<pre>
+Display the HealthBar directly on the enemy screen position when scanned.
+</pre></div></div>
+
+{anchor:AnchorHUDCROSSHAIRIRONSIGHTFADEINDELAY}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>hud_Crosshair_ironsight_fadeInDelay</b><br/>
+<pre>
+This is send with the eHUDEvent_FadeCrosshair event so the UI can respond to different fade time settings when the weapon zooms in
+</pre></div></div>
+
+{anchor:AnchorHUDCROSSHAIRIRONSIGHTFADEINTIME}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>hud_Crosshair_ironsight_fadeInTime</b><br/>
+<pre>
+This is send with the eHUDEvent_FadeCrosshair event so the UI can respond to different fade time settings when the weapon zooms in
+</pre></div></div>
+
+{anchor:AnchorHUDCROSSHAIRIRONSIGHTFADEOUTTIME}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>hud_Crosshair_ironsight_fadeOutTime</b><br/>
+<pre>
+This is send with the eHUDEvent_FadeCrosshair event so the UI can respond to different fade time settings when the weapon zooms in
+</pre></div></div>
+
+{anchor:AnchorHUDCROSSHAIRLASERFADEINTIME}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>hud_Crosshair_laser_fadeInTime</b><br/>
+<pre>
+When the laser is turned on, this is the time it will take for the crosshair to come back
+</pre></div></div>
+
+{anchor:AnchorHUDCROSSHAIRLASERFADEOUTTIME}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>hud_Crosshair_laser_fadeOutTime</b><br/>
+<pre>
+When the laser is turned off, this is the time it will take for the crosshair to go away
+</pre></div></div>
+
+{anchor:AnchorHUDCROSSHAIRSHOTGUNSPREADMULTIPLIER}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>hud_Crosshair_shotgun_spreadMultiplier</b><br/>
+<pre>
+Change this to change the spread for the shotgun visually when you shoot (ActorSensor:OnShoot requests it)
+</pre></div></div>
+
+{anchor:AnchorHUDCTRLZOOMMODE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>hud_ctrlZoomMode</b><br/>
+<pre>
+Weapon aiming mode with controller. 0 is same as mouse zoom, 1 cancels at release
+</pre></div></div>
+
+{anchor:AnchorHUDDEBUG3DPOS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>hud_debug3dpos</b><br/>
+<pre>
+Draws a red sphere where the root of the hud-prefab is
+</pre></div></div>
+
+{anchor:AnchorHUDDETACH}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>hud_detach</b><br/>
+<pre>
+Detaches the hud and leaves it where you were
+</pre></div></div>
+
+{anchor:AnchorHUDDOUBLETAPTIME}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>hud_double_taptime</b><br/>
+<pre>
+Time between switch weapon button to register a double tap
+</pre></div></div>
+
+{anchor:AnchorHUDFADERDEBUG}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>hud_faderDebug</b><br/>
+<pre>
+Show Debug Information for FullScreen Faders. 2 = Disable screen fading
+</pre></div></div>
+
+{anchor:AnchorHUDHIDE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>hud_hide</b><br/>
+<pre>
+1:hides the hud, 0:unhides it
+</pre></div></div>
+
+{anchor:AnchorHUDINPUTPROMPTSDROPPROMPTTIME}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>hud_inputprompts_dropPromptTime</b><br/>
+<pre>
+Time spend displaying the drop message in CTF/Extraction
+</pre></div></div>
+
+{anchor:AnchorHUDINTERESTPOINTSATACTORSHEADS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>hud_InterestPointsAtActorsHeads</b><br/>
+<pre>
+Uses actors BONE_HEAD or BONE_SPINE rather than the center of the bounding box when tagged
+</pre></div></div>
+
+{anchor:AnchorHUDOBJECTIVEICONSFLASHTIME}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>hud_objectiveIcons_flashTime</b><br/>
+<pre>
+Time between icon changes for flashing objective icons
+</pre></div></div>
+
+{anchor:AnchorHUDOVERSCANBORDERDEPTHSCALE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>hud_overscanBorder_depthScale</b><br/>
+<pre>
+If you have overscan enabled (r_OverscanBorderScaleX/Y) then this multiplier is in effect, the higher this value the smaller the HUD
+</pre></div></div>
+
+{anchor:AnchorHUDPSYCHOPSYCHO}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>hud_psychoPsycho</b><br/>
+<pre>
+Psycho subtitles enabled.
+</pre></div></div>
+
+{anchor:AnchorHUDSETCUSTOMSAFEAREA}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>HUD_setCustomSafeArea</b><br/>
+<pre>
+Set a custom safe area 0->1 is proportion or, >1 is an ID.
+</pre></div></div>
+
+{anchor:AnchorHUDSTARTPAUSED}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>hud_startPaused</b><br/>
+<pre>
+The game starts paused, waiting for user input.
+</pre></div></div>
+
+{anchor:AnchorHUDSTEREOICONDEPTHMULTIPLIER}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>hud_stereo_icon_depth_multiplier</b><br/>
+<pre>
+The distance of an icon on the hud is multiplied by this value
+</pre></div></div>
+
+{anchor:AnchorHUDSTEREOMINDIST}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>hud_stereo_minDist</b><br/>
+<pre>
+This is the minimum distance an icon will have (in case the icon_depth_multiplier is not strong enough)
+</pre></div></div>
+
+{anchor:AnchorHUDSUBTITLES}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>hud_subtitles</b><br/>
+<pre>
+Subtitle mode. 0==Off, 1=All, 2=CutscenesOnly
+</pre></div></div>
+
+{anchor:AnchorHUDTAGGINGDURATION}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>hud_tagging_duration</b><br/>
+<pre>
+if tagging is enabled, this is the duration the tag is shown on the radar
+</pre></div></div>
+
+{anchor:AnchorHUDTAGGINGDURATIONASSAULTDEFENDERS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>hud_tagging_duration_assaultDefenders</b><br/>
+<pre>
+if tagging is enabled, this is the duration the tag is shown on the radar for the defenders
+</pre></div></div>
+
+{anchor:AnchorHUDTAGGINGENABLED}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>hud_tagging_enabled</b><br/>
+<pre>
+In multiplayer, tag killed entities on the radar
+</pre></div></div>
+
+{anchor:AnchorHUDTAGNAMESENEMYTIMEUNTILLOCKOBTAINED}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>hud_tagnames_EnemyTimeUntilLockObtained</b><br/>
+<pre>
+Time until the predator locks on given by the enemy team (player can see this as a countdown)
+</pre></div></div>
+
+{anchor:AnchorHUDWARNINGDISPLAYTIMEMP}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>hud_warningDisplayTimeMP</b><br/>
+<pre>
+Time a warning is displayed (e.g empty grenades) in multiplayer
+</pre></div></div>
+
+{anchor:AnchorHUDWARNINGDISPLAYTIMESP}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>hud_warningDisplayTimeSP</b><br/>
+<pre>
+Time a warning is displayed (e.g empty grenades) in singleplayer
+</pre></div></div>
+

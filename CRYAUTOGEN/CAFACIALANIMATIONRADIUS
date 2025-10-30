@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_FacialAnimationRadius</b><br/>
+<pre>
+Maximum distance at which facial animations are updated - handles zooming correctly
+</pre></div></div>
+

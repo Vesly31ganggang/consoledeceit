@@ -1,0 +1,10 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_ShadowsAutoBias</b><br/>
+<pre>
+Attempts to compute an optimal shadow bias, ignoring all other bias settings (Experimental)
+  0: Deactivated
+  1.0: Good default value
+  Other values scale bias relative to default
+
+</pre></div></div>
+

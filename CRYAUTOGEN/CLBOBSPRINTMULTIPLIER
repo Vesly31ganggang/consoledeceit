@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>cl_bobSprintMultiplier</b><br/>
+<pre>
+Multiplier to add additional camera bobbing while player is sprinting
+</pre></div></div>
+

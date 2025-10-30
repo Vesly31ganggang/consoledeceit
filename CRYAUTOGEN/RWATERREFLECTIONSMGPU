@@ -1,0 +1,9 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_WaterReflectionsMGPU</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Toggles water reflections.multi-gpu support
+Usage: r_WaterReflectionsMGPU [0/1/2]
+Default is 0 (single render update), 1 (multiple render updates)
+</pre></div></div>
+

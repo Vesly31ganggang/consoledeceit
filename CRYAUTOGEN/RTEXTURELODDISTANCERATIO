@@ -1,0 +1,9 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_TextureLodDistanceRatio</b><br/>
+<pre>
+Controls dynamic LOD system for textures used in materials.
+Usage: r_TextureLodDistanceRatio [-1, 0 and bigger]
+Default is -1 (completely off). Value 0 will set full LOD to all textures used in frame.
+Values bigger than 0 will activate texture LOD selection depending on distance to the objects.
+</pre></div></div>
+

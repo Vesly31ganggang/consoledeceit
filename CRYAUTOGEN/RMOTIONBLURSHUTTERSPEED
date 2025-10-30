@@ -1,0 +1,7 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_MotionBlurShutterSpeed</b><br/>
+<pre>
+Sets camera exposure time for motion blur as 1/x seconds.
+Default: 250 (1/250 of a second)
+</pre></div></div>
+

@@ -1,0 +1,7 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoTI_DualTracing</b><br/>
+<pre>
+Double the number of rays per fragment
+1 = Always ON; 2 = Active only in multi-GPU mode
+</pre></div></div>
+

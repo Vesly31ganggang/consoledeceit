@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>g_friendlyLowerItemMaxDistance</b><br/>
+<pre>
+Max distance a friendly AI needs to be before the player will lower his weapon.
+</pre></div></div>
+

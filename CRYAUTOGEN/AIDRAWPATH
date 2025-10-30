@@ -1,0 +1,10 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ai_DrawPath</b><br/>
+<pre>
+Draws the generated paths of the AI agents. ai_drawoffset is used.
+Usage: ai_DrawPath [name]
+ none - off (default)
+ squad - squadmates
+ enemy - all the enemies
+</pre></div></div>
+

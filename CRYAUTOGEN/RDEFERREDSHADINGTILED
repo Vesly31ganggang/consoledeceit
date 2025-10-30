@@ -1,0 +1,12 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_DeferredShadingTiled</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Toggles tile based shading.
+0 - Off1 - Tiled forward shading for transparent objects
+2 - Tiled deferred and forward shading
+3 - Tiled deferred and forward shading using volume rasterization for light list generation
+4 - Tiled forward shading for opaque and transparent objects (using volume rasterization)
+
+</pre></div></div>
+

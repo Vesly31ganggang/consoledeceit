@@ -1,0 +1,9 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ai_DebugMovementSystemActorRequests</b><br/>
+<pre>
+Draw queued movement requests of actors in the world as text above their head.
+0 - Off
+1 - Draw request queue of only the currently selected agent
+2 - Draw request queue of all agents
+</pre></div></div>
+

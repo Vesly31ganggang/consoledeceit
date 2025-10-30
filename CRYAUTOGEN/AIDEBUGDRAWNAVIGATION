@@ -1,0 +1,16 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ai_DebugDrawNavigation</b><br/>
+<pre>
+Displays the navigation debug information.
+Usage: ai_DebugDrawNavigation [0/1]
+Default is 0 (off)
+0 - off
+1 - triangles and contour
+2 - triangles, mesh and contours
+3 - triangles, mesh contours and external links
+4 - triangles, mesh contours, external links and triangle IDs
+5 - triangles, mesh contours, external links and island IDs
+6 - triangles with backfaces, mesh contours and external links
+
+</pre></div></div>
+

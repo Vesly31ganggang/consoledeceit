@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_movement.mp_slope_speed_multiplier_uphill</b><br/>
+<pre>
+Changes how drastically slopes affect a players movement speed when moving uphill. Lower = less effect.
+</pre></div></div>
+

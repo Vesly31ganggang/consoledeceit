@@ -1,0 +1,26 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_AntialiasingTAAPattern</b><br/>
+<pre>
+Selects TAA sampling pattern.
+  0: no subsamples
+ ------------------
+  1: optimal pattern for selected aa mode
+  2: 2x
+  3: 3x
+  4: 4x aligned grid
+  5: 4x rotated grid
+  6: 8x
+  7: 8x sparse grid
+ ------------------
+  8: 8x Halton
+  9: 16x Halton
+ 10: 1024x Halton
+ ------------------
+ 11: 4x N-queens (solution to 5)
+ 12: 5x N-queens
+ 13: 7x N-queens
+ 14: 8x N-queens (solution to 6)
+ ------------------
+ -1: Random
+</pre></div></div>
+

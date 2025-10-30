@@ -1,0 +1,7 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>fg_abortOnLoadError</b><br/>
+<pre>
+Abort on load error of flowgraphs
+2:abort, 1:dialog, 0:log only
+</pre></div></div>
+

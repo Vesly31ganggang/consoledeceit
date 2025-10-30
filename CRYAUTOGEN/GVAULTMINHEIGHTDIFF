@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>g_vaultMinHeightDiff</b><br/>
+<pre>
+Minimum height difference between a player and a ledge for a vault to be possible
+</pre></div></div>
+

@@ -1,0 +1,50 @@
+h1. Console Commands and Variables with Prefix CAPTURE_
+
+
+| *Possible Flags:* | READONLY, DEPRECATED, DUMPTODISK, REQUIRE_LEVEL_RELOAD, REQUIRE_APP_RESTART, RESTRICTEDMODE |
+
+h3. Alphabetically Sorted
+* [capture_file_format|#AnchorCAPTUREFILEFORMAT]
+* [capture_file_name|#AnchorCAPTUREFILENAME]
+* [capture_file_prefix|#AnchorCAPTUREFILEPREFIX]
+* [capture_folder|#AnchorCAPTUREFOLDER]
+* [capture_frame_once|#AnchorCAPTUREFRAMEONCE]
+* [capture_frames|#AnchorCAPTUREFRAMES]
+
+h3. Console Variables and Commands
+{anchor:AnchorCAPTUREFILEFORMAT}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>capture_file_format</b><br/>
+<pre>
+Specifies file format of captured files (jpg, tga).
+</pre></div></div>
+
+{anchor:AnchorCAPTUREFILENAME}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>capture_file_name</b><br/>
+<pre>
+If set, specifies the path and name to use for the captured frame
+</pre></div></div>
+
+{anchor:AnchorCAPTUREFILEPREFIX}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>capture_file_prefix</b><br/>
+<pre>
+If set, specifies the prefix to use for the captured frame instead of the default 'Frame'.
+</pre></div></div>
+
+{anchor:AnchorCAPTUREFOLDER}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>capture_folder</b><br/>
+<pre>
+Specifies sub folder to write captured frames.
+</pre></div></div>
+
+{anchor:AnchorCAPTUREFRAMEONCE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>capture_frame_once</b><br/>
+<pre>
+Makes capture single frame only
+</pre></div></div>
+
+{anchor:AnchorCAPTUREFRAMES}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>capture_frames</b><br/>
+<pre>
+Enables capturing of frames. 0=off, 1=on
+</pre></div></div>
+

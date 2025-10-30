@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_RenderMeshCollisionTolerance</b><br/>
+<pre>
+Min distance between physics-proxy and rendermesh before collision is considered a hole
+</pre></div></div>
+

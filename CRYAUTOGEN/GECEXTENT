@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>g_ec_extent</b><br/>
+<pre>
+Explosion culling length of an AABB side which needs to be exceed for objects to not be culled.
+</pre></div></div>
+

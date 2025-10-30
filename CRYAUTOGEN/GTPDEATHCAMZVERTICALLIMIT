@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>g_tpdeathcam_zVerticalLimit</b><br/>
+<pre>
+Stop the death cam from getting too vertical as it causes the rotation to freak out
+</pre></div></div>
+

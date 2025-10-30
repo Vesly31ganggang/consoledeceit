@@ -1,0 +1,126 @@
+h1. Console Commands and Variables with Prefix MFX_
+
+
+| *Possible Flags:* | READONLY, DEPRECATED, DUMPTODISK, REQUIRE_LEVEL_RELOAD, REQUIRE_APP_RESTART, RESTRICTEDMODE |
+
+h3. Alphabetically Sorted
+* [mfx_Debug|#AnchorMFXDEBUG]
+* [mfx_DebugFlowGraphFX|#AnchorMFXDEBUGFLOWGRAPHFX]
+* [mfx_DebugVisual|#AnchorMFXDEBUGVISUAL]
+* [mfx_DebugVisualFilter|#AnchorMFXDEBUGVISUALFILTER]
+* [mfx_Enable|#AnchorMFXENABLE]
+* [mfx_EnableAttachedEffects|#AnchorMFXENABLEATTACHEDEFFECTS]
+* [mfx_EnableFGEffects|#AnchorMFXENABLEFGEFFECTS]
+* [mfx_ParticleImpactThresh|#AnchorMFXPARTICLEIMPACTTHRESH]
+* [mfx_pfx_maxDist|#AnchorMFXPFXMAXDIST]
+* [mfx_pfx_maxScale|#AnchorMFXPFXMAXSCALE]
+* [mfx_pfx_minScale|#AnchorMFXPFXMINSCALE]
+* [mfx_RaisedSoundImpactThresh|#AnchorMFXRAISEDSOUNDIMPACTTHRESH]
+* [mfx_Reload|#AnchorMFXRELOAD]
+* [mfx_ReloadFGEffects|#AnchorMFXRELOADFGEFFECTS]
+* [mfx_SerializeFGEffects|#AnchorMFXSERIALIZEFGEFFECTS]
+* [mfx_SoundImpactThresh|#AnchorMFXSOUNDIMPACTTHRESH]
+* [mfx_Timeout|#AnchorMFXTIMEOUT]
+
+h3. Console Variables and Commands
+{anchor:AnchorMFXDEBUG}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>mfx_Debug</b><br/>
+<pre>
+Turns on MaterialEffects debug messages. 1=Collisions, 2=Breakage, 3=Both
+</pre></div></div>
+
+{anchor:AnchorMFXDEBUGFLOWGRAPHFX}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>mfx_DebugFlowGraphFX</b><br/>
+<pre>
+Turns on Material FlowGraph FX manager debug messages.
+</pre></div></div>
+
+{anchor:AnchorMFXDEBUGVISUAL}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>mfx_DebugVisual</b><br/>
+<pre>
+Turns on/off visual debugging for MFX system
+</pre></div></div>
+
+{anchor:AnchorMFXDEBUGVISUALFILTER}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>mfx_DebugVisualFilter</b><br/>
+{warning}TODO{warning}
+</div></div>
+
+{anchor:AnchorMFXENABLE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>mfx_Enable</b><br/>
+<pre>
+Enables MaterialEffects.
+</pre></div></div>
+
+{anchor:AnchorMFXENABLEATTACHEDEFFECTS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>mfx_EnableAttachedEffects</b><br/>
+<pre>
+Enable attached effects (characters, entities...)
+</pre></div></div>
+
+{anchor:AnchorMFXENABLEFGEFFECTS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>mfx_EnableFGEffects</b><br/>
+<pre>
+Enabled Flowgraph based Material effects. Default: On
+</pre></div></div>
+
+{anchor:AnchorMFXPARTICLEIMPACTTHRESH}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>mfx_ParticleImpactThresh</b><br/>
+<pre>
+Impact threshold for particle effects. Default: 2.0
+</pre></div></div>
+
+{anchor:AnchorMFXPFXMAXDIST}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>mfx_pfx_maxDist</b><br/>
+<pre>
+Max dist (how far away before scale is clamped)
+</pre></div></div>
+
+{anchor:AnchorMFXPFXMAXSCALE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>mfx_pfx_maxScale</b><br/>
+<pre>
+Max scale (when particle is far)
+</pre></div></div>
+
+{anchor:AnchorMFXPFXMINSCALE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>mfx_pfx_minScale</b><br/>
+<pre>
+Min scale (when particle is close)
+</pre></div></div>
+
+{anchor:AnchorMFXRAISEDSOUNDIMPACTTHRESH}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>mfx_RaisedSoundImpactThresh</b><br/>
+<pre>
+Impact threshold for sound effects if we're rolling. Default: 3.5
+</pre></div></div>
+
+{anchor:AnchorMFXRELOAD}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>mfx_Reload</b><br/>
+<pre>
+Reload MFX Spreadsheet
+</pre></div></div>
+
+{anchor:AnchorMFXRELOADFGEFFECTS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>mfx_ReloadFGEffects</b><br/>
+<pre>
+Reload MaterialEffect's FlowGraphs
+</pre></div></div>
+
+{anchor:AnchorMFXSERIALIZEFGEFFECTS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>mfx_SerializeFGEffects</b><br/>
+<pre>
+Serialize Flowgraph based effects. Default: On
+</pre></div></div>
+
+{anchor:AnchorMFXSOUNDIMPACTTHRESH}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>mfx_SoundImpactThresh</b><br/>
+<pre>
+Impact threshold for sound effects. Default: 1.5
+</pre></div></div>
+
+{anchor:AnchorMFXTIMEOUT}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>mfx_Timeout</b><br/>
+<pre>
+Timeout (in seconds) to avoid playing effects too often
+</pre></div></div>
+

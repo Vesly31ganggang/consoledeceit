@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ai_AmbientFireQuota</b><br/>
+<pre>
+Number of units allowed to hit the player at a time.
+</pre></div></div>
+

@@ -1,0 +1,11 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_DynTexSourceUseSharedRT</b><br/>
+<font color="#808080">REQUIRE_LEVEL_RELOAD</font></p>
+<pre>
+Defines if dynamic flash textures are rendered into shared RT
+Usage: r_DynTexSourceUseSharedRT [0/1].
+0: Use Unique RT for each dynamic flash texture (with alpha support)
+1: Use Shared RT for all dynamic flash textures (no alpha support!)
+Disabled by default. Requires level reload to change.
+</pre></div></div>
+

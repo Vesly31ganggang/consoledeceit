@@ -1,0 +1,7 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ColorGradingCharts</b><br/>
+<pre>
+Enables color grading via color charts.
+Usage: r_ColorGradingCharts [0/1]
+</pre></div></div>
+

@@ -1,0 +1,7 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_CoverageBufferCullIndividualBrushesMaxNodeSize</b><br/>
+<pre>
+128 - cull only nodes of scene tree and very big brushes
+0 - cull all brushes individually
+</pre></div></div>
+

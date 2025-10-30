@@ -1,0 +1,7 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_ScreenShotHeight</b><br/>
+<pre>
+used for all type highres screenshots made by e_ScreenShot to define the
+height of the destination image, 1080 default [1-4096]
+</pre></div></div>
+

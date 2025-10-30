@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>gl_hostMigrationEnsureBestHostOnReturnToLobbyDelayTime</b><br/>
+<pre>
+Time after the game countdown starts before we call ensurebesthost
+</pre></div></div>
+

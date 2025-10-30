@@ -1,0 +1,15 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_spec_particles</b><br/>
+<pre>
+Console variable group to apply settings to multiple variables
+
+sys_spec_particles [1/2/3/4/5/6/7/8/default] [current]:
+ ... e_ParticlesCollisions = 2/3/3/3/3/3/3/3/3 [3]
+ ... e_ParticlesMaxScreenFill = 32/64/128/160/32/32/32/32/128 [64]
+ ... e_ParticlesMinDrawPixels = 1.5/1/1/1/1.5/1.5/1.5/1.5/1 [1]
+ ... e_ParticlesQuality = 2/3/4/4/1/1/7/7/4 [3]
+ ... r_ParticlesHalfRes = 1/0/0/0/0/0/0/0/0 [0]
+ ... r_ParticlesTessellation = 0/1/1/1/1/1/0/0/1 [1]
+
+</pre></div></div>
+

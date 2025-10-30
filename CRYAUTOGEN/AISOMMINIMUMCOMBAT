@@ -1,0 +1,8 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ai_SOMMinimumCombat</b><br/>
+<pre>
+Minimum time that must pass before AI will see the enemy while alarmed, regardless of distance.
+Usage: ai_SOMMinimumCombat 0.5
+Default is 0.5 seconds. A lower value causes the AI to potentially react to the enemy sooner.
+</pre></div></div>
+

@@ -1,0 +1,103 @@
+h1. Console Commands and Variables with Prefix LOG_
+
+
+| *Possible Flags:* | READONLY, DEPRECATED, DUMPTODISK, REQUIRE_LEVEL_RELOAD, REQUIRE_APP_RESTART, RESTRICTEDMODE |
+
+h3. Alphabetically Sorted
+* [log_flush|#AnchorLOGFLUSH]
+* [log_IncludeTime|#AnchorLOGINCLUDETIME]
+* [log_Module|#AnchorLOGMODULE]
+* [log_SpamDelay|#AnchorLOGSPAMDELAY]
+* [log_tick|#AnchorLOGTICK]
+* [log_UseLogThread|#AnchorLOGUSELOGTHREAD]
+* [log_Verbosity|#AnchorLOGVERBOSITY]
+* [log_VerbosityOverridesWriteToFile|#AnchorLOGVERBOSITYOVERRIDESWRITETOFILE]
+* [log_WriteToFile|#AnchorLOGWRITETOFILE]
+* [log_WriteToFileVerbosity|#AnchorLOGWRITETOFILEVERBOSITY]
+
+h3. Console Variables and Commands
+{anchor:AnchorLOGFLUSH}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>log_flush</b><br/>
+<pre>
+Flush the log file
+</pre></div></div>
+
+{anchor:AnchorLOGINCLUDETIME}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>log_IncludeTime</b><br/>
+<pre>
+Toggles time stamping of log entries.
+Usage: log_IncludeTime [0/1/2/3/4/5]
+  0=off (default)
+  1=current time
+  2=relative time
+  3=current+relative time
+  4=absolute time in seconds since this mode was started
+  5=current time+server time
+  6=ISO8601 time formatting
+</pre></div></div>
+
+{anchor:AnchorLOGMODULE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>log_Module</b><br/>
+<pre>
+Only show warnings from specified module
+</pre></div></div>
+
+{anchor:AnchorLOGSPAMDELAY}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>log_SpamDelay</b><br/>
+<pre>
+Sets the minimum time interval between messages classified as spam
+</pre></div></div>
+
+{anchor:AnchorLOGTICK}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>log_tick</b><br/>
+<pre>
+When not 0, writes tick log entry into the log file, every N seconds
+</pre></div></div>
+
+{anchor:AnchorLOGUSELOGTHREAD}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>log_UseLogThread</b><br/>
+<pre>
+When enabled, OutputDebugString will be done on a seperate thread to 
+reduce main thread time on platforms where logging is expensive
+</pre></div></div>
+
+{anchor:AnchorLOGVERBOSITY}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>log_Verbosity</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+defines the verbosity level for log messages written to console
+-1=suppress all logs (including eAlways)
+0=suppress all logs(except eAlways)
+1=additional errors
+2=additional warnings
+3=additional messages
+4=additional comments
+</pre></div></div>
+
+{anchor:AnchorLOGVERBOSITYOVERRIDESWRITETOFILE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>log_VerbosityOverridesWriteToFile</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+when enabled, setting log_verbosity to 0 will stop all logging including writing to file
+</pre></div></div>
+
+{anchor:AnchorLOGWRITETOFILE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>log_WriteToFile</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+toggle whether to write log to file (game.log)
+</pre></div></div>
+
+{anchor:AnchorLOGWRITETOFILEVERBOSITY}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>log_WriteToFileVerbosity</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+defines the verbosity level for log messages written to files
+-1=suppress all logs (including eAlways)
+0=suppress all logs(except eAlways)
+1=additional errors
+2=additional warnings
+3=additional messages
+4=additional comments
+</pre></div></div>
+

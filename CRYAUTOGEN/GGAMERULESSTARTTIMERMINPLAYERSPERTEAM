@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>g_gameRules_startTimerMinPlayersPerTeam</b><br/>
+<pre>
+Min number of players on each team to trigger countdown (team mode)
+</pre></div></div>
+

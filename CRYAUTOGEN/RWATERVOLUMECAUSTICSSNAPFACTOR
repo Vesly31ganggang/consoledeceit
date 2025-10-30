@@ -1,0 +1,8 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_WaterVolumeCausticsSnapFactor</b><br/>
+<pre>
+Distance in which to snap the vertex grid/projection (to avoid aliasing).
+Usage: r_WaterVolumeCausticsSnapFactor [n]
+Default is 1.0
+</pre></div></div>
+

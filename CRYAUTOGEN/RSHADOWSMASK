@@ -1,0 +1,10 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ShadowsMask</b><br/>
+<pre>
+Controls screen space calculation of shadow contribution0=off
+1=all shadow casting lights
+2=sun only
+3=point lights only
+Usage: r_ShadowsMask [0/1/2/3]
+</pre></div></div>
+

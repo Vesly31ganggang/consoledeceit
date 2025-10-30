@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_cloth_max_safe_step</b><br/>
+<pre>
+if a segment stretches more than this (in *relative* units), its length is reinforced
+</pre></div></div>
+

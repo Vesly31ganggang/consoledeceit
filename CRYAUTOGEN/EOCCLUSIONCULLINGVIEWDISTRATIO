@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_OcclusionCullingViewDistRatio</b><br/>
+<pre>
+Skip per object occlusion test for very far objects - culling on tree level will handle it
+</pre></div></div>
+

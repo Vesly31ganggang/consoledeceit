@@ -1,0 +1,7 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>g_XMLCPBBlockQueueLimit</b><br/>
+<font color="#808080">REQUIRE_APP_RESTART</font></p>
+<pre>
+Limits the number of blocks to queue for saving, causes a main thread stall if exceeded. 0 for no limit.
+</pre></div></div>
+

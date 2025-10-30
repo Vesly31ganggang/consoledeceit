@@ -1,0 +1,83 @@
+<h1>Console Commands and Variables with Prefix LUA_</h1>
+<blockquote>scripting system</blockquote><br>
+<br>
+<b>Possible Flags:</b> READONLY, DEPRECATED, DUMPTODISK, REQUIRE_LEVEL_RELOAD, REQUIRE_APP_RESTART, RESTRICTEDMODE<br>
+<h3>Alphabetically Sorted</h3><ul>
+<li><a href="#AnchorLUACODECOVERAGE">lua_CodeCoverage</a></li>
+<li><a href="#AnchorLUADEBUGGER">lua_debugger</a></li>
+<li><a href="#AnchorLUADEBUGGERSHOW">lua_debugger_show</a></li>
+<li><a href="#AnchorLUADUMPCOVERAGE">lua_dump_coverage</a></li>
+<li><a href="#AnchorLUADUMPSTATE">lua_dump_state</a></li>
+<li><a href="#AnchorLUAGARBAGECOLLECT">lua_garbagecollect</a></li>
+<li><a href="#AnchorLUARELOADSCRIPT">lua_reload_script</a></li>
+<li><a href="#AnchorLUASTACKONMALLOC">lua_stackonmalloc</a></li>
+<li><a href="#AnchorLUASTOPONERROR">lua_StopOnError</a></li>
+</ul>
+<h3>Console Variables and Commands</h3><ul>
+<a name="AnchorLUACODECOVERAGE"></a>
+<h3>lua_CodeCoverage</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enables code coverage
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorLUADEBUGGER"></a>
+<h3>lua_debugger</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enables the script debugger.
+1 to trigger on breakpoints and errors
+2 to only trigger on errors
+Usage: lua_debugger [0/1/2]
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorLUADEBUGGERSHOW"></a>
+<h3>lua_debugger_show</h3><ul>
+<blockquote><pre><verbatim><tt>
+Shows the Lua debugger window
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorLUADUMPCOVERAGE"></a>
+<h3>lua_dump_coverage</h3><ul>
+<blockquote><pre><verbatim><tt>
+Dumps lua states
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorLUADUMPSTATE"></a>
+<h3>lua_dump_state</h3><ul>
+<blockquote><pre><verbatim><tt>
+Dumps the current state of the lua memory (defined symbols and values) into the file LuaState.txt
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorLUAGARBAGECOLLECT"></a>
+<h3>lua_garbagecollect</h3><ul>
+<blockquote><pre><verbatim><tt>
+Forces a garbage collection of the lua state
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorLUARELOADSCRIPT"></a>
+<h3>lua_reload_script</h3><ul>
+<blockquote><pre><verbatim><tt>
+Reloads given script files and their dependencies
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorLUASTACKONMALLOC"></a>
+<h3>lua_stackonmalloc</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enables/disables logging of the called lua functions and respective callstacks, whenever a new lua object is instantiated.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorLUASTOPONERROR"></a>
+<h3>lua_StopOnError</h3><ul>
+<blockquote><pre><verbatim><tt>
+Stops on error
+</tt></verbatim></pre></blockquote>
+</ul>
+</ul>
+<br>

@@ -1,0 +1,8 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_DisplayInfo</b><br/>
+<font color="#808080">DUMPTODISK, RESTRICTEDMODE</font></p>
+<pre>
+Toggles debugging information display.
+Usage: r_DisplayInfo [0=off/1=show/2=enhanced/3=minimal/4=fps bar/5=heartbeat]
+</pre></div></div>
+

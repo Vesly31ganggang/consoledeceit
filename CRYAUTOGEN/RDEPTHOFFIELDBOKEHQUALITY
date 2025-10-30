@@ -1,0 +1,8 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_DepthOfFieldBokehQuality</b><br/>
+<pre>
+Sets depth of field bokeh quality (samples multiplier).
+Usage: r_DepthOfFieldBokeh [0/1/etc]
+Default is 0: ingame quality, 1: high quality mode
+</pre></div></div>
+

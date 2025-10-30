@@ -1,0 +1,9 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_Brightness</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Sets the display brightness.
+Usage: r_Brightness 0.5
+Default is 0.5.
+</pre></div></div>
+

@@ -1,0 +1,9 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_DebugLights</b><br/>
+<pre>
+Display dynamic lights for debugging.
+Usage: r_DebugLights [0/1/2/3]
+Default is 0 (off). Set to 1 to display centers of light sources,
+or set to 2 to display light centers and attenuation spheres, 3 to get light properties to the screen
+</pre></div></div>
+

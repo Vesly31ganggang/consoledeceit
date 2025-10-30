@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>a_poseAlignerForceNoIntersections</b><br/>
+<pre>
+PoseAligner forces no intersections, might make animation more 'poppy'.
+</pre></div></div>
+

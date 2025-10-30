@@ -1,0 +1,8 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_NightVision</b><br/>
+<pre>
+Toggles nightvision enabling.
+Usage: r_NightVision [0/1]
+Default is 2 (HDR). Set to 1 (older version - kept for backward compatibility)Set to 3 to enable debug mode (force enabling).Set to 0 to completely disable nightvision. 
+</pre></div></div>
+

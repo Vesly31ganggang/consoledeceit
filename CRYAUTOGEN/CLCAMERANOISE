@@ -1,0 +1,8 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>cl_camera_noise</b><br/>
+<pre>
+Adds hand-held like camera noise to the camera view. 
+ The higher the value, the higher the noise.
+ A value <= 0 disables it.
+</pre></div></div>
+

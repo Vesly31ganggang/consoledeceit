@@ -1,0 +1,8 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_RestoreSpec</b><br/>
+<pre>
+Restore or test the cvar settings of game specific spec settings,
+'test*' and 'info' log to the log file only
+Usage: sys_RestoreSpec [test|test*|apply|info]
+</pre></div></div>
+

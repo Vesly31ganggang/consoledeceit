@@ -1,0 +1,7 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_budget_numdrawcalls</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Sets the upper limit for number of draw calls per frame.
+</pre></div></div>
+

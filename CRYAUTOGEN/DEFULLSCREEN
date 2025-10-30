@@ -1,0 +1,10 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>de_fullscreen</b><br/>
+<pre>
+Console variable group to apply settings to multiple variables
+
+de_fullscreen [0/1/2/default] [current]:
+ ... r_windowType = 0/1/3/0 [3]
+
+</pre></div></div>
+

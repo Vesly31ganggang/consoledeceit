@@ -1,0 +1,8 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>g_telemetryEntityClassesToExport</b><br/>
+<pre>
+Specifies additional entity classes to export to minimap file
+for viewing in StatsTool.
+Seperate with commas, eg "AmmoCrate,MissionObjective"
+</pre></div></div>
+

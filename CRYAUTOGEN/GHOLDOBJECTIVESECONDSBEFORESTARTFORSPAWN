@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>g_HoldObjective_secondsBeforeStartForSpawn</b><br/>
+<pre>
+The first crash site starts coming in this many seconds before the start of the game.
+</pre></div></div>
+

@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>de_voicePlayOwn</b><br/>
+<pre>
+Whether to play player's own voice when received over network
+</pre></div></div>
+

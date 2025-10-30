@@ -1,0 +1,7 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>i_kinectXboxConnectPort</b><br/>
+<pre>
+Port used to connect to Xbox for Kinect input.
+Default is 62455 (random value different than remote compiler)
+</pre></div></div>
+

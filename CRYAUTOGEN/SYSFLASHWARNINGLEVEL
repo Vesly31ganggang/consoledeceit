@@ -1,0 +1,9 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_flash_warning_level</b><br/>
+<pre>
+Sets verbosity level for CryEngine related warnings...
+0) Omit warning
+1) Log warning
+2) Log warning and display message box
+</pre></div></div>
+

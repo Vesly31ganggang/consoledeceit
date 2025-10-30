@@ -1,0 +1,8 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>MemStats</b><br/>
+<pre>
+0/x=refresh rate in milliseconds
+Use 1000 to switch on and 0 to switch off
+Usage: MemStats [0..]
+</pre></div></div>
+

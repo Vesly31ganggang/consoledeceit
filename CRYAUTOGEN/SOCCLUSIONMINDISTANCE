@@ -1,0 +1,9 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>s_OcclusionMinDistance</b><br/>
+<pre>
+Occlusion is not calculated for audio objects, whose distance to the listener is smaller than this value.
+Usage: s_OcclusionMinDistance [0/...]
+Default: 0.1 m
+
+</pre></div></div>
+

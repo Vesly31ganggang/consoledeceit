@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>p_max_LCPCG_subiters</b><br/>
+<pre>
+Limits the number of LCP CG solver inner iterations (should be of the order of the number of contacts)
+</pre></div></div>
+

@@ -1,0 +1,451 @@
+<h1>Console Commands and Variables with Prefix V_</h1>
+<blockquote></blockquote><br>
+<br>
+<b>Possible Flags:</b> READONLY, DEPRECATED, DUMPTODISK, REQUIRE_LEVEL_RELOAD, REQUIRE_APP_RESTART, RESTRICTEDMODE<br>
+<h3>Alphabetically Sorted</h3><ul>
+<li><a href="#AnchorVALTITUDELIMIT">v_altitudeLimit</a></li>
+<li><a href="#AnchorVAUTODISABLE">v_autoDisable</a></li>
+<li><a href="#AnchorVCLIENTPREDICT">v_clientPredict</a></li>
+<li><a href="#AnchorVCLIENTPREDICTADDITIONALTIME">v_clientPredictAdditionalTime</a></li>
+<li><a href="#AnchorVCLIENTPREDICTMAXTIME">v_clientPredictMaxTime</a></li>
+<li><a href="#AnchorVCLIENTPREDICTSMOOTHING">v_clientPredictSmoothing</a></li>
+<li><a href="#AnchorVCLIENTPREDICTSMOOTHINGCONST">v_clientPredictSmoothingConst</a></li>
+<li><a href="#AnchorVDEBUGSOUNDS">v_debugSounds</a></li>
+<li><a href="#AnchorVDEBUGSUSPENSIONIK">v_debugSuspensionIK</a></li>
+<li><a href="#AnchorVDISABLEHULL">v_disable_hull</a></li>
+<li><a href="#AnchorVDISABLEENTRY">v_disableEntry</a></li>
+<li><a href="#AnchorVDRAWSLIP">v_draw_slip</a></li>
+<li><a href="#AnchorVDRAWSUSPENSION">v_draw_suspension</a></li>
+<li><a href="#AnchorVDRIVERCONTROLLEDMOUNTEDGUNS">v_driverControlledMountedGuns</a></li>
+<li><a href="#AnchorVENABLEMANNEQUIN">v_enableMannequin</a></li>
+<li><a href="#AnchorVEXITPLAYER">v_exit_player</a></li>
+<li><a href="#AnchorVFLIPPEDEXPLOSIONPLAYERMINDISTANCE">v_FlippedExplosionPlayerMinDistance</a></li>
+<li><a href="#AnchorVFLIPPEDEXPLOSIONRETRYTIMEMS">v_FlippedExplosionRetryTimeMS</a></li>
+<li><a href="#AnchorVFLIPPEDEXPLOSIONTIMETOEXPLODE">v_FlippedExplosionTimeToExplode</a></li>
+<li><a href="#AnchorVGOLIATHMODE">v_goliathMode</a></li>
+<li><a href="#AnchorVINDEPENDENTMOUNTEDGUNS">v_independentMountedGuns</a></li>
+<li><a href="#AnchorVINVERTPITCHCONTROL">v_invertPitchControl</a></li>
+<li><a href="#AnchorVKILL">v_kill</a></li>
+<li><a href="#AnchorVLIGHTS">v_lights</a></li>
+<li><a href="#AnchorVLIGHTSENABLEALWAYS">v_lights_enable_always</a></li>
+<li><a href="#AnchorVMOUSEROTLIMITMP">v_mouseRotLimitMP</a></li>
+<li><a href="#AnchorVMOUSEROTLIMITSP">v_mouseRotLimitSP</a></li>
+<li><a href="#AnchorVMOUSEROTSCALEMP">v_mouseRotScaleMP</a></li>
+<li><a href="#AnchorVMOUSEROTSCALESP">v_mouseRotScaleSP</a></li>
+<li><a href="#AnchorVMPVTOLNETWORKCATCHUPSPEEDLIMIT">v_MPVTOLNetworkCatchupSpeedLimit</a></li>
+<li><a href="#AnchorVMPVTOLNETWORKSNAPTHRESHOLD">v_MPVTOLNetworkSnapThreshold</a></li>
+<li><a href="#AnchorVMPVTOLNETWORKSYNCFREQ">v_MPVTOLNetworkSyncFreq</a></li>
+<li><a href="#AnchorVPASURFACE">v_pa_surface</a></li>
+<li><a href="#AnchorVPLAYERTRANSITIONS">v_playerTransitions</a></li>
+<li><a href="#AnchorVPROFILEGRAPH">v_profile_graph</a></li>
+<li><a href="#AnchorVPROFILEMOVEMENT">v_profileMovement</a></li>
+<li><a href="#AnchorVRAGDOLLPASSENGERS">v_ragdollPassengers</a></li>
+<li><a href="#AnchorVRELOADSYSTEM">v_reload_system</a></li>
+<li><a href="#AnchorVROCKBOATS">v_rockBoats</a></li>
+<li><a href="#AnchorVSERVERCONTROLLED">v_serverControlled</a></li>
+<li><a href="#AnchorVSETPASSENGERTM">v_set_passenger_tm</a></li>
+<li><a href="#AnchorVSHOWALL">v_show_all</a></li>
+<li><a href="#AnchorVSLIPFRICTIONMODFRONT">v_slipFrictionModFront</a></li>
+<li><a href="#AnchorVSLIPFRICTIONMODREAR">v_slipFrictionModRear</a></li>
+<li><a href="#AnchorVSLIPSLOPEFRONT">v_slipSlopeFront</a></li>
+<li><a href="#AnchorVSLIPSLOPEREAR">v_slipSlopeRear</a></li>
+<li><a href="#AnchorVSPRINTSPEED">v_sprintSpeed</a></li>
+<li><a href="#AnchorVSTABILIZEVTOL">v_stabilizeVTOL</a></li>
+<li><a href="#AnchorVSTATICTREADDEFORM">v_staticTreadDeform</a></li>
+<li><a href="#AnchorVTANKREVERSEINVERTYAW">v_tankReverseInvertYaw</a></li>
+<li><a href="#AnchorVTESTCLIENTPREDICT">v_testClientPredict</a></li>
+<li><a href="#AnchorVTRANSITIONANIMATIONS">v_transitionAnimations</a></li>
+<li><a href="#AnchorVVEHICLEQUALITY">v_vehicle_quality</a></li>
+<li><a href="#AnchorVWINDMINSPEED">v_wind_minspeed</a></li>
+</ul>
+<h3>Console Variables and Commands</h3><ul>
+<a name="AnchorVALTITUDELIMIT"></a>
+<h3>v_altitudeLimit</h3><ul>
+<blockquote><pre><verbatim><tt>
+Used to restrict the helicopter and VTOL movement from going higher than a set altitude. If set to zero, the altitude limit is disabled.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorVAUTODISABLE"></a>
+<h3>v_autoDisable</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enables/disables vehicle autodisabling
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorVCLIENTPREDICT"></a>
+<h3>v_clientPredict</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enable client-side prediction on vehicle movement
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorVCLIENTPREDICTADDITIONALTIME"></a>
+<h3>v_clientPredictAdditionalTime</h3><ul>
+<blockquote><pre><verbatim><tt>
+Additional time offset to calibrate client prediction, will be added to ping and p_net_interp cvar
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorVCLIENTPREDICTMAXTIME"></a>
+<h3>v_clientPredictMaxTime</h3><ul>
+<blockquote><pre><verbatim><tt>
+The maximum time the client can predict ahead of the server position (should be roughly equal to the maximum ping we expect in the real world)
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorVCLIENTPREDICTSMOOTHING"></a>
+<h3>v_clientPredictSmoothing</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enable client-side prediction smoothing on vehicle movement
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorVCLIENTPREDICTSMOOTHINGCONST"></a>
+<h3>v_clientPredictSmoothingConst</h3><ul>
+<blockquote><pre><verbatim><tt>
+The amount of smoothing to use, lower values result in smoothing looking movement but more lag behind the true position
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorVDEBUGSOUNDS"></a>
+<h3>v_debugSounds</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enable/disable vehicle sound debug drawing
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorVDEBUGSUSPENSIONIK"></a>
+<h3>v_debugSuspensionIK</h3><ul>
+<blockquote><pre><verbatim><tt>
+Debug draw the suspension ik
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorVDISABLEHULL"></a>
+<h3>v_disable_hull</h3><ul>
+<blockquote><pre><verbatim><tt>
+Disable hull proxies
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorVDISABLEENTRY"></a>
+<h3>v_disableEntry</h3><ul>
+<blockquote><pre><verbatim><tt>
+Don't allow players to enter vehicles
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorVDRAWSLIP"></a>
+<h3>v_draw_slip</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+Draw wheel slip status
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorVDRAWSUSPENSION"></a>
+<h3>v_draw_suspension</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+Enables/disables display of wheel suspension, for the vehicle that has v_profileMovement enabled
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorVDRIVERCONTROLLEDMOUNTEDGUNS"></a>
+<h3>v_driverControlledMountedGuns</h3><ul>
+<blockquote><pre><verbatim><tt>
+Specifies if the driver can control the vehicles mounted gun when driving without gunner.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorVENABLEMANNEQUIN"></a>
+<h3>v_enableMannequin</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enables enter/exit transition animations for vehicles
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorVEXITPLAYER"></a>
+<h3>v_exit_player</h3><ul>
+<blockquote><pre><verbatim><tt>
+Makes the local player exit his current vehicle.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorVFLIPPEDEXPLOSIONPLAYERMINDISTANCE"></a>
+<h3>v_FlippedExplosionPlayerMinDistance</h3><ul>
+<blockquote><pre><verbatim><tt>
+If a player is within this distance then don't explode yet
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorVFLIPPEDEXPLOSIONRETRYTIMEMS"></a>
+<h3>v_FlippedExplosionRetryTimeMS</h3><ul>
+<blockquote><pre><verbatim><tt>
+If a nearby player blocked explosion then try again after this time period
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorVFLIPPEDEXPLOSIONTIMETOEXPLODE"></a>
+<h3>v_FlippedExplosionTimeToExplode</h3><ul>
+<blockquote><pre><verbatim><tt>
+The number of seconds to wait after a vehicle is flipped to attempt exploding
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorVGOLIATHMODE"></a>
+<h3>v_goliathMode</h3><ul>
+<blockquote><pre><verbatim><tt>
+Makes all vehicles invincible
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorVINDEPENDENTMOUNTEDGUNS"></a>
+<h3>v_independentMountedGuns</h3><ul>
+<blockquote><pre><verbatim><tt>
+Whether mounted gunners operate their turret independently from the parent vehicle
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorVINVERTPITCHCONTROL"></a>
+<h3>v_invertPitchControl</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+Invert the pitch control for driving some vehicles, including the helicopter and the vtol
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorVKILL"></a>
+<h3>v_kill</h3><ul>
+<blockquote><pre><verbatim><tt>
+Kills the players vehicle.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorVLIGHTS"></a>
+<h3>v_lights</h3><ul>
+<blockquote><pre><verbatim><tt>
+Controls vehicle lights.
+0: disable all lights
+1: enable lights only for local player
+2: enable all lights
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorVLIGHTSENABLEALWAYS"></a>
+<h3>v_lights_enable_always</h3><ul>
+<blockquote><pre><verbatim><tt>
+Vehicle lights are always on (debugging)
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorVMOUSEROTLIMITMP"></a>
+<h3>v_mouseRotLimitMP</h3><ul>
+<blockquote><pre><verbatim><tt>
+Multiplayer - Limits the mouse rotation input to help match the controller rotation values
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorVMOUSEROTLIMITSP"></a>
+<h3>v_mouseRotLimitSP</h3><ul>
+<blockquote><pre><verbatim><tt>
+SinglePlayer - Limits the mouse rotation input to help match the controller rotation values
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorVMOUSEROTSCALEMP"></a>
+<h3>v_mouseRotScaleMP</h3><ul>
+<blockquote><pre><verbatim><tt>
+Multiplayer - Scales the mouse rotation input to help match the controller rotation values
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorVMOUSEROTSCALESP"></a>
+<h3>v_mouseRotScaleSP</h3><ul>
+<blockquote><pre><verbatim><tt>
+SinglePlayer - Scales the mouse rotation input to help match the controller rotation values
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorVMPVTOLNETWORKCATCHUPSPEEDLIMIT"></a>
+<h3>v_MPVTOLNetworkCatchupSpeedLimit</h3><ul>
+<blockquote><pre><verbatim><tt>
+Max VTOL catchup speed (added to the base speed to catch up to the server VTOL).
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorVMPVTOLNETWORKSNAPTHRESHOLD"></a>
+<h3>v_MPVTOLNetworkSnapThreshold</h3><ul>
+<blockquote><pre><verbatim><tt>
+If the client VTOL is more than this distance along the path away from the server vtol, it will snap to the correct position. Otherwise it will accel/decel to match.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorVMPVTOLNETWORKSYNCFREQ"></a>
+<h3>v_MPVTOLNetworkSyncFreq</h3><ul>
+<blockquote><pre><verbatim><tt>
+The frequency in seconds that the client VTOL will receive network updates from the server.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorVPASURFACE"></a>
+<h3>v_pa_surface</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enables/disables vehicle surface particles
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorVPLAYERTRANSITIONS"></a>
+<h3>v_playerTransitions</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enables enter/exit transition animations for vehicles
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorVPROFILEGRAPH"></a>
+<h3>v_profile_graph</h3><ul>
+<blockquote><pre><verbatim><tt>
+Show a vehicle movement debug graph:
+    slip-speed           :     show the average FOWARD slip of the wheels
+    slip-speed-lateral   :     show the average SIDE slip of the wheels
+    centrif              :     show the actual centrifugal force
+    ideal-centrif        :     show ideal centrifugal force
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorVPROFILEMOVEMENT"></a>
+<h3>v_profileMovement</h3><ul>
+<blockquote><pre><verbatim><tt>
+Used to enable profiling of the current vehicle movement (1 to enable)
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorVRAGDOLLPASSENGERS"></a>
+<h3>v_ragdollPassengers</h3><ul>
+<blockquote><pre><verbatim><tt>
+Forces vehicle passenger to detach and ragdoll when they die inside of a vehicle
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorVRELOADSYSTEM"></a>
+<h3>v_reload_system</h3><ul>
+<blockquote><pre><verbatim><tt>
+Reloads VehicleSystem script
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorVROCKBOATS"></a>
+<h3>v_rockBoats</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enable/disable boats idle rocking
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorVSERVERCONTROLLED"></a>
+<h3>v_serverControlled</h3><ul>
+REQUIRE_LEVEL_RELOAD<br>
+<blockquote><pre><verbatim><tt>
+Makes the vehicles server authoritative, clients only send inputs to the server who then drives the vehicles
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorVSETPASSENGERTM"></a>
+<h3>v_set_passenger_tm</h3><ul>
+<blockquote><pre><verbatim><tt>
+enable/disable passenger entity tm update
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorVSHOWALL"></a>
+<h3>v_show_all</h3><ul>
+<blockquote></b>*TODO*</b></blockquote>
+</ul>
+<hr>
+<a name="AnchorVSLIPFRICTIONMODFRONT"></a>
+<h3>v_slipFrictionModFront</h3><ul>
+<blockquote><pre><verbatim><tt>
+if non-zero, used as slip friction modifier (front wheels)
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorVSLIPFRICTIONMODREAR"></a>
+<h3>v_slipFrictionModRear</h3><ul>
+<blockquote><pre><verbatim><tt>
+if non-zero, used as slip friction modifier (rear wheels)
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorVSLIPSLOPEFRONT"></a>
+<h3>v_slipSlopeFront</h3><ul>
+<blockquote><pre><verbatim><tt>
+coefficient for slip friction slope calculation (front wheels)
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorVSLIPSLOPEREAR"></a>
+<h3>v_slipSlopeRear</h3><ul>
+<blockquote><pre><verbatim><tt>
+coefficient for slip friction slope calculation (rear wheels)
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorVSPRINTSPEED"></a>
+<h3>v_sprintSpeed</h3><ul>
+<blockquote><pre><verbatim><tt>
+Set speed for acceleration measuring
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorVSTABILIZEVTOL"></a>
+<h3>v_stabilizeVTOL</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+Specifies if the air movements should automatically stabilize
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorVSTATICTREADDEFORM"></a>
+<h3>v_staticTreadDeform</h3><ul>
+<blockquote><pre><verbatim><tt>
+enables physics-based deforming of threads even for *non-moving* vehicles
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorVTANKREVERSEINVERTYAW"></a>
+<h3>v_tankReverseInvertYaw</h3><ul>
+<blockquote><pre><verbatim><tt>
+When a tank goes in reverse, if this is enabled then the left/right controls will be inverted (same as with a wheeled vehicle)
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorVTESTCLIENTPREDICT"></a>
+<h3>v_testClientPredict</h3><ul>
+<blockquote><pre><verbatim><tt>
+Test client-side prediction on a listen server with no clients, the value represents the number of frames to rewind and replay
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorVTRANSITIONANIMATIONS"></a>
+<h3>v_transitionAnimations</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enables enter/exit transition animations for vehicles
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorVVEHICLEQUALITY"></a>
+<h3>v_vehicle_quality</h3><ul>
+<blockquote><pre><verbatim><tt>
+Geometry/Physics quality (1-lowspec, 4-highspec)
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorVWINDMINSPEED"></a>
+<h3>v_wind_minspeed</h3><ul>
+<blockquote><pre><verbatim><tt>
+If non-zero, vehicle wind areas always set wind >= specified value
+</tt></verbatim></pre></blockquote>
+</ul>
+</ul>
+<br>

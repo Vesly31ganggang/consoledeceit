@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_DisplayMemoryUsageIcon</b><br/>
+<pre>
+Turns On/Off the memory usage icon rendering: 1 on, 0 off.
+</pre></div></div>
+

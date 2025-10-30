@@ -1,0 +1,7 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_ShadowsMaxTexRes</b><br/>
+<pre>
+Set maximum resolution of shadow map
+256(faster), 512(medium), 1024(better quality)
+</pre></div></div>
+

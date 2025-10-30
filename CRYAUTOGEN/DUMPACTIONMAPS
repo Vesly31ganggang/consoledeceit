@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>dump_action_maps</b><br/>
+<pre>
+Prints all action map bindings to console
+</pre></div></div>
+

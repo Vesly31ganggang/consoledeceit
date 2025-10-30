@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_WindBendingDistRatio</b><br/>
+<pre>
+Wind cutoff distance for bending (linearly attentuated to that distance)
+</pre></div></div>
+

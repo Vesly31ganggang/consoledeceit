@@ -1,0 +1,9 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_HDREyeAdaptationMode</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Set the eye adaptation (auto exposure) mode.
+  1: Standard auto exposure (using EV values)
+  2: Legacy auto exposure for backwards compatibility (CE 3.6 to 3.8.1)
+</pre></div></div>
+

@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_memory_debug</b><br/>
+<pre>
+Enables to activate low memory situation is specific places in the code (argument defines which place), 0=off
+</pre></div></div>
+

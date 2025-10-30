@@ -1,0 +1,996 @@
+h1. Console Commands and Variables with Prefix CA_
+Motion synthesize and playback, parameterization through blending and inversed kinematics.
+
+| *Possible Flags:* | READONLY, DEPRECATED, DUMPTODISK, REQUIRE_LEVEL_RELOAD, REQUIRE_APP_RESTART, RESTRICTEDMODE |
+
+h3. Alphabetically Sorted
+* [ca_AllowMultipleEffectsOfSameName|#AnchorCAALLOWMULTIPLEEFFECTSOFSAMENAME]
+* [ca_AnimWarningLevel|#AnchorCAANIMWARNINGLEVEL]
+* [ca_ApplyJointVelocitiesMode|#AnchorCAAPPLYJOINTVELOCITIESMODE]
+* [ca_AttachmentCullingRation|#AnchorCAATTACHMENTCULLINGRATION]
+* [ca_AttachmentCullingRationMP|#AnchorCAATTACHMENTCULLINGRATIONMP]
+* [ca_CharEditModel|#AnchorCACHAREDITMODEL]
+* [ca_cloth_air_resistance|#AnchorCACLOTHAIRRESISTANCE]
+* [ca_cloth_damping|#AnchorCACLOTHDAMPING]
+* [ca_cloth_friction|#AnchorCACLOTHFRICTION]
+* [ca_cloth_max_safe_step|#AnchorCACLOTHMAXSAFESTEP]
+* [ca_cloth_max_timestep|#AnchorCACLOTHMAXTIMESTEP]
+* [ca_cloth_stiffness|#AnchorCACLOTHSTIFFNESS]
+* [ca_cloth_stiffness_norm|#AnchorCACLOTHSTIFFNESSNORM]
+* [ca_cloth_stiffness_tang|#AnchorCACLOTHSTIFFNESSTANG]
+* [ca_cloth_thickness|#AnchorCACLOTHTHICKNESS]
+* [ca_cloth_vars_reset|#AnchorCACLOTHVARSRESET]
+* [ca_ClothBlending|#AnchorCACLOTHBLENDING]
+* [ca_ClothBypassSimulation|#AnchorCACLOTHBYPASSSIMULATION]
+* [ca_ClothForceSkinningAfterNFrames|#AnchorCACLOTHFORCESKINNINGAFTERNFRAMES]
+* [ca_ClothMaxChars|#AnchorCACLOTHMAXCHARS]
+* [ca_CullQuasiStaticAnimationUpdates|#AnchorCACULLQUASISTATICANIMATIONUPDATES]
+* [ca_DBAUnloadRemoveTime|#AnchorCADBAUNLOADREMOVETIME]
+* [ca_DBAUnloadUnregisterTime|#AnchorCADBAUNLOADUNREGISTERTIME]
+* [ca_DeathBlendTime|#AnchorCADEATHBLENDTIME]
+* [ca_DebugADIKTargets|#AnchorCADEBUGADIKTARGETS]
+* [ca_DebugAnimationStreaming|#AnchorCADEBUGANIMATIONSTREAMING]
+* [ca_DebugAnimMemTracking|#AnchorCADEBUGANIMMEMTRACKING]
+* [ca_DebugAnimUpdates|#AnchorCADEBUGANIMUPDATES]
+* [ca_DebugAnimUsage|#AnchorCADEBUGANIMUSAGE]
+* [ca_DebugAttachmentsProxies|#AnchorCADEBUGATTACHMENTSPROXIES]
+* [ca_DebugCommandBuffer|#AnchorCADEBUGCOMMANDBUFFER]
+* [ca_DebugCommandBufferFilter|#AnchorCADEBUGCOMMANDBUFFERFILTER]
+* [ca_DebugCriticalErrors|#AnchorCADEBUGCRITICALERRORS]
+* [ca_DebugFacial|#AnchorCADEBUGFACIAL]
+* [ca_DebugFacialEyes|#AnchorCADEBUGFACIALEYES]
+* [ca_DebugModelCache|#AnchorCADEBUGMODELCACHE]
+* [ca_DebugQuasiStaticAnimationCulling|#AnchorCADEBUGQUASISTATICANIMATIONCULLING]
+* [ca_DebugSegmentation|#AnchorCADEBUGSEGMENTATION]
+* [ca_DebugSkeletonEffects|#AnchorCADEBUGSKELETONEFFECTS]
+* [ca_DebugSWSkinning|#AnchorCADEBUGSWSKINNING]
+* [ca_DebugText|#AnchorCADEBUGTEXT]
+* [ca_DecalSizeMultiplier|#AnchorCADECALSIZEMULTIPLIER]
+* [ca_DefaultTransitionInterpolationType|#AnchorCADEFAULTTRANSITIONINTERPOLATIONTYPE]
+* [ca_disable_thread|#AnchorCADISABLETHREAD]
+* [ca_DisableAnimationUnloading|#AnchorCADISABLEANIMATIONUNLOADING]
+* [ca_DisableAuxPhysics|#AnchorCADISABLEAUXPHYSICS]
+* [ca_DrawAimIKVEGrid|#AnchorCADRAWAIMIKVEGRID]
+* [ca_DrawAimPoses|#AnchorCADRAWAIMPOSES]
+* [ca_DrawAllSimulatedSockets|#AnchorCADRAWALLSIMULATEDSOCKETS]
+* [ca_DrawAttachmentOBB|#AnchorCADRAWATTACHMENTOBB]
+* [ca_DrawAttachmentProjection|#AnchorCADRAWATTACHMENTPROJECTION]
+* [ca_DrawAttachmentProxyTransform|#AnchorCADRAWATTACHMENTPROXYTRANSFORM]
+* [ca_DrawAttachments|#AnchorCADRAWATTACHMENTS]
+* [ca_DrawBaseMesh|#AnchorCADRAWBASEMESH]
+* [ca_DrawBBox|#AnchorCADRAWBBOX]
+* [ca_DrawBinormals|#AnchorCADRAWBINORMALS]
+* [ca_DrawCC|#AnchorCADRAWCC]
+* [ca_DrawCGA|#AnchorCADRAWCGA]
+* [ca_DrawCHR|#AnchorCADRAWCHR]
+* [ca_DrawCloth|#AnchorCADRAWCLOTH]
+* [ca_DrawDecalsBBoxes|#AnchorCADRAWDECALSBBOXES]
+* [ca_DrawEmptyAttachments|#AnchorCADRAWEMPTYATTACHMENTS]
+* [ca_DrawLocator|#AnchorCADRAWLOCATOR]
+* [ca_DrawLookIK|#AnchorCADRAWLOOKIK]
+* [ca_DrawNormals|#AnchorCADRAWNORMALS]
+* [ca_DrawPose|#AnchorCADRAWPOSE]
+* [ca_DrawPositionPost|#AnchorCADRAWPOSITIONPOST]
+* [ca_DrawSkeleton|#AnchorCADRAWSKELETON]
+* [ca_DrawTangents|#AnchorCADRAWTANGENTS]
+* [ca_DrawVEGInfo|#AnchorCADRAWVEGINFO]
+* [ca_DrawWireframe|#AnchorCADRAWWIREFRAME]
+* [ca_DumpUsedAnims|#AnchorCADUMPUSEDANIMS]
+* [ca_eyes_procedural|#AnchorCAEYESPROCEDURAL]
+* [ca_FacialAnimationRadius|#AnchorCAFACIALANIMATIONRADIUS]
+* [ca_FilterJoints|#AnchorCAFILTERJOINTS]
+* [ca_ForceAnimationLod|#AnchorCAFORCEANIMATIONLOD]
+* [ca_ForceUpdateSkeletons|#AnchorCAFORCEUPDATESKELETONS]
+* [ca_KeepModels|#AnchorCAKEEPMODELS]
+* [ca_lipsync_debug|#AnchorCALIPSYNCDEBUG]
+* [ca_lipsync_phoneme_crossfade|#AnchorCALIPSYNCPHONEMECROSSFADE]
+* [ca_lipsync_phoneme_offset|#AnchorCALIPSYNCPHONEMEOFFSET]
+* [ca_lipsync_phoneme_strength|#AnchorCALIPSYNCPHONEMESTRENGTH]
+* [ca_lipsync_vertex_drag|#AnchorCALIPSYNCVERTEXDRAG]
+* [ca_LoadUncompressedChunks|#AnchorCALOADUNCOMPRESSEDCHUNKS]
+* [ca_LockFeetWithIK|#AnchorCALOCKFEETWITHIK]
+* [ca_MemoryDefragEnabled|#AnchorCAMEMORYDEFRAGENABLED]
+* [ca_MemoryDefragPoolSize|#AnchorCAMEMORYDEFRAGPOOLSIZE]
+* [ca_MemoryUsageLog|#AnchorCAMEMORYUSAGELOG]
+* [ca_MinAttachmentMemorySize|#AnchorCAMINATTACHMENTMEMORYSIZE]
+* [ca_MinAttachmentOffsetSize|#AnchorCAMINATTACHMENTOFFSETSIZE]
+* [ca_MinInPlaceCAFStreamSize|#AnchorCAMININPLACECAFSTREAMSIZE]
+* [ca_MotionBlurMovementThreshold|#AnchorCAMOTIONBLURMOVEMENTTHRESHOLD]
+* [ca_NoAnim|#AnchorCANOANIM]
+* [ca_OverrideBlendWeightSimulatedSockets|#AnchorCAOVERRIDEBLENDWEIGHTSIMULATEDSOCKETS]
+* [ca_ParametricPoolSize|#AnchorCAPARAMETRICPOOLSIZE]
+* [ca_physicsProcessImpact|#AnchorCAPHYSICSPROCESSIMPACT]
+* [ca_PrecacheAnimationSets|#AnchorCAPRECACHEANIMATIONSETS]
+* [ca_PreloadAllCAFs|#AnchorCAPRELOADALLCAFS]
+* [ca_QuasiStaticAnimationSleepTimeoutMs|#AnchorCAQUASISTATICANIMATIONSLEEPTIMEOUTMS]
+* [ca_ReloadAllCHRPARAMS|#AnchorCARELOADALLCHRPARAMS]
+* [ca_ResetCulledJointsToBindPose|#AnchorCARESETCULLEDJOINTSTOBINDPOSE]
+* [ca_SampleQuatHemisphereFromCurrentPose|#AnchorCASAMPLEQUATHEMISPHEREFROMCURRENTPOSE]
+* [ca_SaveAABB|#AnchorCASAVEAABB]
+* [ca_SerializeSkeletonAnim|#AnchorCASERIALIZESKELETONANIM]
+* [ca_SkeletonEffectsPlayAudioInEngine|#AnchorCASKELETONEFFECTSPLAYAUDIOINENGINE]
+* [ca_SnapToVGrid|#AnchorCASNAPTOVGRID]
+* [ca_StoreAnimNamesOnLoad|#AnchorCASTOREANIMNAMESONLOAD]
+* [ca_StreamCHR|#AnchorCASTREAMCHR]
+* [ca_StreamDBAInPlace|#AnchorCASTREAMDBAINPLACE]
+* [ca_thread|#AnchorCATHREAD]
+* [ca_thread0Affinity|#AnchorCATHREAD0AFFINITY]
+* [ca_thread1Affinity|#AnchorCATHREAD1AFFINITY]
+* [ca_UnloadAnimationCAF|#AnchorCAUNLOADANIMATIONCAF]
+* [ca_UnloadAnimationDBA|#AnchorCAUNLOADANIMATIONDBA]
+* [ca_useADIKTargets|#AnchorCAUSEADIKTARGETS]
+* [ca_UseAimIK|#AnchorCAUSEAIMIK]
+* [ca_UseAssetDefinedLod|#AnchorCAUSEASSETDEFINEDLOD]
+* [ca_UseDecals|#AnchorCAUSEDECALS]
+* [ca_UseFacialAnimation|#AnchorCAUSEFACIALANIMATION]
+* [ca_UseIMG_AIM|#AnchorCAUSEIMGAIM]
+* [ca_UseIMG_CAF|#AnchorCAUSEIMGCAF]
+* [ca_UseJointMasking|#AnchorCAUSEJOINTMASKING]
+* [ca_UseLookIK|#AnchorCAUSELOOKIK]
+* [ca_UseMorph|#AnchorCAUSEMORPH]
+* [ca_UsePhysics|#AnchorCAUSEPHYSICS]
+* [ca_UseRecoil|#AnchorCAUSERECOIL]
+* [ca_UseScaling|#AnchorCAUSESCALING]
+* [ca_vaBlendCullingDebug|#AnchorCAVABLENDCULLINGDEBUG]
+* [ca_vaBlendCullingThreshold|#AnchorCAVABLENDCULLINGTHRESHOLD]
+* [ca_vaBlendEnable|#AnchorCAVABLENDENABLE]
+* [ca_vaBlendPostSkinning|#AnchorCAVABLENDPOSTSKINNING]
+* [ca_vaEnable|#AnchorCAVAENABLE]
+* [ca_Validate|#AnchorCAVALIDATE]
+* [ca_vaProfile|#AnchorCAVAPROFILE]
+* [ca_vaScaleFactor|#AnchorCAVASCALEFACTOR]
+* [ca_vaSkipVertexAnimationLOD|#AnchorCAVASKIPVERTEXANIMATIONLOD]
+* [ca_vaUpdateTangents|#AnchorCAVAUPDATETANGENTS]
+* [ca_VClothMode|#AnchorCAVCLOTHMODE]
+
+h3. Console Variables and Commands
+{anchor:AnchorCAALLOWMULTIPLEEFFECTSOFSAMENAME}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_AllowMultipleEffectsOfSameName</b><br/>
+<pre>
+Allow a skeleton animation to spawn more than one instance of an effect with the same name on the same instance.
+</pre></div></div>
+
+{anchor:AnchorCAANIMWARNINGLEVEL}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_AnimWarningLevel</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+if you set this to 0, there won't be any
+frequest warnings from the animation system
+</pre></div></div>
+
+{anchor:AnchorCAAPPLYJOINTVELOCITIESMODE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_ApplyJointVelocitiesMode</b><br/>
+<pre>
+Joint velocity preservation code mode: 0=Disabled, 1=Physics-driven, 2=Animation-driven
+</pre></div></div>
+
+{anchor:AnchorCAATTACHMENTCULLINGRATION}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_AttachmentCullingRation</b><br/>
+<pre>
+ration between size of attachment and distance to camera
+</pre></div></div>
+
+{anchor:AnchorCAATTACHMENTCULLINGRATIONMP}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_AttachmentCullingRationMP</b><br/>
+<pre>
+ration between size of attachment and distance to camera for MP
+</pre></div></div>
+
+{anchor:AnchorCACHAREDITMODEL}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_CharEditModel</b><br/>
+{warning}TODO{warning}
+</div></div>
+
+{anchor:AnchorCACLOTHAIRRESISTANCE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_cloth_air_resistance</b><br/>
+<pre>
+"advanced" (more correct) version of damping
+</pre></div></div>
+
+{anchor:AnchorCACLOTHDAMPING}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_cloth_damping</b><br/>
+{warning}TODO{warning}
+</div></div>
+
+{anchor:AnchorCACLOTHFRICTION}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_cloth_friction</b><br/>
+{warning}TODO{warning}
+</div></div>
+
+{anchor:AnchorCACLOTHMAXSAFESTEP}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_cloth_max_safe_step</b><br/>
+<pre>
+if a segment stretches more than this (in *relative* units), its length is reinforced
+</pre></div></div>
+
+{anchor:AnchorCACLOTHMAXTIMESTEP}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_cloth_max_timestep</b><br/>
+{warning}TODO{warning}
+</div></div>
+
+{anchor:AnchorCACLOTHSTIFFNESS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_cloth_stiffness</b><br/>
+<pre>
+stiffness for stretching
+</pre></div></div>
+
+{anchor:AnchorCACLOTHSTIFFNESSNORM}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_cloth_stiffness_norm</b><br/>
+<pre>
+stiffness for shape preservation along normals ("convexity preservation")
+</pre></div></div>
+
+{anchor:AnchorCACLOTHSTIFFNESSTANG}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_cloth_stiffness_tang</b><br/>
+<pre>
+stiffness for shape preservation against tilting
+</pre></div></div>
+
+{anchor:AnchorCACLOTHTHICKNESS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_cloth_thickness</b><br/>
+<pre>
+thickness for collision checks
+</pre></div></div>
+
+{anchor:AnchorCACLOTHVARSRESET}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_cloth_vars_reset</b><br/>
+<pre>
+1 - load the values from the next char, 1 - apply normally, 2+ - ignore
+</pre></div></div>
+
+{anchor:AnchorCACLOTHBLENDING}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_ClothBlending</b><br/>
+<pre>
+if this is 0 blending with animation is disabled
+</pre></div></div>
+
+{anchor:AnchorCACLOTHBYPASSSIMULATION}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_ClothBypassSimulation</b><br/>
+<pre>
+if this is 0 actual cloth simulation is disabled (wrap skinning still works)
+</pre></div></div>
+
+{anchor:AnchorCACLOTHFORCESKINNINGAFTERNFRAMES}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_ClothForceSkinningAfterNFrames</b><br/>
+<pre>
+safety mechanism: if framerate falls below threshold for n-frames, skinning is forced to avoid performance issues
+</pre></div></div>
+
+{anchor:AnchorCACLOTHMAXCHARS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_ClothMaxChars</b><br/>
+<pre>
+max characters with cloth on screen
+</pre></div></div>
+
+{anchor:AnchorCACULLQUASISTATICANIMATIONUPDATES}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_CullQuasiStaticAnimationUpdates</b><br/>
+<pre>
+Drops the animation updates of objects marked as 'quasi-static' when they sleep
+</pre></div></div>
+
+{anchor:AnchorCADBAUNLOADREMOVETIME}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_DBAUnloadRemoveTime</b><br/>
+<pre>
+DBA Unload Timing: DBA Remove Time.
+</pre></div></div>
+
+{anchor:AnchorCADBAUNLOADUNREGISTERTIME}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_DBAUnloadUnregisterTime</b><br/>
+<pre>
+DBA Unload Timing: CAF Unregister Time.
+</pre></div></div>
+
+{anchor:AnchorCADEATHBLENDTIME}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_DeathBlendTime</b><br/>
+<pre>
+Specifies the blending time between low-detail dead body skeleton and current skeleton
+</pre></div></div>
+
+{anchor:AnchorCADEBUGADIKTARGETS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_DebugADIKTargets</b><br/>
+<pre>
+If 1, then it will show if there are animation-driven IK-Targets for this model.
+</pre></div></div>
+
+{anchor:AnchorCADEBUGANIMATIONSTREAMING}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_DebugAnimationStreaming</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+if this is 1, then it shows what animations are streamed in
+</pre></div></div>
+
+{anchor:AnchorCADEBUGANIMMEMTRACKING}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_DebugAnimMemTracking</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+if this is 1, then its shows the anim-key allocations
+</pre></div></div>
+
+{anchor:AnchorCADEBUGANIMUPDATES}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_DebugAnimUpdates</b><br/>
+<pre>
+shows the amount of skeleton-updates
+</pre></div></div>
+
+{anchor:AnchorCADEBUGANIMUSAGE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_DebugAnimUsage</b><br/>
+<pre>
+shows what animation assets are used in the level (bitmask)
+ BIT 0 - Display general information
+ BIT 1 - Display CAF files used
+ BIT 2 - Dump CAF files used to console (bit will be reset after use)
+ BIT 3 - Display BlendSpaces used
+ BIT 4 - Dump BlendSpaces used to console (bit will be reset after use)
+</pre></div></div>
+
+{anchor:AnchorCADEBUGATTACHMENTSPROXIES}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_DebugAttachmentsProxies</b><br/>
+<pre>
+draw characters attachments proxies: 0 - disabled; 1 - dynamic proxies; 2 - auxiliary proxies; 4 - cloth proxies; 8 - ragdoll proxies
+</pre></div></div>
+
+{anchor:AnchorCADEBUGCOMMANDBUFFER}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_DebugCommandBuffer</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+if this is 1, it will print the amount of commands for the blend-buffer
+</pre></div></div>
+
+{anchor:AnchorCADEBUGCOMMANDBUFFERFILTER}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_DebugCommandBufferFilter</b><br/>
+<pre>
+Limits the command buffer debug output to a cdf containing the given string.
+</pre></div></div>
+
+{anchor:AnchorCADEBUGCRITICALERRORS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_DebugCriticalErrors</b><br/>
+<pre>
+if 1, then we stop with a Fatal-Error if we detect a serious issue
+</pre></div></div>
+
+{anchor:AnchorCADEBUGFACIAL}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_DebugFacial</b><br/>
+<pre>
+Debug facial playback info
+</pre></div></div>
+
+{anchor:AnchorCADEBUGFACIALEYES}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_DebugFacialEyes</b><br/>
+<pre>
+Debug facial eyes info
+</pre></div></div>
+
+{anchor:AnchorCADEBUGMODELCACHE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_DebugModelCache</b><br/>
+<pre>
+shows what models are currently loaded and how much memory they take
+</pre></div></div>
+
+{anchor:AnchorCADEBUGQUASISTATICANIMATIONCULLING}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_DebugQuasiStaticAnimationCulling</b><br/>
+<pre>
+Whether to display debug information about what updates are being culled.
+</pre></div></div>
+
+{anchor:AnchorCADEBUGSEGMENTATION}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_DebugSegmentation</b><br/>
+<pre>
+if set to 1, we can see the timing and the segment-counter of all assets in a BSpace
+</pre></div></div>
+
+{anchor:AnchorCADEBUGSKELETONEFFECTS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_DebugSkeletonEffects</b><br/>
+<pre>
+If true, dump log messages when skeleton effects are handled.
+</pre></div></div>
+
+{anchor:AnchorCADEBUGSWSKINNING}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_DebugSWSkinning</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+if this is 1, then we will see a green wireframe on top of software skinned meshes
+</pre></div></div>
+
+{anchor:AnchorCADEBUGTEXT}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_DebugText</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+if this is 1, it will print some debug text on the screen
+if you give a file path or part of it instead, only the info for that character will appear
+</pre></div></div>
+
+{anchor:AnchorCADECALSIZEMULTIPLIER}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_DecalSizeMultiplier</b><br/>
+<pre>
+The multiplier for the decal sizes
+</pre></div></div>
+
+{anchor:AnchorCADEFAULTTRANSITIONINTERPOLATIONTYPE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_DefaultTransitionInterpolationType</b><br/>
+<pre>
+changes transition interpolation method.
+</pre></div></div>
+
+{anchor:AnchorCADISABLETHREAD}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_disable_thread</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+TEMP Disable Animation Thread.
+</pre></div></div>
+
+{anchor:AnchorCADISABLEANIMATIONUNLOADING}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_DisableAnimationUnloading</b><br/>
+<pre>
+Disable Animation Unloading.
+</pre></div></div>
+
+{anchor:AnchorCADISABLEAUXPHYSICS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_DisableAuxPhysics</b><br/>
+<pre>
+disable simulation of character ropes and cloth
+</pre></div></div>
+
+{anchor:AnchorCADRAWAIMIKVEGRID}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_DrawAimIKVEGrid</b><br/>
+<pre>
+if set to 1, we will the the grid with the virtual examples
+</pre></div></div>
+
+{anchor:AnchorCADRAWAIMPOSES}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_DrawAimPoses</b><br/>
+<pre>
+draws the wireframe of the aim poses
+</pre></div></div>
+
+{anchor:AnchorCADRAWALLSIMULATEDSOCKETS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_DrawAllSimulatedSockets</b><br/>
+<pre>
+if set to 1, the own bounding box of the character is drawn
+</pre></div></div>
+
+{anchor:AnchorCADRAWATTACHMENTOBB}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_DrawAttachmentOBB</b><br/>
+<pre>
+if this is 0, will not draw the attachments objects
+</pre></div></div>
+
+{anchor:AnchorCADRAWATTACHMENTPROJECTION}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_DrawAttachmentProjection</b><br/>
+<pre>
+if this is 0, will not draw the attachment projections
+</pre></div></div>
+
+{anchor:AnchorCADRAWATTACHMENTPROXYTRANSFORM}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_DrawAttachmentProxyTransform</b><br/>
+<pre>
+if this is 1, will draw lines corresponding to proxy transforms in Character Tool
+</pre></div></div>
+
+{anchor:AnchorCADRAWATTACHMENTS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_DrawAttachments</b><br/>
+<pre>
+if this is 0, will not draw the attachments objects
+</pre></div></div>
+
+{anchor:AnchorCADRAWBASEMESH}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_DrawBaseMesh</b><br/>
+<pre>
+if this is 0, will not draw the characters
+</pre></div></div>
+
+{anchor:AnchorCADRAWBBOX}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_DrawBBox</b><br/>
+<pre>
+if set to 1, the own bounding box of the character is drawn
+</pre></div></div>
+
+{anchor:AnchorCADRAWBINORMALS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_DrawBinormals</b><br/>
+<pre>
+draws the binormals of the rendered character
+</pre></div></div>
+
+{anchor:AnchorCADRAWCC}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_DrawCC</b><br/>
+<pre>
+if this is 0, will not draw the CC characters
+</pre></div></div>
+
+{anchor:AnchorCADRAWCGA}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_DrawCGA</b><br/>
+<pre>
+if this is 0, will not draw the CGA characters
+</pre></div></div>
+
+{anchor:AnchorCADRAWCHR}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_DrawCHR</b><br/>
+<pre>
+if this is 0, will not draw the CHR characters
+</pre></div></div>
+
+{anchor:AnchorCADRAWCLOTH}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_DrawCloth</b><br/>
+<pre>
+bitfield: 2 shows particles, 4 shows proxies, 6 shows both
+</pre></div></div>
+
+{anchor:AnchorCADRAWDECALSBBOXES}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_DrawDecalsBBoxes</b><br/>
+<pre>
+if set to 1, the decals bboxes are drawn
+</pre></div></div>
+
+{anchor:AnchorCADRAWEMPTYATTACHMENTS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_DrawEmptyAttachments</b><br/>
+<pre>
+draws a wireframe cube if there is no object linked to an attachment
+</pre></div></div>
+
+{anchor:AnchorCADRAWLOCATOR}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_DrawLocator</b><br/>
+<pre>
+if this is 1, we will draw the body and move-direction. If this is 2, we will also print out the move direction
+</pre></div></div>
+
+{anchor:AnchorCADRAWLOOKIK}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_DrawLookIK</b><br/>
+<pre>
+draws a visualization of look ik
+</pre></div></div>
+
+{anchor:AnchorCADRAWNORMALS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_DrawNormals</b><br/>
+<pre>
+draws the normals of the rendered character
+</pre></div></div>
+
+{anchor:AnchorCADRAWPOSE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_DrawPose</b><br/>
+{warning}TODO{warning}
+</div></div>
+
+{anchor:AnchorCADRAWPOSITIONPOST}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_DrawPositionPost</b><br/>
+<pre>
+draws the world position of the character (after update)
+</pre></div></div>
+
+{anchor:AnchorCADRAWSKELETON}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_DrawSkeleton</b><br/>
+<pre>
+if set to 1, the skeleton is drawn
+</pre></div></div>
+
+{anchor:AnchorCADRAWTANGENTS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_DrawTangents</b><br/>
+<pre>
+draws the tangents of the rendered character
+</pre></div></div>
+
+{anchor:AnchorCADRAWVEGINFO}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_DrawVEGInfo</b><br/>
+<pre>
+if set to 1, the VEG debug info is drawn
+</pre></div></div>
+
+{anchor:AnchorCADRAWWIREFRAME}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_DrawWireframe</b><br/>
+<pre>
+draws a wireframe on top of the rendered character
+</pre></div></div>
+
+{anchor:AnchorCADUMPUSEDANIMS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_DumpUsedAnims</b><br/>
+<pre>
+writes animation asset statistics to the disk
+</pre></div></div>
+
+{anchor:AnchorCAEYESPROCEDURAL}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_eyes_procedural</b><br/>
+<pre>
+Enables/Disables procedural eyes animation
+</pre></div></div>
+
+{anchor:AnchorCAFACIALANIMATIONRADIUS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_FacialAnimationRadius</b><br/>
+<pre>
+Maximum distance at which facial animations are updated - handles zooming correctly
+</pre></div></div>
+
+{anchor:AnchorCAFILTERJOINTS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_FilterJoints</b><br/>
+{warning}TODO{warning}
+</div></div>
+
+{anchor:AnchorCAFORCEANIMATIONLOD}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_ForceAnimationLod</b><br/>
+<pre>
+Forces a specific LOD to be used for animation updates.
+-1    - don't force any lod, use the lod system (default)
+ 0..n - animation lod level
+</pre></div></div>
+
+{anchor:AnchorCAFORCEUPDATESKELETONS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_ForceUpdateSkeletons</b><br/>
+<pre>
+Always update all skeletons, even if not visible.
+</pre></div></div>
+
+{anchor:AnchorCAKEEPMODELS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_KeepModels</b><br/>
+<pre>
+If set to 1, will prevent models from unloading from memory
+upon destruction of the last referencing character
+</pre></div></div>
+
+{anchor:AnchorCALIPSYNCDEBUG}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_lipsync_debug</b><br/>
+<pre>
+Enables facial animation debug draw
+</pre></div></div>
+
+{anchor:AnchorCALIPSYNCPHONEMECROSSFADE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_lipsync_phoneme_crossfade</b><br/>
+<pre>
+Cross fade time between phonemes in milliseconds
+</pre></div></div>
+
+{anchor:AnchorCALIPSYNCPHONEMEOFFSET}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_lipsync_phoneme_offset</b><br/>
+<pre>
+Offset phoneme start time by this value in milliseconds
+</pre></div></div>
+
+{anchor:AnchorCALIPSYNCPHONEMESTRENGTH}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_lipsync_phoneme_strength</b><br/>
+<pre>
+LipSync phoneme strength
+</pre></div></div>
+
+{anchor:AnchorCALIPSYNCVERTEXDRAG}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_lipsync_vertex_drag</b><br/>
+<pre>
+Vertex drag coefficient when blending morph targets
+</pre></div></div>
+
+{anchor:AnchorCALOADUNCOMPRESSEDCHUNKS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_LoadUncompressedChunks</b><br/>
+<pre>
+If this 1, then uncompressed chunks prefer compressed while loading
+</pre></div></div>
+
+{anchor:AnchorCALOCKFEETWITHIK}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_LockFeetWithIK</b><br/>
+<pre>
+If this is set to 1, then we lock the feet to prevent sliding when additive animations are used
+</pre></div></div>
+
+{anchor:AnchorCAMEMORYDEFRAGENABLED}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_MemoryDefragEnabled</b><br/>
+<pre>
+Enables defragmentation of anim data
+</pre></div></div>
+
+{anchor:AnchorCAMEMORYDEFRAGPOOLSIZE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_MemoryDefragPoolSize</b><br/>
+<pre>
+Sets the upper limit on the defrag pool size
+</pre></div></div>
+
+{anchor:AnchorCAMEMORYUSAGELOG}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_MemoryUsageLog</b><br/>
+<pre>
+enables a memory usage log
+</pre></div></div>
+
+{anchor:AnchorCAMINATTACHMENTMEMORYSIZE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_MinAttachmentMemorySize</b><br/>
+<pre>
+Default reservation size of the memory vector in the AttachmentManager
+</pre></div></div>
+
+{anchor:AnchorCAMINATTACHMENTOFFSETSIZE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_MinAttachmentOffsetSize</b><br/>
+<pre>
+Default reservation size of the offsets vector in the AttachmentManager
+</pre></div></div>
+
+{anchor:AnchorCAMININPLACECAFSTREAMSIZE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_MinInPlaceCAFStreamSize</b><br/>
+<pre>
+min size a caf should be for in-place streaming
+</pre></div></div>
+
+{anchor:AnchorCAMOTIONBLURMOVEMENTTHRESHOLD}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_MotionBlurMovementThreshold</b><br/>
+<pre>
+"advanced" Set motion blur movement threshold for discarding skinned object
+</pre></div></div>
+
+{anchor:AnchorCANOANIM}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_NoAnim</b><br/>
+<pre>
+the animation isn't updated (the characters remain in the same pose)
+</pre></div></div>
+
+{anchor:AnchorCAOVERRIDEBLENDWEIGHTSIMULATEDSOCKETS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_OverrideBlendWeightSimulatedSockets</b><br/>
+<pre>
+Override helper joint value for blending between socket simulation and animation pose
+ 0.0 - full animation
+ 1.0 - full simulation (override disabled)
+</pre></div></div>
+
+{anchor:AnchorCAPARAMETRICPOOLSIZE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_ParametricPoolSize</b><br/>
+<pre>
+Size of the parametric pool
+</pre></div></div>
+
+{anchor:AnchorCAPHYSICSPROCESSIMPACT}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_physicsProcessImpact</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Process physics impact pulses.
+</pre></div></div>
+
+{anchor:AnchorCAPRECACHEANIMATIONSETS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_PrecacheAnimationSets</b><br/>
+<pre>
+Enable Precaching of Animation Sets per Character.
+</pre></div></div>
+
+{anchor:AnchorCAPRELOADALLCAFS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_PreloadAllCAFs</b><br/>
+<pre>
+Preload all CAFs during level preloading.
+</pre></div></div>
+
+{anchor:AnchorCAQUASISTATICANIMATIONSLEEPTIMEOUTMS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_QuasiStaticAnimationSleepTimeoutMs</b><br/>
+<pre>
+How much to wait (ms) before sleeping on quasi-static objects.
+</pre></div></div>
+
+{anchor:AnchorCARELOADALLCHRPARAMS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_ReloadAllCHRPARAMS</b><br/>
+<pre>
+reload all CHRPARAMS
+</pre></div></div>
+
+{anchor:AnchorCARESETCULLEDJOINTSTOBINDPOSE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_ResetCulledJointsToBindPose</b><br/>
+<pre>
+Specifies whether culled joints should be reset to bind pose or preserve their transform from last evaluated frame (0 = preserve, 1 = reset).
+</pre></div></div>
+
+{anchor:AnchorCASAMPLEQUATHEMISPHEREFROMCURRENTPOSE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_SampleQuatHemisphereFromCurrentPose</b><br/>
+<pre>
+For override animation sampling, use current pose for quat hemisphere sign
+</pre></div></div>
+
+{anchor:AnchorCASAVEAABB}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_SaveAABB</b><br/>
+<pre>
+if the AABB is invalid, replace it by the default AABB
+</pre></div></div>
+
+{anchor:AnchorCASERIALIZESKELETONANIM}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_SerializeSkeletonAnim</b><br/>
+<pre>
+Turn on CSkeletonAnim Serialization.
+</pre></div></div>
+
+{anchor:AnchorCASKELETONEFFECTSPLAYAUDIOINENGINE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_SkeletonEffectsPlayAudioInEngine</b><br/>
+<pre>
+If true, skeleton audio effects are spawned and played within CE. Otherwise, audio events have to be handled by game code (as it has been done historically).
+</pre></div></div>
+
+{anchor:AnchorCASNAPTOVGRID}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_SnapToVGrid</b><br/>
+<pre>
+if set to 1, we snap the control parameter to the closest VCell
+</pre></div></div>
+
+{anchor:AnchorCASTOREANIMNAMESONLOAD}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_StoreAnimNamesOnLoad</b><br/>
+<pre>
+stores the names of animations during load to allow name lookup for debugging
+</pre></div></div>
+
+{anchor:AnchorCASTREAMCHR}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_StreamCHR</b><br/>
+<pre>
+Set to enable CHR streaming
+</pre></div></div>
+
+{anchor:AnchorCASTREAMDBAINPLACE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_StreamDBAInPlace</b><br/>
+<pre>
+Set to stream DBA files in place
+</pre></div></div>
+
+{anchor:AnchorCATHREAD}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_thread</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+If >0 enables Animation Multi-Threading.
+</pre></div></div>
+
+{anchor:AnchorCATHREAD0AFFINITY}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_thread0Affinity</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Affinity of first Animation Thread.
+</pre></div></div>
+
+{anchor:AnchorCATHREAD1AFFINITY}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_thread1Affinity</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Affinity of second Animation Thread.
+</pre></div></div>
+
+{anchor:AnchorCAUNLOADANIMATIONCAF}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_UnloadAnimationCAF</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+unloading streamed CAFs as soon as they are not used
+</pre></div></div>
+
+{anchor:AnchorCAUNLOADANIMATIONDBA}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_UnloadAnimationDBA</b><br/>
+<pre>
+if 1, then unload DBA if not used
+</pre></div></div>
+
+{anchor:AnchorCAUSEADIKTARGETS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_useADIKTargets</b><br/>
+<pre>
+Use Animation Driven Ik Targets.
+</pre></div></div>
+
+{anchor:AnchorCAUSEAIMIK}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_UseAimIK</b><br/>
+<pre>
+If this is set to 1, then we are adding a look-at animation to the skeleton
+</pre></div></div>
+
+{anchor:AnchorCAUSEASSETDEFINEDLOD}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_UseAssetDefinedLod</b><br/>
+<pre>
+Lowers render LODs for characters with respect to "consoles_lod0" UDP. Requires characters to be reloaded.
+</pre></div></div>
+
+{anchor:AnchorCAUSEDECALS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_UseDecals</b><br/>
+<pre>
+if set to 0, effectively disables creation of decals on characters
+2 - alternative method of calculating/building the decals
+</pre></div></div>
+
+{anchor:AnchorCAUSEFACIALANIMATION}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_UseFacialAnimation</b><br/>
+<pre>
+If this is set to 1, we can play facial animations
+</pre></div></div>
+
+{anchor:AnchorCAUSEIMGAIM}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_UseIMG_AIM</b><br/>
+<pre>
+if 1, then we use the IMG file. In development mode it is suppose to be off
+</pre></div></div>
+
+{anchor:AnchorCAUSEIMGCAF}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_UseIMG_CAF</b><br/>
+<pre>
+if 1, then we use the IMG file. In development mode it is suppose to be off
+</pre></div></div>
+
+{anchor:AnchorCAUSEJOINTMASKING}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_UseJointMasking</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Use Joint Masking to speed up motion decoding.
+</pre></div></div>
+
+{anchor:AnchorCAUSELOOKIK}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_UseLookIK</b><br/>
+<pre>
+If this is set to 1, then we are adding a look-at animation to the skeleton
+</pre></div></div>
+
+{anchor:AnchorCAUSEMORPH}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_UseMorph</b><br/>
+<pre>
+the morph skinning step is skipped (it's part of overall skinning during rendering)
+</pre></div></div>
+
+{anchor:AnchorCAUSEPHYSICS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_UsePhysics</b><br/>
+<pre>
+the physics is not applied (effectively, no IK)
+</pre></div></div>
+
+{anchor:AnchorCAUSERECOIL}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_UseRecoil</b><br/>
+<pre>
+If this is set to 1, then we enable procedural recoil
+</pre></div></div>
+
+{anchor:AnchorCAUSESCALING}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_UseScaling</b><br/>
+<pre>
+If set to 1, enables the scaling pipeline in the animation system.
+</pre></div></div>
+
+{anchor:AnchorCAVABLENDCULLINGDEBUG}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_vaBlendCullingDebug</b><br/>
+<pre>
+Show Blend Shapes culling difference
+</pre></div></div>
+
+{anchor:AnchorCAVABLENDCULLINGTHRESHOLD}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_vaBlendCullingThreshold</b><br/>
+<pre>
+Blend Shapes culling threshold
+</pre></div></div>
+
+{anchor:AnchorCAVABLENDENABLE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_vaBlendEnable</b><br/>
+<pre>
+Enables Vertex Animation blends
+</pre></div></div>
+
+{anchor:AnchorCAVABLENDPOSTSKINNING}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_vaBlendPostSkinning</b><br/>
+<pre>
+Perform Vertex Animation blends post skinning
+</pre></div></div>
+
+{anchor:AnchorCAVAENABLE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_vaEnable</b><br/>
+<pre>
+Enables Vertex Animation
+</pre></div></div>
+
+{anchor:AnchorCAVALIDATE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_Validate</b><br/>
+<pre>
+if set to 1, will run validation on animation data
+</pre></div></div>
+
+{anchor:AnchorCAVAPROFILE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_vaProfile</b><br/>
+<pre>
+Enable Vertex Animation profile
+</pre></div></div>
+
+{anchor:AnchorCAVASCALEFACTOR}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_vaScaleFactor</b><br/>
+<pre>
+Vertex Animation Weight Scale Factor
+</pre></div></div>
+
+{anchor:AnchorCAVASKIPVERTEXANIMATIONLOD}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_vaSkipVertexAnimationLOD</b><br/>
+<pre>
+Skip LOD 0 for characters using vertex animation
+</pre></div></div>
+
+{anchor:AnchorCAVAUPDATETANGENTS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_vaUpdateTangents</b><br/>
+<pre>
+Update Tangents on SKIN attachments that have the vertex color blue channel set to 255 and 8 weights
+</pre></div></div>
+
+{anchor:AnchorCAVCLOTHMODE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_VClothMode</b><br/>
+<pre>
+0 - disabled (disable rendering & simulation)
+1 - enabled (default)
+2 - force skinning (disable simulation)
+</pre></div></div>
+

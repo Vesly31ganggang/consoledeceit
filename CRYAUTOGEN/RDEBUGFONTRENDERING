@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_DebugFontRendering</b><br/>
+<pre>
+0=off, 1=display various features of the font rendering to verify function and to document usage
+</pre></div></div>
+

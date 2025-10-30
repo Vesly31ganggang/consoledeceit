@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>i_kinSkeletonMovedDistance</b><br/>
+<pre>
+Distance used to determine if kinect skeleton has moved in the play space.
+</pre></div></div>
+

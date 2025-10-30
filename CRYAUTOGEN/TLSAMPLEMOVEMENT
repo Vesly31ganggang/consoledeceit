@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>tl_sampleMovement</b><br/>
+<pre>
+Whether or not movements are being sampled when timelines are being recorded
+</pre></div></div>
+

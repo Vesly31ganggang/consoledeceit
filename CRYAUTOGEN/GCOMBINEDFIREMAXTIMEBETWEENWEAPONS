@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>g_combinedFire_maxTimeBetweenWeapons</b><br/>
+<pre>
+Time between last hit of previous weapon and kill for it count as combined fire
+</pre></div></div>
+

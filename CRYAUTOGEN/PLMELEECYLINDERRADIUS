@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_melee.cylinder_radius</b><br/>
+<pre>
+The radius of the cylinder check used to detect if we hit something
+</pre></div></div>
+

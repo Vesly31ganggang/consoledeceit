@@ -1,0 +1,7 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoTI_Troposphere_Active</b><br/>
+<pre>
+Activates SVO atmospheric effects (completely replaces default fog computations)
+It is necessary to re-voxelize the scene after activation
+</pre></div></div>
+

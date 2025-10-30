@@ -1,0 +1,8 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_StreamCgfVisObjPriority</b><br/>
+<pre>
+Priority boost for visible objects
+0 - visible objects has no priority over invisible objects, camera direction does not affect streaming
+1 - visible objects has highest priority, in case of trashing will produce even more trashing
+</pre></div></div>
+

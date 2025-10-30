@@ -1,0 +1,11 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>v_profile_graph</b><br/>
+<pre>
+Show a vehicle movement debug graph:
+    slip-speed           :     show the average FOWARD slip of the wheels
+    slip-speed-lateral   :     show the average SIDE slip of the wheels
+    centrif              :     show the actual centrifugal force
+    ideal-centrif        :     show ideal centrifugal force
+
+</pre></div></div>
+

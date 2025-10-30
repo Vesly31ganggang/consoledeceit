@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>de_trap_freezing_maxActivations</b><br/>
+<pre>
+The max number of activations that the Freezing Trap can have, <= 0 is infinite
+</pre></div></div>
+

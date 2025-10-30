@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>g_chat_audioRateLimit</b><br/>
+<pre>
+How often a chat message can trigger a 3P audio event
+</pre></div></div>
+

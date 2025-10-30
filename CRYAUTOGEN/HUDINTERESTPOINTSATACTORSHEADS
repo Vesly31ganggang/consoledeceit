@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>hud_InterestPointsAtActorsHeads</b><br/>
+<pre>
+Uses actors BONE_HEAD or BONE_SPINE rather than the center of the bounding box when tagged
+</pre></div></div>
+

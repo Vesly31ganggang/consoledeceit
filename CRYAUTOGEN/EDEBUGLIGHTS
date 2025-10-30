@@ -1,0 +1,8 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_DebugLights</b><br/>
+<pre>
+Use different colors for objects affected by different number of lights
+black:0, blue:1, green:2, red:3 or more, blinking yellow: more then the maximum enabled
+Obsolete for deferred lights. Use r_DeferredShadingDebug.
+</pre></div></div>
+

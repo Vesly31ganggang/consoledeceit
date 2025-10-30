@@ -1,0 +1,10 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ShadowsLocalLightsLinearizeDepth</b><br/>
+<pre>
+Usage: e_ShadowsLocalLightsLinearizeDepth [0-1]
+Changes how depth by local lights will be output for shadow mapping
+0=output non-linear depth
+1=output linear depth (default)
+
+</pre></div></div>
+

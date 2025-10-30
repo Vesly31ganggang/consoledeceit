@@ -1,0 +1,9 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>v_lights</b><br/>
+<pre>
+Controls vehicle lights.
+0: disable all lights
+1: enable lights only for local player
+2: enable all lights
+</pre></div></div>
+

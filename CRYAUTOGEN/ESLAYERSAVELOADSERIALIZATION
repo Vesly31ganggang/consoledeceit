@@ -1,0 +1,9 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>es_LayerSaveLoadSerialization</b><br/>
+<pre>
+Switches layer entity serialization: 
+0 - serialize all 
+1 - automatically ignore entities on disabled layers 
+2 - only ignore entities on non-save layers.
+</pre></div></div>
+

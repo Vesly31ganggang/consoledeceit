@@ -1,0 +1,9 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>s_FmodVelocityTrackingThreshold</b><br/>
+<pre>
+An object has to change its velocity by at least this amount to issue an "absolute_velocity" parameter update request to the audio system.
+Usage: s_FmodVelocityTrackingThreshold [0/...]
+Default: 0.1 (10 cm/s)
+
+</pre></div></div>
+

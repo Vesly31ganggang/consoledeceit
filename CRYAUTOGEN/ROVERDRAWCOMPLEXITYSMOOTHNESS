@@ -1,0 +1,9 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_OverdrawComplexitySmoothness</b><br/>
+<pre>
+Smoothness of the logarithmic mapping of the counts (the value is the log-base).
+Smaller values produce a steeper mapping than larger values.
+Usage: r_OverdrawComplexitySmoothness [n]
+
+</pre></div></div>
+

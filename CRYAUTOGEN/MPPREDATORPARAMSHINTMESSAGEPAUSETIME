@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>mp_predatorParams.hintMessagePauseTime</b><br/>
+<pre>
+The time that the intro hint messages are paused to stay on screen longer than normal
+</pre></div></div>
+

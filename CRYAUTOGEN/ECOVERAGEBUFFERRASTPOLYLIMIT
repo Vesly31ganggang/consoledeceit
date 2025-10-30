@@ -1,0 +1,7 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_CoverageBufferRastPolyLimit</b><br/>
+<pre>
+maximum amount of polys to rasterize cap, 0 means no limit
+default is 500000
+</pre></div></div>
+

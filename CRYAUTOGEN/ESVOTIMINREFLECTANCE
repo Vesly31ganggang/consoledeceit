@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoTI_MinReflectance</b><br/>
+<pre>
+Controls light bouncing from very dark surfaces (and from surfaces missing in RSM)
+</pre></div></div>
+

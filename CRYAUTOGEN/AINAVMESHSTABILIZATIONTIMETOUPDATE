@@ -1,0 +1,9 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ai_NavmeshStabilizationTimeToUpdate</b><br/>
+<pre>
+Time that navmesh needs to be without any new updates to apply the latest changes.
+Usage: ai_NavmeshStabilizationTimeToUpdate [0.0-...]
+Default is 0.3
+
+</pre></div></div>
+

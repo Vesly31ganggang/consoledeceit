@@ -1,0 +1,7 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_ParticlesObjectCollisions</b><br/>
+<pre>
+Enable particle/object collisions for SimpleCollision:
+  1 = against static objects only, 2 = dynamic also
+</pre></div></div>
+

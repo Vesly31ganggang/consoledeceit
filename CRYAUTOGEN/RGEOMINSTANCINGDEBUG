@@ -1,0 +1,8 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_GeomInstancingDebug</b><br/>
+<pre>
+Toggles HW geometry instancing debug display.
+Usage: r_GeomInstancingDebug [0/1/2]
+Default is 0 (off). Set to 1 to add GPU markers around instanced objects. 2 will visually highlight them as well.
+</pre></div></div>
+

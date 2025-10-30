@@ -1,0 +1,8 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoTI_ObjectsMaxViewDistance</b><br/>
+<pre>
+Voxelize only objects with maximum view distance greater than this value (only big and important objects)
+If set to 0 - disable this check and also disable skipping of too small triangles
+Changes are visible after full re-voxelization (click <Update geometry> or restart)
+</pre></div></div>
+

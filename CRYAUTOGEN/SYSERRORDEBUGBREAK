@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_error_debugbreak</b><br/>
+<pre>
+__debugbreak() if a VALIDATOR_ERROR_DBGBREAK message is hit
+</pre></div></div>
+

@@ -1,0 +1,7 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ShaderCompilerFolderSuffix</b><br/>
+<pre>
+Usage: r_ShaderCompilerFolderSuffix suffix 
+Default is empty. Set to some other value to append this suffix to the sys_game_folder when compiling shaders
+</pre></div></div>
+

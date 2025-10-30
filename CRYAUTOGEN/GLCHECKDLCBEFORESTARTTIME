@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>gl_checkDLCBeforeStartTime</b><br/>
+<pre>
+When the server game start countdown gets to this time between games it will do DLC checks to make sure it has the DLC needed for both the levels being voted on
+</pre></div></div>
+

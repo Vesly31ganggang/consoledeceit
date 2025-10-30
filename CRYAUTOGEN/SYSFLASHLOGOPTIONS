@@ -1,0 +1,12 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_flash_log_options</b><br/>
+<pre>
+Enables logging of several flash related aspects (add them to combine logging)...
+1) Flash loading                                                       : 1
+2) Flash actions script execution                                      : 2
+3) Flash related high-level calls inspected by the profiler (flash.log): 4
+   Please note that for (3) the following cvars apply:
+   * sys_flash_info
+   * sys_flash_info_peak_exclude
+</pre></div></div>
+

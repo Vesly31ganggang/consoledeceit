@@ -1,0 +1,9 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_DeferredDecals</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Toggles deferred decals.
+Usage: r_DeferredDecals [0/1]
+Default is 1 (enabled), 0 Disabled. 
+</pre></div></div>
+

@@ -1,0 +1,9 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ai_DrawTrajectory</b><br/>
+<pre>
+Record and draw the actual path taken by the agent specified in ai_StatsTarget.
+Path is displayed in aqua, and only a certain length will be displayed, after which
+old path gradually disappears as new path is drawn.
+0=do not record, 1=record.
+</pre></div></div>
+

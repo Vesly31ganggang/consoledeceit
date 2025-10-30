@@ -1,0 +1,9 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>s_OcclusionMaxSyncDistance</b><br/>
+<pre>
+Physics rays are processed synchronously for the sounds that are closer to the listener than this value, and asynchronously for the rest (possible performance optimization).
+Usage: s_OcclusionMaxSyncDistance [0/...]
+Default: 10 m
+
+</pre></div></div>
+

@@ -1,0 +1,7 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoTI_SkipNonGILights</b><br/>
+<pre>
+Disable all lights except sun and lights marked to be used for GI
+This mode ignores all local environment probes and ambient lights
+</pre></div></div>
+

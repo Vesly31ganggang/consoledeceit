@@ -1,0 +1,7 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_VegetationSpritesScaleFactor</b><br/>
+<font color="#808080">DEPRECATED</font></p>
+<pre>
+[DEPRECATED] [0-1] amount to factor in scale of sprites in sprite switch distance.
+</pre></div></div>
+

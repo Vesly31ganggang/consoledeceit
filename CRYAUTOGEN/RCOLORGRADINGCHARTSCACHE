@@ -1,0 +1,8 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ColorGradingChartsCache</b><br/>
+<pre>
+Enables color grading charts update caching.
+Usage: r_ColorGradingCharts [0/1/2/etc]
+Default is 4 (update every 4 frames), 0 - always update, 1- update every other frame
+</pre></div></div>
+

@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_ParticlesThread</b><br/>
+<pre>
+Enable particle threading: 1 = basic, 4 = optimal, 5 = asynchronous
+</pre></div></div>
+

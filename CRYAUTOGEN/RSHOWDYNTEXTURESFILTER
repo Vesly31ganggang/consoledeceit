@@ -1,0 +1,9 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ShowDynTexturesFilter</b><br/>
+<pre>
+Usage: r_ShowDynTexturesFilter *end
+Usage: r_ShowDynTexturesFilter *mid*
+Usage: r_ShowDynTexturesFilter start*
+Default is *. Set to 'pattern' to show only specific textures (activate r_ShowDynTextures)
+</pre></div></div>
+

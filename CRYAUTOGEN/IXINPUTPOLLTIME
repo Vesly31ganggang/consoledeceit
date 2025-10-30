@@ -1,0 +1,8 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>i_xinput_poll_time</b><br/>
+<pre>
+Number of ms between device polls in polling thread
+Usage: i_xinput_poll_time 500
+Default is 1000ms. Value must be >=0.
+</pre></div></div>
+

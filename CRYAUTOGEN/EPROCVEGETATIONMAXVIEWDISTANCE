@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_ProcVegetationMaxViewDistance</b><br/>
+<pre>
+Maximum distance where procedural objects may be spawn for heightmap quad-tree level 0, every next level multiply it by 2
+</pre></div></div>
+

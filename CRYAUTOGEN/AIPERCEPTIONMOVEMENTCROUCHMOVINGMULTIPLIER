@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ai_perception.movement_crouchMovingMultiplier</b><br/>
+<pre>
+Multiplier for crouched movement speed effect on footstep sound radius
+</pre></div></div>
+

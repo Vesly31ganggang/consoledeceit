@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ShadersCachePrecacheAll</b><br/>
+<pre>
+Precaches all possible combinations for every shader instance
+</pre></div></div>
+

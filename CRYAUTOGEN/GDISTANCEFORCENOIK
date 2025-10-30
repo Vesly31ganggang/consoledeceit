@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>g_distanceForceNoIk</b><br/>
+<pre>
+Distance at which to disable ground alignment IK
+</pre></div></div>
+

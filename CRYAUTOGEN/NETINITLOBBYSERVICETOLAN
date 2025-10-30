@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>net_initLobbyServiceToLan</b><br/>
+<pre>
+Always initialize lobby in LAN mode (NB: mode can still be changed afterwards!)
+</pre></div></div>
+

@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>v_MPVTOLNetworkCatchupSpeedLimit</b><br/>
+<pre>
+Max VTOL catchup speed (added to the base speed to catch up to the server VTOL).
+</pre></div></div>
+

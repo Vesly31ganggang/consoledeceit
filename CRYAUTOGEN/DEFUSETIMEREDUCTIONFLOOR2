@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>de_fuseTimeReductionFloor2</b><br/>
+<pre>
+Time in seconds for how much the night is reduced when a fuse is put in - Floor 2
+</pre></div></div>
+

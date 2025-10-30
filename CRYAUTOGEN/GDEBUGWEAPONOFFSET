@@ -1,0 +1,8 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>g_debugWeaponOffset</b><br/>
+<pre>
+0 - disables any weapon sway debug
+1 - shows cross hair guide lines to help aligning the weapon
+2 - will override player input to allow to manually align the weapon
+</pre></div></div>
+

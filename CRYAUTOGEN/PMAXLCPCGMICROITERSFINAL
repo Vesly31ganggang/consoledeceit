@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>p_max_LCPCG_microiters_final</b><br/>
+<pre>
+Same as p_max_LCPCG_microiters, but for the final LCP CG iteration
+</pre></div></div>
+

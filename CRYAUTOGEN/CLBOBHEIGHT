@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>cl_bobHeight</b><br/>
+<pre>
+Desired amount of vertical camera movement while the player is moving. Value cannot be larger than cl_bobMaxHeight
+</pre></div></div>
+

@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>g_flashBangMinFOVMultiplier</b><br/>
+<pre>
+Set the minimum multiplier for the dot product comparison
+</pre></div></div>
+

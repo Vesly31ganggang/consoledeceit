@@ -1,0 +1,9 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_TexturesStreamingMipFading</b><br/>
+<pre>
+Controls how the new texture MIP appears after being streamed in.
+This variable influences only a visual quality of appearing texture details.
+Usage: r_TexturesStreamingMipFading [0/1...N]
+Default is 8 (fade-in in 8 frames time). N is the number of frames needed to fade-in all mips
+</pre></div></div>
+

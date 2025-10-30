@@ -1,0 +1,9 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_TextureCompiling</b><br/>
+<pre>
+Enables Run-time compilation and subsequent injection of changed textures from disk during editing.
+Usage: r_TextureCompiling [0/1]
+Default is 1 (on). Changes are tracked and passed through to the rendering.
+Compilation can also be muted by the r_RC_AutoInvoke config.
+</pre></div></div>
+

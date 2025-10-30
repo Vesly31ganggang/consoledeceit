@@ -1,0 +1,9 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_VolumetricCloudsStereoReprojection</b><br/>
+<pre>
+Enables stereoscopic reprojection for procedural volumetric clouds to accelerate the rendering.
+0 - Disabled.
+1 - Enabled.
+
+</pre></div></div>
+

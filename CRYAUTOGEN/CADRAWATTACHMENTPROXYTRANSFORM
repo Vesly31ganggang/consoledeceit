@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_DrawAttachmentProxyTransform</b><br/>
+<pre>
+if this is 1, will draw lines corresponding to proxy transforms in Character Tool
+</pre></div></div>
+

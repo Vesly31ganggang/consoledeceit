@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>tl_export_locally</b><br/>
+<pre>
+Whether or not to send timelines to Anticheat (default) or just export them to disk locally
+</pre></div></div>
+

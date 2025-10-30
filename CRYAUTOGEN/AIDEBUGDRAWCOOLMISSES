@@ -1,0 +1,7 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ai_DebugDrawCoolMisses</b><br/>
+<pre>
+Toggles displaying the cool miss locations around the player.
+Usage: ai_DebugDrawCoolMisses [0/1]
+</pre></div></div>
+

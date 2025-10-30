@@ -1,0 +1,8 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>p_damping_group_size</b><br/>
+<pre>
+Sets contacting objects group size
+before group damping is used.Usage: p_damping_group_size 3
+Used for internal tweaking only.
+</pre></div></div>
+

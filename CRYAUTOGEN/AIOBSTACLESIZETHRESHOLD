@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ai_ObstacleSizeThreshold</b><br/>
+<pre>
+Obstacle size in meters that differentiates small obstacles from big ones so that vehicles can ignore the small ones
+</pre></div></div>
+

@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_StatObjStoreMesh</b><br/>
+<pre>
+Store the mesh if enabled, used for cheat detection purposes (they will be stored by default on the dedi server)
+</pre></div></div>
+

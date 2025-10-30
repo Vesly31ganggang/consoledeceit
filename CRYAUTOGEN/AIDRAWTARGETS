@@ -1,0 +1,7 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ai_DrawTargets</b><br/>
+<pre>
+Distance to display the perception events of all enabled puppets.
+Displays target type and priority
+</pre></div></div>
+

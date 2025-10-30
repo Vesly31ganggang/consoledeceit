@@ -1,0 +1,7 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>es_EntityUpdatePosDelta</b><br/>
+<pre>
+Indicates the position delta by which an entity must move before the AreaManager updates position relevant data.
+Default: 0.1 (10 cm)
+</pre></div></div>
+

@@ -1,0 +1,8 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_enableAltTab</b><br/>
+<pre>
+Toggles alt tabbing in and out of fullscreen when the game is not in devmode.
+Usage: r_enableAltTab [toggle]
+Notes: Should only be added to system.cfg and requires a restart
+</pre></div></div>
+

@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>de_outline_innoShowFrequency_floor2</b><br/>
+<pre>
+How often the infected get to see the innocents on floor 0 (< 0 permanent, 0 disabled, > 0 frequency)
+</pre></div></div>
+

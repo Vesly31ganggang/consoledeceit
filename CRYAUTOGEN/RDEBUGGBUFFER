@@ -1,0 +1,17 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_DebugGBuffer</b><br/>
+<pre>
+Debug view for gbuffer attributes
+  0 - Disabled
+  1 - Normals
+  2 - Smoothness
+  3 - Reflectance
+  4 - Albedo
+  5 - Lighting model
+  6 - Translucency
+  7 - Sun self-shadowing
+  8 - Subsurface scattering
+  9 - Specular validation overlay
+
+</pre></div></div>
+

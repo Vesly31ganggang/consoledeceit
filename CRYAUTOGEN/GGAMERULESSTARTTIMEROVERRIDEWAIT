@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>g_gameRules_startTimerOverrideWait</b><br/>
+<pre>
+Override time in seconds to trigger countdown without min player limits met
+</pre></div></div>
+

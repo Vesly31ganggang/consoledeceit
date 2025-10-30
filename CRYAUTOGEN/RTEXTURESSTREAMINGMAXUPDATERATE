@@ -1,0 +1,8 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_TexturesStreamingMaxUpdateRate</b><br/>
+<pre>
+Clamping texture stream in to at most fetch this many mips at the same time.
+Usage: r_TexturesStreamingMaxUpdateRate [1...inf]
+Default is 1 (stream in at most 1 mip per frame per texture).
+</pre></div></div>
+

@@ -1,0 +1,7 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoTI_TraceVoxels</b><br/>
+<pre>
+Include voxels into tracing
+Allows to exclude voxel tracing if only proxies are needed
+</pre></div></div>
+

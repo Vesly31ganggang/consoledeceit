@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>demo_screenshot_frame</b><br/>
+<pre>
+Make screenshot on specified frame during demo playback, If Negative then do screen shoot every N frame
+</pre></div></div>
+

@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>g_tpdeathcam_maxBumpCamUpOnCollide</b><br/>
+<pre>
+When the death cam collides with a wall it'll start to raise depending on how close the collision was. This is the maximum it can rise by
+</pre></div></div>
+

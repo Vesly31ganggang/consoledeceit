@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ParticlesTessellation</b><br/>
+<pre>
+Enables particle tessellation for higher quality lighting. (DX11 only)
+</pre></div></div>
+

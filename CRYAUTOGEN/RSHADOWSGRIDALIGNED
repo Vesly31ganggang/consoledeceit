@@ -1,0 +1,9 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ShadowsGridAligned</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Selects algorithm to use for shadow mask generation:
+0 - Disable shadows snapping
+1 - Enable shadows snapping
+</pre></div></div>
+

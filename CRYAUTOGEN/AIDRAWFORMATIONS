@@ -1,0 +1,8 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ai_DrawFormations</b><br/>
+<pre>
+Draws all the currently active formations of the AI agents.
+Usage: ai_DrawFormations [0/1]
+Default is 0 (off). Set to 1 to draw the AI formations.
+</pre></div></div>
+

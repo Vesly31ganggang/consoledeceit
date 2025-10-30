@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_shadersCacheClearOnVersionChange</b><br/>
+<pre>
+0 off, 1 locally cached compiled shader folder is deleted if a new game version is detected.
+</pre></div></div>
+

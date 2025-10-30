@@ -1,0 +1,10 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>s_FmodEventPoolSize</b><br/>
+<font color="#808080">REQUIRE_APP_RESTART</font></p>
+<pre>
+Sets the number of preallocated events.
+Usage: s_FmodEventPoolSize [0/...]
+Default: 256
+
+</pre></div></div>
+

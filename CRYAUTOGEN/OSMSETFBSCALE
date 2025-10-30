@@ -1,0 +1,7 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>osm_setFBScale</b><br/>
+<pre>
+Sets the framebuffer scale to either a single scale on both X and Y, or independent scales.
+NOTE: Will be overridden immediately if Overload scene manager is still enabled - see osm_enabled
+</pre></div></div>
+

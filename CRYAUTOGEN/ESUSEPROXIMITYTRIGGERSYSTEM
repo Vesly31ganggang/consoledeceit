@@ -1,0 +1,8 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>es_UseProximityTriggerSystem</b><br/>
+<font color="#808080">REQUIRE_LEVEL_RELOAD</font></p>
+<pre>
+Whether to register entities in the partition grid used for the proximity trigger system.
+0 - Entities will not be registered in the partition grid and can not be found by proximity queries.1 - Entities can be registered in the partition grid and could then be found by proximity queries.
+</pre></div></div>
+

@@ -1,0 +1,8 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ai_DebugTargetTracksConfig_Filter</b><br/>
+<pre>
+Filter what configurations are drawn when debugging target tracks
+Usage: ai_DebugTargetTracks_Filter Filter
+Default is 'none'. Filter is a substring that must be in the configuration name
+</pre></div></div>
+

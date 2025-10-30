@@ -1,0 +1,10 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ai_DebugDrawArrowLabelsVisibilityDistance</b><br/>
+<pre>
+Provided ai_DebugDraw > 0, if the camera is closer to an agent than this distance,
+agent arrows for look/fire/move arrows will have labels.
+Usage: ai_DebugDrawArrowLabelsVisibilityDistance [distance]
+Default is 50. 
+
+</pre></div></div>
+

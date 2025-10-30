@@ -1,0 +1,9 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_VolumetricFogReprojectionBlendFactor</b><br/>
+<pre>
+Adjust the blend factor of temporal reprojection.
+Acceptable value is between 0 and 1.
+0 means temporal reprojecton is off.
+
+</pre></div></div>
+

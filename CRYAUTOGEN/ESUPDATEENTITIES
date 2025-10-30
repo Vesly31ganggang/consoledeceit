@@ -1,0 +1,8 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>es_UpdateEntities</b><br/>
+<pre>
+Toggles entity updating.
+Usage: es_UpdateEntities [0/1]
+Default is 1 (on). Set to 0 to prevent all entities from updating.
+</pre></div></div>
+

@@ -1,0 +1,8 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ai_RODStanceInc</b><br/>
+<pre>
+Increment how the stance of the target affects the alive time, 0=disable.
+The base value is for crouch, and it is doubled for prone.
+The crouch inc is disable in kill-zone and prone in kill and combat-near -zones
+</pre></div></div>
+

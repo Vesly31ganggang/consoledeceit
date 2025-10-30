@@ -1,0 +1,8 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ColorBits</b><br/>
+<font color="#808080">DUMPTODISK, REQUIRE_APP_RESTART</font></p>
+<pre>
+Sets the color resolution, in bits per pixel. Default is 32.
+Usage: r_ColorBits [32/24/16/8]
+</pre></div></div>
+

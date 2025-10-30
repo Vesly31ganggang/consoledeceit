@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>g_postkill_minTimeForDeathCamAndKillerCam</b><br/>
+<pre>
+The minimum time needed post-kill to display both of the KillerCam and DeathCam.
+</pre></div></div>
+

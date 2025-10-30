@@ -1,0 +1,8 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_DepthOfField</b><br/>
+<pre>
+Enables depth of field.
+Usage: r_DepthOfField [0/1/2]
+Default is 0 (disabled). 1 enables, 2 hdr time of day dof enabled
+</pre></div></div>
+

@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>hud_cgf_positionRightScale</b><br/>
+<pre>
+Changing this value will scale the position over the right vector (move the entire hud to the right)
+</pre></div></div>
+

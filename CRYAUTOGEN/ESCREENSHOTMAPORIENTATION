@@ -1,0 +1,8 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_ScreenShotMapOrientation</b><br/>
+<pre>
+param for rotating the orientation through 90 degrees so the screen shot width is along the X axis
+see e_ScreenShotMap
+0 - 1 (0 is default)
+</pre></div></div>
+

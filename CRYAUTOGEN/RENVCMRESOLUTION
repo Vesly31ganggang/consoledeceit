@@ -1,0 +1,13 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_EnvCMResolution</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Sets resolution for target environment cubemap, in pixels.
+Usage: r_EnvCMResolution #
+where # represents:
+	0: 64
+	1: 128
+	2: 256
+Default is 2 (256 by 256 pixels).
+</pre></div></div>
+

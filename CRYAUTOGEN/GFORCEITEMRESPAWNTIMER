@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>g_forceItemRespawnTimer</b><br/>
+<pre>
+Override the amount of time it takes to respawn an item (0=disable override)
+</pre></div></div>
+

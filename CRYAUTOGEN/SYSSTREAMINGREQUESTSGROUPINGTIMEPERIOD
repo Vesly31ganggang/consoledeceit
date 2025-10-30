@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_streaming_requests_grouping_time_period</b><br/>
+<pre>
+Streaming requests are grouped by request time and then sorted by disk offset
+</pre></div></div>
+

@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>p_accuracy_LCPCG</b><br/>
+<pre>
+Desired accuracy of LCP CG solver (velocity-related, m/s)
+</pre></div></div>
+

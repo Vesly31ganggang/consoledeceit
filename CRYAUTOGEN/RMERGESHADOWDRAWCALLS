@@ -1,0 +1,7 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_MergeShadowDrawcalls</b><br/>
+<pre>
+Enabled Merging of RenderChunks for ShadowRendering
+Default is 1 (enabled). 0 disabled
+</pre></div></div>
+

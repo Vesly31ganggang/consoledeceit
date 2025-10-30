@@ -1,0 +1,10 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_DynamicLights</b><br/>
+<pre>
+Activates dynamic light sources
+  0 - Disable dynamic lights
+  1 - Enable dynamic lights
+  2 - Show entity debug info on regular lights
+  3 - Show entity debug info on environment probes
+</pre></div></div>
+

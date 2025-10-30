@@ -1,0 +1,9 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_ParticlesLights</b><br/>
+<pre>
+Allows to have light source attached to every particle
+0 = Off
+1 = Deferred lights
+
+</pre></div></div>
+

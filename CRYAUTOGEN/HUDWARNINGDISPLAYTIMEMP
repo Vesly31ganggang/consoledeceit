@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>hud_warningDisplayTimeMP</b><br/>
+<pre>
+Time a warning is displayed (e.g empty grenades) in multiplayer
+</pre></div></div>
+

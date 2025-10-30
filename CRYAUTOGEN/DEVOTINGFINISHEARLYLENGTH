@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>de_votingFinishEarlyLength</b><br/>
+<pre>
+The length of buffer time once all votes have been entered
+</pre></div></div>
+

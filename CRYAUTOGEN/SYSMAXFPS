@@ -1,0 +1,8 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_MaxFPS</b><br/>
+<pre>
+Limits the frame rate to specified number n (if n>0 and if vsync is disabled).
+ 0 = on PC if vsync is off auto throttles fps while in menu or game is paused (default)
+-1 = off
+</pre></div></div>
+

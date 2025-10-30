@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>p_max_plane_contacts_distress</b><br/>
+<pre>
+Same as p_max_plane_contacts, but is effective if total number of contacts is above p_max_contacts
+</pre></div></div>
+

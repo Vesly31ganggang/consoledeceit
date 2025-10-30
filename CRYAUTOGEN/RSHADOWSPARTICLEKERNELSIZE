@@ -1,0 +1,8 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ShadowsParticleKernelSize</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Blur kernel size for particles shadows.
+Usage: r_ShadowsParticleKernelSize [0.0 hard edge - x for blur], 1. is default
+</pre></div></div>
+

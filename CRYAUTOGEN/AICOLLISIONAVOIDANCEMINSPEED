@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ai_CollisionAvoidanceMinSpeed</b><br/>
+<pre>
+Minimum speed allowed to be used by ORCA.
+</pre></div></div>
+

@@ -1,0 +1,4896 @@
+<h1>Console Commands and Variables with Prefix R_</h1>
+<blockquote></blockquote><br>
+<br>
+<b>Possible Flags:</b> READONLY, DEPRECATED, DUMPTODISK, REQUIRE_LEVEL_RELOAD, REQUIRE_APP_RESTART, RESTRICTEDMODE<br>
+<h3>Alphabetically Sorted</h3><ul>
+<li><a href="#AnchorR3MONHACK">r_3MonHack</a></li>
+<li><a href="#AnchorR3MONHACKHUDFOVX">r_3MonHackHUDFOVX</a></li>
+<li><a href="#AnchorR3MONHACKHUDFOVY">r_3MonHackHUDFOVY</a></li>
+<li><a href="#AnchorR3MONHACKLEFTCGFOFFSETX">r_3MonHackLeftCGFOffsetX</a></li>
+<li><a href="#AnchorR3MONHACKRIGHTCGFOFFSETX">r_3MonHackRightCGFOffsetX</a></li>
+<li><a href="#AnchorRALLOWLIVEMOCAP">r_AllowLiveMoCap</a></li>
+<li><a href="#AnchorRANTIALIASINGMODE">r_AntialiasingMode</a></li>
+<li><a href="#AnchorRANTIALIASINGMODEDEBUG">r_AntialiasingModeDebug</a></li>
+<li><a href="#AnchorRANTIALIASINGMODEEDITOR">r_AntialiasingModeEditor</a></li>
+<li><a href="#AnchorRANTIALIASINGMODESCULL">r_AntialiasingModeSCull</a></li>
+<li><a href="#AnchorRANTIALIASINGSMAATHRESHOLD">r_AntialiasingSMAAThreshold</a></li>
+<li><a href="#AnchorRANTIALIASINGTAAFALLOFFHIFREQ">r_AntialiasingTAAFalloffHiFreq</a></li>
+<li><a href="#AnchorRANTIALIASINGTAAFALLOFFLOWFREQ">r_AntialiasingTAAFalloffLowFreq</a></li>
+<li><a href="#AnchorRANTIALIASINGTAAPATTERN">r_AntialiasingTAAPattern</a></li>
+<li><a href="#AnchorRANTIALIASINGTAASHARPENING">r_AntialiasingTAASharpening</a></li>
+<li><a href="#AnchorRANTIALIASINGTSAAMIPBIAS">r_AntialiasingTSAAMipBias</a></li>
+<li><a href="#AnchorRANTIALIASINGTSAASMOOTHNESS">r_AntialiasingTSAASmoothness</a></li>
+<li><a href="#AnchorRANTIALIASINGTSAASUBPIXELDETECTION">r_AntialiasingTSAASubpixelDetection</a></li>
+<li><a href="#AnchorRARMOURPULSESPEEDMULTIPLIER">r_ArmourPulseSpeedMultiplier</a></li>
+<li><a href="#AnchorRAUXGEOM">r_auxGeom</a></li>
+<li><a href="#AnchorRBREAKONERROR">r_BreakOnError</a></li>
+<li><a href="#AnchorRBRIGHTNESS">r_Brightness</a></li>
+<li><a href="#AnchorRBUFFERBANKSIZE">r_buffer_banksize</a></li>
+<li><a href="#AnchorRBUFFERENABLELOCKLESSUPDATES">r_buffer_enable_lockless_updates</a></li>
+<li><a href="#AnchorRBUFFERPOOLDEFRAGDYNAMIC">r_buffer_pool_defrag_dynamic</a></li>
+<li><a href="#AnchorRBUFFERPOOLDEFRAGMAXMOVES">r_buffer_pool_defrag_max_moves</a></li>
+<li><a href="#AnchorRBUFFERPOOLDEFRAGSTATIC">r_buffer_pool_defrag_static</a></li>
+<li><a href="#AnchorRBUFFERPOOLMAXALLOCS">r_buffer_pool_max_allocs</a></li>
+<li><a href="#AnchorRBUFFERSLIWORKAROUND">r_buffer_sli_workaround</a></li>
+<li><a href="#AnchorRCBUFFERUSENATIVEDEPTH">r_CBufferUseNativeDepth</a></li>
+<li><a href="#AnchorRCHARACTERNODEFORM">r_Character_NoDeform</a></li>
+<li><a href="#AnchorRCHROMATICABERRATION">r_ChromaticAberration</a></li>
+<li><a href="#AnchorRCOLORBITS">r_ColorBits</a></li>
+<li><a href="#AnchorRCOLORGRADING">r_ColorGrading</a></li>
+<li><a href="#AnchorRCOLORGRADINGCHARTIMAGE">r_ColorGradingChartImage</a></li>
+<li><a href="#AnchorRCOLORGRADINGCHARTS">r_ColorGradingCharts</a></li>
+<li><a href="#AnchorRCOLORGRADINGCHARTSCACHE">r_ColorGradingChartsCache</a></li>
+<li><a href="#AnchorRCOLORGRADINGFILTERS">r_ColorGradingFilters</a></li>
+<li><a href="#AnchorRCOLORGRADINGLEVELS">r_ColorGradingLevels</a></li>
+<li><a href="#AnchorRCOLORGRADINGSELECTIVECOLOR">r_ColorGradingSelectiveColor</a></li>
+<li><a href="#AnchorRCOLORRANGECOMPRESSION">r_ColorRangeCompression</a></li>
+<li><a href="#AnchorRCOMPUTESKINNING">r_ComputeSkinning</a></li>
+<li><a href="#AnchorRCOMPUTESKINNINGDEBUGDRAW">r_ComputeSkinningDebugDraw</a></li>
+<li><a href="#AnchorRCOMPUTESKINNINGMORPHS">r_ComputeSkinningMorphs</a></li>
+<li><a href="#AnchorRCOMPUTESKINNINGTANGENTS">r_ComputeSkinningTangents</a></li>
+<li><a href="#AnchorRCONSTANTBUFFERBANKSIZE">r_constantbuffer_banksize</a></li>
+<li><a href="#AnchorRCONSTANTBUFFERWATERMARM">r_constantbuffer_watermarm</a></li>
+<li><a href="#AnchorRCONTRAST">r_Contrast</a></li>
+<li><a href="#AnchorRCUBEMAPGENERATIONTIMEOUT">r_CubemapGenerationTimeout</a></li>
+<li><a href="#AnchorRCUSTOMRESHEIGHT">r_CustomResHeight</a></li>
+<li><a href="#AnchorRCUSTOMRESMAXSIZE">r_CustomResMaxSize</a></li>
+<li><a href="#AnchorRCUSTOMRESPREVIEW">r_CustomResPreview</a></li>
+<li><a href="#AnchorRCUSTOMRESWIDTH">r_CustomResWidth</a></li>
+<li><a href="#AnchorRCUSTOMVISIONS">r_CustomVisions</a></li>
+<li><a href="#AnchorRD3D12ASYNCHRONOUSCOMPUTE">r_D3D12AsynchronousCompute</a></li>
+<li><a href="#AnchorRD3D12BATCHRESOURCEBARRIERS">r_D3D12BatchResourceBarriers</a></li>
+<li><a href="#AnchorRD3D12EARLYRESOURCEBARRIERS">r_D3D12EarlyResourceBarriers</a></li>
+<li><a href="#AnchorRD3D12HARDWARECOMPUTEQUEUE">r_D3D12HardwareComputeQueue</a></li>
+<li><a href="#AnchorRD3D12HARDWARECOPYQUEUE">r_D3D12HardwareCopyQueue</a></li>
+<li><a href="#AnchorRD3D12SUBMISSIONTHREAD">r_D3D12SubmissionThread</a></li>
+<li><a href="#AnchorRD3D12WAITABLESWAPCHAIN">r_D3D12WaitableSwapChain</a></li>
+<li><a href="#AnchorRDEBUGFONTRENDERING">r_DebugFontRendering</a></li>
+<li><a href="#AnchorRDEBUGGBUFFER">r_DebugGBuffer</a></li>
+<li><a href="#AnchorRDEBUGLAYEREFFECT">r_DebugLayerEffect</a></li>
+<li><a href="#AnchorRDEBUGLIGHTS">r_DebugLights</a></li>
+<li><a href="#AnchorRDEBUGLIGHTVOLUMES">r_DebugLightVolumes</a></li>
+<li><a href="#AnchorRDEBUGREFRACTION">r_DebugRefraction</a></li>
+<li><a href="#AnchorRDEBUGRENDERMODE">r_DebugRenderMode</a></li>
+<li><a href="#AnchorRDEFERREDDECALS">r_DeferredDecals</a></li>
+<li><a href="#AnchorRDEFERREDDECALSDEBUG">r_deferredDecalsDebug</a></li>
+<li><a href="#AnchorRDEFERREDSHADINGAMBIENTLIGHTS">r_DeferredShadingAmbientLights</a></li>
+<li><a href="#AnchorRDEFERREDSHADINGENVPROBES">r_DeferredShadingEnvProbes</a></li>
+<li><a href="#AnchorRDEFERREDSHADINGFILTERGBUFFER">r_DeferredShadingFilterGBuffer</a></li>
+<li><a href="#AnchorRDEFERREDSHADINGLIGHTLODRATIO">r_DeferredShadingLightLodRatio</a></li>
+<li><a href="#AnchorRDEFERREDSHADINGLIGHTS">r_DeferredShadingLights</a></li>
+<li><a href="#AnchorRDEFERREDSHADINGLIGHTSTENCILRATIO">r_DeferredShadingLightStencilRatio</a></li>
+<li><a href="#AnchorRDEFERREDSHADINGLIGHTVOLUMES">r_DeferredShadingLightVolumes</a></li>
+<li><a href="#AnchorRDEFERREDSHADINGSORTLIGHTS">r_DeferredShadingSortLights</a></li>
+<li><a href="#AnchorRDEFERREDSHADINGSSS">r_DeferredShadingSSS</a></li>
+<li><a href="#AnchorRDEFERREDSHADINGTILED">r_DeferredShadingTiled</a></li>
+<li><a href="#AnchorRDEFERREDSHADINGTILEDDEBUG">r_DeferredShadingTiledDebug</a></li>
+<li><a href="#AnchorRDEFERREDSHADINGTILEDHAIRQUALITY">r_DeferredShadingTiledHairQuality</a></li>
+<li><a href="#AnchorRDEPTHBITS">r_DepthBits</a></li>
+<li><a href="#AnchorRDEPTHOFFIELD">r_DepthOfField</a></li>
+<li><a href="#AnchorRDEPTHOFFIELDBOKEHQUALITY">r_DepthOfFieldBokehQuality</a></li>
+<li><a href="#AnchorRDEPTHOFFIELDDILATION">r_DepthOfFieldDilation</a></li>
+<li><a href="#AnchorRDEPTHOFFIELDMODE">r_DepthOfFieldMode</a></li>
+<li><a href="#AnchorRDETAILDISTANCE">r_DetailDistance</a></li>
+<li><a href="#AnchorRDETAILTEXTURES">r_DetailTextures</a></li>
+<li><a href="#AnchorRDISPLAYINFO">r_DisplayInfo</a></li>
+<li><a href="#AnchorRDISPLAYINFOTARGETDRAWCALLS">r_DisplayInfoTargetDrawCalls</a></li>
+<li><a href="#AnchorRDISPLAYINFOTARGETFPS">r_displayinfoTargetFPS</a></li>
+<li><a href="#AnchorRDISPLAYINFOTARGETPOLYGONS">r_DisplayInfoTargetPolygons</a></li>
+<li><a href="#AnchorRDOFMINZ">r_dofMinZ</a></li>
+<li><a href="#AnchorRDOFMINZBLENDMULT">r_dofMinZBlendMult</a></li>
+<li><a href="#AnchorRDOFMINZSCALE">r_dofMinZScale</a></li>
+<li><a href="#AnchorRDRAWNEARFARPLANE">r_DrawNearFarPlane</a></li>
+<li><a href="#AnchorRDRAWNEARFOV">r_DrawNearFoV</a></li>
+<li><a href="#AnchorRDRAWNEARSHADOWS">r_DrawNearShadows</a></li>
+<li><a href="#AnchorRDRAWNEARZRANGE">r_DrawNearZRange</a></li>
+<li><a href="#AnchorRDRAWNUMSHADOWCASTERS">r_DrawNumShadowCasters</a></li>
+<li><a href="#AnchorRDRIVER">r_Driver</a></li>
+<li><a href="#AnchorRDURANGOASYNCDIPS">r_durango_async_dips</a></li>
+<li><a href="#AnchorRDURANGOASYNCDIPSSYNC">r_durango_async_dips_sync</a></li>
+<li><a href="#AnchorRDYNTEXMAXSIZE">r_DynTexMaxSize</a></li>
+<li><a href="#AnchorRDYNTEXSOURCESHAREDRTHEIGHT">r_DynTexSourceSharedRTHeight</a></li>
+<li><a href="#AnchorRDYNTEXSOURCESHAREDRTWIDTH">r_DynTexSourceSharedRTWidth</a></li>
+<li><a href="#AnchorRDYNTEXSOURCEUSESHAREDRT">r_DynTexSourceUseSharedRT</a></li>
+<li><a href="#AnchorRENABLEFULLGPUSYNC">r_enable_full_gpu_sync</a></li>
+<li><a href="#AnchorRENABLEALTTAB">r_enableAltTab</a></li>
+<li><a href="#AnchorRENABLEAUXGEOM">r_enableAuxGeom</a></li>
+<li><a href="#AnchorRENABLEDEBUGLAYER">r_EnableDebugLayer</a></li>
+<li><a href="#AnchorRENVCMRESOLUTION">r_EnvCMResolution</a></li>
+<li><a href="#AnchorRENVTEXRESOLUTION">r_EnvTexResolution</a></li>
+<li><a href="#AnchorRENVTEXUPDATEINTERVAL">r_EnvTexUpdateInterval</a></li>
+<li><a href="#AnchorREXCLUDEMESH">r_ExcludeMesh</a></li>
+<li><a href="#AnchorREXCLUDESHADER">r_ExcludeShader</a></li>
+<li><a href="#AnchorRFLAREHQSHAFTS">r_FlareHqShafts</a></li>
+<li><a href="#AnchorRFLARES">r_Flares</a></li>
+<li><a href="#AnchorRFLARESCHROMASHIFT">r_FlaresChromaShift</a></li>
+<li><a href="#AnchorRFLARESENABLECOLORGRADING">r_FlaresEnableColorGrading</a></li>
+<li><a href="#AnchorRFLARESIRISSHAFTMAXPOLYNUM">r_FlaresIrisShaftMaxPolyNum</a></li>
+<li><a href="#AnchorRFLARESTESSELLATIONRATIO">r_FlaresTessellationRatio</a></li>
+<li><a href="#AnchorRFLASHMATTEXRESQUALITY">r_FlashMatTexResQuality</a></li>
+<li><a href="#AnchorRFLUSHTOGPU">r_FlushToGPU</a></li>
+<li><a href="#AnchorRFOGDEPTHTEST">r_FogDepthTest</a></li>
+<li><a href="#AnchorRFOGSHADOWS">r_FogShadows</a></li>
+<li><a href="#AnchorRFOGSHADOWSMODE">r_FogShadowsMode</a></li>
+<li><a href="#AnchorRFOGSHADOWSWATER">r_FogShadowsWater</a></li>
+<li><a href="#AnchorRFULLSCREEN">r_Fullscreen</a></li>
+<li><a href="#AnchorRFULLSCREENNATIVERES">r_FullscreenNativeRes</a></li>
+<li><a href="#AnchorRGAMMA">r_Gamma</a></li>
+<li><a href="#AnchorRGEOMCACHEINSTANCETHRESHOLD">r_GeomCacheInstanceThreshold</a></li>
+<li><a href="#AnchorRGEOMINSTANCING">r_GeomInstancing</a></li>
+<li><a href="#AnchorRGEOMINSTANCINGDEBUG">r_GeomInstancingDebug</a></li>
+<li><a href="#AnchorRGEOMINSTANCINGTHRESHOLD">r_GeomInstancingThreshold</a></li>
+<li><a href="#AnchorRGETSCREENSHOT">r_GetScreenShot</a></li>
+<li><a href="#AnchorRGPUPARTICLES">r_GpuParticles</a></li>
+<li><a href="#AnchorRGPUPARTICLESGPUBOUNDINGBOX">r_GpuParticlesGpuBoundingBox</a></li>
+<li><a href="#AnchorRGPUPHYSICSFLUIDDYNAMICSDEBUG">r_GpuPhysicsFluidDynamicsDebug</a></li>
+<li><a href="#AnchorRGRAINENABLEEXPOSURETHRESHOLD">r_GrainEnableExposureThreshold</a></li>
+<li><a href="#AnchorRGRAPHICSPIPELINE">r_GraphicsPipeline</a></li>
+<li><a href="#AnchorRGRAPHICSPIPELINEMOBILE">r_GraphicsPipelineMobile</a></li>
+<li><a href="#AnchorRGRAPHICSPIPELINEPASSSCHEDULER">r_GraphicsPipelinePassScheduler</a></li>
+<li><a href="#AnchorRHDRBLOOM">r_HDRBloom</a></li>
+<li><a href="#AnchorRHDRBLOOMQUALITY">r_HDRBloomQuality</a></li>
+<li><a href="#AnchorRHDRDEBUG">r_HDRDebug</a></li>
+<li><a href="#AnchorRHDRDITHERING">r_HDRDithering</a></li>
+<li><a href="#AnchorRHDREYEADAPTATIONMODE">r_HDREyeAdaptationMode</a></li>
+<li><a href="#AnchorRHDREYEADAPTATIONSPEED">r_HDREyeAdaptationSpeed</a></li>
+<li><a href="#AnchorRHDRGRAINAMOUNT">r_HDRGrainAmount</a></li>
+<li><a href="#AnchorRHDRRANGEADAPT">r_HDRRangeAdapt</a></li>
+<li><a href="#AnchorRHDRRANGEADAPTATIONSPEED">r_HDRRangeAdaptationSpeed</a></li>
+<li><a href="#AnchorRHDRRANGEADAPTLBUFFERMAX">r_HDRRangeAdaptLBufferMax</a></li>
+<li><a href="#AnchorRHDRRANGEADAPTLBUFFERMAXRANGE">r_HDRRangeAdaptLBufferMaxRange</a></li>
+<li><a href="#AnchorRHDRRANGEADAPTMAX">r_HDRRangeAdaptMax</a></li>
+<li><a href="#AnchorRHDRRANGEADAPTMAXRANGE">r_HDRRangeAdaptMaxRange</a></li>
+<li><a href="#AnchorRHDRTEXFORMAT">r_HDRTexFormat</a></li>
+<li><a href="#AnchorRHDRVIGNETTING">r_HDRVignetting</a></li>
+<li><a href="#AnchorRHEIGHT">r_Height</a></li>
+<li><a href="#AnchorRHEIGHTMAPAO">r_HeightMapAO</a></li>
+<li><a href="#AnchorRHEIGHTMAPAOAMOUNT">r_HeightMapAOAmount</a></li>
+<li><a href="#AnchorRHEIGHTMAPAORANGE">r_HeightMapAORange</a></li>
+<li><a href="#AnchorRHEIGHTMAPAORESOLUTION">r_HeightMapAOResolution</a></li>
+<li><a href="#AnchorRHIDESUNINCUBEMAPS">r_HideSunInCubemaps</a></li>
+<li><a href="#AnchorRINITIALWINDOWSIZERATIO">r_InitialWindowSizeRatio</a></li>
+<li><a href="#AnchorRLOG">r_Log</a></li>
+<li><a href="#AnchorRLOGSHADERS">r_LogShaders</a></li>
+<li><a href="#AnchorRLOGTEXSTREAMING">r_LogTexStreaming</a></li>
+<li><a href="#AnchorRLOGVBUFFERS">r_LogVBuffers</a></li>
+<li><a href="#AnchorRLOGVIDMEM">r_LogVidMem</a></li>
+<li><a href="#AnchorRMATERIALSBATCHING">r_MaterialsBatching</a></li>
+<li><a href="#AnchorRMAXFRAMELATENCY">r_MaxFrameLatency</a></li>
+<li><a href="#AnchorRMAXSUITPULSESPEEDMULTIPLIER">r_MaxSuitPulseSpeedMultiplier</a></li>
+<li><a href="#AnchorRMEASUREOVERDRAWSCALE">r_MeasureOverdrawScale</a></li>
+<li><a href="#AnchorRMERGESHADOWDRAWCALLS">r_MergeShadowDrawcalls</a></li>
+<li><a href="#AnchorRMESHINSTANCEPOOLSIZE">r_MeshInstancePoolSize</a></li>
+<li><a href="#AnchorRMESHPOOLFORCEFREEAFTERUPDATE">r_MeshPoolForceFreeAfterUpdate</a></li>
+<li><a href="#AnchorRMESHPOOLSIZE">r_MeshPoolSize</a></li>
+<li><a href="#AnchorRMESHPRECACHE">r_MeshPrecache</a></li>
+<li><a href="#AnchorRMOTIONBLUR">r_MotionBlur</a></li>
+<li><a href="#AnchorRMOTIONBLURCAMERAMOTIONSCALE">r_MotionBlurCameraMotionScale</a></li>
+<li><a href="#AnchorRMOTIONBLURGBUFFERVELOCITY">r_MotionBlurGBufferVelocity</a></li>
+<li><a href="#AnchorRMOTIONBLURMAXVIEWDIST">r_MotionBlurMaxViewDist</a></li>
+<li><a href="#AnchorRMOTIONBLURQUALITY">r_MotionBlurQuality</a></li>
+<li><a href="#AnchorRMOTIONBLURSHUTTERSPEED">r_MotionBlurShutterSpeed</a></li>
+<li><a href="#AnchorRMOTIONBLURTHRESHOLD">r_MotionBlurThreshold</a></li>
+<li><a href="#AnchorRMOTIONVECTORS">r_MotionVectors</a></li>
+<li><a href="#AnchorRMOUSECONTROLLEREMULATION">r_MouseControllerEmulation</a></li>
+<li><a href="#AnchorRMOUSECURSORSOFTWAREOFFSETX">r_MouseCursorSoftwareOffsetX</a></li>
+<li><a href="#AnchorRMOUSECURSORSOFTWAREOFFSETY">r_MouseCursorSoftwareOffsetY</a></li>
+<li><a href="#AnchorRMOUSECURSORTEXTURE">r_MouseCursorTexture</a></li>
+<li><a href="#AnchorRMOUSEUSESYSTEMCURSOR">r_MouseUseSystemCursor</a></li>
+<li><a href="#AnchorRMULTIGPU">r_MultiGPU</a></li>
+<li><a href="#AnchorRMULTITHREADED">r_MultiThreaded</a></li>
+<li><a href="#AnchorRMULTITHREADEDDRAWING">r_MultiThreadedDrawing</a></li>
+<li><a href="#AnchorRMULTITHREADEDDRAWINGMINJOBSIZE">r_MultiThreadedDrawingMinJobSize</a></li>
+<li><a href="#AnchorRNIGHTVISION">r_NightVision</a></li>
+<li><a href="#AnchorRNIGHTVISIONBRIGHTLEVEL">r_NightVisionBrightLevel</a></li>
+<li><a href="#AnchorRNIGHTVISIONCAMMOVNOISEAMOUNT">r_NightVisionCamMovNoiseAmount</a></li>
+<li><a href="#AnchorRNIGHTVISIONCAMMOVNOISEBLENDSPEED">r_NightVisionCamMovNoiseBlendSpeed</a></li>
+<li><a href="#AnchorRNIGHTVISIONFINALMUL">r_NightVisionFinalMul</a></li>
+<li><a href="#AnchorRNIGHTVISIONSONARLIFETIME">r_NightVisionSonarLifetime</a></li>
+<li><a href="#AnchorRNIGHTVISIONSONARMULTIPLIER">r_NightVisionSonarMultiplier</a></li>
+<li><a href="#AnchorRNIGHTVISIONSONARRADIUS">r_NightVisionSonarRadius</a></li>
+<li><a href="#AnchorRNODRAW">r_NoDraw</a></li>
+<li><a href="#AnchorRNODRAWNEAR">r_NoDrawNear</a></li>
+<li><a href="#AnchorRNOHWGAMMA">r_NoHWGamma</a></li>
+<li><a href="#AnchorRNORMALSLENGTH">r_NormalsLength</a></li>
+<li><a href="#AnchorROVERDRAWCOMPLEXITY">r_OverdrawComplexity</a></li>
+<li><a href="#AnchorROVERDRAWCOMPLEXITYBLUEPOINT">r_OverdrawComplexityBluePoint</a></li>
+<li><a href="#AnchorROVERDRAWCOMPLEXITYCOMPRESSION">r_OverdrawComplexityCompression</a></li>
+<li><a href="#AnchorROVERDRAWCOMPLEXITYSMOOTHNESS">r_OverdrawComplexitySmoothness</a></li>
+<li><a href="#AnchorROVERRIDEDXGIADAPTER">r_overrideDXGIAdapter</a></li>
+<li><a href="#AnchorROVERRIDEREFRESHRATE">r_overrideRefreshRate</a></li>
+<li><a href="#AnchorROVERRIDESCANLINEORDER">r_overrideScanlineOrder</a></li>
+<li><a href="#AnchorROVERSCANBORDERS">r_OverscanBorders</a></li>
+<li><a href="#AnchorROVERSCANBORDERSCALEX">r_OverscanBorderScaleX</a></li>
+<li><a href="#AnchorROVERSCANBORDERSCALEY">r_OverscanBorderScaleY</a></li>
+<li><a href="#AnchorROVERSCANBORDERSDRAWDEBUGVIEW">r_OverscanBordersDrawDebugView</a></li>
+<li><a href="#AnchorRPARTICLEMAXVERTICEPOOLSIZE">r_ParticleMaxVerticePoolSize</a></li>
+<li><a href="#AnchorRPARTICLESAMOUNTGI">r_ParticlesAmountGI</a></li>
+<li><a href="#AnchorRPARTICLESDEBUG">r_ParticlesDebug</a></li>
+<li><a href="#AnchorRPARTICLESHALFRES">r_ParticlesHalfRes</a></li>
+<li><a href="#AnchorRPARTICLESHALFRESAMOUNT">r_ParticlesHalfResAmount</a></li>
+<li><a href="#AnchorRPARTICLESHALFRESBLENDMODE">r_ParticlesHalfResBlendMode</a></li>
+<li><a href="#AnchorRPARTICLESINSTANCEVERTICES">r_ParticlesInstanceVertices</a></li>
+<li><a href="#AnchorRPARTICLESREFRACTION">r_ParticlesRefraction</a></li>
+<li><a href="#AnchorRPARTICLESSOFTISEC">r_ParticlesSoftIsec</a></li>
+<li><a href="#AnchorRPARTICLESTESSELLATION">r_ParticlesTessellation</a></li>
+<li><a href="#AnchorRPARTICLESTESSELLATIONTRISIZE">r_ParticlesTessellationTriSize</a></li>
+<li><a href="#AnchorRPARTICLEVERTICEPOOLSIZE">r_ParticleVerticePoolSize</a></li>
+<li><a href="#AnchorRPIPELINERESOURCEDISCARDAFTERFRAME">r_PipelineResourceDiscardAfterFrame</a></li>
+<li><a href="#AnchorRPOSTPROCESSEFFECTS">r_PostProcessEffects</a></li>
+<li><a href="#AnchorRPOSTPROCESSFILTERS">r_PostProcessFilters</a></li>
+<li><a href="#AnchorRPOSTPROCESSGAMEFX">r_PostProcessGameFx</a></li>
+<li><a href="#AnchorRPOSTPROCESSHUD3D">r_PostProcessHUD3D</a></li>
+<li><a href="#AnchorRPOSTPROCESSHUD3DCACHE">r_PostProcessHUD3DCache</a></li>
+<li><a href="#AnchorRPOSTPROCESSHUD3DDEBUGVIEW">r_PostProcessHUD3DDebugView</a></li>
+<li><a href="#AnchorRPOSTPROCESSHUD3DGLOWAMOUNT">r_PostProcessHUD3DGlowAmount</a></li>
+<li><a href="#AnchorRPOSTPROCESSHUD3DSHADOWAMOUNT">r_PostProcessHUD3DShadowAmount</a></li>
+<li><a href="#AnchorRPOSTPROCESSHUD3DSTENCILCLEAR">r_PostProcessHUD3DStencilClear</a></li>
+<li><a href="#AnchorRPOSTPROCESSNANOGLASSDEBUGVIEW">r_PostProcessNanoGlassDebugView</a></li>
+<li><a href="#AnchorRPOSTPROCESSPARAMSBLENDING">r_PostProcessParamsBlending</a></li>
+<li><a href="#AnchorRPOSTPROCESSPARAMSBLENDINGTIMESCALE">r_PostprocessParamsBlendingTimeScale</a></li>
+<li><a href="#AnchorRPOSTPROCESSRESET">r_PostProcessReset</a></li>
+<li><a href="#AnchorRPRECACHESHADERLIST">r_PrecacheShaderList</a></li>
+<li><a href="#AnchorRPRINTMEMORYLEAKS">r_PrintMemoryLeaks</a></li>
+<li><a href="#AnchorRPROFILER">r_profiler</a></li>
+<li><a href="#AnchorRPROFILERSMOOTHINGWEIGHT">r_profilerSmoothingWeight</a></li>
+<li><a href="#AnchorRPROFILERTARGETFPS">r_profilerTargetFPS</a></li>
+<li><a href="#AnchorRRAIN">r_Rain</a></li>
+<li><a href="#AnchorRRAINAMOUNT">r_RainAmount</a></li>
+<li><a href="#AnchorRRAINDISTMULTIPLIER">r_RainDistMultiplier</a></li>
+<li><a href="#AnchorRRAINDROPSEFFECT">r_RainDropsEffect</a></li>
+<li><a href="#AnchorRRAINIGNORENEAREST">r_RainIgnoreNearest</a></li>
+<li><a href="#AnchorRRAINMAXVIEWDIST">r_RainMaxViewDist</a></li>
+<li><a href="#AnchorRRAINMAXVIEWDISTDEFERRED">r_RainMaxViewDist_Deferred</a></li>
+<li><a href="#AnchorRRAINOCCLUDERSIZETRESHOLD">r_RainOccluderSizeTreshold</a></li>
+<li><a href="#AnchorRRCAUTOINVOKE">r_RC_AutoInvoke</a></li>
+<li><a href="#AnchorRREFLECTIONS">r_Reflections</a></li>
+<li><a href="#AnchorRREFLECTIONSOFFSET">r_ReflectionsOffset</a></li>
+<li><a href="#AnchorRREFLECTIONSQUALITY">r_ReflectionsQuality</a></li>
+<li><a href="#AnchorRREFLECTTEXTURESLOTS">r_ReflectTextureSlots</a></li>
+<li><a href="#AnchorRREFRACTION">r_Refraction</a></li>
+<li><a href="#AnchorRREFRACTIONPARTIALRESOLVEMAXRESOLVECOUNT">r_RefractionPartialResolveMaxResolveCount</a></li>
+<li><a href="#AnchorRREFRACTIONPARTIALRESOLVEMINIMALRESOLVEAREA">r_RefractionPartialResolveMinimalResolveArea</a></li>
+<li><a href="#AnchorRREFRACTIONPARTIALRESOLVEMODE">r_RefractionPartialResolveMode</a></li>
+<li><a href="#AnchorRREFRACTIONPARTIALRESOLVESDEBUG">r_RefractionPartialResolvesDebug</a></li>
+<li><a href="#AnchorRRELEASEALLRESOURCESONEXIT">r_ReleaseAllResourcesOnExit</a></li>
+<li><a href="#AnchorRRELOADSHADERS">r_ReloadShaders</a></li>
+<li><a href="#AnchorRRENDERMESHHASHGRIDUNITSIZE">r_RenderMeshHashGridUnitSize</a></li>
+<li><a href="#AnchorRRENDERTARGETPOOLSIZE">r_RenderTargetPoolSize</a></li>
+<li><a href="#AnchorRREPROJECTONLYSTATICOBJECTS">r_ReprojectOnlyStaticObjects</a></li>
+<li><a href="#AnchorRRESIZABLEWINDOW">r_resizableWindow</a></li>
+<li><a href="#AnchorRSHADERCOMPILERDONTCACHE">r_ShaderCompilerDontCache</a></li>
+<li><a href="#AnchorRSHADERCOMPILERFOLDERNAME">r_ShaderCompilerFolderName</a></li>
+<li><a href="#AnchorRSHADERCOMPILERFOLDERSUFFIX">r_ShaderCompilerFolderSuffix</a></li>
+<li><a href="#AnchorRSHADERCOMPILERPORT">r_ShaderCompilerPort</a></li>
+<li><a href="#AnchorRSHADERCOMPILERSERVER">r_ShaderCompilerServer</a></li>
+<li><a href="#AnchorRSHADEREMAILCCS">r_ShaderEmailCCs</a></li>
+<li><a href="#AnchorRSHADEREMAILTAGS">r_ShaderEmailTags</a></li>
+<li><a href="#AnchorRSHADERSALLOWCOMPILATION">r_ShadersAllowCompilation</a></li>
+<li><a href="#AnchorRSHADERSASYNCACTIVATION">r_ShadersAsyncActivation</a></li>
+<li><a href="#AnchorRSHADERSASYNCCOMPILING">r_ShadersAsyncCompiling</a></li>
+<li><a href="#AnchorRSHADERSASYNCMAXTHREADS">r_ShadersAsyncMaxThreads</a></li>
+<li><a href="#AnchorRSHADERSCACHECLEARONVERSIONCHANGE">r_shadersCacheClearOnVersionChange</a></li>
+<li><a href="#AnchorRSHADERSCACHEDETERMINISTIC">r_ShadersCacheDeterministic</a></li>
+<li><a href="#AnchorRSHADERSCACHEPRECACHEALL">r_ShadersCachePrecacheAll</a></li>
+<li><a href="#AnchorRSHADERSCOMPILEAUTOACTIVATE">r_ShadersCompileAutoActivate</a></li>
+<li><a href="#AnchorRSHADERSCOMPILECOMPATIBLE">r_ShadersCompileCompatible</a></li>
+<li><a href="#AnchorRSHADERSCOMPILESTRICT">r_ShadersCompileStrict</a></li>
+<li><a href="#AnchorRSHADERSDEBUG">r_ShadersDebug</a></li>
+<li><a href="#AnchorRSHADERSEDITING">r_ShadersEditing</a></li>
+<li><a href="#AnchorRSHADERSEXPORT">r_ShadersExport</a></li>
+<li><a href="#AnchorRSHADERSIGNOREINCLUDESCHANGING">r_ShadersIgnoreIncludesChanging</a></li>
+<li><a href="#AnchorRSHADERSIMPORT">r_ShadersImport</a></li>
+<li><a href="#AnchorRSHADERSLAZYUNLOAD">r_ShadersLazyUnload</a></li>
+<li><a href="#AnchorRSHADERSLOGCACHEMISSES">r_ShadersLogCacheMisses</a></li>
+<li><a href="#AnchorRSHADERSPRECACHEALLLIGHTS">r_ShadersPrecacheAllLights</a></li>
+<li><a href="#AnchorRSHADERSREMOTECOMPILER">r_ShadersRemoteCompiler</a></li>
+<li><a href="#AnchorRSHADERSSUBMITREQUESTLINE">r_ShadersSubmitRequestline</a></li>
+<li><a href="#AnchorRSHADERTARGET">r_ShaderTarget</a></li>
+<li><a href="#AnchorRSHADOWCASTINGLIGHTSMAXCOUNT">r_ShadowCastingLightsMaxCount</a></li>
+<li><a href="#AnchorRSHADOWGENDEPTHCLIP">r_ShadowGenDepthClip</a></li>
+<li><a href="#AnchorRSHADOWJITTERING">r_ShadowJittering</a></li>
+<li><a href="#AnchorRSHADOWMAPSUPDATE">r_ShadowMapsUpdate</a></li>
+<li><a href="#AnchorRSHADOWMASKSTENCILPREPASS">r_ShadowMaskStencilPrepass</a></li>
+<li><a href="#AnchorRSHADOWPOOLMAXFRAMES">r_ShadowPoolMaxFrames</a></li>
+<li><a href="#AnchorRSHADOWPOOLMAXTIMESLICEDUPDATESPERFRAME">r_ShadowPoolMaxTimeslicedUpdatesPerFrame</a></li>
+<li><a href="#AnchorRSHADOWSADAPTIONMIN">r_ShadowsAdaptionMin</a></li>
+<li><a href="#AnchorRSHADOWSADAPTIONRANGECLAMP">r_ShadowsAdaptionRangeClamp</a></li>
+<li><a href="#AnchorRSHADOWSADAPTIONSIZE">r_ShadowsAdaptionSize</a></li>
+<li><a href="#AnchorRSHADOWSBIAS">r_ShadowsBias</a></li>
+<li><a href="#AnchorRSHADOWSCACHE">r_ShadowsCache</a></li>
+<li><a href="#AnchorRSHADOWSCACHEFORMAT">r_ShadowsCacheFormat</a></li>
+<li><a href="#AnchorRSHADOWSCACHERESOLUTIONS">r_ShadowsCacheResolutions</a></li>
+<li><a href="#AnchorRSHADOWSGRIDALIGNED">r_ShadowsGridAligned</a></li>
+<li><a href="#AnchorRSHADOWSLOCALLIGHTSLINEARIZEDEPTH">r_ShadowsLocalLightsLinearizeDepth</a></li>
+<li><a href="#AnchorRSHADOWSMASK">r_ShadowsMask</a></li>
+<li><a href="#AnchorRSHADOWSMASKRESOLUTION">r_ShadowsMaskResolution</a></li>
+<li><a href="#AnchorRSHADOWSNEARESTMAPRESOLUTION">r_ShadowsNearestMapResolution</a></li>
+<li><a href="#AnchorRSHADOWSPARTICLEANIMJITTERAMOUNT">r_ShadowsParticleAnimJitterAmount</a></li>
+<li><a href="#AnchorRSHADOWSPARTICLEJITTERAMOUNT">r_ShadowsParticleJitterAmount</a></li>
+<li><a href="#AnchorRSHADOWSPARTICLEKERNELSIZE">r_ShadowsParticleKernelSize</a></li>
+<li><a href="#AnchorRSHADOWSPARTICLENORMALEFFECT">r_ShadowsParticleNormalEffect</a></li>
+<li><a href="#AnchorRSHADOWSPCFILTERING">r_ShadowsPCFiltering</a></li>
+<li><a href="#AnchorRSHADOWSSCREENSPACE">r_ShadowsScreenSpace</a></li>
+<li><a href="#AnchorRSHADOWSSCREENSPACELENGTH">r_ShadowsScreenSpaceLength</a></li>
+<li><a href="#AnchorRSHADOWTEXFORMAT">r_ShadowTexFormat</a></li>
+<li><a href="#AnchorRSHARPENING">r_Sharpening</a></li>
+<li><a href="#AnchorRSHOWDYNTEXTURES">r_ShowDynTextures</a></li>
+<li><a href="#AnchorRSHOWDYNTEXTURESFILTER">r_ShowDynTexturesFilter</a></li>
+<li><a href="#AnchorRSHOWDYNTEXTURESMAXCOUNT">r_ShowDynTexturesMaxCount</a></li>
+<li><a href="#AnchorRSHOWLIGHTBOUNDS">r_ShowLightBounds</a></li>
+<li><a href="#AnchorRSHOWLINES">r_ShowLines</a></li>
+<li><a href="#AnchorRSHOWNORMALS">r_ShowNormals</a></li>
+<li><a href="#AnchorRSHOWRENDERTARGET">r_ShowRenderTarget</a></li>
+<li><a href="#AnchorRSHOWTANGENTS">r_ShowTangents</a></li>
+<li><a href="#AnchorRSHOWTEXTURE">r_ShowTexture</a></li>
+<li><a href="#AnchorRSHOWTIMEGRAPH">r_ShowTimeGraph</a></li>
+<li><a href="#AnchorRSHOWVIDEOMEMORYSTATS">r_ShowVideoMemoryStats</a></li>
+<li><a href="#AnchorRSILHOUETTEPOM">r_SilhouettePOM</a></li>
+<li><a href="#AnchorRSKIPALPHATESTED">r_SkipAlphaTested</a></li>
+<li><a href="#AnchorRSNOW">r_Snow</a></li>
+<li><a href="#AnchorRSNOWDISPLACEMENT">r_SnowDisplacement</a></li>
+<li><a href="#AnchorRSNOWFLAKECLUSTERS">r_SnowFlakeClusters</a></li>
+<li><a href="#AnchorRSNOWHALFRES">r_SnowHalfRes</a></li>
+<li><a href="#AnchorRSONARVISION">r_SonarVision</a></li>
+<li><a href="#AnchorRSSDO">r_ssdo</a></li>
+<li><a href="#AnchorRSSDOAMOUNTAMBIENT">r_ssdoAmountAmbient</a></li>
+<li><a href="#AnchorRSSDOAMOUNTDIRECT">r_ssdoAmountDirect</a></li>
+<li><a href="#AnchorRSSDOAMOUNTREFLECTION">r_ssdoAmountReflection</a></li>
+<li><a href="#AnchorRSSDOCOLORBLEEDING">r_ssdoColorBleeding</a></li>
+<li><a href="#AnchorRSSDOHALFRES">r_ssdoHalfRes</a></li>
+<li><a href="#AnchorRSSDORADIUS">r_ssdoRadius</a></li>
+<li><a href="#AnchorRSSDORADIUSMAX">r_ssdoRadiusMax</a></li>
+<li><a href="#AnchorRSSDORADIUSMIN">r_ssdoRadiusMin</a></li>
+<li><a href="#AnchorRSSREFLDISTANCE">r_SSReflDistance</a></li>
+<li><a href="#AnchorRSSREFLECTIONS">r_SSReflections</a></li>
+<li><a href="#AnchorRSSREFLHALFRES">r_SSReflHalfRes</a></li>
+<li><a href="#AnchorRSSREFLSAMPLES">r_SSReflSamples</a></li>
+<li><a href="#AnchorRSTATS">r_Stats</a></li>
+<li><a href="#AnchorRSTATSMINDRAWCALLS">r_statsMinDrawCalls</a></li>
+<li><a href="#AnchorRSTATSSHADERLIST">r_StatsShaderList</a></li>
+<li><a href="#AnchorRSTENCILBITS">r_StencilBits</a></li>
+<li><a href="#AnchorRSTEREODEVICE">r_StereoDevice</a></li>
+<li><a href="#AnchorRSTEREOENABLEMGPU">r_StereoEnableMgpu</a></li>
+<li><a href="#AnchorRSTEREOEYEDIST">r_StereoEyeDist</a></li>
+<li><a href="#AnchorRSTEREOFLIPEYES">r_StereoFlipEyes</a></li>
+<li><a href="#AnchorRSTEREOGAMMAADJUSTMENT">r_StereoGammaAdjustment</a></li>
+<li><a href="#AnchorRSTEREOHUDSCREENDIST">r_StereoHudScreenDist</a></li>
+<li><a href="#AnchorRSTEREOMIRRORPROJECTION">r_stereoMirrorProjection</a></li>
+<li><a href="#AnchorRSTEREOMODE">r_StereoMode</a></li>
+<li><a href="#AnchorRSTEREONEARGEOSCALE">r_StereoNearGeoScale</a></li>
+<li><a href="#AnchorRSTEREOOUTPUT">r_StereoOutput</a></li>
+<li><a href="#AnchorRSTEREOSCALECOEFFICIENT">r_stereoScaleCoefficient</a></li>
+<li><a href="#AnchorRSTEREOSCREENDIST">r_StereoScreenDist</a></li>
+<li><a href="#AnchorRSTEREOSTRENGTH">r_StereoStrength</a></li>
+<li><a href="#AnchorRSUNSHAFTS">r_sunshafts</a></li>
+<li><a href="#AnchorRSUPERSAMPLING">r_Supersampling</a></li>
+<li><a href="#AnchorRSUPERSAMPLINGFILTER">r_SupersamplingFilter</a></li>
+<li><a href="#AnchorRSYNCTOFRAMEFENCE">r_SyncToFrameFence</a></li>
+<li><a href="#AnchorRTESSELLATIONDEBUG">r_TessellationDebug</a></li>
+<li><a href="#AnchorRTESSELLATIONTRIANGLESIZE">r_TessellationTriangleSize</a></li>
+<li><a href="#AnchorRTEXBINDMODE">r_TexBindMode</a></li>
+<li><a href="#AnchorRTEXELSPERMETER">r_TexelsPerMeter</a></li>
+<li><a href="#AnchorRTEXLOG">r_TexLog</a></li>
+<li><a href="#AnchorRTEXMAXANISOTROPY">r_TexMaxAnisotropy</a></li>
+<li><a href="#AnchorRTEXMINANISOTROPY">r_TexMinAnisotropy</a></li>
+<li><a href="#AnchorRTEXNOANISOALPHATEST">r_TexNoAnisoAlphaTest</a></li>
+<li><a href="#AnchorRTEXNOLOAD">r_TexNoLoad</a></li>
+<li><a href="#AnchorRTEXPOSTPONELOADING">r_TexPostponeLoading</a></li>
+<li><a href="#AnchorRTEXPREALLOCATEATLASES">r_TexPreallocateAtlases</a></li>
+<li><a href="#AnchorRTEXTURECOMPILING">r_TextureCompiling</a></li>
+<li><a href="#AnchorRTEXTURECOMPILINGINDICATOR">r_TextureCompilingIndicator</a></li>
+<li><a href="#AnchorRTEXTURELODDISTANCERATIO">r_TextureLodDistanceRatio</a></li>
+<li><a href="#AnchorRTEXTURESSTREAMING">r_TexturesStreaming</a></li>
+<li><a href="#AnchorRTEXTURESSTREAMINGDEBUG">r_TexturesStreamingDebug</a></li>
+<li><a href="#AnchorRTEXTURESSTREAMINGDEBUGDUMPINTOLOG">r_TexturesStreamingDebugDumpIntoLog</a></li>
+<li><a href="#AnchorRTEXTURESSTREAMINGDEBUGFILTER">r_TexturesStreamingDebugFilter</a></li>
+<li><a href="#AnchorRTEXTURESSTREAMINGDEBUGMINMIP">r_TexturesStreamingDebugMinMip</a></li>
+<li><a href="#AnchorRTEXTURESSTREAMINGDEBUGMINSIZE">r_TexturesStreamingDebugMinSize</a></li>
+<li><a href="#AnchorRTEXTURESSTREAMINGDEFERRED">r_texturesstreamingDeferred</a></li>
+<li><a href="#AnchorRTEXTURESSTREAMINGDISABLENOSTREAMDURINGLOAD">r_TexturesStreamingDisableNoStreamDuringLoad</a></li>
+<li><a href="#AnchorRTEXTURESSTREAMINGJOBUPDATE">r_texturesstreamingJobUpdate</a></li>
+<li><a href="#AnchorRTEXTURESSTREAMINGLOWESTPREFETCHBIAS">r_TexturesStreamingLowestPrefetchBias</a></li>
+<li><a href="#AnchorRTEXTURESSTREAMINGMAXREQUESTEDJOBS">r_TexturesStreamingMaxRequestedJobs</a></li>
+<li><a href="#AnchorRTEXTURESSTREAMINGMAXREQUESTEDMB">r_TexturesStreamingMaxRequestedMB</a></li>
+<li><a href="#AnchorRTEXTURESSTREAMINGMAXUPDATERATE">r_TexturesStreamingMaxUpdateRate</a></li>
+<li><a href="#AnchorRTEXTURESSTREAMINGMINREADSIZEKB">r_TexturesStreamingMinReadSizeKB</a></li>
+<li><a href="#AnchorRTEXTURESSTREAMINGMINUSABLEMIPS">r_texturesstreamingMinUsableMips</a></li>
+<li><a href="#AnchorRTEXTURESSTREAMINGMIPBIAS">r_TexturesStreamingMipBias</a></li>
+<li><a href="#AnchorRTEXTURESSTREAMINGMIPCLAMPDVD">r_TexturesStreamingMipClampDVD</a></li>
+<li><a href="#AnchorRTEXTURESSTREAMINGMIPFADING">r_TexturesStreamingMipFading</a></li>
+<li><a href="#AnchorRTEXTURESSTREAMINGNOUPLOAD">r_TexturesStreamingNoUpload</a></li>
+<li><a href="#AnchorRTEXTURESSTREAMINGONLYVIDEO">r_TexturesStreamingOnlyVideo</a></li>
+<li><a href="#AnchorRTEXTURESSTREAMINGPOSTPONEMIPS">r_TexturesStreamingPostponeMips</a></li>
+<li><a href="#AnchorRTEXTURESSTREAMINGPOSTPONETHRESHOLDKB">r_TexturesStreamingPostponeThresholdKB</a></li>
+<li><a href="#AnchorRTEXTURESSTREAMINGPOSTPONETHRESHOLDMIP">r_texturesstreamingPostponeThresholdMip</a></li>
+<li><a href="#AnchorRTEXTURESSTREAMINGPRECACHEROUNDS">r_TexturesStreamingPrecacheRounds</a></li>
+<li><a href="#AnchorRTEXTURESSTREAMINGSKIPMIPS">r_texturesstreamingSkipMips</a></li>
+<li><a href="#AnchorRTEXTURESSTREAMINGSUPPRESS">r_TexturesStreamingSuppress</a></li>
+<li><a href="#AnchorRTEXTURESSTREAMINGUPDATETYPE">r_TexturesStreamingUpdateType</a></li>
+<li><a href="#AnchorRTEXTURESSTREAMPOOLDEFRAGMENTATION">r_texturesstreampooldefragmentation</a></li>
+<li><a href="#AnchorRTEXTURESSTREAMPOOLDEFRAGMENTATIONMAXAMOUNT">r_texturesstreampooldefragmentationmaxamount</a></li>
+<li><a href="#AnchorRTEXTURESSTREAMPOOLDEFRAGMENTATIONMAXMOVES">r_texturesstreampooldefragmentationmaxmoves</a></li>
+<li><a href="#AnchorRTEXTURESSTREAMPOOLSIZE">r_TexturesStreamPoolSize</a></li>
+<li><a href="#AnchorRTHERMALVISION">r_ThermalVision</a></li>
+<li><a href="#AnchorRTHERMALVISIONVIEWCLOAKFLICKERMAXINTENSITY">r_ThermalVisionViewCloakFlickerMaxIntensity</a></li>
+<li><a href="#AnchorRTHERMALVISIONVIEWCLOAKFLICKERMININTENSITY">r_ThermalVisionViewCloakFlickerMinIntensity</a></li>
+<li><a href="#AnchorRTHERMALVISIONVIEWCLOAKFREQUENCYPRIMARY">r_ThermalVisionViewCloakFrequencyPrimary</a></li>
+<li><a href="#AnchorRTHERMALVISIONVIEWCLOAKFREQUENCYSECONDARY">r_ThermalVisionViewCloakFrequencySecondary</a></li>
+<li><a href="#AnchorRTRANSIENTPOOLSIZE">r_transient_pool_size</a></li>
+<li><a href="#AnchorRTRANSPARENTPASSES">r_TransparentPasses</a></li>
+<li><a href="#AnchorRTRANSPDEPTHFIXUP">r_TranspDepthFixup</a></li>
+<li><a href="#AnchorRUPDATEINSTANCES">r_UpdateInstances</a></li>
+<li><a href="#AnchorRUSEDISPLACEMENTFACTOR">r_UseDisplacementFactor</a></li>
+<li><a href="#AnchorRUSEESRAM">r_UseESRAM</a></li>
+<li><a href="#AnchorRUSEHWSKINNING">r_UseHWSkinning</a></li>
+<li><a href="#AnchorRUSEMATERIALLAYERS">r_UseMaterialLayers</a></li>
+<li><a href="#AnchorRUSEZPASS">r_UseZPass</a></li>
+<li><a href="#AnchorRVALIDATEDRAW">r_ValidateDraw</a></li>
+<li><a href="#AnchorRVEGETATIONSPRITESDEBUG">r_VegetationSpritesDebug</a></li>
+<li><a href="#AnchorRVEGETATIONSPRITESGENALWAYS">r_VegetationSpritesGenAlways</a></li>
+<li><a href="#AnchorRVEGETATIONSPRITESMAXLIGHTINGUPDATES">r_VegetationSpritesMaxLightingUpdates</a></li>
+<li><a href="#AnchorRVEGETATIONSPRITESNOGEN">r_VegetationSpritesNoGen</a></li>
+<li><a href="#AnchorRVEGETATIONSPRITESTEXRES">r_VegetationSpritesTexRes</a></li>
+<li><a href="#AnchorRVISAREACLIPLIGHTSPERPIXEL">r_VisAreaClipLightsPerPixel</a></li>
+<li><a href="#AnchorRVOLUMETRICCLOUDS">r_VolumetricClouds</a></li>
+<li><a href="#AnchorRVOLUMETRICCLOUDSPIPELINE">r_VolumetricCloudsPipeline</a></li>
+<li><a href="#AnchorRVOLUMETRICCLOUDSRAYMARCHSTEPNUM">r_VolumetricCloudsRaymarchStepNum</a></li>
+<li><a href="#AnchorRVOLUMETRICCLOUDSSHADOWRESOLUTION">r_VolumetricCloudsShadowResolution</a></li>
+<li><a href="#AnchorRVOLUMETRICCLOUDSSTEREOREPROJECTION">r_VolumetricCloudsStereoReprojection</a></li>
+<li><a href="#AnchorRVOLUMETRICCLOUDSTEMPORALREPROJECTION">r_VolumetricCloudsTemporalReprojection</a></li>
+<li><a href="#AnchorRVOLUMETRICFOGDOWNSCALEDSUNSHADOW">r_VolumetricFogDownscaledSunShadow</a></li>
+<li><a href="#AnchorRVOLUMETRICFOGDOWNSCALEDSUNSHADOWRATIO">r_VolumetricFogDownscaledSunShadowRatio</a></li>
+<li><a href="#AnchorRVOLUMETRICFOGMINIMUMLIGHTBULBSIZE">r_VolumetricFogMinimumLightBulbSize</a></li>
+<li><a href="#AnchorRVOLUMETRICFOGREPROJECTIONBLENDFACTOR">r_VolumetricFogReprojectionBlendFactor</a></li>
+<li><a href="#AnchorRVOLUMETRICFOGREPROJECTIONMODE">r_VolumetricFogReprojectionMode</a></li>
+<li><a href="#AnchorRVOLUMETRICFOGSAMPLE">r_VolumetricFogSample</a></li>
+<li><a href="#AnchorRVOLUMETRICFOGSHADOW">r_VolumetricFogShadow</a></li>
+<li><a href="#AnchorRVOLUMETRICFOGSUNLIGHTCORRECTION">r_VolumetricFogSunLightCorrection</a></li>
+<li><a href="#AnchorRVOLUMETRICFOGTEXDEPTH">r_VolumetricFogTexDepth</a></li>
+<li><a href="#AnchorRVOLUMETRICFOGTEXSCALE">r_VolumetricFogTexScale</a></li>
+<li><a href="#AnchorRVRPROJECTIONPRESET">r_VrProjectionPreset</a></li>
+<li><a href="#AnchorRVRPROJECTIONTYPE">r_VrProjectionType</a></li>
+<li><a href="#AnchorRVSYNC">r_VSync</a></li>
+<li><a href="#AnchorRWATERCAUSTICS">r_WaterCaustics</a></li>
+<li><a href="#AnchorRWATERCAUSTICSDEFERRED">r_WaterCausticsDeferred</a></li>
+<li><a href="#AnchorRWATERCAUSTICSDISTANCE">r_WaterCausticsDistance</a></li>
+<li><a href="#AnchorRWATERGODRAYS">r_WaterGodRays</a></li>
+<li><a href="#AnchorRWATERGODRAYSDISTORTION">r_WaterGodRaysDistortion</a></li>
+<li><a href="#AnchorRWATERREFLECTIONS">r_WaterReflections</a></li>
+<li><a href="#AnchorRWATERREFLECTIONSMGPU">r_WaterReflectionsMGPU</a></li>
+<li><a href="#AnchorRWATERREFLECTIONSMINVISIBLEPIXELSUPDATE">r_WaterReflectionsMinVisiblePixelsUpdate</a></li>
+<li><a href="#AnchorRWATERREFLECTIONSMINVISUPDATEDISTANCEMUL">r_WaterReflectionsMinVisUpdateDistanceMul</a></li>
+<li><a href="#AnchorRWATERREFLECTIONSMINVISUPDATEFACTORMUL">r_WaterReflectionsMinVisUpdateFactorMul</a></li>
+<li><a href="#AnchorRWATERREFLECTIONSQUALITY">r_WaterReflectionsQuality</a></li>
+<li><a href="#AnchorRWATERREFLECTIONSUSEMINOFFSET">r_WaterReflectionsUseMinOffset</a></li>
+<li><a href="#AnchorRWATERTESSELLATIONHW">r_WaterTessellationHW</a></li>
+<li><a href="#AnchorRWATERUPDATEDISTANCE">r_WaterUpdateDistance</a></li>
+<li><a href="#AnchorRWATERUPDATEFACTOR">r_WaterUpdateFactor</a></li>
+<li><a href="#AnchorRWATERUPDATETHREAD">r_WaterUpdateThread</a></li>
+<li><a href="#AnchorRWATERVOLUMECAUSTICS">r_WaterVolumeCaustics</a></li>
+<li><a href="#AnchorRWATERVOLUMECAUSTICSDENSITY">r_WaterVolumeCausticsDensity</a></li>
+<li><a href="#AnchorRWATERVOLUMECAUSTICSMAXDIST">r_WaterVolumeCausticsMaxDist</a></li>
+<li><a href="#AnchorRWATERVOLUMECAUSTICSSNAPFACTOR">r_WaterVolumeCausticsSnapFactor</a></li>
+<li><a href="#AnchorRWIDTH">r_Width</a></li>
+<li><a href="#AnchorRWINDOWFULLSCREENTODESKTOPMODE">r_window_fullscreen_to_desktop_mode</a></li>
+<li><a href="#AnchorRWINDOWICONTEXTURE">r_WindowIconTexture</a></li>
+<li><a href="#AnchorRWINDOWTYPE">r_WindowType</a></li>
+<li><a href="#AnchorRWIREFRAME">r_wireframe</a></li>
+<li><a href="#AnchorRZFIGHTINGDEPTHSCALE">r_ZFightingDepthScale</a></li>
+<li><a href="#AnchorRZFIGHTINGEXTRUDE">r_ZFightingExtrude</a></li>
+<li><a href="#AnchorRZPASSDEPTHSORTING">r_ZPassDepthSorting</a></li>
+<li><a href="#AnchorRZPASSONLY">r_ZPassOnly</a></li>
+<li><a href="#AnchorRZPREPASSMAXDIST">r_ZPrepassMaxDist</a></li>
+</ul>
+<h3>Console Variables and Commands</h3><ul>
+<a name="AnchorR3MONHACK"></a>
+<h3>r_3MonHack</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enables 3 monitor hack hud in center
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorR3MONHACKHUDFOVX"></a>
+<h3>r_3MonHackHUDFOVX</h3><ul>
+<blockquote><pre><verbatim><tt>
+3 monitor hack hud in center - X FOV
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorR3MONHACKHUDFOVY"></a>
+<h3>r_3MonHackHUDFOVY</h3><ul>
+<blockquote><pre><verbatim><tt>
+3 monitor hack hud in center - Y FOV
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorR3MONHACKLEFTCGFOFFSETX"></a>
+<h3>r_3MonHackLeftCGFOffsetX</h3><ul>
+<blockquote><pre><verbatim><tt>
+3 monitor hack hud in center - Adds position offset in X direction to all left CGF planes
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorR3MONHACKRIGHTCGFOFFSETX"></a>
+<h3>r_3MonHackRightCGFOffsetX</h3><ul>
+<blockquote><pre><verbatim><tt>
+3 monitor hack hud in center - Adds position offset in X direction to all right CGF planes
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRALLOWLIVEMOCAP"></a>
+<h3>r_AllowLiveMoCap</h3><ul>
+<blockquote><pre><verbatim><tt>
+Offers the LiveCreate MoCap Editor on Editor Startup when 1
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRANTIALIASINGMODE"></a>
+<h3>r_AntialiasingMode</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+Enables post process based anti-aliasing modes.
+Usage: r_AntialiasingMode [n]
+0: NO AA
+1: SMAA 1X
+2: SMAA 1TX
+3: SMAA 2TX
+4: TSAA
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRANTIALIASINGMODEDEBUG"></a>
+<h3>r_AntialiasingModeDebug</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enables AA debugging views
+Usage: r_AntialiasingModeDebug [zoom-factor]
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRANTIALIASINGMODEEDITOR"></a>
+<h3>r_AntialiasingModeEditor</h3><ul>
+<blockquote><pre><verbatim><tt>
+Sets antialiasing modes to editing mode (disables jitter on modes using camera jitter which can cause flickering of helper objects)
+Usage: r_AntialiasingModeEditor [0/1]
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRANTIALIASINGMODESCULL"></a>
+<h3>r_AntialiasingModeSCull</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enables post processed based aa modes stencil culling optimization
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRANTIALIASINGSMAATHRESHOLD"></a>
+<h3>r_AntialiasingSMAAThreshold</h3><ul>
+<blockquote><pre><verbatim><tt>
+Specifies threshold (in normalized brightness) when SMAA considers edge-detection. Default 0.1
+Bigger values requires larger brightness differences to trigger edge-detection, which is faster but antialiases less.
+Smaller value allows smaller brightness differences to trigger edge-detection, which is slower but antialiases more.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRANTIALIASINGTAAFALLOFFHIFREQ"></a>
+<h3>r_AntialiasingTAAFalloffHiFreq</h3><ul>
+<blockquote><pre><verbatim><tt>
+Set TAA falloff for high frequencies (high contrast regions). Default 6.0
+Bigger value increases temporal stability but also overall image blurriness
+Smaller value decreases temporal stability but gives overall sharper image
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRANTIALIASINGTAAFALLOFFLOWFREQ"></a>
+<h3>r_AntialiasingTAAFalloffLowFreq</h3><ul>
+<blockquote><pre><verbatim><tt>
+Set TAA falloff for low frequencies (low contrast regions). Default 2.0
+Bigger value increases temporal stability but also overall image blurriness
+Smaller value decreases temporal stability but gives overall sharper image
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRANTIALIASINGTAAPATTERN"></a>
+<h3>r_AntialiasingTAAPattern</h3><ul>
+<blockquote><pre><verbatim><tt>
+Selects TAA sampling pattern.
+  0: no subsamples
+ ------------------
+  1: optimal pattern for selected aa mode
+  2: 2x
+  3: 3x
+  4: 4x aligned grid
+  5: 4x rotated grid
+  6: 8x
+  7: 8x sparse grid
+ ------------------
+  8: 8x Halton
+  9: 16x Halton
+ 10: 1024x Halton
+ ------------------
+ 11: 4x N-queens (solution to 5)
+ 12: 5x N-queens
+ 13: 7x N-queens
+ 14: 8x N-queens (solution to 6)
+ ------------------
+ -1: Random
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRANTIALIASINGTAASHARPENING"></a>
+<h3>r_AntialiasingTAASharpening</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enables TAA sharpening.
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRANTIALIASINGTSAAMIPBIAS"></a>
+<h3>r_AntialiasingTSAAMipBias</h3><ul>
+<blockquote><pre><verbatim><tt>
+Sets mimap lod bias for TSAA (negative values for sharpening).
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRANTIALIASINGTSAASMOOTHNESS"></a>
+<h3>r_AntialiasingTSAASmoothness</h3><ul>
+<blockquote><pre><verbatim><tt>
+Adjusts smoothness of image under motion.
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRANTIALIASINGTSAASUBPIXELDETECTION"></a>
+<h3>r_AntialiasingTSAASubpixelDetection</h3><ul>
+<blockquote><pre><verbatim><tt>
+Adjusts metric for detecting subpixel changes (higher: less flickering but more ghosting)
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRARMOURPULSESPEEDMULTIPLIER"></a>
+<h3>r_ArmourPulseSpeedMultiplier</h3><ul>
+<blockquote><pre><verbatim><tt>
+Armour pulse speed multiplier - default = 1.0
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRAUXGEOM"></a>
+<h3>r_auxGeom</h3><ul>
+<blockquote></b>*TODO*</b></blockquote>
+</ul>
+<hr>
+<a name="AnchorRBREAKONERROR"></a>
+<h3>r_BreakOnError</h3><ul>
+<blockquote><pre><verbatim><tt>
+calls debugbreak on illegal behaviour
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRBRIGHTNESS"></a>
+<h3>r_Brightness</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+Sets the display brightness.
+Usage: r_Brightness 0.5
+Default is 0.5.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRBUFFERBANKSIZE"></a>
+<h3>r_buffer_banksize</h3><ul>
+<blockquote><pre><verbatim><tt>
+the bank size in MB for buffer pooling
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRBUFFERENABLELOCKLESSUPDATES"></a>
+<h3>r_buffer_enable_lockless_updates</h3><ul>
+<blockquote><pre><verbatim><tt>
+enable/disable lockless buffer updates on platforms that support them
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRBUFFERPOOLDEFRAGDYNAMIC"></a>
+<h3>r_buffer_pool_defrag_dynamic</h3><ul>
+<blockquote><pre><verbatim><tt>
+enable/disable runtime defragmentation of dynamic buffers
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRBUFFERPOOLDEFRAGMAXMOVES"></a>
+<h3>r_buffer_pool_defrag_max_moves</h3><ul>
+<blockquote><pre><verbatim><tt>
+maximum number of moves the defragmentation system is allowed to perform per frame
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRBUFFERPOOLDEFRAGSTATIC"></a>
+<h3>r_buffer_pool_defrag_static</h3><ul>
+<blockquote><pre><verbatim><tt>
+enable/disable runtime defragmentation of static buffers
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRBUFFERPOOLMAXALLOCS"></a>
+<h3>r_buffer_pool_max_allocs</h3><ul>
+<blockquote><pre><verbatim><tt>
+the maximum number of allocations per buffer pool if defragmentation is enabled
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRBUFFERSLIWORKAROUND"></a>
+<h3>r_buffer_sli_workaround</h3><ul>
+<blockquote><pre><verbatim><tt>
+enable SLI workaround for buffer pooling
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRCBUFFERUSENATIVEDEPTH"></a>
+<h3>r_CBufferUseNativeDepth</h3><ul>
+<blockquote><pre><verbatim><tt>
+1= enable, 0 = disable
+Usage: r_CBufferUseNativeDepth [0/1]
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRCHARACTERNODEFORM"></a>
+<h3>r_Character_NoDeform</h3><ul>
+<blockquote></b>*TODO*</b></blockquote>
+</ul>
+<hr>
+<a name="AnchorRCHROMATICABERRATION"></a>
+<h3>r_ChromaticAberration</h3><ul>
+<blockquote><pre><verbatim><tt>
+Chromatic aberration amount
+Usage: r_ChromaticAberration [Value]
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRCOLORBITS"></a>
+<h3>r_ColorBits</h3><ul>
+DUMPTODISK, REQUIRE_APP_RESTART<br>
+<blockquote><pre><verbatim><tt>
+Sets the color resolution, in bits per pixel. Default is 32.
+Usage: r_ColorBits [32/24/16/8]
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRCOLORGRADING"></a>
+<h3>r_ColorGrading</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enables color grading.
+Usage: r_ColorGrading [0/1]
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRCOLORGRADINGCHARTIMAGE"></a>
+<h3>r_ColorGradingChartImage</h3><ul>
+<blockquote><pre><verbatim><tt>
+If called with a parameter it loads the color chart immediately.
+This image will overwrite all current loaded layers.
+To reset to a neutral color chart, call r_ColorGradingChartImage 0.
+Usage: r_ColorGradingChartImage [path of color chart image/ '0']
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRCOLORGRADINGCHARTS"></a>
+<h3>r_ColorGradingCharts</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enables color grading via color charts.
+Usage: r_ColorGradingCharts [0/1]
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRCOLORGRADINGCHARTSCACHE"></a>
+<h3>r_ColorGradingChartsCache</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enables color grading charts update caching.
+Usage: r_ColorGradingCharts [0/1/2/etc]
+Default is 4 (update every 4 frames), 0 - always update, 1- update every other frame
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRCOLORGRADINGFILTERS"></a>
+<h3>r_ColorGradingFilters</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enables color grading.
+Usage: r_ColorGradingFilters [0/1]
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRCOLORGRADINGLEVELS"></a>
+<h3>r_ColorGradingLevels</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enables color grading.
+Usage: r_ColorGradingLevels [0/1]
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRCOLORGRADINGSELECTIVECOLOR"></a>
+<h3>r_ColorGradingSelectiveColor</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enables color grading.
+Usage: r_ColorGradingSelectiveColor [0/1]
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRCOLORRANGECOMPRESSION"></a>
+<h3>r_ColorRangeCompression</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enables color range compression to account for the limited RGB range of TVs.
+  0: Disabled (full extended range)
+  1: Range 16-235
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRCOMPUTESKINNING"></a>
+<h3>r_ComputeSkinning</h3><ul>
+<blockquote><pre><verbatim><tt>
+Activate skinning via compute shaders (0=disabled, 1=enabled, 2=forced)
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRCOMPUTESKINNINGDEBUGDRAW"></a>
+<h3>r_ComputeSkinningDebugDraw</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enable debug draw mode for geometry deformation
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRCOMPUTESKINNINGMORPHS"></a>
+<h3>r_ComputeSkinningMorphs</h3><ul>
+<blockquote><pre><verbatim><tt>
+Apply morphs before skinning (0=disabled, 1=enabled, 2=forced)
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRCOMPUTESKINNINGTANGENTS"></a>
+<h3>r_ComputeSkinningTangents</h3><ul>
+<blockquote><pre><verbatim><tt>
+Calculate new tangents after skinning is computed (0=disabled, 1=enabled, 2=forced)
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRCONSTANTBUFFERBANKSIZE"></a>
+<h3>r_constantbuffer_banksize</h3><ul>
+<blockquote><pre><verbatim><tt>
+the bank size in MB for constant buffers pooling
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRCONSTANTBUFFERWATERMARM"></a>
+<h3>r_constantbuffer_watermarm</h3><ul>
+<blockquote><pre><verbatim><tt>
+the threshold aftyer which constants buffers will reclaim memory
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRCONTRAST"></a>
+<h3>r_Contrast</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+Sets the display contrast.
+Usage: r_Contrast 0.5
+Default is 0.5.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRCUBEMAPGENERATIONTIMEOUT"></a>
+<h3>r_CubemapGenerationTimeout</h3><ul>
+<blockquote><pre><verbatim><tt>
+Maximum number of frames cubemap generation waits for streaming operations to complete.
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRCUSTOMRESHEIGHT"></a>
+<h3>r_CustomResHeight</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+Height of custom resolution rendering
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRCUSTOMRESMAXSIZE"></a>
+<h3>r_CustomResMaxSize</h3><ul>
+REQUIRE_APP_RESTART<br>
+<blockquote><pre><verbatim><tt>
+Maximum resolution of custom resolution rendering
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRCUSTOMRESPREVIEW"></a>
+<h3>r_CustomResPreview</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enable/disable preview of custom resolution rendering in viewport(0 - no preview, 1 - scaled to match viewport, 2 - custom resolution clipped to viewport
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRCUSTOMRESWIDTH"></a>
+<h3>r_CustomResWidth</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+Width of custom resolution rendering
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRCUSTOMVISIONS"></a>
+<h3>r_CustomVisions</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enables custom visions, like heatvision, binocular view, etc.
+Usage: r_CustomVisions [0/1/2/3]
+Default is 0 (disabled). 1 enables. 2 - cheaper version, no post processing. 3 - cheaper post version
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRD3D12ASYNCHRONOUSCOMPUTE"></a>
+<h3>r_D3D12AsynchronousCompute</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enables asynchronous compute for different sub-systems.
+Setting this to a non-zero value also enables concurrent UAV access.
+0=Off,
++1=GPU-Skinning (default off),
++2=GPU-Particles (default off),
++4=Tiled-Shading (default off),
++8=Volumetric-Clouds (default off)
+Usage: r_D3D12SubmissionThread [0-15]
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRD3D12BATCHRESOURCEBARRIERS"></a>
+<h3>r_D3D12BatchResourceBarriers</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enables batching of resource barriers.
+0=Off,
+1=On,
+2=On + actively rewrite redundant barriers
+Usage: r_D3D12BatchResourceBarriers [0-2]
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRD3D12EARLYRESOURCEBARRIERS"></a>
+<h3>r_D3D12EarlyResourceBarriers</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enables explicitly scheduled split barriers.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRD3D12HARDWARECOMPUTEQUEUE"></a>
+<h3>r_D3D12HardwareComputeQueue</h3><ul>
+<blockquote><pre><verbatim><tt>
+Selects the hardware queue on which compute tasks run.
+0=Direct Queue,
+1=Compute Queue
+Usage: r_D3D12HardwareComputeQueue [0-1]
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRD3D12HARDWARECOPYQUEUE"></a>
+<h3>r_D3D12HardwareCopyQueue</h3><ul>
+<blockquote><pre><verbatim><tt>
+Selects the hardware queue on which copy tasks run.
+0=Direct Queue,
+1=Compute Queue,
+2=Copy Queue
+Usage: r_D3D12HardwareCopyQueue [0-2]
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRD3D12SUBMISSIONTHREAD"></a>
+<h3>r_D3D12SubmissionThread</h3><ul>
+<blockquote><pre><verbatim><tt>
+Run DX12 command queue submission tasks from dedicated thread(s).
+0=Off,
++1=Direct (default off),
++2=Bundle (default off),
++4=Compute (default off),
++8=Copy (default on)
+Usage: r_D3D12SubmissionThread [0-15]
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRD3D12WAITABLESWAPCHAIN"></a>
+<h3>r_D3D12WaitableSwapChain</h3><ul>
+REQUIRE_APP_RESTART<br>
+<blockquote><pre><verbatim><tt>
+Enables highest performance in windowed mode (does not allow switching to fullscreen).
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRDEBUGFONTRENDERING"></a>
+<h3>r_DebugFontRendering</h3><ul>
+<blockquote><pre><verbatim><tt>
+0=off, 1=display various features of the font rendering to verify function and to document usage
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRDEBUGGBUFFER"></a>
+<h3>r_DebugGBuffer</h3><ul>
+<blockquote><pre><verbatim><tt>
+Debug view for gbuffer attributes
+  0 - Disabled
+  1 - Normals
+  2 - Smoothness
+  3 - Reflectance
+  4 - Albedo
+  5 - Lighting model
+  6 - Translucency
+  7 - Sun self-shadowing
+  8 - Subsurface scattering
+  9 - Specular validation overlay
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRDEBUGLAYEREFFECT"></a>
+<h3>r_DebugLayerEffect</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enables debug mode (independent from game code) for layer effects
+Usage: r_DebugLayerEffect [0/1/2/3/etc]
+Default is 0 (disabled). 1: 1st layer mode, etc
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRDEBUGLIGHTS"></a>
+<h3>r_DebugLights</h3><ul>
+<blockquote><pre><verbatim><tt>
+Display dynamic lights for debugging.
+Usage: r_DebugLights [0/1/2/3]
+Default is 0 (off). Set to 1 to display centers of light sources,
+or set to 2 to display light centers and attenuation spheres, 3 to get light properties to the screen
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRDEBUGLIGHTVOLUMES"></a>
+<h3>r_DebugLightVolumes</h3><ul>
+<blockquote><pre><verbatim><tt>
+0=Disable
+1=Enable
+Usage: r_DebugLightVolumes[0/1]
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRDEBUGREFRACTION"></a>
+<h3>r_DebugRefraction</h3><ul>
+<blockquote><pre><verbatim><tt>
+Debug refraction usage. Displays red instead of refraction
+Usage: r_DebugRefraction
+Default is 0 (off)
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRDEBUGRENDERMODE"></a>
+<h3>r_DebugRenderMode</h3><ul>
+<blockquote></b>*TODO*</b></blockquote>
+</ul>
+<hr>
+<a name="AnchorRDEFERREDDECALS"></a>
+<h3>r_DeferredDecals</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+Toggles deferred decals.
+Usage: r_DeferredDecals [0/1]
+Default is 1 (enabled), 0 Disabled. 
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRDEFERREDDECALSDEBUG"></a>
+<h3>r_deferredDecalsDebug</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+Display decals debug info.
+Usage: r_deferredDecalsDebug [0/1]
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRDEFERREDSHADINGAMBIENTLIGHTS"></a>
+<h3>r_DeferredShadingAmbientLights</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+Enables/Disables ambient lights.
+Usage: r_DeferredShadingAmbientLights [0/1]
+Default is 1 (enabled)
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRDEFERREDSHADINGENVPROBES"></a>
+<h3>r_DeferredShadingEnvProbes</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+Toggles deferred environment probes rendering.
+Usage: r_DeferredShadingEnvProbes [0/1]
+Default is 1 (enabled)
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRDEFERREDSHADINGFILTERGBUFFER"></a>
+<h3>r_DeferredShadingFilterGBuffer</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+Enables filtering of GBuffer to reduce specular aliasing.
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRDEFERREDSHADINGLIGHTLODRATIO"></a>
+<h3>r_DeferredShadingLightLodRatio</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+Sets deferred shading light intensity threshold.
+Usage: r_DeferredShadingLightLodRatio [value]
+Default is 0.1
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRDEFERREDSHADINGLIGHTS"></a>
+<h3>r_DeferredShadingLights</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+Enables/Disables lights processing.
+Usage: r_DeferredShadingLights [0/1]
+Default is 1 (enabled)
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRDEFERREDSHADINGLIGHTSTENCILRATIO"></a>
+<h3>r_DeferredShadingLightStencilRatio</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+Sets screen ratio for deferred lights to use stencil (eg: 0.2 - 20% of screen).
+Usage: r_DeferredShadingLightStencilRatio [value]
+Default is 0.2
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRDEFERREDSHADINGLIGHTVOLUMES"></a>
+<h3>r_DeferredShadingLightVolumes</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+Toggles Light volumes for deferred shading.
+Usage: r_DeferredShadingLightVolumes [0/1]
+Default is 1 (enabled)
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRDEFERREDSHADINGSORTLIGHTS"></a>
+<h3>r_DeferredShadingSortLights</h3><ul>
+<blockquote><pre><verbatim><tt>
+Sorts light by influence
+Usage: r_DeferredShadingSortLights [0/1]
+Default is 0 (off)
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRDEFERREDSHADINGSSS"></a>
+<h3>r_DeferredShadingSSS</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+Toggles deferred subsurface scattering (requires full deferred shading)
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRDEFERREDSHADINGTILED"></a>
+<h3>r_DeferredShadingTiled</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+Toggles tile based shading.
+0 - Off1 - Tiled forward shading for transparent objects
+2 - Tiled deferred and forward shading
+3 - Tiled deferred and forward shading using volume rasterization for light list generation
+4 - Tiled forward shading for opaque and transparent objects (using volume rasterization)
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRDEFERREDSHADINGTILEDDEBUG"></a>
+<h3>r_DeferredShadingTiledDebug</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+1 - Display debug info
+2 - Light coverage visualization
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRDEFERREDSHADINGTILEDHAIRQUALITY"></a>
+<h3>r_DeferredShadingTiledHairQuality</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+Tiled shading hair quality
+0 - Regular forward shading
+1 - Tiled shading on selected assets and more accurate probe blending
+2 - Full tiled shading with high quality shadow filter
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRDEPTHBITS"></a>
+<h3>r_DepthBits</h3><ul>
+DUMPTODISK, REQUIRE_APP_RESTART<br>
+<blockquote><pre><verbatim><tt>
+Sets the depth precision, in bits per pixel. Default is 24.
+Usage: r_DepthBits [32/24/16]
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRDEPTHOFFIELD"></a>
+<h3>r_DepthOfField</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enables depth of field.
+Usage: r_DepthOfField [0/1/2]
+Default is 0 (disabled). 1 enables, 2 hdr time of day dof enabled
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRDEPTHOFFIELDBOKEHQUALITY"></a>
+<h3>r_DepthOfFieldBokehQuality</h3><ul>
+<blockquote><pre><verbatim><tt>
+Sets depth of field bokeh quality (samples multiplier).
+Usage: r_DepthOfFieldBokeh [0/1/etc]
+Default is 0: ingame quality, 1: high quality mode
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRDEPTHOFFIELDDILATION"></a>
+<h3>r_DepthOfFieldDilation</h3><ul>
+<blockquote><pre><verbatim><tt>
+Sets dilation width to reduce ghosting artifacts on near objects (can introduce other artifacts)
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRDEPTHOFFIELDMODE"></a>
+<h3>r_DepthOfFieldMode</h3><ul>
+<blockquote><pre><verbatim><tt>
+Selects DOF implementation (0: sprite-based, 1: gather-based).
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRDETAILDISTANCE"></a>
+<h3>r_DetailDistance</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+Distance used for per-pixel detail layers blending.
+Usage: r_DetailDistance (1-20)
+Default is 6.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRDETAILTEXTURES"></a>
+<h3>r_DetailTextures</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+Toggles detail texture overlays.
+Usage: r_DetailTextures [0/1]
+Default is 1 (detail textures on).
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRDISPLAYINFO"></a>
+<h3>r_DisplayInfo</h3><ul>
+DUMPTODISK, RESTRICTEDMODE<br>
+<blockquote><pre><verbatim><tt>
+Toggles debugging information display.
+Usage: r_DisplayInfo [0=off/1=show/2=enhanced/3=minimal/4=fps bar/5=heartbeat]
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRDISPLAYINFOTARGETDRAWCALLS"></a>
+<h3>r_DisplayInfoTargetDrawCalls</h3><ul>
+DUMPTODISK, RESTRICTEDMODE<br>
+<blockquote><pre><verbatim><tt>
+Specifies the max draw call count where display info will highlight a warning
+0 disables the warning
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRDISPLAYINFOTARGETFPS"></a>
+<h3>r_displayinfoTargetFPS</h3><ul>
+DUMPTODISK, RESTRICTEDMODE<br>
+<blockquote><pre><verbatim><tt>
+Specifies the aimed number of FPS that is considered ideal for the game.
+The value must be positive and is used to display budgeting information with r_DisplayInfo=3
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRDISPLAYINFOTARGETPOLYGONS"></a>
+<h3>r_DisplayInfoTargetPolygons</h3><ul>
+DUMPTODISK, RESTRICTEDMODE<br>
+<blockquote><pre><verbatim><tt>
+Specifies the max polygon count where display info will highlight a warning
+0 disables the warning
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRDOFMINZ"></a>
+<h3>r_dofMinZ</h3><ul>
+<blockquote><pre><verbatim><tt>
+Set dof min z distance, anything behind this distance will get out focus. (good default value 0.4) 
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRDOFMINZBLENDMULT"></a>
+<h3>r_dofMinZBlendMult</h3><ul>
+<blockquote><pre><verbatim><tt>
+Set dof min z blend multiplier (bigger value means faster blendind transition)
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRDOFMINZSCALE"></a>
+<h3>r_dofMinZScale</h3><ul>
+<blockquote><pre><verbatim><tt>
+Set dof min z out of focus strenght (good default value - 1.0f)
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRDRAWNEARFARPLANE"></a>
+<h3>r_DrawNearFarPlane</h3><ul>
+<blockquote><pre><verbatim><tt>
+Default is 40.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRDRAWNEARFOV"></a>
+<h3>r_DrawNearFoV</h3><ul>
+<blockquote><pre><verbatim><tt>
+Sets the FoV for drawing of near objects.
+Usage: r_DrawNearFoV [n]
+Default is 60.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRDRAWNEARSHADOWS"></a>
+<h3>r_DrawNearShadows</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enable shadows for near objects.
+Usage: r_DrawNearShadows [0/1]
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRDRAWNEARZRANGE"></a>
+<h3>r_DrawNearZRange</h3><ul>
+<blockquote><pre><verbatim><tt>
+Default is 0.1.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRDRAWNUMSHADOWCASTERS"></a>
+<h3>r_DrawNumShadowCasters</h3><ul>
+<blockquote><pre><verbatim><tt>
+Draw the number of shadow casters to the screen.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRDRIVER"></a>
+<h3>r_Driver</h3><ul>
+DUMPTODISK, REQUIRE_APP_RESTART<br>
+<blockquote><pre><verbatim><tt>
+Sets the renderer driver ( DX11/DX12/GL/VK/AUTO ).
+Specify in system.cfg like this: r_Driver = "DX11"
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRDURANGOASYNCDIPS"></a>
+<h3>r_durango_async_dips</h3><ul>
+<blockquote><pre><verbatim><tt>
+enables async dip submission on durango
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRDURANGOASYNCDIPSSYNC"></a>
+<h3>r_durango_async_dips_sync</h3><ul>
+<blockquote><pre><verbatim><tt>
+enables async dip submission sync on durango
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRDYNTEXMAXSIZE"></a>
+<h3>r_DynTexMaxSize</h3><ul>
+<blockquote></b>*TODO*</b></blockquote>
+</ul>
+<hr>
+<a name="AnchorRDYNTEXSOURCESHAREDRTHEIGHT"></a>
+<h3>r_DynTexSourceSharedRTHeight</h3><ul>
+<blockquote><pre><verbatim><tt>
+Height override of shared RT for dynamic texture sources. Takes effect when bigger than 0.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRDYNTEXSOURCESHAREDRTWIDTH"></a>
+<h3>r_DynTexSourceSharedRTWidth</h3><ul>
+<blockquote><pre><verbatim><tt>
+Width override for shared RT for dynamic texture sources. Takes effect when bigger than 0.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRDYNTEXSOURCEUSESHAREDRT"></a>
+<h3>r_DynTexSourceUseSharedRT</h3><ul>
+REQUIRE_LEVEL_RELOAD<br>
+<blockquote><pre><verbatim><tt>
+Defines if dynamic flash textures are rendered into shared RT
+Usage: r_DynTexSourceUseSharedRT [0/1].
+0: Use Unique RT for each dynamic flash texture (with alpha support)
+1: Use Shared RT for all dynamic flash textures (no alpha support!)
+Disabled by default. Requires level reload to change.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRENABLEFULLGPUSYNC"></a>
+<h3>r_enable_full_gpu_sync</h3><ul>
+<blockquote><pre><verbatim><tt>
+enable full gpu synchronization for debugging purposes on the every buffer I/O operation (debugging only)
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRENABLEALTTAB"></a>
+<h3>r_enableAltTab</h3><ul>
+<blockquote><pre><verbatim><tt>
+Toggles alt tabbing in and out of fullscreen when the game is not in devmode.
+Usage: r_enableAltTab [toggle]
+Notes: Should only be added to system.cfg and requires a restart
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRENABLEAUXGEOM"></a>
+<h3>r_enableAuxGeom</h3><ul>
+REQUIRE_APP_RESTART<br>
+<blockquote><pre><verbatim><tt>
+Enables aux geometry rendering.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRENABLEDEBUGLAYER"></a>
+<h3>r_EnableDebugLayer</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enable Graphics API specific debug layer0: Debug layers disabled1: Debug layers enabled2: (DX12 specific) Enable GBV (GPU-Based Validation) in addition to debug layers
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRENVCMRESOLUTION"></a>
+<h3>r_EnvCMResolution</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+Sets resolution for target environment cubemap, in pixels.
+Usage: r_EnvCMResolution #
+where # represents:
+	0: 64
+	1: 128
+	2: 256
+Default is 2 (256 by 256 pixels).
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRENVTEXRESOLUTION"></a>
+<h3>r_EnvTexResolution</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+Sets resolution for 2d target environment texture, in pixels.
+Usage: r_EnvTexResolution #
+where # represents:
+	0: 64
+	1: 128
+	2: 256
+	3: 512
+Default is 3 (512 by 512 pixels).
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRENVTEXUPDATEINTERVAL"></a>
+<h3>r_EnvTexUpdateInterval</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+Sets the interval between environmental 2d texture updates.
+Usage: r_EnvTexUpdateInterval 0.001
+Default is 0.001.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorREXCLUDEMESH"></a>
+<h3>r_ExcludeMesh</h3><ul>
+<blockquote><pre><verbatim><tt>
+Exclude or ShowOnly the named mesh from the render list.
+Usage: r_ExcludeShader Name
+Usage: r_ExcludeShader !Name
+Sometimes this is useful when debugging.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorREXCLUDESHADER"></a>
+<h3>r_ExcludeShader</h3><ul>
+<blockquote><pre><verbatim><tt>
+Exclude the named shader from the render list.
+Usage: r_ExcludeShader ShaderName
+Sometimes this is useful when debugging.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRFLAREHQSHAFTS"></a>
+<h3>r_FlareHqShafts</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+Toggles high quality mode for point light shafts.
+Usage: r_FlareHqShafts [0/1]
+Default is 1 (on).
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRFLARES"></a>
+<h3>r_Flares</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+Toggles lens flare effect.
+Usage: r_Flares [0/1]
+Default is 1 (on).
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRFLARESCHROMASHIFT"></a>
+<h3>r_FlaresChromaShift</h3><ul>
+<blockquote><pre><verbatim><tt>
+Set flares chroma shift amount.
+Usage: r_FlaresChromaShift [n]
+Default is 6
+0 Disables
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRFLARESENABLECOLORGRADING"></a>
+<h3>r_FlaresEnableColorGrading</h3><ul>
+<blockquote><pre><verbatim><tt>
+Toggles color grading on lens flares.
+Usage : r_FlaresEnableColorGrading [n]
+Default is 1 (on).
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRFLARESIRISSHAFTMAXPOLYNUM"></a>
+<h3>r_FlaresIrisShaftMaxPolyNum</h3><ul>
+<blockquote><pre><verbatim><tt>
+Set the maximum number of polygon of IrisShaft.
+Usage : r_FlaresIrisShaftMaxPolyNum [n]
+Default is 200
+0 Infinite
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRFLARESTESSELLATIONRATIO"></a>
+<h3>r_FlaresTessellationRatio</h3><ul>
+<blockquote><pre><verbatim><tt>
+Set the tessellation rate of flares. 1 is the original mesh.
+Usage : r_FlaresTessellationRatio 0.5
+Default is 1.0
+Range is from 0 to 1
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRFLASHMATTEXRESQUALITY"></a>
+<h3>r_FlashMatTexResQuality</h3><ul>
+<blockquote><pre><verbatim><tt>
+Texture resolution quality of flash materials.
+Only used if flash asset is tagged CE_HQR!
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRFLUSHTOGPU"></a>
+<h3>r_FlushToGPU</h3><ul>
+<blockquote><pre><verbatim><tt>
+Configure gpu-work flushing behaviour0: Flush at end-frame only1: Flush at positions where the character of the work changes drastically (Flash vs. Scene vs. Post vs. Uploads etc.)
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRFOGDEPTHTEST"></a>
+<h3>r_FogDepthTest</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enables per-pixel culling for deferred volumetric fog pass.
+Fog computations for all pixels closer than a given depth value will be skipped.
+Usage: r_FogDepthTest z with...
+  z = 0, culling disabled
+  z > 0, fixed linear world space culling depth
+  z < 0, optimal culling depth will be computed automatically based on camera direction and fog settings
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRFOGSHADOWS"></a>
+<h3>r_FogShadows</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enables deferred volumetric fog shadows
+Usage: r_FogShadows [0/1/2]
+  0: off
+  1: standard resolution
+  2: reduced resolution
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRFOGSHADOWSMODE"></a>
+<h3>r_FogShadowsMode</h3><ul>
+<blockquote><pre><verbatim><tt>
+Ray-casting mode for shadowed fog
+Usage: r_FogShadowsMode [0/1]
+  0: brute force shadowmap sampling
+  1: optimized shadowmap sampling
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRFOGSHADOWSWATER"></a>
+<h3>r_FogShadowsWater</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enables volumetric fog shadows for watervolumes
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRFULLSCREEN"></a>
+<h3>r_Fullscreen</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+Toggles fullscreen mode. Default is 1 in normal game and 0 in DevMode.
+Usage: r_Fullscreen [0=window/1=fullscreen]
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRFULLSCREENNATIVERES"></a>
+<h3>r_FullscreenNativeRes</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+Toggles native resolution upscaling.
+If enabled, scene gets upscaled from specified resolution while UI is rendered in native resolution.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRGAMMA"></a>
+<h3>r_Gamma</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+Adjusts the graphics card gamma correction (fast, needs hardware support, affects also HUD and desktop)
+Usage: r_Gamma 1.0
+1 off (default)
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRGEOMCACHEINSTANCETHRESHOLD"></a>
+<h3>r_GeomCacheInstanceThreshold</h3><ul>
+<blockquote><pre><verbatim><tt>
+Threshold after which instancing is used to draw geometry cache pieces
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRGEOMINSTANCING"></a>
+<h3>r_GeomInstancing</h3><ul>
+<blockquote><pre><verbatim><tt>
+Toggles HW geometry instancing.
+Usage: r_GeomInstancing [0/1]
+Default is 1 (on). Set to 0 to disable geom. instancing.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRGEOMINSTANCINGDEBUG"></a>
+<h3>r_GeomInstancingDebug</h3><ul>
+<blockquote><pre><verbatim><tt>
+Toggles HW geometry instancing debug display.
+Usage: r_GeomInstancingDebug [0/1/2]
+Default is 0 (off). Set to 1 to add GPU markers around instanced objects. 2 will visually highlight them as well.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRGEOMINSTANCINGTHRESHOLD"></a>
+<h3>r_GeomInstancingThreshold</h3><ul>
+<blockquote><pre><verbatim><tt>
+If the instance count gets bigger than the specified value the instancing feature is used.
+Usage: r_GeomInstancingThreshold [Num]
+Default is -1 (automatic depending on hardware, used value can be found in the log)
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRGETSCREENSHOT"></a>
+<h3>r_GetScreenShot</h3><ul>
+<blockquote><pre><verbatim><tt>
+To capture one screenshot (variable is set to 0 after capturing)
+0=do not take a screenshot (default), 1=save a screenshot (together with .HDR if enabled), 2=save a screenshot
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRGPUPARTICLES"></a>
+<h3>r_GpuParticles</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enables processing of GPU particles (Default: 1).
+0 - Disabled.
+1 - Enabled.
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRGPUPARTICLESGPUBOUNDINGBOX"></a>
+<h3>r_GpuParticlesGpuBoundingBox</h3><ul>
+<blockquote><pre><verbatim><tt>
+Compute bounding boxes on GPU (Default: 0).
+0 - Bounding box estimated on CPU.
+1 - Bounding box taken from GPU particles.
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRGPUPHYSICSFLUIDDYNAMICSDEBUG"></a>
+<h3>r_GpuPhysicsFluidDynamicsDebug</h3><ul>
+<blockquote><pre><verbatim><tt>
+Draw GPU Fluid Particles for debugging purposes. This drastically decreases simulation performance. (Default: 1).
+0 - Don't draw any debug information.
+1 - Draw acceleration structure bounds and fluid particle positions.
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRGRAINENABLEEXPOSURETHRESHOLD"></a>
+<h3>r_GrainEnableExposureThreshold</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+Enable/Disable Legacy Exposure-based grain threshold
+Usage: r_GrainEnableExposureThreshold [Value]
+Default is 0
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRGRAPHICSPIPELINE"></a>
+<h3>r_GraphicsPipeline</h3><ul>
+<blockquote><pre><verbatim><tt>
+Toggles new optimized graphics pipeline
+  0: Use legacy graphics pipeline
+  1: Use new graphics pipeline with objects compiled on the fly
+  2: Use new graphics pipeline with permanent render objects
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRGRAPHICSPIPELINEMOBILE"></a>
+<h3>r_GraphicsPipelineMobile</h3><ul>
+<blockquote><pre><verbatim><tt>
+Run limited pipeline specifically optimized for mobile devices.
+  1: Using compressed micro GBuffer
+  2: Using standard GBuffer
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRGRAPHICSPIPELINEPASSSCHEDULER"></a>
+<h3>r_GraphicsPipelinePassScheduler</h3><ul>
+<blockquote><pre><verbatim><tt>
+Toggles render pass scheduler that submits passes in a deferred way, allowing improved multithreading and barrier scheduling.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRHDRBLOOM"></a>
+<h3>r_HDRBloom</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enables bloom/glare.
+Usage: r_HDRBloom [0/1]
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRHDRBLOOMQUALITY"></a>
+<h3>r_HDRBloomQuality</h3><ul>
+<blockquote><pre><verbatim><tt>
+Set bloom quality (0: low, 1: medium, 2: high)
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRHDRDEBUG"></a>
+<h3>r_HDRDebug</h3><ul>
+<blockquote><pre><verbatim><tt>
+Toggles HDR debugging info (to debug HDR/eye adaptation)
+Usage: r_HDRDebug
+0 off (default)
+1 display avgerage luminance, estimated luminance, and exposure values
+2 show gamma-corrected scene target without tone-mapping processing
+3 identify illegal colors (grey=normal, red=NotANumber, green=negative)
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRHDRDITHERING"></a>
+<h3>r_HDRDithering</h3><ul>
+<blockquote><pre><verbatim><tt>
+Toggles hdr dithering.
+  0: disabled
+  1: enabled
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRHDREYEADAPTATIONMODE"></a>
+<h3>r_HDREyeAdaptationMode</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+Set the eye adaptation (auto exposure) mode.
+  1: Standard auto exposure (using EV values)
+  2: Legacy auto exposure for backwards compatibility (CE 3.6 to 3.8.1)
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRHDREYEADAPTATIONSPEED"></a>
+<h3>r_HDREyeAdaptationSpeed</h3><ul>
+<blockquote><pre><verbatim><tt>
+HDR rendering eye adaptation speed
+Usage: r_EyeAdaptationSpeed [Value]
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRHDRGRAINAMOUNT"></a>
+<h3>r_HDRGrainAmount</h3><ul>
+<blockquote><pre><verbatim><tt>
+HDR camera grain amount
+Usage: r_HDRGrainAmount [Value]
+Modulates the grain configured in FlowGraph or TimeOfDay.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRHDRRANGEADAPT"></a>
+<h3>r_HDRRangeAdapt</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+Enable/Disable HDR range adaptation (improve precision - minimize banding) 
+Usage: r_HDRRangeAdapt [Value]
+Default is 1
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRHDRRANGEADAPTATIONSPEED"></a>
+<h3>r_HDRRangeAdaptationSpeed</h3><ul>
+<blockquote><pre><verbatim><tt>
+HDR range adaption speed
+Usage: r_HDRRangeAdaptationSpeed [Value]
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRHDRRANGEADAPTLBUFFERMAX"></a>
+<h3>r_HDRRangeAdaptLBufferMax</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+Set range adaptation max adaptation for light buffers (improve precision - minimize banding) 
+Usage: r_HDRRangeAdaptLBufferMax [Value]
+Default is 0.25f
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRHDRRANGEADAPTLBUFFERMAXRANGE"></a>
+<h3>r_HDRRangeAdaptLBufferMaxRange</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+Set range adaptation max range adaptation for light buffers (improve precision - minimize banding) 
+Usage: r_HDRRangeAdaptLBufferMaxRange [Value]
+Default is 2.0f
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRHDRRANGEADAPTMAX"></a>
+<h3>r_HDRRangeAdaptMax</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+Set HDR range adaptation max adaptation (improve precision - minimize banding) 
+Usage: r_HDRRangeAdaptMax [Value]
+Default is 1.0f
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRHDRRANGEADAPTMAXRANGE"></a>
+<h3>r_HDRRangeAdaptMaxRange</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+Set HDR range adaptation max adaptation (improve precision - minimize banding) 
+Usage: r_HDRRangeAdaptMaxRange [Value]
+Default is 4.0f
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRHDRTEXFORMAT"></a>
+<h3>r_HDRTexFormat</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+Sets HDR render target precision. Default is 1.
+Usage: r_HDRTexFormat [Value]
+  0: (lower precision)
+  1: (standard precision)
+  2: (extended precision)
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRHDRVIGNETTING"></a>
+<h3>r_HDRVignetting</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+HDR viggneting
+Usage: r_HDRVignetting [Value]
+Default is 1 (enabled)
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRHEIGHT"></a>
+<h3>r_Height</h3><ul>
+<blockquote><pre><verbatim><tt>
+Sets the display height, in pixels.
+Usage: r_Height [600/768/..]
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRHEIGHTMAPAO"></a>
+<h3>r_HeightMapAO</h3><ul>
+<blockquote><pre><verbatim><tt>
+Large Scale Ambient Occlusion based on height map approximation of the scene
+0=off
+1=quarter resolution
+2=half resolution
+3=full resolution
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRHEIGHTMAPAOAMOUNT"></a>
+<h3>r_HeightMapAOAmount</h3><ul>
+<blockquote><pre><verbatim><tt>
+Height Map Ambient Occlusion Amount
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRHEIGHTMAPAORANGE"></a>
+<h3>r_HeightMapAORange</h3><ul>
+<blockquote><pre><verbatim><tt>
+Range of height map AO around viewer in meters
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRHEIGHTMAPAORESOLUTION"></a>
+<h3>r_HeightMapAOResolution</h3><ul>
+<blockquote><pre><verbatim><tt>
+Texture resolution of the height map used for HeightMapAO
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRHIDESUNINCUBEMAPS"></a>
+<h3>r_HideSunInCubemaps</h3><ul>
+<blockquote><pre><verbatim><tt>
+Stops the sun being drawn during cubemap generation.
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRINITIALWINDOWSIZERATIO"></a>
+<h3>r_InitialWindowSizeRatio</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+Sets the size ratio of the initial application window in relation to the primary monitor resolution.
+Usage: r_InitialWindowSizeRatio [1.0/0.666/..]
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRLOG"></a>
+<h3>r_Log</h3><ul>
+<blockquote><pre><verbatim><tt>
+Logs rendering information to Direct3DLog.txt.
+Use negative values to log a single frame.
+Usage: r_Log +/-[0/1/2/3/4]
+	1: Logs a list of all shaders without profile info.
+	2: Log contains a list of all shaders with profile info.
+	3: Logs all API function calls.
+	4: Highly detailed pipeline log, including all passes,
+			states, lights and pixel/vertex shaders.
+Default is 0 (off). Use this function carefully, because
+log files grow very quickly.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRLOGSHADERS"></a>
+<h3>r_LogShaders</h3><ul>
+<blockquote><pre><verbatim><tt>
+Logs shaders info to Direct3DLogShaders.txt
+0: off
+1: normal
+2: extended
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRLOGTEXSTREAMING"></a>
+<h3>r_LogTexStreaming</h3><ul>
+<blockquote><pre><verbatim><tt>
+Logs streaming info to Direct3DLogStreaming.txt
+0: off
+1: normal
+2: extended
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRLOGVBUFFERS"></a>
+<h3>r_LogVBuffers</h3><ul>
+<blockquote><pre><verbatim><tt>
+Logs vertex buffers in memory to 'LogVBuffers.txt'.
+Usage: r_LogVBuffers [0/1]
+Default is 0 (off).
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRLOGVIDMEM"></a>
+<h3>r_LogVidMem</h3><ul>
+<blockquote><pre><verbatim><tt>
+Logs vid mem information to VidMemLog.txt.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRMATERIALSBATCHING"></a>
+<h3>r_MaterialsBatching</h3><ul>
+<blockquote><pre><verbatim><tt>
+Toggles materials batching.
+Usage: r_MaterialsBatching [0/1]
+Default is 1 (on). Set to 0 to disable.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRMAXFRAMELATENCY"></a>
+<h3>r_MaxFrameLatency</h3><ul>
+<blockquote><pre><verbatim><tt>
+Maximum number of frames that can be in-flight on the GPU
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRMAXSUITPULSESPEEDMULTIPLIER"></a>
+<h3>r_MaxSuitPulseSpeedMultiplier</h3><ul>
+<blockquote><pre><verbatim><tt>
+Max suit pulse speed multiplier - default = 1.0
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRMEASUREOVERDRAWSCALE"></a>
+<h3>r_MeasureOverdrawScale</h3><ul>
+<blockquote></b>*TODO*</b></blockquote>
+</ul>
+<hr>
+<a name="AnchorRMERGESHADOWDRAWCALLS"></a>
+<h3>r_MergeShadowDrawcalls</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enabled Merging of RenderChunks for ShadowRendering
+Default is 1 (enabled). 0 disabled
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRMESHINSTANCEPOOLSIZE"></a>
+<h3>r_MeshInstancePoolSize</h3><ul>
+<blockquote><pre><verbatim><tt>
+The size of the pool for volatile render data in kilobytes. Disabled by default on PC (mesh data allocated on heap).Enabled by default on consoles. Requires app restart to change.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRMESHPOOLFORCEFREEAFTERUPDATE"></a>
+<h3>r_MeshPoolForceFreeAfterUpdate</h3><ul>
+<blockquote><pre><verbatim><tt>
+Force mesh pool (malloc) allocations to free after the GPU buffer update.Fixes allocations not being freed when RENDERMESH_BUFFER_ENABLE_DIRECT_ACCESS is off on consoles.Disabled by default on PC.Enabled by default on consoles. Requires app restart to change.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRMESHPOOLSIZE"></a>
+<h3>r_MeshPoolSize</h3><ul>
+<blockquote><pre><verbatim><tt>
+The size of the pool for render data in kilobytes. Disabled by default on PC (mesh data allocated on heap).Enabled by default on consoles. Requires app restart to change.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRMESHPRECACHE"></a>
+<h3>r_MeshPrecache</h3><ul>
+<blockquote></b>*TODO*</b></blockquote>
+</ul>
+<hr>
+<a name="AnchorRMOTIONBLUR"></a>
+<h3>r_MotionBlur</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+Enables per object and camera motion blur.
+Usage: r_MotionBlur [0/1/2/3]
+Default is 1 (camera motion blur on).
+1: camera motion blur
+2: camera and object motion blur
+3: debug mode
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRMOTIONBLURCAMERAMOTIONSCALE"></a>
+<h3>r_MotionBlurCameraMotionScale</h3><ul>
+<blockquote><pre><verbatim><tt>
+Reduces motion blur for camera movements to account for a fixed focus point of the viewer.
+Default: 0.2
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRMOTIONBLURGBUFFERVELOCITY"></a>
+<h3>r_MotionBlurGBufferVelocity</h3><ul>
+<blockquote><pre><verbatim><tt>
+Pack velocity output in g-buffer.
+Usage: r_MotionBlurGBufferVelocity [0/1]
+Default is 1 (enabled). 0 - disabled
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRMOTIONBLURMAXVIEWDIST"></a>
+<h3>r_MotionBlurMaxViewDist</h3><ul>
+<blockquote><pre><verbatim><tt>
+Sets motion blur max view distance for objects.
+Usage: r_MotionBlurMaxViewDist [0...1]
+Default is 16 meters
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRMOTIONBLURQUALITY"></a>
+<h3>r_MotionBlurQuality</h3><ul>
+<blockquote><pre><verbatim><tt>
+Set motion blur sample count.
+Usage: r_MotionBlurQuality [0/1]
+0 - low quality, 1 - medium quality, 2 - high quality
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRMOTIONBLURSHUTTERSPEED"></a>
+<h3>r_MotionBlurShutterSpeed</h3><ul>
+<blockquote><pre><verbatim><tt>
+Sets camera exposure time for motion blur as 1/x seconds.
+Default: 250 (1/250 of a second)
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRMOTIONBLURTHRESHOLD"></a>
+<h3>r_MotionBlurThreshold</h3><ul>
+<blockquote><pre><verbatim><tt>
+Object motion blur velocity threshold.
+Usage: r_MotionBlurThreshold (val)
+Default is 0.0001.  0 - disabled
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRMOTIONVECTORS"></a>
+<h3>r_MotionVectors</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enables generation of motion vectors for dynamic objects
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRMOUSECONTROLLEREMULATION"></a>
+<h3>r_MouseControllerEmulation</h3><ul>
+<blockquote><pre><verbatim><tt>
+Should the controller be used to emulate mouse input?
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRMOUSECURSORSOFTWAREOFFSETX"></a>
+<h3>r_MouseCursorSoftwareOffsetX</h3><ul>
+<blockquote><pre><verbatim><tt>
+X offset for the mouse cursor to render at (Software cursor only)
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRMOUSECURSORSOFTWAREOFFSETY"></a>
+<h3>r_MouseCursorSoftwareOffsetY</h3><ul>
+<blockquote><pre><verbatim><tt>
+Y offset for the mouse cursor to render at (Software cursor only)
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRMOUSECURSORTEXTURE"></a>
+<h3>r_MouseCursorTexture</h3><ul>
+<blockquote><pre><verbatim><tt>
+Sets the image (dds file) to be displayed as the mouse cursor
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRMOUSEUSESYSTEMCURSOR"></a>
+<h3>r_MouseUseSystemCursor</h3><ul>
+<blockquote><pre><verbatim><tt>
+Should the application use the hardware mouse cursor?
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRMULTIGPU"></a>
+<h3>r_MultiGPU</h3><ul>
+<blockquote><pre><verbatim><tt>
+Toggles MGPU support. Should usually be set before startup.
+  0: force off
+  1: automatic detection (reliable with SLI, does not respect driver app profiles with Crossfire)
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRMULTITHREADED"></a>
+<h3>r_MultiThreaded</h3><ul>
+REQUIRE_APP_RESTART<br>
+<blockquote><pre><verbatim><tt>
+Enables dedicated render thread.
+  0: disabled
+  1: enabled
+  2: automatic detection
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRMULTITHREADEDDRAWING"></a>
+<h3>r_MultiThreadedDrawing</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enables submission of render items in dedicated jobs.
+  0: disabled
+  N: use specified number of concurrent draw recording jobs
+ -1: automatically choose optimal number of recording jobs
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRMULTITHREADEDDRAWINGMINJOBSIZE"></a>
+<h3>r_MultiThreadedDrawingMinJobSize</h3><ul>
+<blockquote><pre><verbatim><tt>
+Specifies threshold for creation of recording jobs.
+  0: no threshold
+  N: minimum number of render items per job
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRNIGHTVISION"></a>
+<h3>r_NightVision</h3><ul>
+<blockquote><pre><verbatim><tt>
+Toggles nightvision enabling.
+Usage: r_NightVision [0/1]
+Default is 2 (HDR). Set to 1 (older version - kept for backward compatibility)Set to 3 to enable debug mode (force enabling).Set to 0 to completely disable nightvision. 
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRNIGHTVISIONBRIGHTLEVEL"></a>
+<h3>r_NightVisionBrightLevel</h3><ul>
+<blockquote><pre><verbatim><tt>
+Set nightvision bloom brightlevel.
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRNIGHTVISIONCAMMOVNOISEAMOUNT"></a>
+<h3>r_NightVisionCamMovNoiseAmount</h3><ul>
+<blockquote><pre><verbatim><tt>
+Set nightvision noise amount based on camera movement.
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRNIGHTVISIONCAMMOVNOISEBLENDSPEED"></a>
+<h3>r_NightVisionCamMovNoiseBlendSpeed</h3><ul>
+<blockquote><pre><verbatim><tt>
+Set nightvision noise amount blend speed.
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRNIGHTVISIONFINALMUL"></a>
+<h3>r_NightVisionFinalMul</h3><ul>
+<blockquote><pre><verbatim><tt>
+Set nightvision final color multiplier for fine tunning.
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRNIGHTVISIONSONARLIFETIME"></a>
+<h3>r_NightVisionSonarLifetime</h3><ul>
+<blockquote><pre><verbatim><tt>
+Set nightvision sonar hints lifetime.
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRNIGHTVISIONSONARMULTIPLIER"></a>
+<h3>r_NightVisionSonarMultiplier</h3><ul>
+<blockquote><pre><verbatim><tt>
+Set nightvision sonar hints color multiplier.
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRNIGHTVISIONSONARRADIUS"></a>
+<h3>r_NightVisionSonarRadius</h3><ul>
+<blockquote><pre><verbatim><tt>
+Set nightvision sonar hints radius.
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRNODRAW"></a>
+<h3>r_NoDraw</h3><ul>
+<blockquote><pre><verbatim><tt>
+Disable submitting of certain draw operations: 1-(Do not process render objects at all), 2-(Do not submit individual render objects), 3-(No DrawIndexed) 4-Disable entire GraphicsPipeline execution.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRNODRAWNEAR"></a>
+<h3>r_NoDrawNear</h3><ul>
+<blockquote><pre><verbatim><tt>
+Disable drawing of near objects.
+Usage: r_NoDrawNear [0/1]
+Default is 0 (near objects are drawn).
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRNOHWGAMMA"></a>
+<h3>r_NoHWGamma</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+Sets renderer to ignore hardware gamma correction.
+Usage: r_NoHWGamma [0/1/2]
+0 - allow hardware gamma correction
+1 - disable hardware gamma correction
+2 - disable hardware gamma correction in Editor
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRNORMALSLENGTH"></a>
+<h3>r_NormalsLength</h3><ul>
+<blockquote><pre><verbatim><tt>
+Sets the length of displayed vectors.
+r_NormalsLength 0.2
+Default is 0.2 (meters). Used with r_ShowTangents and r_ShowNormals.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorROVERDRAWCOMPLEXITY"></a>
+<h3>r_OverdrawComplexity</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enables visualization of depth- and quad-overdraw complexity.
+Making the mode negative results in all evaluations taking ZPrePass into account.Usage: r_OverdrawComplexity [0/1/2/3/4]
+0: no overdraw shown (default)
+1: overdraw without any culling
+2: overdraw with depth culling (z-test)
+3: rejection rate with depth culling (z-test)
+4: overdraw without any culling, including quad-overdraw (dead lanes)
+5: overdraw with depth culling (z-test), including quad-overdraw (dead lanes)
+6: rejection rate with depth culling (z-test), including quad-overdraw (dead lanes)
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorROVERDRAWCOMPLEXITYBLUEPOINT"></a>
+<h3>r_OverdrawComplexityBluePoint</h3><ul>
+<blockquote><pre><verbatim><tt>
+Specifies which integer count is anchored at dark blue (2,25,147). Default is 4.
+Usage: r_OverdrawComplexityBluePoint [n]
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorROVERDRAWCOMPLEXITYCOMPRESSION"></a>
+<h3>r_OverdrawComplexityCompression</h3><ul>
+<blockquote><pre><verbatim><tt>
+Amount of compression applied after logarithmic mapping (linear divisor).
+Usage: r_OverdrawComplexityCompression [n]
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorROVERDRAWCOMPLEXITYSMOOTHNESS"></a>
+<h3>r_OverdrawComplexitySmoothness</h3><ul>
+<blockquote><pre><verbatim><tt>
+Smoothness of the logarithmic mapping of the counts (the value is the log-base).
+Smaller values produce a steeper mapping than larger values.
+Usage: r_OverdrawComplexitySmoothness [n]
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorROVERRIDEDXGIADAPTER"></a>
+<h3>r_overrideDXGIAdapter</h3><ul>
+REQUIRE_APP_RESTART<br>
+<blockquote><pre><verbatim><tt>
+Specifies index of the preferred video adapter to be used for rendering (-1=off, loops until first suitable adapter is found).
+Use this to resolve which video card to use if more than one DX11 capable GPU is available in the system.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorROVERRIDEREFRESHRATE"></a>
+<h3>r_overrideRefreshRate</h3><ul>
+DUMPTODISK, RESTRICTEDMODE<br>
+<blockquote><pre><verbatim><tt>
+Enforces specified refresh rate when running in fullscreen (0=off).
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorROVERRIDESCANLINEORDER"></a>
+<h3>r_overrideScanlineOrder</h3><ul>
+DUMPTODISK, RESTRICTEDMODE<br>
+<blockquote><pre><verbatim><tt>
+Enforces specified scanline order when running in fullscreen.
+0=off,
+1=progressive,
+2=interlaced (upper field first),
+3=interlaced (lower field first)
+Usage: r_overrideScanlineOrder [0/1/2/3]
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorROVERSCANBORDERS"></a>
+<h3>r_OverscanBorders</h3><ul>
+<blockquote><pre><verbatim><tt>
+Changes the size of the overscan borders for the left/right and top/bottom
+of the screen for adjusting the title safe area. This is for logo placements
+and text printout to account for the TV overscan and is mostly needed for consoles.
+If only one value is specified, the overscan borders for left/right and top/bottom
+are set simultaneously, but you may also specify different percentages for left/right
+and top/bottom.
+Usage: r_OverscanBorders [0..25]
+       r_OverscanBorders [0..25] [0..25]
+Default is 0=off, >0 defines the size of the overscan borders for left/right
+or top/bottom as percentages of the whole screen size (e.g. 7.5).
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorROVERSCANBORDERSCALEX"></a>
+<h3>r_OverscanBorderScaleX</h3><ul>
+<blockquote><pre><verbatim><tt>
+Sets the overscan border width scale
+Usage: r_OverscanBorderScaleX [0.0->0.25]
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorROVERSCANBORDERSCALEY"></a>
+<h3>r_OverscanBorderScaleY</h3><ul>
+<blockquote><pre><verbatim><tt>
+Sets the overscan border height scale
+Usage: r_OverscanBorderScaleY [0.0->0.25]
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorROVERSCANBORDERSDRAWDEBUGVIEW"></a>
+<h3>r_OverscanBordersDrawDebugView</h3><ul>
+DUMPTODISK, RESTRICTEDMODE<br>
+<blockquote><pre><verbatim><tt>
+Toggles drawing overscan borders.
+Usage: r_OverscanBordersDrawDebugView [0=off/1=show]
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRPARTICLEMAXVERTICEPOOLSIZE"></a>
+<h3>r_ParticleMaxVerticePoolSize</h3><ul>
+REQUIRE_APP_RESTART<br>
+<blockquote><pre><verbatim><tt>
+Max size of Particles' buffers
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRPARTICLESAMOUNTGI"></a>
+<h3>r_ParticlesAmountGI</h3><ul>
+<blockquote><pre><verbatim><tt>
+Global illumination amount for particles without material.
+Usage: r_ParticlesAmountGI [n]
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRPARTICLESDEBUG"></a>
+<h3>r_ParticlesDebug</h3><ul>
+<blockquote><pre><verbatim><tt>
+Particles debugging
+Usage: 
+0 disabled
+1 particles screen coverage (red = bad, blue = good)
+2 particles overdraw (white = really bad, red = bad, blue = good)
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRPARTICLESHALFRES"></a>
+<h3>r_ParticlesHalfRes</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enables (1) or forces (2) rendering of particles in a half-resolution buffer.
+Usage: r_ParticlesHalfRes [0/1/2]
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRPARTICLESHALFRESAMOUNT"></a>
+<h3>r_ParticlesHalfResAmount</h3><ul>
+<blockquote><pre><verbatim><tt>
+Sets particle half-res buffer to half (0) or quarter (1) screen size.
+Usage: r_ParticlesHalfResForce [0/1]
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRPARTICLESHALFRESBLENDMODE"></a>
+<h3>r_ParticlesHalfResBlendMode</h3><ul>
+<blockquote><pre><verbatim><tt>
+Specifies which particles can be rendered in half resolution.
+Usage: r_ParticlesHalfResBlendMode [0=alpha / 1=additive]
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRPARTICLESINSTANCEVERTICES"></a>
+<h3>r_ParticlesInstanceVertices</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enable instanced-vertex rendering.
+Usage: r_ParticlesInstanceVertices [0/1]
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRPARTICLESREFRACTION"></a>
+<h3>r_ParticlesRefraction</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enables refractive particles.
+Usage: r_ParticlesRefraction [0/1]
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRPARTICLESSOFTISEC"></a>
+<h3>r_ParticlesSoftIsec</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enables particles soft intersections.
+Usage: r_ParticlesSoftIsec [0/1]
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRPARTICLESTESSELLATION"></a>
+<h3>r_ParticlesTessellation</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enables particle tessellation for higher quality lighting. (DX11 only)
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRPARTICLESTESSELLATIONTRISIZE"></a>
+<h3>r_ParticlesTessellationTriSize</h3><ul>
+<blockquote><pre><verbatim><tt>
+Sets particles tessellation triangle screen space size in pixels (DX11 only)
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRPARTICLEVERTICEPOOLSIZE"></a>
+<h3>r_ParticleVerticePoolSize</h3><ul>
+REQUIRE_APP_RESTART<br>
+<blockquote><pre><verbatim><tt>
+Initial size Particles' buffers
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRPIPELINERESOURCEDISCARDAFTERFRAME"></a>
+<h3>r_PipelineResourceDiscardAfterFrame</h3><ul>
+<blockquote><pre><verbatim><tt>
+0=Off,
+1=Allow for CharacterToolPipeline only,
+2=Allow for all graphics pipelines
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRPOSTPROCESSEFFECTS"></a>
+<h3>r_PostProcessEffects</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enables post processing special effects.
+Usage: r_PostProcessEffects [0/1/2]
+Default is 1 (enabled). 2 enables and displays active effects
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRPOSTPROCESSFILTERS"></a>
+<h3>r_PostProcessFilters</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enables post processing special effects filters.
+Usage: r_PostProcessEffectsFilters [0/1]
+Default is 1 (enabled). 0 disabled
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRPOSTPROCESSGAMEFX"></a>
+<h3>r_PostProcessGameFx</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enables post processing special effects game fx.
+Usage: r_PostProcessEffectsGameFx [0/1]
+Default is 1 (enabled). 0 disabled
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRPOSTPROCESSHUD3D"></a>
+<h3>r_PostProcessHUD3D</h3><ul>
+<blockquote><pre><verbatim><tt>
+Toggles 3d hud post processing.
+Usage: r_PostProcessHUD3D [0/1]
+Default is 1 (post process hud enabled). 0 Disabled
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRPOSTPROCESSHUD3DCACHE"></a>
+<h3>r_PostProcessHUD3DCache</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enables 3d hud caching overframes.
+Usage: r_PostProcessHUD3DCache [0/1/2/3]
+Default is 0 (disabled). 1 Cache every 1 frame. 2 Every 2 frames. Etc
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRPOSTPROCESSHUD3DDEBUGVIEW"></a>
+<h3>r_PostProcessHUD3DDebugView</h3><ul>
+<blockquote><pre><verbatim><tt>
+Debug views for 3d hud post processing.
+Usage: CV_r_PostProcessHUD3DDebugView [0/1/2/3]
+Default is 0 (disabled). 1 Solid fill. 2 Wire frame. 3 Unwrap mesh onto flash texture
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRPOSTPROCESSHUD3DGLOWAMOUNT"></a>
+<h3>r_PostProcessHUD3DGlowAmount</h3><ul>
+<blockquote><pre><verbatim><tt>
+Controls 3D HUD 'Glow' Amount.
+Usage: r_PostProcessHUD3DGlowAmount [> 0.0]
+Default is 1.0f, higher = more glow
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRPOSTPROCESSHUD3DSHADOWAMOUNT"></a>
+<h3>r_PostProcessHUD3DShadowAmount</h3><ul>
+<blockquote><pre><verbatim><tt>
+Controls 3D HUD 'Shadow' Amount.
+Usage: r_PostProcessHUD3DShadowAmount [> 0.0]
+Default is 1.7f, higher = darker
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRPOSTPROCESSHUD3DSTENCILCLEAR"></a>
+<h3>r_PostProcessHUD3DStencilClear</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enables stencil clears for flash masks when rendering HUD in 3D post process.
+Usage: r_PostProcessHUD3DNoStencilClear [0/1]
+Default is 1 (enabled), 0 disabled
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRPOSTPROCESSNANOGLASSDEBUGVIEW"></a>
+<h3>r_PostProcessNanoGlassDebugView</h3><ul>
+<blockquote><pre><verbatim><tt>
+Debug views for Nano Glass post processing.
+Usage: CV_r_PostProcessNanoGlassDebugView [0/1]
+Default is 0 (disabled). 1 Wire frame.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRPOSTPROCESSPARAMSBLENDING"></a>
+<h3>r_PostProcessParamsBlending</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enables post processing effects parameters smooth blending
+Usage: r_PostProcessEffectsParamsBlending [0/1]
+Default is 1 (enabled).
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRPOSTPROCESSPARAMSBLENDINGTIMESCALE"></a>
+<h3>r_PostprocessParamsBlendingTimeScale</h3><ul>
+<blockquote><pre><verbatim><tt>
+Sets post processing effects parameters smooth blending time scale
+Usage: r_PostprocessParamsBlendingTimeScale [scale]
+Default is 12.0f.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRPOSTPROCESSRESET"></a>
+<h3>r_PostProcessReset</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enables post processing special effects reset.
+Usage: r_PostProcessEffectsReset [0/1]
+Default is 0 (disabled). 1 enabled
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRPRECACHESHADERLIST"></a>
+<h3>r_PrecacheShaderList</h3><ul>
+<blockquote></b>*TODO*</b></blockquote>
+</ul>
+<hr>
+<a name="AnchorRPRINTMEMORYLEAKS"></a>
+<h3>r_PrintMemoryLeaks</h3><ul>
+<blockquote></b>*TODO*</b></blockquote>
+</ul>
+<hr>
+<a name="AnchorRPROFILER"></a>
+<h3>r_profiler</h3><ul>
+<blockquote><pre><verbatim><tt>
+Display render pipeline profiler.
+  0: Disabled
+  1: Basic overview
+  2: Detailed pass stats
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRPROFILERSMOOTHINGWEIGHT"></a>
+<h3>r_profilerSmoothingWeight</h3><ul>
+<blockquote><pre><verbatim><tt>
+Set how much the current time measurement weights into the previous one.
+  Single Exponential Smoothing -> (1-a)*oldVal + a*newVal
+  Range: [0.0, 1.0]
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRPROFILERTARGETFPS"></a>
+<h3>r_profilerTargetFPS</h3><ul>
+<blockquote><pre><verbatim><tt>
+Target framerate for application.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRRAIN"></a>
+<h3>r_Rain</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enables rain rendering
+Usage: r_Rain [0/1/2]
+0 - disabled1 - enabled2 - enabled with rain occlusion
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRRAINAMOUNT"></a>
+<h3>r_RainAmount</h3><ul>
+<blockquote><pre><verbatim><tt>
+Sets rain amount
+Usage: r_RainAmount
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRRAINDISTMULTIPLIER"></a>
+<h3>r_RainDistMultiplier</h3><ul>
+<blockquote><pre><verbatim><tt>
+Rain layer distance from camera multiplier
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRRAINDROPSEFFECT"></a>
+<h3>r_RainDropsEffect</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enable RainDrops effect.
+Usage: r_RainDropEffect [0/1/2]
+0: force off
+1: on (default)
+2: on (forced)
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRRAINIGNORENEAREST"></a>
+<h3>r_RainIgnoreNearest</h3><ul>
+<blockquote><pre><verbatim><tt>
+Disables rain wet/reflection layer for nearest objects
+Usage: r_RainIgnoreNearest [0/1]
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRRAINMAXVIEWDIST"></a>
+<h3>r_RainMaxViewDist</h3><ul>
+<blockquote><pre><verbatim><tt>
+Sets rain max view distance
+Usage: r_RainMaxViewDist
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRRAINMAXVIEWDISTDEFERRED"></a>
+<h3>r_RainMaxViewDist_Deferred</h3><ul>
+<blockquote><pre><verbatim><tt>
+Sets maximum view distance (in meters) for deferred rain reflection layer
+Usage: r_RainMaxViewDist_Deferred [n]
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRRAINOCCLUDERSIZETRESHOLD"></a>
+<h3>r_RainOccluderSizeTreshold</h3><ul>
+<blockquote><pre><verbatim><tt>
+Only objects bigger than this size will occlude rain
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRRCAUTOINVOKE"></a>
+<h3>r_RC_AutoInvoke</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enable calling the resource compiler (rc.exe) to compile assets at run-time if the date check
+shows that the destination is older or does not exist.
+Usage: r_RC_AutoInvoke 0 (default is 1)
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRREFLECTIONS"></a>
+<h3>r_Reflections</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+Toggles reflections.
+Usage: r_Reflections [0/1]
+Default is 1 (reflects).
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRREFLECTIONSOFFSET"></a>
+<h3>r_ReflectionsOffset</h3><ul>
+<blockquote></b>*TODO*</b></blockquote>
+</ul>
+<hr>
+<a name="AnchorRREFLECTIONSQUALITY"></a>
+<h3>r_ReflectionsQuality</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+Toggles reflections quality.
+Usage: r_ReflectionsQuality [0/1/2/3]
+Default is 0 (terrain only), 1 (terrain + particles), 2 (terrain + particles + brushes), 3 (everything)
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRREFLECTTEXTURESLOTS"></a>
+<h3>r_ReflectTextureSlots</h3><ul>
+<blockquote><pre><verbatim><tt>
+Reflect texture slot information from shader
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRREFRACTION"></a>
+<h3>r_Refraction</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enables refraction.
+Usage: r_Refraction [0/1]
+Default is 1 (on). Set to 0 to disable.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRREFRACTIONPARTIALRESOLVEMAXRESOLVECOUNT"></a>
+<h3>r_RefractionPartialResolveMaxResolveCount</h3><ul>
+<blockquote><pre><verbatim><tt>
+Provides an upper limit on partial screen resolves per render-items list.
+(Unlimited if a non-positive integer is provided)
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRREFRACTIONPARTIALRESOLVEMINIMALRESOLVEAREA"></a>
+<h3>r_RefractionPartialResolveMinimalResolveArea</h3><ul>
+<blockquote><pre><verbatim><tt>
+Minimal resolve area, in pixels, required to inject a partial resolve (default: 0).
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRREFRACTIONPARTIALRESOLVEMODE"></a>
+<h3>r_RefractionPartialResolveMode</h3><ul>
+<blockquote><pre><verbatim><tt>
+Specifies mode of operation of partial screen resolves before refraction
+Usage: r_RefractionPartialResolveMode [0/1/2]
+0: Static approach: Single resolve pass before transparent forward pass.
+1: Simple iterative approach: Resolve pass before every refractive render items that requires resolve.
+2: Topological sorting of overlaping resolve regions (default)
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRREFRACTIONPARTIALRESOLVESDEBUG"></a>
+<h3>r_RefractionPartialResolvesDebug</h3><ul>
+<blockquote><pre><verbatim><tt>
+Toggle refraction partial resolves debug display
+Usage: r_RefractionPartialResolvesDebug
+0: disable 
+1: Statistics 
+2: Bounding boxes 
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRRELEASEALLRESOURCESONEXIT"></a>
+<h3>r_ReleaseAllResourcesOnExit</h3><ul>
+<blockquote></b>*TODO*</b></blockquote>
+</ul>
+<hr>
+<a name="AnchorRRELOADSHADERS"></a>
+<h3>r_ReloadShaders</h3><ul>
+<blockquote><pre><verbatim><tt>
+Reloads shaders.
+Usage: r_ReloadShaders [0/1]
+Default is 0. Set to 1 to reload shaders.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRRENDERMESHHASHGRIDUNITSIZE"></a>
+<h3>r_RenderMeshHashGridUnitSize</h3><ul>
+<blockquote><pre><verbatim><tt>
+Controls density of render mesh triangle indexing structures
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRRENDERTARGETPOOLSIZE"></a>
+<h3>r_RenderTargetPoolSize</h3><ul>
+<blockquote><pre><verbatim><tt>
+Size of pool for render targets in MB.
+Default is 50(MB).
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRREPROJECTONLYSTATICOBJECTS"></a>
+<h3>r_ReprojectOnlyStaticObjects</h3><ul>
+<blockquote><pre><verbatim><tt>
+Forces a split in the zpass, to prevent moving object from beeing reprojected
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRRESIZABLEWINDOW"></a>
+<h3>r_resizableWindow</h3><ul>
+<blockquote><pre><verbatim><tt>
+Turn on resizable window borders. Changes are only applied after changing the window style once.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRSHADERCOMPILERDONTCACHE"></a>
+<h3>r_ShaderCompilerDontCache</h3><ul>
+<blockquote><pre><verbatim><tt>
+Disables caching on server side.
+Usage: r_ShaderCompilerDontCache 0 #
+Default is 0
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRSHADERCOMPILERFOLDERNAME"></a>
+<h3>r_ShaderCompilerFolderName</h3><ul>
+<blockquote><pre><verbatim><tt>
+Usage: r_ShaderCompilerFolderName foldername 
+Default is empty. This overwrites the default path of using the game directory name when storing shader caches.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRSHADERCOMPILERFOLDERSUFFIX"></a>
+<h3>r_ShaderCompilerFolderSuffix</h3><ul>
+<blockquote><pre><verbatim><tt>
+Usage: r_ShaderCompilerFolderSuffix suffix 
+Default is empty. Set to some other value to append this suffix to the sys_game_folder when compiling shaders
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRSHADERCOMPILERPORT"></a>
+<h3>r_ShaderCompilerPort</h3><ul>
+<blockquote><pre><verbatim><tt>
+set user defined port of the shader compile server.
+Usage: r_ShaderCompilerPort 61453 #
+Default is 61453
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRSHADERCOMPILERSERVER"></a>
+<h3>r_ShaderCompilerServer</h3><ul>
+<blockquote><pre><verbatim><tt>
+Usage: r_ShaderCompilerServer <ip;ip;ip;...> 
+Default is localhost 
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRSHADEREMAILCCS"></a>
+<h3>r_ShaderEmailCCs</h3><ul>
+<blockquote><pre><verbatim><tt>
+Adds optional CC addresses to shader error emails
+Default is empty 
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRSHADEREMAILTAGS"></a>
+<h3>r_ShaderEmailTags</h3><ul>
+<blockquote><pre><verbatim><tt>
+Adds optional tags to shader error emails e.g. own name or build run
+Usage: r_ShaderEmailTags "some set of tags or text" 
+Default is build version 
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRSHADERSALLOWCOMPILATION"></a>
+<h3>r_ShadersAllowCompilation</h3><ul>
+<blockquote></b>*TODO*</b></blockquote>
+</ul>
+<hr>
+<a name="AnchorRSHADERSASYNCACTIVATION"></a>
+<h3>r_ShadersAsyncActivation</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enable asynchronous shader activation
+Usage: r_ShadersAsyncActivation [0/1]
+ 0 = off, (stalling) synchronous shaders activation
+ 1 = on, shaders are activated/streamed asynchronously
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRSHADERSASYNCCOMPILING"></a>
+<h3>r_ShadersAsyncCompiling</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enable asynchronous shader compiling
+Usage: r_ShadersAsyncCompiling [0/1/2/3]
+ 0 = off, (stalling) shaders compiling
+ 1 = on, shaders are compiled in parallel, missing shaders are rendered in yellow
+ 2 = on, shaders are compiled in parallel, missing shaders are not rendered
+ 3 = on, shaders are compiled in parallel in precache mode
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRSHADERSASYNCMAXTHREADS"></a>
+<h3>r_ShadersAsyncMaxThreads</h3><ul>
+DUMPTODISK<br>
+<blockquote></b>*TODO*</b></blockquote>
+</ul>
+<hr>
+<a name="AnchorRSHADERSCACHECLEARONVERSIONCHANGE"></a>
+<h3>r_shadersCacheClearOnVersionChange</h3><ul>
+<blockquote><pre><verbatim><tt>
+0 off, 1 locally cached compiled shader folder is deleted if a new game version is detected.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRSHADERSCACHEDETERMINISTIC"></a>
+<h3>r_ShadersCacheDeterministic</h3><ul>
+<blockquote><pre><verbatim><tt>
+Ensures that 2 shaderCaches built from the same source are binary equal
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRSHADERSCACHEPRECACHEALL"></a>
+<h3>r_ShadersCachePrecacheAll</h3><ul>
+<blockquote><pre><verbatim><tt>
+Precaches all possible combinations for every shader instance
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRSHADERSCOMPILEAUTOACTIVATE"></a>
+<h3>r_ShadersCompileAutoActivate</h3><ul>
+<blockquote><pre><verbatim><tt>
+Automatically reenable shader compilation if outdated shader is detected
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRSHADERSCOMPILECOMPATIBLE"></a>
+<h3>r_ShadersCompileCompatible</h3><ul>
+<blockquote></b>*TODO*</b></blockquote>
+</ul>
+<hr>
+<a name="AnchorRSHADERSCOMPILESTRICT"></a>
+<h3>r_ShadersCompileStrict</h3><ul>
+<blockquote></b>*TODO*</b></blockquote>
+</ul>
+<hr>
+<a name="AnchorRSHADERSDEBUG"></a>
+<h3>r_ShadersDebug</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+Enable special logging when shaders become compiled
+Usage: r_ShadersDebug [0/1/2/3/4]
+ 1 = assembly into directory Main/{Game}/shaders/cache/d3d9
+ 2 = compiler input into directory Main/{Game}/testcg
+ 3 = compiler input with debug information (useful for PIX etc./{Game}/testcg_1pass
+ 4 = compiler input with debug information, but optimized shaders
+Default is 0 (off)
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRSHADERSEDITING"></a>
+<h3>r_ShadersEditing</h3><ul>
+<blockquote><pre><verbatim><tt>
+Force all cvars to settings, which allow shader editing
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRSHADERSEXPORT"></a>
+<h3>r_ShadersExport</h3><ul>
+<blockquote><pre><verbatim><tt>
+0 off, 1 allow shader export during shader cache generation - Currently unavailable.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRSHADERSIGNOREINCLUDESCHANGING"></a>
+<h3>r_ShadersIgnoreIncludesChanging</h3><ul>
+<blockquote></b>*TODO*</b></blockquote>
+</ul>
+<hr>
+<a name="AnchorRSHADERSIMPORT"></a>
+<h3>r_ShadersImport</h3><ul>
+<blockquote><pre><verbatim><tt>
+0 off, 1 import and allow fallback to getBinShader, 2 import, no fallback if import fails (optimal).
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRSHADERSLAZYUNLOAD"></a>
+<h3>r_ShadersLazyUnload</h3><ul>
+<blockquote></b>*TODO*</b></blockquote>
+</ul>
+<hr>
+<a name="AnchorRSHADERSLOGCACHEMISSES"></a>
+<h3>r_ShadersLogCacheMisses</h3><ul>
+<blockquote><pre><verbatim><tt>
+Log all shader caches misses on HD (both level and global shader cache misses).
+0 = No logging to disk or TTY
+1 = Logging to disk only
+2 = Logging to disk and TTY (default)
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRSHADERSPRECACHEALLLIGHTS"></a>
+<h3>r_ShadersPrecacheAllLights</h3><ul>
+<blockquote></b>*TODO*</b></blockquote>
+</ul>
+<hr>
+<a name="AnchorRSHADERSREMOTECOMPILER"></a>
+<h3>r_ShadersRemoteCompiler</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+Enables remote shader compilation on dedicated machine
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRSHADERSSUBMITREQUESTLINE"></a>
+<h3>r_ShadersSubmitRequestline</h3><ul>
+<blockquote></b>*TODO*</b></blockquote>
+</ul>
+<hr>
+<a name="AnchorRSHADERTARGET"></a>
+<h3>r_ShaderTarget</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+Shader cache generation only CVar.Sets the shader generation target ( Orbis/Durango/D3D11/D3D12/Vulkan ).
+Specify in system.cfg like this: r_ShaderTarget = "D3D11"
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRSHADOWCASTINGLIGHTSMAXCOUNT"></a>
+<h3>r_ShadowCastingLightsMaxCount</h3><ul>
+REQUIRE_APP_RESTART<br>
+<blockquote><pre><verbatim><tt>
+Maximum number of simultaneously visible shadow casting lights
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRSHADOWGENDEPTHCLIP"></a>
+<h3>r_ShadowGenDepthClip</h3><ul>
+<blockquote><pre><verbatim><tt>
+0=disable shadow gen depth clipping, 1=enable shadow gen depth clipping
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRSHADOWJITTERING"></a>
+<h3>r_ShadowJittering</h3><ul>
+<blockquote><pre><verbatim><tt>
+Shadow map jittering radius.
+In PC the only use of this cvar is to instantly see the effects of diferent jittering values,
+because any value set here will be overwritten by ToD animation (only in PC) as soon as ToD changes.
+Usage: r_ShadowJittering [0=off]
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRSHADOWMAPSUPDATE"></a>
+<h3>r_ShadowMapsUpdate</h3><ul>
+<blockquote><pre><verbatim><tt>
+0=disable shadow map updates, 1=enable shadow map updates
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRSHADOWMASKSTENCILPREPASS"></a>
+<h3>r_ShadowMaskStencilPrepass</h3><ul>
+<blockquote><pre><verbatim><tt>
+1=Run explicit stencil prepass for shadow mask generation (as opposed to merged stencil/sampling passes)
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRSHADOWPOOLMAXFRAMES"></a>
+<h3>r_ShadowPoolMaxFrames</h3><ul>
+<blockquote><pre><verbatim><tt>
+Maximum number of frames a shadow can exist in the pool
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRSHADOWPOOLMAXTIMESLICEDUPDATESPERFRAME"></a>
+<h3>r_ShadowPoolMaxTimeslicedUpdatesPerFrame</h3><ul>
+<blockquote><pre><verbatim><tt>
+Max number of time sliced shadow pool updates allowed per frame
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRSHADOWSADAPTIONMIN"></a>
+<h3>r_ShadowsAdaptionMin</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+starting kernel size, to avoid blocky shadows.
+Usage: r_ShadowsAdaptionMin [0.0 for blocky - 1.0 for blury], 0.35 is default
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRSHADOWSADAPTIONRANGECLAMP"></a>
+<h3>r_ShadowsAdaptionRangeClamp</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+maximum range between caster and reciever to take into account.
+Usage: r_ShadowsAdaptionRangeClamp [0.0 - 1.0], default 0.01
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRSHADOWSADAPTIONSIZE"></a>
+<h3>r_ShadowsAdaptionSize</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+Select shadow map blurriness if r_ShadowsBias is activated.
+Usage: r_ShadowsAdaptoinSize [0 for none - 10 for rapidly changing]
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRSHADOWSBIAS"></a>
+<h3>r_ShadowsBias</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+Select shadow map blurriness if r_ShadowsBias is activated.
+Usage: r_ShadowsBias [0.1 - 16]
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRSHADOWSCACHE"></a>
+<h3>r_ShadowsCache</h3><ul>
+<blockquote><pre><verbatim><tt>
+Replace all sun cascades above cvar value with cached (static) shadow map:
+0=no cached shadows,
+1=replace first cascade and up
+2=replace second cascade and up,...
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRSHADOWSCACHEFORMAT"></a>
+<h3>r_ShadowsCacheFormat</h3><ul>
+<blockquote><pre><verbatim><tt>
+0=use D32 texture format for shadow cache
+1=use D16 texture format for shadow cache
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRSHADOWSCACHERESOLUTIONS"></a>
+<h3>r_ShadowsCacheResolutions</h3><ul>
+<blockquote><pre><verbatim><tt>
+Shadow cache resolution per cascade.
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRSHADOWSGRIDALIGNED"></a>
+<h3>r_ShadowsGridAligned</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+Selects algorithm to use for shadow mask generation:
+0 - Disable shadows snapping
+1 - Enable shadows snapping
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRSHADOWSLOCALLIGHTSLINEARIZEDEPTH"></a>
+<h3>r_ShadowsLocalLightsLinearizeDepth</h3><ul>
+<blockquote><pre><verbatim><tt>
+Usage: e_ShadowsLocalLightsLinearizeDepth [0-1]
+Changes how depth by local lights will be output for shadow mapping
+0=output non-linear depth
+1=output linear depth (default)
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRSHADOWSMASK"></a>
+<h3>r_ShadowsMask</h3><ul>
+<blockquote><pre><verbatim><tt>
+Controls screen space calculation of shadow contribution0=off
+1=all shadow casting lights
+2=sun only
+3=point lights only
+Usage: r_ShadowsMask [0/1/2/3]
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRSHADOWSMASKRESOLUTION"></a>
+<h3>r_ShadowsMaskResolution</h3><ul>
+<blockquote><pre><verbatim><tt>
+0=per pixel shadow mask
+1=horizontal half resolution shadow mask
+2=horizontal and vertical half resolution shadow mask
+Usage: r_ShadowsMaskResolution [0/1/2]
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRSHADOWSNEARESTMAPRESOLUTION"></a>
+<h3>r_ShadowsNearestMapResolution</h3><ul>
+REQUIRE_APP_RESTART<br>
+<blockquote><pre><verbatim><tt>
+Nearest shadow map resolution. Default: 4096
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRSHADOWSPARTICLEANIMJITTERAMOUNT"></a>
+<h3>r_ShadowsParticleAnimJitterAmount</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+Amount of animated jittering for particles shadows.
+Usage: r_ShadowsParticleJitterAmount [x], 1. is default
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRSHADOWSPARTICLEJITTERAMOUNT"></a>
+<h3>r_ShadowsParticleJitterAmount</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+Amount of jittering for particles shadows.
+Usage: r_ShadowsParticleJitterAmount [x], 0.5 is default
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRSHADOWSPARTICLEKERNELSIZE"></a>
+<h3>r_ShadowsParticleKernelSize</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+Blur kernel size for particles shadows.
+Usage: r_ShadowsParticleKernelSize [0.0 hard edge - x for blur], 1. is default
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRSHADOWSPARTICLENORMALEFFECT"></a>
+<h3>r_ShadowsParticleNormalEffect</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+Shadow taps on particles affected by normal and intensity (breaks lines and uniformity of shadows).
+Usage: r_ShadowsParticleNormalEffect [x], 1. is default
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRSHADOWSPCFILTERING"></a>
+<h3>r_ShadowsPCFiltering</h3><ul>
+<blockquote><pre><verbatim><tt>
+1=use PCF for shadows
+Usage: r_ShadowsPCFiltering [0/1]
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRSHADOWSSCREENSPACE"></a>
+<h3>r_ShadowsScreenSpace</h3><ul>
+<blockquote><pre><verbatim><tt>
+Include screen space tracing into shadow computations
+Helps reducing artifacts caused by limited shadow map resolution and biasing
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRSHADOWSSCREENSPACELENGTH"></a>
+<h3>r_ShadowsScreenSpaceLength</h3><ul>
+<blockquote><pre><verbatim><tt>
+Controls the tracing length of Screen Space Shadows
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRSHADOWTEXFORMAT"></a>
+<h3>r_ShadowTexFormat</h3><ul>
+<blockquote><pre><verbatim><tt>
+0=use D32 texture format for depth map
+1=use D16 texture format for depth map
+2=use D24S8 texture format for depth map
+Usage: r_ShadowTexFormat [0-2]
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRSHARPENING"></a>
+<h3>r_Sharpening</h3><ul>
+<blockquote><pre><verbatim><tt>
+Image sharpening amount
+Usage: r_Sharpening [Value]
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRSHOWDYNTEXTURES"></a>
+<h3>r_ShowDynTextures</h3><ul>
+<blockquote><pre><verbatim><tt>
+Display a dyn. textures, filtered by r_ShowDynTexturesFilter
+Usage: r_ShowDynTextures 0/1/2
+Default is 0. Set to 1 to show all dynamic textures or 2 to display only the ones used in this frame
+Textures are sorted by memory usage
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRSHOWDYNTEXTURESFILTER"></a>
+<h3>r_ShowDynTexturesFilter</h3><ul>
+<blockquote><pre><verbatim><tt>
+Usage: r_ShowDynTexturesFilter *end
+Usage: r_ShowDynTexturesFilter *mid*
+Usage: r_ShowDynTexturesFilter start*
+Default is *. Set to 'pattern' to show only specific textures (activate r_ShowDynTextures)
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRSHOWDYNTEXTURESMAXCOUNT"></a>
+<h3>r_ShowDynTexturesMaxCount</h3><ul>
+<blockquote><pre><verbatim><tt>
+Allows to adjust number of textures shown on the screen
+Usage: r_ShowDynTexturesMaxCount [1...36]
+Default is 36
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRSHOWLIGHTBOUNDS"></a>
+<h3>r_ShowLightBounds</h3><ul>
+<blockquote><pre><verbatim><tt>
+Display light bounds - for debug purpose
+Usage: r_ShowLightBounds [0=off/1=on]
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRSHOWLINES"></a>
+<h3>r_ShowLines</h3><ul>
+<blockquote><pre><verbatim><tt>
+Toggles visibility of wireframe overlay.
+Usage: r_ShowLines [0/1]
+Default is 0 (off).
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRSHOWNORMALS"></a>
+<h3>r_ShowNormals</h3><ul>
+<blockquote><pre><verbatim><tt>
+Toggles visibility of normal vectors.
+Usage: r_ShowNormals [0/1]Default is 0 (off).
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRSHOWRENDERTARGET"></a>
+<h3>r_ShowRenderTarget</h3><ul>
+<blockquote><pre><verbatim><tt>
+Displays render targets - for debug purpose
+[Usage]
+r_ShowRenderTarget -l : list all available render targets
+r_ShowRenderTarget -l hdr : list all available render targets whose name contain 'hdr'
+r_ShowRenderTarget -nf zpass : show any render targets whose name contain 'zpass' with no filtering in 2x2(default) table
+r_ShowRenderTarget -c:3 pass : show any render targets whose name contain 'pass' in 3x3 table
+r_ShowRenderTarget z hdr : show any render targets whose name contain either 'z' or 'hdr'
+r_ShowRenderTarget scene:rg scene:b : show any render targets whose name contain 'scene' first with red-green channels only and then with a blue channel only
+r_ShowRenderTarget scenetarget:rgba:2 : show any render targets whose name contain 'scenetarget' with all channels multiplied by 2
+r_ShowRenderTarget scene:b hdr:a : show any render targets whose name contain 'scene' with a blue channel only and ones whose name contain 'hdr' with an alpha channel only
+r_ShowRenderTarget -e $ztarget : show a render target whose name exactly matches '$ztarget'
+r_ShowRenderTarget -s scene : separately shows each channel of any 'scene' render targets
+r_ShowRenderTarget -k scene : shows any 'scene' render targets with RGBK decoding
+r_ShowRenderTarget -a scene : shows any 'scene' render targets with 101110/8888 aliasingr_ShowRenderTarget -m:2 scene : shows mip map level 2 of 'scene' render targetsr_ShowRenderTarget -s:3 scene : shows array slice 3 of 'scene' render targets
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRSHOWTANGENTS"></a>
+<h3>r_ShowTangents</h3><ul>
+<blockquote><pre><verbatim><tt>
+Toggles visibility of three tangent space vectors.
+Usage: r_ShowTangents [0/1]
+Default is 0 (off).
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRSHOWTEXTURE"></a>
+<h3>r_ShowTexture</h3><ul>
+<blockquote><pre><verbatim><tt>
+Displays loaded texture - for debug purpose
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRSHOWTIMEGRAPH"></a>
+<h3>r_ShowTimeGraph</h3><ul>
+<blockquote><pre><verbatim><tt>
+Configures graphic display of frame-times.
+Usage: r_ShowTimeGraph [0/1/2]
+	1: Graph displayed as points.	2: Graph displayed as lines.Default is 0 (off).
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRSHOWVIDEOMEMORYSTATS"></a>
+<h3>r_ShowVideoMemoryStats</h3><ul>
+<blockquote></b>*TODO*</b></blockquote>
+</ul>
+<hr>
+<a name="AnchorRSILHOUETTEPOM"></a>
+<h3>r_SilhouettePOM</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enables use of silhouette parallax occlusion mapping.
+Usage: r_SilhouettePOM [0/1]
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRSKIPALPHATESTED"></a>
+<h3>r_SkipAlphaTested</h3><ul>
+<blockquote><pre><verbatim><tt>
+Disables rendering of alpha-tested objects.
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRSNOW"></a>
+<h3>r_Snow</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enables snow rendering
+Usage: r_Snow [0/1/2]
+0 - disabled
+1 - enabled
+2 - enabled with snow occlusion
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRSNOWDISPLACEMENT"></a>
+<h3>r_SnowDisplacement</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enables displacement for snow accumulation
+Usage: r_SnowDisplacement [0/1]
+0 - disabled
+1 - enabled
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRSNOWFLAKECLUSTERS"></a>
+<h3>r_SnowFlakeClusters</h3><ul>
+<blockquote><pre><verbatim><tt>
+Number of snow flake clusters.
+Usage: r_SnowFlakeClusters [n]
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRSNOWHALFRES"></a>
+<h3>r_SnowHalfRes</h3><ul>
+<blockquote><pre><verbatim><tt>
+When enabled, snow renders at half resolution to conserve fill rate.
+Usage: r_SnowHalfRes [0/1]
+0 - disabled
+1 - enabled
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRSONARVISION"></a>
+<h3>r_SonarVision</h3><ul>
+<blockquote><pre><verbatim><tt>
+Toggles sonar vision enabling.
+Usage: r_SonarVision [0/1]
+Default is 1 (on). Set to 2 to enable debug mode (force enabling). Set to 0 to completely disable sonar vision modes.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRSSDO"></a>
+<h3>r_ssdo</h3><ul>
+<blockquote><pre><verbatim><tt>
+Screen Space Directional Occlusion [0/1]
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRSSDOAMOUNTAMBIENT"></a>
+<h3>r_ssdoAmountAmbient</h3><ul>
+<blockquote><pre><verbatim><tt>
+Strength of occlusion applied to probe irradiance
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRSSDOAMOUNTDIRECT"></a>
+<h3>r_ssdoAmountDirect</h3><ul>
+<blockquote><pre><verbatim><tt>
+Strength of occlusion applied to light sources
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRSSDOAMOUNTREFLECTION"></a>
+<h3>r_ssdoAmountReflection</h3><ul>
+<blockquote><pre><verbatim><tt>
+Strength of occlusion applied to probe specular
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRSSDOCOLORBLEEDING"></a>
+<h3>r_ssdoColorBleeding</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enables AO color bleeding to avoid overly dark occlusion on bright surfaces (requires tiled deferred shading)
+Usage: r_ssdoColorBleeding [0/1]
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRSSDOHALFRES"></a>
+<h3>r_ssdoHalfRes</h3><ul>
+<blockquote><pre><verbatim><tt>
+Apply SSDO bandwidth optimizations
+0 - Full resolution (not recommended)
+1 - Use lower resolution depth
+2 - Low res depth except for small camera FOVs to avoid artifacts
+3 - Half resolution output
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRSSDORADIUS"></a>
+<h3>r_ssdoRadius</h3><ul>
+<blockquote><pre><verbatim><tt>
+SSDO radius
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRSSDORADIUSMAX"></a>
+<h3>r_ssdoRadiusMax</h3><ul>
+<blockquote><pre><verbatim><tt>
+Max clamped SSDO radius
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRSSDORADIUSMIN"></a>
+<h3>r_ssdoRadiusMin</h3><ul>
+<blockquote><pre><verbatim><tt>
+Min clamped SSDO radius
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRSSREFLDISTANCE"></a>
+<h3>r_SSReflDistance</h3><ul>
+<blockquote><pre><verbatim><tt>
+Maximum distance of SS raytrace in relation to far-plane.
+Usage: r_SSReflDistance [0...1]
+Default is 0.25, which is about 500m (further away content is fetched from cube-maps)
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRSSREFLECTIONS"></a>
+<h3>r_SSReflections</h3><ul>
+<blockquote><pre><verbatim><tt>
+Glossy screen space reflections [0/1]
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRSSREFLHALFRES"></a>
+<h3>r_SSReflHalfRes</h3><ul>
+<blockquote><pre><verbatim><tt>
+Toggles rendering reflections in half resolution
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRSSREFLSAMPLES"></a>
+<h3>r_SSReflSamples</h3><ul>
+<blockquote><pre><verbatim><tt>
+Maximum number of samples taken within allowed distance, in addition to 4 always taken samples.
+Usage: r_SSReflSamples [0...inf]
+Default is 4+28, which is about 1 sample every 15m (with default distance of 500m)
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRSTATS"></a>
+<h3>r_Stats</h3><ul>
+<blockquote><pre><verbatim><tt>
+Toggles render statistics.
+0=disabled,
+1=global render stats,
+2=print shaders for selected object,
+3=CPU times of render passes and video memory usage,
+4=CPU times of render passes,
+5=Occlusion query calls (calls to mfDraw/mfReadResult_Now/mfReadResult_Try),
+6=display per-instance drawcall count,
+8=Info about instanced DIPs,
+13=print info about cleared RT's,
+Usage: r_Stats [0/1/n]
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRSTATSMINDRAWCALLS"></a>
+<h3>r_statsMinDrawCalls</h3><ul>
+<blockquote><pre><verbatim><tt>
+Minimum drawcall amount to display for use with r_Stats 6
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRSTATSSHADERLIST"></a>
+<h3>r_StatsShaderList</h3><ul>
+<blockquote></b>*TODO*</b></blockquote>
+</ul>
+<hr>
+<a name="AnchorRSTENCILBITS"></a>
+<h3>r_StencilBits</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+Sets the stencil precision, in bits per pixel. Default is 8.
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRSTEREODEVICE"></a>
+<h3>r_StereoDevice</h3><ul>
+DUMPTODISK, REQUIRE_APP_RESTART<br>
+<blockquote><pre><verbatim><tt>
+Sets stereo device (only possible before app start)
+Usage: r_StereoDevice [0/1/2/3/4]
+0: No stereo support (default)
+1: Frame compatible formats (side-by-side, interlaced, anaglyph)
+2: Stereo driver (PC only, NVidia or AMD)
+100: Auto-detect device for platform
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRSTEREOENABLEMGPU"></a>
+<h3>r_StereoEnableMgpu</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+Sets support for multi GPU stereo rendering.
+Usage: r_StereoEnableMgpu [0=disabled/else=enabled]
+0: Disable multi-GPU for dual rendering
+ 1: Enable multi-GPU for dual rendering
+-1: Enable multi-GPU for dual rendering, but run on only one GPU (simulation)
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRSTEREOEYEDIST"></a>
+<h3>r_StereoEyeDist</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+[For 3D TV] Maximum separation between stereo images in percentage of the screen.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRSTEREOFLIPEYES"></a>
+<h3>r_StereoFlipEyes</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+Flip eyes in stereo mode.
+Usage: r_StereoFlipEyes [0=off/1=on]
+0: don't flip
+1: flip
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRSTEREOGAMMAADJUSTMENT"></a>
+<h3>r_StereoGammaAdjustment</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+Additional adjustment to the graphics card gamma correction when Stereo is enabled.
+Usage: r_StereoGammaAdjustment [offset]0: off
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRSTEREOHUDSCREENDIST"></a>
+<h3>r_StereoHudScreenDist</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+Distance to plane where hud stereo parallax converges to zero.
+If not zero, HUD needs to be rendered two times.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRSTEREOMIRRORPROJECTION"></a>
+<h3>r_stereoMirrorProjection</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enables mirroring of MRS or LMS projection for the right eye
+Usage: r_LensMatchedRendering [0/1]
+Default is 1 (enabled).
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRSTEREOMODE"></a>
+<h3>r_StereoMode</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+Sets stereo rendering mode.
+Usage: r_StereoMode [0=off/1/2]
+1: Dual rendering
+2: Post Stereo
+3: Menu mode: Flash rendered twice, once to social screen and once to HMD
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRSTEREONEARGEOSCALE"></a>
+<h3>r_StereoNearGeoScale</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+Scale for near geometry (weapon) that gets pushed into the screen
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRSTEREOOUTPUT"></a>
+<h3>r_StereoOutput</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+Sets stereo output. Output depends on the stereo monitor
+Usage: r_StereoOutput [0=off/1/2/3/4/5/6/...]
+0: Standard
+1: Side by Side Squeezed
+2: Checkerboard
+3: Above and Below (not supported)
+4: Side by Side
+5: Line by Line (Interlaced)
+6: Anaglyph
+7: VR Device
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRSTEREOSCALECOEFFICIENT"></a>
+<h3>r_stereoScaleCoefficient</h3><ul>
+<blockquote><pre><verbatim><tt>
+Multiplier which influences the perceived scale of the world in VR (1.f = no effect, 0.25 = you are about 1/4th the size).
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRSTEREOSCREENDIST"></a>
+<h3>r_StereoScreenDist</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+Distance to plane where stereo parallax converges to zero.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRSTEREOSTRENGTH"></a>
+<h3>r_StereoStrength</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+Multiplier which influences the strength of the stereo effect.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRSUNSHAFTS"></a>
+<h3>r_sunshafts</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enables sun shafts.
+Usage: r_sunshafts [0/1]
+Default is 1 (on). Set to 0 to disable.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRSUPERSAMPLING"></a>
+<h3>r_Supersampling</h3><ul>
+<blockquote><pre><verbatim><tt>
+Use supersampled antialiasing(1 - 1x1 no SSAA, 2 - 2x2, 3 - 3x3 ...)
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRSUPERSAMPLINGFILTER"></a>
+<h3>r_SupersamplingFilter</h3><ul>
+<blockquote><pre><verbatim><tt>
+Filter method to use when resolving supersampled output
+0 - Box filter
+1 - Tent filter
+2 - Gaussian filter
+3 - Lanczos filter
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRSYNCTOFRAMEFENCE"></a>
+<h3>r_SyncToFrameFence</h3><ul>
+<blockquote><pre><verbatim><tt>
+Stall the render thread until GPU finished processing previous frame
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRTESSELLATIONDEBUG"></a>
+<h3>r_TessellationDebug</h3><ul>
+<blockquote><pre><verbatim><tt>
+1 - Factor visualizing.
+Default is 0
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRTESSELLATIONTRIANGLESIZE"></a>
+<h3>r_TessellationTriangleSize</h3><ul>
+<blockquote><pre><verbatim><tt>
+Desired triangle size for screen-space tessellation.
+Default is 10.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRTEXBINDMODE"></a>
+<h3>r_TexBindMode</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enable texture overrides.
+Usage: r_TexBindMode [0/1/2/4/5/6/7/8/9/10/11]
+	1 - Force gray non-font maps
+	5 - Force flat normal maps
+	6 - Force white diffuse maps
+	7 - Force diffuse maps to use mipmapdebug texture
+	8 - Colour code diffuse maps to show minimum uploaded mip [0:green,1:cyan,2:blue,3:purple,4:magenta,5:yellow,6:orange,7:red,higher:white]
+	9 - Colour code diffuse maps to show textures streaming in in green and out in red
+	10 - Colour code diffuse maps that have requested a lower mip than the lowest available [-3: red, -2: yellow, -1: green]
+	11 - Force white diffuse map and flat normal map
+	12 - Visualise textures that have more or less mips in memory than needed
+Default is 0 (disabled).
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRTEXELSPERMETER"></a>
+<h3>r_TexelsPerMeter</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enables visualization of the color coded "texels per meter" ratio for objects in view.
+The checkerboard pattern displayed represents the mapping of the assigned diffuse
+texture onto the object's uv space. One block in the pattern represents 8x8 texels.
+Usage: r_TexelsPerMeter [n] (where n is the desired number of texels per meter; 0 = off)
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRTEXLOG"></a>
+<h3>r_TexLog</h3><ul>
+<blockquote><pre><verbatim><tt>
+Configures texture information logging.
+Usage:	r_TexLog #
+where # represents:
+	0: Texture logging off
+	1: Texture information logged to screen
+	2: All loaded textures logged to 'UsedTextures.txt'
+	3: Missing textures logged to 'MissingTextures.txt
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRTEXMAXANISOTROPY"></a>
+<h3>r_TexMaxAnisotropy</h3><ul>
+REQUIRE_LEVEL_RELOAD<br>
+<blockquote><pre><verbatim><tt>
+Specifies the maximum level allowed for anisotropic texture filtering.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRTEXMINANISOTROPY"></a>
+<h3>r_TexMinAnisotropy</h3><ul>
+REQUIRE_LEVEL_RELOAD<br>
+<blockquote><pre><verbatim><tt>
+Specifies the minimum level allowed for anisotropic texture filtering.
+0(default) means abiding by the filtering setting in each material, except possibly being capped by r_TexMaxAnisotropy.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRTEXNOANISOALPHATEST"></a>
+<h3>r_TexNoAnisoAlphaTest</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+Disables anisotropic filtering on alpha-tested geometry like vegetation.
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRTEXNOLOAD"></a>
+<h3>r_TexNoLoad</h3><ul>
+<blockquote><pre><verbatim><tt>
+Disables loading of textures.
+Usage:	r_TexNoLoad [0/1]
+When 1 texture loading is disabled.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRTEXPOSTPONELOADING"></a>
+<h3>r_TexPostponeLoading</h3><ul>
+<blockquote></b>*TODO*</b></blockquote>
+</ul>
+<hr>
+<a name="AnchorRTEXPREALLOCATEATLASES"></a>
+<h3>r_TexPreallocateAtlases</h3><ul>
+<blockquote></b>*TODO*</b></blockquote>
+</ul>
+<hr>
+<a name="AnchorRTEXTURECOMPILING"></a>
+<h3>r_TextureCompiling</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enables Run-time compilation and subsequent injection of changed textures from disk during editing.
+Usage: r_TextureCompiling [0/1]
+Default is 1 (on). Changes are tracked and passed through to the rendering.
+Compilation can also be muted by the r_RC_AutoInvoke config.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRTEXTURECOMPILINGINDICATOR"></a>
+<h3>r_TextureCompilingIndicator</h3><ul>
+<blockquote><pre><verbatim><tt>
+Replaces the textures which are currently compiled by a violet indicator-texture.
+Usage: r_TextureCompilingIndicator [-1/0/1]
+Default is 0 (off). Textures are silently replaced by their updated versions without any indication.
+Negative values will also stop show indicators for compilation errors.
+Positive values will show indicators whenever a texture is subject to imminent changes.
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRTEXTURELODDISTANCERATIO"></a>
+<h3>r_TextureLodDistanceRatio</h3><ul>
+<blockquote><pre><verbatim><tt>
+Controls dynamic LOD system for textures used in materials.
+Usage: r_TextureLodDistanceRatio [-1, 0 and bigger]
+Default is -1 (completely off). Value 0 will set full LOD to all textures used in frame.
+Values bigger than 0 will activate texture LOD selection depending on distance to the objects.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRTEXTURESSTREAMING"></a>
+<h3>r_TexturesStreaming</h3><ul>
+REQUIRE_APP_RESTART<br>
+<blockquote><pre><verbatim><tt>
+Enables direct streaming of textures from disk during game.
+Usage: r_TexturesStreaming [0/1/2]
+Default is 0 (off). All textures save in native format with mips in a
+cache file. Textures are then loaded into texture memory from the cache.
+1 - stream only mesh/material textures on-demand
+2 - stream also cube textures on-demand
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRTEXTURESSTREAMINGDEBUG"></a>
+<h3>r_TexturesStreamingDebug</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enables textures streaming debug mode. (Log uploads and remove unnecessary mip levels)
+Usage: r_TexturesStreamingDebug [0/1/2]
+Default is 0 (off).
+1 - texture streaming log.
+2 - Show textures hit-parade based on streaming priorities
+3 - Show textures hit-parade based on the memory consumed
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRTEXTURESSTREAMINGDEBUGDUMPINTOLOG"></a>
+<h3>r_TexturesStreamingDebugDumpIntoLog</h3><ul>
+<blockquote><pre><verbatim><tt>
+Dump content of current texture streaming debug screen into log
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRTEXTURESSTREAMINGDEBUGFILTER"></a>
+<h3>r_TexturesStreamingDebugFilter</h3><ul>
+<blockquote><pre><verbatim><tt>
+Filters displayed textures by name in texture streaming debug mode
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRTEXTURESSTREAMINGDEBUGMINMIP"></a>
+<h3>r_TexturesStreamingDebugMinMip</h3><ul>
+<blockquote><pre><verbatim><tt>
+Filters displayed textures by loaded mip in texture streaming debug mode
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRTEXTURESSTREAMINGDEBUGMINSIZE"></a>
+<h3>r_TexturesStreamingDebugMinSize</h3><ul>
+<blockquote><pre><verbatim><tt>
+Filters displayed textures by size in texture streaming debug mode
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRTEXTURESSTREAMINGDEFERRED"></a>
+<h3>r_texturesstreamingDeferred</h3><ul>
+<blockquote><pre><verbatim><tt>
+When enabled textures will be uploaded through a deferred context.
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRTEXTURESSTREAMINGDISABLENOSTREAMDURINGLOAD"></a>
+<h3>r_TexturesStreamingDisableNoStreamDuringLoad</h3><ul>
+<blockquote><pre><verbatim><tt>
+Load time optimisation. When enabled, textures flagged as non-streaming will still be streamed during level load, but will have a high priority stream request added in RT_Precache. Once streamed in, the texture will remain resident
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRTEXTURESSTREAMINGJOBUPDATE"></a>
+<h3>r_texturesstreamingJobUpdate</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enable texture streaming update job
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRTEXTURESSTREAMINGLOWESTPREFETCHBIAS"></a>
+<h3>r_TexturesStreamingLowestPrefetchBias</h3><ul>
+<blockquote><pre><verbatim><tt>
+Clamping texture prefetch to at most fetch this many more mips than requested if there's free pool memory.
+Usage: r_TexturesStreamingLowestPrefetchBias [-0...-inf]
+Default is 0 (don't prefetch).
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRTEXTURESSTREAMINGMAXREQUESTEDJOBS"></a>
+<h3>r_TexturesStreamingMaxRequestedJobs</h3><ul>
+<blockquote><pre><verbatim><tt>
+Maximum number of tasks submitted to streaming system.
+Usage: r_TexturesStreamingMaxRequestedJobs [jobs number]
+Default is 32 jobs
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRTEXTURESSTREAMINGMAXREQUESTEDMB"></a>
+<h3>r_TexturesStreamingMaxRequestedMB</h3><ul>
+<blockquote><pre><verbatim><tt>
+Maximum amount of texture data requested from streaming system per frame in MB.
+Usage: r_TexturesStreamingMaxRequestedMB [size]
+Default is 2.0(MB)
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRTEXTURESSTREAMINGMAXUPDATERATE"></a>
+<h3>r_TexturesStreamingMaxUpdateRate</h3><ul>
+<blockquote><pre><verbatim><tt>
+Clamping texture stream in to at most fetch this many mips at the same time.
+Usage: r_TexturesStreamingMaxUpdateRate [1...inf]
+Default is 1 (stream in at most 1 mip per frame per texture).
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRTEXTURESSTREAMINGMINREADSIZEKB"></a>
+<h3>r_TexturesStreamingMinReadSizeKB</h3><ul>
+<blockquote><pre><verbatim><tt>
+Minimal streaming request size in KB.
+Usage: r_TexturesStreamingMinReadSizeKB [size]
+Default is 64KiBi
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRTEXTURESSTREAMINGMINUSABLEMIPS"></a>
+<h3>r_texturesstreamingMinUsableMips</h3><ul>
+<blockquote><pre><verbatim><tt>
+Minimum number of mips a texture should be able to use after applying r_texturesstreamingSkipMips.
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRTEXTURESSTREAMINGMIPBIAS"></a>
+<h3>r_TexturesStreamingMipBias</h3><ul>
+<blockquote><pre><verbatim><tt>
+Controls how texture LOD depends from distance to the objects.
+Increasing this value will reduce amount of memory required for textures.
+Usage: r_TexturesStreamingMipBias [-4..0..4]
+Default is 0.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRTEXTURESSTREAMINGMIPCLAMPDVD"></a>
+<h3>r_TexturesStreamingMipClampDVD</h3><ul>
+<blockquote><pre><verbatim><tt>
+Clamp the texture mip level to certain value when streaming from DVD. 1 will never allow highest mips to be loaded for example.
+Usage: r_TexturesStreamingMipClampDVD [0..4]
+Default is 1.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRTEXTURESSTREAMINGMIPFADING"></a>
+<h3>r_TexturesStreamingMipFading</h3><ul>
+<blockquote><pre><verbatim><tt>
+Controls how the new texture MIP appears after being streamed in.
+This variable influences only a visual quality of appearing texture details.
+Usage: r_TexturesStreamingMipFading [0/1...N]
+Default is 8 (fade-in in 8 frames time). N is the number of frames needed to fade-in all mips
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRTEXTURESSTREAMINGNOUPLOAD"></a>
+<h3>r_TexturesStreamingNoUpload</h3><ul>
+<blockquote><pre><verbatim><tt>
+Disable uploading data into texture from system memory. Useful for debug purposes.
+Usage: r_TexturesStreamingNoUpload [0/1]
+Default is 0 (off).
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRTEXTURESSTREAMINGONLYVIDEO"></a>
+<h3>r_TexturesStreamingOnlyVideo</h3><ul>
+<blockquote><pre><verbatim><tt>
+Don't store system memory copy of texture. Applicable only for PC.
+Usage: r_TexturesStreamingOnlyVideo [0/1]
+Default is 0 (off).
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRTEXTURESSTREAMINGPOSTPONEMIPS"></a>
+<h3>r_TexturesStreamingPostponeMips</h3><ul>
+<blockquote><pre><verbatim><tt>
+Postpone loading of high res mipmaps to improve resolution ballance of texture streaming.
+Usage: r_TexturesStreamingPostponeMips [0/1]
+Default is 1 (on).
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRTEXTURESSTREAMINGPOSTPONETHRESHOLDKB"></a>
+<h3>r_TexturesStreamingPostponeThresholdKB</h3><ul>
+<blockquote><pre><verbatim><tt>
+Threshold used to postpone high resolution mipmap loads in KB.
+Usage: r_TexturesStreamingPostponeThresholdKB [size]
+Default is 1024(KB)
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRTEXTURESSTREAMINGPOSTPONETHRESHOLDMIP"></a>
+<h3>r_texturesstreamingPostponeThresholdMip</h3><ul>
+<blockquote><pre><verbatim><tt>
+Threshold used to postpone high resolution mipmaps.
+Usage: r_texturesstreamingPostponeThresholdMip [count]
+Default is 1
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRTEXTURESSTREAMINGPRECACHEROUNDS"></a>
+<h3>r_TexturesStreamingPrecacheRounds</h3><ul>
+<blockquote><pre><verbatim><tt>
+Number of precache rounds to include in active streamed texture lists.
+Default is 1
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRTEXTURESSTREAMINGSKIPMIPS"></a>
+<h3>r_texturesstreamingSkipMips</h3><ul>
+<blockquote><pre><verbatim><tt>
+Number of top mips to ignore when streaming.
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRTEXTURESSTREAMINGSUPPRESS"></a>
+<h3>r_TexturesStreamingSuppress</h3><ul>
+<blockquote><pre><verbatim><tt>
+Force unloading of all textures and suppress new stream tasks.
+Default is 0
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRTEXTURESSTREAMINGUPDATETYPE"></a>
+<h3>r_TexturesStreamingUpdateType</h3><ul>
+<blockquote><pre><verbatim><tt>
+Texture streaming update type.
+Default is 0
+0 - Unavailable (maps to 1)
+1 - Use planning texture streamer
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRTEXTURESSTREAMPOOLDEFRAGMENTATION"></a>
+<h3>r_texturesstreampooldefragmentation</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enabled CPU (1), GPU(2) and disable (0) textures stream pool defragmentation.
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRTEXTURESSTREAMPOOLDEFRAGMENTATIONMAXAMOUNT"></a>
+<h3>r_texturesstreampooldefragmentationmaxamount</h3><ul>
+<blockquote><pre><verbatim><tt>
+Specify the limit (in bytes) that defrag update will stop
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRTEXTURESSTREAMPOOLDEFRAGMENTATIONMAXMOVES"></a>
+<h3>r_texturesstreampooldefragmentationmaxmoves</h3><ul>
+<blockquote><pre><verbatim><tt>
+Specify the maximum number of blocks to move per defragmentation update
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRTEXTURESSTREAMPOOLSIZE"></a>
+<h3>r_TexturesStreamPoolSize</h3><ul>
+<blockquote><pre><verbatim><tt>
+Size of texture streaming pool in MB.
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRTHERMALVISION"></a>
+<h3>r_ThermalVision</h3><ul>
+<blockquote><pre><verbatim><tt>
+Toggles termal vision enabling.
+Usage: r_ThermalVision [0/1]
+Default is 1 (on). Set to 2 to enable debug mode (force enabling). Set to 0 to completely disable termal vision modes.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRTHERMALVISIONVIEWCLOAKFLICKERMAXINTENSITY"></a>
+<h3>r_ThermalVisionViewCloakFlickerMaxIntensity</h3><ul>
+<blockquote><pre><verbatim><tt>
+Sets thermal vision cloaked-object flicker random max intensity.
+Usage: r_ThermalVisionViewCloakFlickerMaxIntensity [0.0+]
+When looking at a refracting (cloaked) object sets the min scaling factor at which the object displays hot in thermal vision
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRTHERMALVISIONVIEWCLOAKFLICKERMININTENSITY"></a>
+<h3>r_ThermalVisionViewCloakFlickerMinIntensity</h3><ul>
+<blockquote><pre><verbatim><tt>
+Sets thermal vision cloaked-object flicker random min intensity.
+Usage: r_ThermalVisionViewCloakFlickerMinIntensity [0.0+]
+When looking at a refracting (cloaked) object sets the min scaling factor at which the object displays hot in thermal vision
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRTHERMALVISIONVIEWCLOAKFREQUENCYPRIMARY"></a>
+<h3>r_ThermalVisionViewCloakFrequencyPrimary</h3><ul>
+<blockquote><pre><verbatim><tt>
+Sets thermal vision cloaked-object flicker primary frequency.
+Usage: r_ThermalVisionViewCloakFrequencyPrimary [1+]
+When looking at a refracting (cloaked) object sets the inverse frequency of the primary sine wave for the objects heat. Higher = slower
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRTHERMALVISIONVIEWCLOAKFREQUENCYSECONDARY"></a>
+<h3>r_ThermalVisionViewCloakFrequencySecondary</h3><ul>
+<blockquote><pre><verbatim><tt>
+Sets thermal vision cloaked-object flicker secondary frequency.
+Usage: r_ThermalVisionViewCloakFrequencySecondary [1+]
+When looking at a refracting (cloaked) object sets the inverse frequency of the secondary sine wave for the objects heat. Higher = slower
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRTRANSIENTPOOLSIZE"></a>
+<h3>r_transient_pool_size</h3><ul>
+<blockquote><pre><verbatim><tt>
+the bank size in MB for the transient pool
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRTRANSPARENTPASSES"></a>
+<h3>r_TransparentPasses</h3><ul>
+<blockquote><pre><verbatim><tt>
+Toggles rendering of transparent/alpha blended objects.
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRTRANSPDEPTHFIXUP"></a>
+<h3>r_TranspDepthFixup</h3><ul>
+<blockquote><pre><verbatim><tt>
+Write approximate depth for certain transparent objects before post effects
+Usage: r_TranspDepthFixup [0/1]
+Default is 1 (enabled)
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRUPDATEINSTANCES"></a>
+<h3>r_UpdateInstances</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enabling runtime instancing CB updatings each frame
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRUSEDISPLACEMENTFACTOR"></a>
+<h3>r_UseDisplacementFactor</h3><ul>
+<blockquote><pre><verbatim><tt>
+Global displacement amount.
+Default is 0.4f.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRUSEESRAM"></a>
+<h3>r_UseESRAM</h3><ul>
+<blockquote><pre><verbatim><tt>
+Toggles using ESRAM for GPU resources (Durango only)
+Usage: r_UseESRAM [0/1]
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRUSEHWSKINNING"></a>
+<h3>r_UseHWSkinning</h3><ul>
+<blockquote><pre><verbatim><tt>
+Toggles HW skinning.
+Usage: r_UseHWSkinning [0/1]
+Default is 1 (on). Set to 0 to disable HW-skinning.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRUSEMATERIALLAYERS"></a>
+<h3>r_UseMaterialLayers</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enables material layers rendering.
+Usage: r_UseMaterialLayers [0/1/2]
+Default is 2 (optimized). Set to 1 for enabling but with optimization disabled (for debug).
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRUSEZPASS"></a>
+<h3>r_UseZPass</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+Toggles g-buffer pass.
+Usage: r_UseZPass [0/1/2/3]
+0: Disable Z-pass (not recommended, this disables any g-buffer rendering)
+1: Enable Z-pass (g-buffer only)
+2: Enable Z-pass (g-buffer and additional Z-prepass)
+3: Enable Z-pass (g-buffer and additional Z-prepass with alpha-tested/dissolved objects)
+4: Enable Z-pass (g-buffer and additional Z-prepass containing all objects and producing an early depth-buffer)
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRVALIDATEDRAW"></a>
+<h3>r_ValidateDraw</h3><ul>
+<blockquote><pre><verbatim><tt>
+0=disabled, 1=validate each DIP (meshes consistency, shaders, declarations, etc)
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRVEGETATIONSPRITESDEBUG"></a>
+<h3>r_VegetationSpritesDebug</h3><ul>
+DEPRECATED<br>
+<blockquote><pre><verbatim><tt>
+[DEPRECATED]
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRVEGETATIONSPRITESGENALWAYS"></a>
+<h3>r_VegetationSpritesGenAlways</h3><ul>
+DEPRECATED<br>
+<blockquote><pre><verbatim><tt>
+[DEPRECATED]
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRVEGETATIONSPRITESMAXLIGHTINGUPDATES"></a>
+<h3>r_VegetationSpritesMaxLightingUpdates</h3><ul>
+DEPRECATED<br>
+<blockquote><pre><verbatim><tt>
+[DEPRECATED]
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRVEGETATIONSPRITESNOGEN"></a>
+<h3>r_VegetationSpritesNoGen</h3><ul>
+DEPRECATED<br>
+<blockquote><pre><verbatim><tt>
+[DEPRECATED]
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRVEGETATIONSPRITESTEXRES"></a>
+<h3>r_VegetationSpritesTexRes</h3><ul>
+DEPRECATED<br>
+<blockquote><pre><verbatim><tt>
+[DEPRECATED]
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRVISAREACLIPLIGHTSPERPIXEL"></a>
+<h3>r_VisAreaClipLightsPerPixel</h3><ul>
+<blockquote><pre><verbatim><tt>
+Per pixel light/cubemap culling for vis areas: 0=off, 1=on
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRVOLUMETRICCLOUDS"></a>
+<h3>r_VolumetricClouds</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enables procedural volumetric clouds (experimental feature, data compatibility may break in a future release.).
+0 - Disabled.
+1 - Enabled (1/2x Res).
+2 - Enabled (1/4x Res).
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRVOLUMETRICCLOUDSPIPELINE"></a>
+<h3>r_VolumetricCloudsPipeline</h3><ul>
+<blockquote><pre><verbatim><tt>
+Set the pipeline mode of procedural volumetric clouds.
+0 - Monolithic shader pipeline, using less memory.
+1 - Multiple shaders pipeline, using more memory, faster when using Cloud Blocker.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRVOLUMETRICCLOUDSRAYMARCHSTEPNUM"></a>
+<h3>r_VolumetricCloudsRaymarchStepNum</h3><ul>
+<blockquote><pre><verbatim><tt>
+Set the step number of ray-marching for procedural volumetric clouds.
+Acceptable number is from 16 to 256, and it should be multiple of 16.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRVOLUMETRICCLOUDSSHADOWRESOLUTION"></a>
+<h3>r_VolumetricCloudsShadowResolution</h3><ul>
+<blockquote><pre><verbatim><tt>
+Set the resolution of volumetric clouds shadow map for casting shadow on the terrain and low shading-LOD clouds.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRVOLUMETRICCLOUDSSTEREOREPROJECTION"></a>
+<h3>r_VolumetricCloudsStereoReprojection</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enables stereoscopic reprojection for procedural volumetric clouds to accelerate the rendering.
+0 - Disabled.
+1 - Enabled.
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRVOLUMETRICCLOUDSTEMPORALREPROJECTION"></a>
+<h3>r_VolumetricCloudsTemporalReprojection</h3><ul>
+<blockquote><pre><verbatim><tt>
+Set temporal reprojection mode for procedural volumetric clouds.
+0 - faster but prone to flickering artifacts.
+1 - a bit slower but less flickering artifacts.
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRVOLUMETRICFOGDOWNSCALEDSUNSHADOW"></a>
+<h3>r_VolumetricFogDownscaledSunShadow</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enable replacing sun shadow maps with downscaled shadow maps or static shadow map if possible.
+0: disabled
+1: replace first and second cascades with downscaled shadow maps. the others are replaced with static shadow map if possible.
+2: replace first, second, and third cascades with downscaled shadow maps. the others are replaced with static shadow map if possible.
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRVOLUMETRICFOGDOWNSCALEDSUNSHADOWRATIO"></a>
+<h3>r_VolumetricFogDownscaledSunShadowRatio</h3><ul>
+<blockquote><pre><verbatim><tt>
+Set downscale ratio for sun shadow maps
+0: 1/4 downscaled sun shadow maps
+1: 1/8 downscaled sun shadow maps
+2: 1/16 downscaled sun shadow maps
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRVOLUMETRICFOGMINIMUMLIGHTBULBSIZE"></a>
+<h3>r_VolumetricFogMinimumLightBulbSize</h3><ul>
+<blockquote><pre><verbatim><tt>
+Adjust the minimum size threshold for light attenuation bulb size. Small bulb size causes the light flicker.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRVOLUMETRICFOGREPROJECTIONBLENDFACTOR"></a>
+<h3>r_VolumetricFogReprojectionBlendFactor</h3><ul>
+<blockquote><pre><verbatim><tt>
+Adjust the blend factor of temporal reprojection.
+Acceptable value is between 0 and 1.
+0 means temporal reprojecton is off.
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRVOLUMETRICFOGREPROJECTIONMODE"></a>
+<h3>r_VolumetricFogReprojectionMode</h3><ul>
+<blockquote><pre><verbatim><tt>
+Set the mode of ghost reduction for temporal reprojection.
+0: conservative
+1: advanced
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRVOLUMETRICFOGSAMPLE"></a>
+<h3>r_VolumetricFogSample</h3><ul>
+<blockquote><pre><verbatim><tt>
+Adjust number of sample points.
+0: 1 sample point in a voxel
+1: 2 sample points in a voxel
+2: 4 sample points in a voxel
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRVOLUMETRICFOGSHADOW"></a>
+<h3>r_VolumetricFogShadow</h3><ul>
+<blockquote><pre><verbatim><tt>
+Adjust shadow sample count per sample point.
+0: 1 shadow sample per sample point
+1: 2 shadow samples per sample point 
+2: 3 shadow samples per sample point
+3: 4 shadow samples per sample point
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRVOLUMETRICFOGSUNLIGHTCORRECTION"></a>
+<h3>r_VolumetricFogSunLightCorrection</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enables the correction of sun light luminance. Volumetric fog gets brighter but it's consistent with other lighting.
+0: Disabled.
+1: Enabled.
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRVOLUMETRICFOGTEXDEPTH"></a>
+<h3>r_VolumetricFogTexDepth</h3><ul>
+<blockquote><pre><verbatim><tt>
+Depth resolution of volume texture.
+Huge value runs out of performance and video memory.
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRVOLUMETRICFOGTEXSCALE"></a>
+<h3>r_VolumetricFogTexScale</h3><ul>
+<blockquote><pre><verbatim><tt>
+Width and height scale factor (divided by screen resolution) for volume texture.
+Acceptable value is more than equal 2.
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRVRPROJECTIONPRESET"></a>
+<h3>r_VrProjectionPreset</h3><ul>
+<blockquote><pre><verbatim><tt>
+Selects the quality preset for the modified projection
+Usage: r_VrProjectionPreset [0..8]
+0: full-resolution preset, can be used for quality testing
+1,2: desktop high and low quality presets
+3..5: Oculus Rift high..low quality presets
+6..8: HTC Vive high..low quality presets
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRVRPROJECTIONTYPE"></a>
+<h3>r_VrProjectionType</h3><ul>
+REQUIRE_APP_RESTART<br>
+<blockquote><pre><verbatim><tt>
+Selects which modified projection to use for rendering
+Usage: r_VrProjectionType [0/1/2]
+0: none/planar (default)
+1: Nvidia Multi-Res Shading
+2: NVidia Lens-Matched Shading
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRVSYNC"></a>
+<h3>r_VSync</h3><ul>
+DUMPTODISK, RESTRICTEDMODE<br>
+<blockquote><pre><verbatim><tt>
+Toggles vertical sync.
+0: Disabled
+1: Enabled
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRWATERCAUSTICS"></a>
+<h3>r_WaterCaustics</h3><ul>
+<blockquote><pre><verbatim><tt>
+Toggles under water caustics.
+Usage: r_WaterCaustics [0/1]
+Default is 1 (enabled).
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRWATERCAUSTICSDEFERRED"></a>
+<h3>r_WaterCausticsDeferred</h3><ul>
+<blockquote><pre><verbatim><tt>
+Toggles under water caustics deferred pass.
+Usage: r_WaterCausticsDeferred [0/1/2]
+Default is 0 (disabled). 1 - enables. 2 - enables with stencil pre-pass
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRWATERCAUSTICSDISTANCE"></a>
+<h3>r_WaterCausticsDistance</h3><ul>
+<blockquote><pre><verbatim><tt>
+Toggles under water caustics max distance.
+Usage: r_WaterCausticsDistance
+Default is 100.0 meters
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRWATERGODRAYS"></a>
+<h3>r_WaterGodRays</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enables under water god rays.
+Usage: r_WaterGodRays [0/1]
+Default is 1 (enabled).
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRWATERGODRAYSDISTORTION"></a>
+<h3>r_WaterGodRaysDistortion</h3><ul>
+<blockquote><pre><verbatim><tt>
+Set the amount of distortion when underwater.
+Usage: r_WaterGodRaysDistortion [n]
+Default is 1.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRWATERREFLECTIONS"></a>
+<h3>r_WaterReflections</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+Toggles water reflections.
+Usage: r_WaterReflections [0/1]
+Default is 1 (water reflects).
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRWATERREFLECTIONSMGPU"></a>
+<h3>r_WaterReflectionsMGPU</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+Toggles water reflections.multi-gpu support
+Usage: r_WaterReflectionsMGPU [0/1/2]
+Default is 0 (single render update), 1 (multiple render updates)
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRWATERREFLECTIONSMINVISIBLEPIXELSUPDATE"></a>
+<h3>r_WaterReflectionsMinVisiblePixelsUpdate</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+Activates water reflections if visible pixels above a certain threshold.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRWATERREFLECTIONSMINVISUPDATEDISTANCEMUL"></a>
+<h3>r_WaterReflectionsMinVisUpdateDistanceMul</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+Activates update distance multiplier when water mostly occluded.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRWATERREFLECTIONSMINVISUPDATEFACTORMUL"></a>
+<h3>r_WaterReflectionsMinVisUpdateFactorMul</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+Activates update factor multiplier when water mostly occluded.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRWATERREFLECTIONSQUALITY"></a>
+<h3>r_WaterReflectionsQuality</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+Activates water reflections quality setting.
+Usage: r_WaterReflectionsQuality [0/1/2/3]
+Default is 0 (terrain only), 1 (terrain + particles), 2 (terrain + particles + brushes), 3 (everything)
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRWATERREFLECTIONSUSEMINOFFSET"></a>
+<h3>r_WaterReflectionsUseMinOffset</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+Activates water reflections use min distance offset.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRWATERTESSELLATIONHW"></a>
+<h3>r_WaterTessellationHW</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enables hw water tessellation.
+Usage: r_WaterTessellationHW [0/1]
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRWATERUPDATEDISTANCE"></a>
+<h3>r_WaterUpdateDistance</h3><ul>
+<blockquote></b>*TODO*</b></blockquote>
+</ul>
+<hr>
+<a name="AnchorRWATERUPDATEFACTOR"></a>
+<h3>r_WaterUpdateFactor</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+Distance factor for water reflected texture updating.
+Usage: r_WaterUpdateFactor 0.01
+Default is 0.01. 0 means update every frame
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRWATERUPDATETHREAD"></a>
+<h3>r_WaterUpdateThread</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enables water updating on separate thread (when MT supported).
+Usage: r_WaterUpdateThread [0/1/2/3/4/n]
+Default is 5 (enabled and on 5 hw thread).
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRWATERVOLUMECAUSTICS"></a>
+<h3>r_WaterVolumeCaustics</h3><ul>
+<blockquote><pre><verbatim><tt>
+Toggles advanced water caustics for watervolumes.
+Usage: r_WaterVolumeCaustics [0/1]
+Default is 0 (disabled). 1 - enables.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRWATERVOLUMECAUSTICSDENSITY"></a>
+<h3>r_WaterVolumeCausticsDensity</h3><ul>
+<blockquote><pre><verbatim><tt>
+Density/resolution of watervolume caustic grid.
+Usage: r_WaterVolumeCausticsDensity [16/256]
+Default is 256
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRWATERVOLUMECAUSTICSMAXDIST"></a>
+<h3>r_WaterVolumeCausticsMaxDist</h3><ul>
+<blockquote><pre><verbatim><tt>
+Maximum distance in which caustics are visible.
+Usage: r_WaterVolumeCausticsMaxDist [n]
+Default is 35
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRWATERVOLUMECAUSTICSSNAPFACTOR"></a>
+<h3>r_WaterVolumeCausticsSnapFactor</h3><ul>
+<blockquote><pre><verbatim><tt>
+Distance in which to snap the vertex grid/projection (to avoid aliasing).
+Usage: r_WaterVolumeCausticsSnapFactor [n]
+Default is 1.0
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRWIDTH"></a>
+<h3>r_Width</h3><ul>
+<blockquote><pre><verbatim><tt>
+Sets the display width, in pixels.
+Usage: r_Width [800/1024/..]
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRWINDOWFULLSCREENTODESKTOPMODE"></a>
+<h3>r_window_fullscreen_to_desktop_mode</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+Behavior for the window when losing/re-gaining focus (ALT+TAB, etc) in fullscreen exclusive mode
+Usage: r_window_fullscreen_to_desktop_mode [1=minimize,restore/2=revert to windowed mode]
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRWINDOWICONTEXTURE"></a>
+<h3>r_WindowIconTexture</h3><ul>
+<blockquote><pre><verbatim><tt>
+Sets the image (dds file) to be displayed as the window and taskbar icon
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRWINDOWTYPE"></a>
+<h3>r_WindowType</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+Changes the type of window for the rendered viewport.
+Usage: r_WindowType [0=normal window/1=borderless window/2=borderless full screen/3=exclusive full screen]
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRWIREFRAME"></a>
+<h3>r_wireframe</h3><ul>
+<blockquote><pre><verbatim><tt>
+Toggles wireframe rendering mode
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRZFIGHTINGDEPTHSCALE"></a>
+<h3>r_ZFightingDepthScale</h3><ul>
+<blockquote><pre><verbatim><tt>
+Controls anti z-fighting measures in shaders (scaling homogeneous z).
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRZFIGHTINGEXTRUDE"></a>
+<h3>r_ZFightingExtrude</h3><ul>
+<blockquote><pre><verbatim><tt>
+Controls anti z-fighting measures in shaders (extrusion along normal in world units).
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRZPASSDEPTHSORTING"></a>
+<h3>r_ZPassDepthSorting</h3><ul>
+<blockquote><pre><verbatim><tt>
+Toggles Z pass depth sorting.
+Usage: r_ZPassDepthSorting [0/1/2]
+0: No depth sorting
+1: Sort by depth layers (default)
+2: Sort by distance
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorRZPASSONLY"></a>
+<h3>r_ZPassOnly</h3><ul>
+<blockquote></b>*TODO*</b></blockquote>
+</ul>
+<hr>
+<a name="AnchorRZPREPASSMAXDIST"></a>
+<h3>r_ZPrepassMaxDist</h3><ul>
+<blockquote><pre><verbatim><tt>
+Set ZPrepass max dist.
+Usage: r_ZPrepassMaxDist (16.0f default) [distance in meters]
+
+</tt></verbatim></pre></blockquote>
+</ul>
+</ul>
+<br>

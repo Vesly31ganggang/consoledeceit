@@ -1,0 +1,8 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_DeferredShadingFilterGBuffer</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Enables filtering of GBuffer to reduce specular aliasing.
+
+</pre></div></div>
+

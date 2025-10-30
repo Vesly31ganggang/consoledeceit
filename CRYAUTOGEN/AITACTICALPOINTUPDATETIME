@@ -1,0 +1,8 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ai_TacticalPointUpdateTime</b><br/>
+<pre>
+Maximum allowed update time in main AI thread for Tactical Point System
+Usage: ai_TacticalPointUpdateTime <number>
+Default is 0.0003
+</pre></div></div>
+

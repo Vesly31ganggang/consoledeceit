@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>g_VTOLDestroyedContinueVelocityTime</b><br/>
+<pre>
+When the VTOL is destroyed it will continue accelerating in its current direction for x seconds
+</pre></div></div>
+

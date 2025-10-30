@@ -1,0 +1,13 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>log_Verbosity</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+defines the verbosity level for log messages written to console
+-1=suppress all logs (including eAlways)
+0=suppress all logs(except eAlways)
+1=additional errors
+2=additional warnings
+3=additional messages
+4=additional comments
+</pre></div></div>
+

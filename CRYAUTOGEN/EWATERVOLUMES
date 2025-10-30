@@ -1,0 +1,8 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_WaterVolumes</b><br/>
+<pre>
+Activates drawing of water volumes
+1: use usual rendering path
+2: use fast rendering path with merged fog
+</pre></div></div>
+

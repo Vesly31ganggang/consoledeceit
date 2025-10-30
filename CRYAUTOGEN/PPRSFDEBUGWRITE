@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pp_RSFDebugWrite</b><br/>
+<pre>
+When RichSaveGames are enabled, save plain XML Data alongside for debugging
+</pre></div></div>
+

@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>i_highlight_dropped_weapons</b><br/>
+<pre>
+Weapons on the ground should be highlighted. 0 = Off, 1 = Heavy weapons only, 2 = All weapons
+</pre></div></div>
+

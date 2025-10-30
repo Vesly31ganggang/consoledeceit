@@ -1,0 +1,7 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_KeepModels</b><br/>
+<pre>
+If set to 1, will prevent models from unloading from memory
+upon destruction of the last referencing character
+</pre></div></div>
+

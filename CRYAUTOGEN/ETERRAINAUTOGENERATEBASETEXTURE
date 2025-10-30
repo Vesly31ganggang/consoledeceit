@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_TerrainAutoGenerateBaseTexture</b><br/>
+<pre>
+Instead of manually painting the base texture - just build it automatically based on terrain materials info painted
+</pre></div></div>
+

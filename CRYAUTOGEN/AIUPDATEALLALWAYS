@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ai_UpdateAllAlways</b><br/>
+<pre>
+If non-zero then over-rides the auto-disabling of invisible/distant AI
+</pre></div></div>
+

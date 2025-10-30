@@ -1,0 +1,8 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ai_SOMCloakMaxTimeCombat</b><br/>
+<pre>
+Time the AI cannot react to a cloaked target when the target is close enough to be seen while alarmed.
+Usage: ai_SOMCloakMaxTimeCombat 5.0
+Default is 5.0. A lower value will cause the AI to see the enemy sooner when cloaked relative to how close the enemy is.
+</pre></div></div>
+

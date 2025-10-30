@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>g_spectacularKill.maxDistanceError</b><br/>
+<pre>
+Maximum error allowed from the optimal distance to the target
+</pre></div></div>
+

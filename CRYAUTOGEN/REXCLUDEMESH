@@ -1,0 +1,9 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ExcludeMesh</b><br/>
+<pre>
+Exclude or ShowOnly the named mesh from the render list.
+Usage: r_ExcludeShader Name
+Usage: r_ExcludeShader !Name
+Sometimes this is useful when debugging.
+</pre></div></div>
+

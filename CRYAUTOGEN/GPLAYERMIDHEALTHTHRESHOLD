@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>g_playerMidHealthThreshold</b><br/>
+<pre>
+The player health threshold when the mid health feedback kicks in.
+</pre></div></div>
+

@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>g_dummyPlayersChangeWeapon</b><br/>
+<pre>
+0 = no weapon change, 1 = sequential through weapon list, 2 = random weapons
+</pre></div></div>
+

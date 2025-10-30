@@ -1,0 +1,9 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_DetailDistance</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Distance used for per-pixel detail layers blending.
+Usage: r_DetailDistance (1-20)
+Default is 6.
+</pre></div></div>
+

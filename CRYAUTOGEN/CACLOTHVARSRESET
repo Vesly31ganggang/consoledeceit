@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_cloth_vars_reset</b><br/>
+<pre>
+1 - load the values from the next char, 1 - apply normally, 2+ - ignore
+</pre></div></div>
+

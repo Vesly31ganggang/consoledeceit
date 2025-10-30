@@ -1,0 +1,10 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>then</b><br/>
+<pre>
+Causes a command to be deferred. That is, it will be executed after the time specified with 'wait_seconds' or 'wait_frames'. E.g:
+> wait_seconds 20
+> then echo Goodbye world!
+> then wait_seconds 5
+> then quit
+</pre></div></div>
+

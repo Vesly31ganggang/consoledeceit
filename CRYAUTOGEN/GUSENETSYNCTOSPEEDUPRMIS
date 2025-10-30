@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>g_useNetSyncToSpeedUpRMIs</b><br/>
+<pre>
+Speed up hit and kill RMIs to reduce network lag
+</pre></div></div>
+

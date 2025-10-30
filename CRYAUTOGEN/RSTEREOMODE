@@ -1,0 +1,11 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_StereoMode</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Sets stereo rendering mode.
+Usage: r_StereoMode [0=off/1/2]
+1: Dual rendering
+2: Post Stereo
+3: Menu mode: Flash rendered twice, once to social screen and once to HMD
+</pre></div></div>
+

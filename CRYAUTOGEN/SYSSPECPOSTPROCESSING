@@ -1,0 +1,27 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_spec_postprocessing</b><br/>
+<pre>
+Console variable group to apply settings to multiple variables
+
+sys_spec_postprocessing [1/2/3/4/5/6/7/8/default] [current]:
+ ... q_ShaderHDR = 1/1/2/3/1/1/1/1/2 [1]
+ ... q_ShaderPostProcess = 1/1/2/3/1/1/1/1/2 [1]
+ ... r_ChromaticAberration = 0/0/0/0/0/0/0/0/0 [0]
+ ... r_ColorGrading = 2/2/2/2/2/2/2/2/2 [2]
+ ... r_ColorGradingChartsCache = 4/0/0/0/4/4/4/4/0 [0]
+ ... r_DepthOfField = 1/2/2/2/0/2/2/2/2 [2]
+ ... r_DepthOfFieldDilation = 0/0/0/0/0/0/0/0/0 [0]
+ ... r_Flares = 0/0/1/1/1/1/1/1/1 [0]
+ ... r_HDRBrightLevel = 1.0/1.0/1.0/1.0/1.0/1.0/1.0/1.0/1.0
+ ... r_HDRRendering = 1/1/1/1/1/1/1/1/1
+ ... r_MotionBlurMaxViewDist = 16/32/32/32/16/16/16/16/32 [32]
+ ... r_MotionBlurQuality = 0/1/1/2/0/0/0/0/1 [1]
+ ... r_MotionBlurShutterSpeed = 125/125/125/125/125/125/125/125/125 [125]
+ ... r_PostProcessHUD3DCache = 2/2/0/0/2/2/2/2/0 [2]
+ ... r_RainMaxViewDist_Deferred = 40/100/150/150/40/40/40/40/150 [100]
+ ... r_Sharpening = 0/0/0/0/0/0/0/0/0 [0]
+ ... r_SunShafts = 2/2/2/2/2/2/2/2/2 [0]
+ ... r_TranspDepthFixup = 0/1/1/1/1/1/1/1/1 [1]
+
+</pre></div></div>
+

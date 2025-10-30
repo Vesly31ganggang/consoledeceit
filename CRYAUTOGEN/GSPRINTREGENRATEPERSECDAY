@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>g_sprintRegenRatePerSecDay</b><br/>
+<pre>
+The rate at which sprint stamina regenerates during the day
+</pre></div></div>
+

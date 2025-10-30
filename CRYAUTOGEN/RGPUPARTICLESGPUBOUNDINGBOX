@@ -1,0 +1,9 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_GpuParticlesGpuBoundingBox</b><br/>
+<pre>
+Compute bounding boxes on GPU (Default: 0).
+0 - Bounding box estimated on CPU.
+1 - Bounding box taken from GPU particles.
+
+</pre></div></div>
+

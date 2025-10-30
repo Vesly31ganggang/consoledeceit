@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>g_LedgeGrabManager_DebugDraw_Distance</b><br/>
+<pre>
+Max distance from camera at which ledges are rendered
+</pre></div></div>
+

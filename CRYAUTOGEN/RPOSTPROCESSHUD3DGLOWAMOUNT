@@ -1,0 +1,8 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_PostProcessHUD3DGlowAmount</b><br/>
+<pre>
+Controls 3D HUD 'Glow' Amount.
+Usage: r_PostProcessHUD3DGlowAmount [> 0.0]
+Default is 1.0f, higher = more glow
+</pre></div></div>
+

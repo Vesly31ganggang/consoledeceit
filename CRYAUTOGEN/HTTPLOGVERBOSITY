@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>http_log_verbosity</b><br/>
+<pre>
+Log Http internal messages (default: 3). 0 = Off, 1 = Errors, 2 = Warnings, 3 = Important, 4 = Information, 5 = Verbose
+</pre></div></div>
+

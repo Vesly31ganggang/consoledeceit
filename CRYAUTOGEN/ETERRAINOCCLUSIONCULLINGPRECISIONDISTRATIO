@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_TerrainOcclusionCullingPrecisionDistRatio</b><br/>
+<pre>
+Controls density of rays depending on distance to the object
+</pre></div></div>
+

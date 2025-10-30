@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_DebugCriticalErrors</b><br/>
+<pre>
+if 1, then we stop with a Fatal-Error if we detect a serious issue
+</pre></div></div>
+

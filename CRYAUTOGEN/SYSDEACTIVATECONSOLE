@@ -1,0 +1,8 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_DeactivateConsole</b><br/>
+<font color="#808080">READONLY</font></p>
+<pre>
+0: normal console behavior
+1: hide the console
+</pre></div></div>
+

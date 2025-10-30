@@ -1,0 +1,9 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>s_ImplName</b><br/>
+<pre>
+Holds the name of the audio implementation library to be used.
+Usage: s_ImplName <name of the library without extension>
+Default: CryAudioImplSDLMixer
+
+</pre></div></div>
+

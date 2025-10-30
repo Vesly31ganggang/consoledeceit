@@ -1,0 +1,168 @@
+h1. Console Commands and Variables with Prefix NET_
+
+
+| *Possible Flags:* | READONLY, DEPRECATED, DUMPTODISK, REQUIRE_LEVEL_RELOAD, REQUIRE_APP_RESTART, RESTRICTEDMODE |
+
+h3. Alphabetically Sorted
+* [net_debugVerboseLevel|#AnchorNETDEBUGVERBOSELEVEL]
+* [net_disconnect_on_rmi_error|#AnchorNETDISCONNECTONRMIERROR]
+* [net_getOnlineMode|#AnchorNETGETONLINEMODE]
+* [net_inactivitytimeout|#AnchorNETINACTIVITYTIMEOUT]
+* [net_inactivitytimeoutDevmode|#AnchorNETINACTIVITYTIMEOUTDEVMODE]
+* [net_initLobbyServiceToLan|#AnchorNETINITLOBBYSERVICETOLAN]
+* [net_lan_scanport_first|#AnchorNETLANSCANPORTFIRST]
+* [net_lan_scanport_num|#AnchorNETLANSCANPORTNUM]
+* [net_lanbrowser|#AnchorNETLANBROWSER]
+* [net_log|#AnchorNETLOG]
+* [net_log_remote_methods|#AnchorNETLOGREMOTEMETHODS]
+* [net_pb_cl_enable|#AnchorNETPBCLENABLE]
+* [net_pb_sv_enable|#AnchorNETPBSVENABLE]
+* [net_phys_debug|#AnchorNETPHYSDEBUG]
+* [net_phys_lagsmooth|#AnchorNETPHYSLAGSMOOTH]
+* [net_phys_pingsmooth|#AnchorNETPHYSPINGSMOOTH]
+* [net_receiveQueueSize|#AnchorNETRECEIVEQUEUESIZE]
+* [net_sendQueueSize|#AnchorNETSENDQUEUESIZE]
+* [net_serverHandshakeSecret|#AnchorNETSERVERHANDSHAKESECRET]
+* [net_set_cdkey|#AnchorNETSETCDKEY]
+* [net_setOnlineMode|#AnchorNETSETONLINEMODE]
+* [net_stats_login|#AnchorNETSTATSLOGIN]
+* [net_stats_pass|#AnchorNETSTATSPASS]
+
+h3. Console Variables and Commands
+{anchor:AnchorNETDEBUGVERBOSELEVEL}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>net_debugVerboseLevel</b><br/>
+{warning}TODO{warning}
+</div></div>
+
+{anchor:AnchorNETDISCONNECTONRMIERROR}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>net_disconnect_on_rmi_error</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Disconnect remote connections on script exceptions during RMI calls
+</pre></div></div>
+
+{anchor:AnchorNETGETONLINEMODE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>net_getOnlineMode</b><br/>
+<pre>
+Gets the net mode where available.
+</pre></div></div>
+
+{anchor:AnchorNETINACTIVITYTIMEOUT}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>net_inactivitytimeout</b><br/>
+<pre>
+Sets how many seconds without receiving a packet a connection will stay alive for (can only be set on server)
+</pre></div></div>
+
+{anchor:AnchorNETINACTIVITYTIMEOUTDEVMODE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>net_inactivitytimeoutDevmode</b><br/>
+<pre>
+Sets how many seconds without receiving a packet a connection will stay alive for while in devmode (can only be set on server)
+</pre></div></div>
+
+{anchor:AnchorNETINITLOBBYSERVICETOLAN}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>net_initLobbyServiceToLan</b><br/>
+<pre>
+Always initialize lobby in LAN mode (NB: mode can still be changed afterwards!)
+</pre></div></div>
+
+{anchor:AnchorNETLANSCANPORTFIRST}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>net_lan_scanport_first</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Starting port for LAN games scanning
+</pre></div></div>
+
+{anchor:AnchorNETLANSCANPORTNUM}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>net_lan_scanport_num</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Num ports for LAN games scanning
+</pre></div></div>
+
+{anchor:AnchorNETLANBROWSER}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>net_lanbrowser</b><br/>
+<pre>
+enable lan games browser
+</pre></div></div>
+
+{anchor:AnchorNETLOG}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>net_log</b><br/>
+<pre>
+Logging level of network system
+</pre></div></div>
+
+{anchor:AnchorNETLOGREMOTEMETHODS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>net_log_remote_methods</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Log remote method invocations
+</pre></div></div>
+
+{anchor:AnchorNETPBCLENABLE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>net_pb_cl_enable</b><br/>
+<pre>
+Sets PunkBuster client enabled state
+</pre></div></div>
+
+{anchor:AnchorNETPBSVENABLE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>net_pb_sv_enable</b><br/>
+<pre>
+Sets PunkBuster server enabled state
+</pre></div></div>
+
+{anchor:AnchorNETPHYSDEBUG}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>net_phys_debug</b><br/>
+{warning}TODO{warning}
+</div></div>
+
+{anchor:AnchorNETPHYSLAGSMOOTH}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>net_phys_lagsmooth</b><br/>
+{warning}TODO{warning}
+</div></div>
+
+{anchor:AnchorNETPHYSPINGSMOOTH}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>net_phys_pingsmooth</b><br/>
+{warning}TODO{warning}
+</div></div>
+
+{anchor:AnchorNETRECEIVEQUEUESIZE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>net_receiveQueueSize</b><br/>
+{warning}TODO{warning}
+</div></div>
+
+{anchor:AnchorNETSENDQUEUESIZE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>net_sendQueueSize</b><br/>
+{warning}TODO{warning}
+</div></div>
+
+{anchor:AnchorNETSERVERHANDSHAKESECRET}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>net_serverHandshakeSecret</b><br/>
+{warning}TODO{warning}
+</div></div>
+
+{anchor:AnchorNETSETCDKEY}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>net_set_cdkey</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+{warning}TODO{warning}
+</div></div>
+
+{anchor:AnchorNETSETONLINEMODE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>net_setOnlineMode</b><br/>
+<pre>
+Sets the net mode where available. Options are online or lan.
+</pre></div></div>
+
+{anchor:AnchorNETSTATSLOGIN}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>net_stats_login</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Login for reporting stats on dedicated server
+</pre></div></div>
+
+{anchor:AnchorNETSTATSPASS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>net_stats_pass</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Password for reporting stats on dedicated server
+</pre></div></div>
+

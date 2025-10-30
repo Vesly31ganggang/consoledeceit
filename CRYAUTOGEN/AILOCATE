@@ -1,0 +1,12 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ai_Locate</b><br/>
+<pre>
+Indicates position and some base states of specified objects.
+It will pinpoint position of the agents; it's name; it's attention target;
+draw red cone if the agent is allowed to fire; draw purple cone if agent is pressing trigger.
+ none - off
+ squad - squadmates
+ enemy - all the enemies
+ groupID - members of specified group
+</pre></div></div>
+

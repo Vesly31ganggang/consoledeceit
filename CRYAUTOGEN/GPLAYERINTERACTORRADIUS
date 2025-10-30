@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>g_playerInteractorRadius</b><br/>
+<pre>
+Maximum radius at which player can interact with other entities
+</pre></div></div>
+

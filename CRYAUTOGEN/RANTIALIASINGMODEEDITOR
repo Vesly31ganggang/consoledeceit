@@ -1,0 +1,7 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_AntialiasingModeEditor</b><br/>
+<pre>
+Sets antialiasing modes to editing mode (disables jitter on modes using camera jitter which can cause flickering of helper objects)
+Usage: r_AntialiasingModeEditor [0/1]
+</pre></div></div>
+

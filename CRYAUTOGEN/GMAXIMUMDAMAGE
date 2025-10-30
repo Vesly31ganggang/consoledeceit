@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>g_maximumDamage</b><br/>
+<pre>
+Maximum health reduction allowed on actors. If negative it is ignored
+</pre></div></div>
+

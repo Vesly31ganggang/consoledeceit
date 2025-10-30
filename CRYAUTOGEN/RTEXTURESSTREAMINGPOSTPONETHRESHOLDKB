@@ -1,0 +1,8 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_TexturesStreamingPostponeThresholdKB</b><br/>
+<pre>
+Threshold used to postpone high resolution mipmap loads in KB.
+Usage: r_TexturesStreamingPostponeThresholdKB [size]
+Default is 1024(KB)
+</pre></div></div>
+

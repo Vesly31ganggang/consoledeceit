@@ -1,0 +1,7 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_DepthOfFieldDilation</b><br/>
+<pre>
+Sets dilation width to reduce ghosting artifacts on near objects (can introduce other artifacts)
+
+</pre></div></div>
+

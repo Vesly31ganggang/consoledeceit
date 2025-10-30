@@ -1,0 +1,9 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sc_EntityDebugConfig</b><br/>
+<pre>
+Schematyc - Configure entity debugging:
+	s = draw states
+	v = draw variables
+	t = draw timers
+</pre></div></div>
+

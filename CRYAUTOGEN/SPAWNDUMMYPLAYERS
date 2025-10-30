@@ -1,0 +1,9 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>spawnDummyPlayers</b><br/>
+<pre>
+Spawn some dummy players for profiling purposes.
+usage: spawnDummyPlayers [count=1]
+   or: spawnDummyPlayers [count=1] noteams  - To not assign the player to a team]
+   or: spawnDummyPlayers [count=1] team [idx] - To assign the player to a specified team number.
+</pre></div></div>
+

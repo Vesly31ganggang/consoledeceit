@@ -1,0 +1,8 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoTI_VoxelizationPostpone</b><br/>
+<pre>
+1 - Postpone voxelization until all needed meshes are streamed in
+2 - Postpone voxelization and request streaming of missing meshes
+Use e_svoDebug = 7 to visualize postponed nodes and not ready meshes
+</pre></div></div>
+

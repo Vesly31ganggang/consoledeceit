@@ -1,0 +1,113 @@
+h1. Console Commands and Variables with Prefix Q_
+usually shader quality
+
+| *Possible Flags:* | READONLY, DEPRECATED, DUMPTODISK, REQUIRE_LEVEL_RELOAD, REQUIRE_APP_RESTART, RESTRICTEDMODE |
+
+h3. Alphabetically Sorted
+* [q_Quality|#AnchorQQUALITY]
+* [q_Renderer|#AnchorQRENDERER]
+* [q_ShaderFX|#AnchorQSHADERFX]
+* [q_ShaderGeneral|#AnchorQSHADERGENERAL]
+* [q_ShaderGlass|#AnchorQSHADERGLASS]
+* [q_ShaderHDR|#AnchorQSHADERHDR]
+* [q_ShaderIce|#AnchorQSHADERICE]
+* [q_ShaderMetal|#AnchorQSHADERMETAL]
+* [q_ShaderPostProcess|#AnchorQSHADERPOSTPROCESS]
+* [q_ShaderShadow|#AnchorQSHADERSHADOW]
+* [q_ShaderTerrain|#AnchorQSHADERTERRAIN]
+* [q_ShaderVegetation|#AnchorQSHADERVEGETATION]
+* [q_ShaderWater|#AnchorQSHADERWATER]
+
+h3. Console Variables and Commands
+{anchor:AnchorQQUALITY}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>q_Quality</b><br/>
+<pre>
+If called with a parameter it sets the quality of all q_.. variables
+otherwise it prints their current state
+Usage: q_Quality [0=low/1=med/2=high/3=very high]
+</pre></div></div>
+
+{anchor:AnchorQRENDERER}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>q_Renderer</b><br/>
+<pre>
+Defines the quality of Renderer
+Usage: q_Renderer 0=low/1=med/2=high/3=very high (default)
+</pre></div></div>
+
+{anchor:AnchorQSHADERFX}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>q_ShaderFX</b><br/>
+<pre>
+Defines the shader quality of FX
+Usage: q_ShaderFX 0=low/1=med/2=high/3=very high (default)
+</pre></div></div>
+
+{anchor:AnchorQSHADERGENERAL}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>q_ShaderGeneral</b><br/>
+<pre>
+Defines the shader quality of General
+Usage: q_ShaderGeneral 0=low/1=med/2=high/3=very high (default)
+</pre></div></div>
+
+{anchor:AnchorQSHADERGLASS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>q_ShaderGlass</b><br/>
+<pre>
+Defines the shader quality of Glass
+Usage: q_ShaderGlass 0=low/1=med/2=high/3=very high (default)
+</pre></div></div>
+
+{anchor:AnchorQSHADERHDR}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>q_ShaderHDR</b><br/>
+<pre>
+Defines the shader quality of HDR
+Usage: q_ShaderHDR 0=low/1=med/2=high/3=very high (default)
+</pre></div></div>
+
+{anchor:AnchorQSHADERICE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>q_ShaderIce</b><br/>
+<pre>
+Defines the shader quality of Ice
+Usage: q_ShaderIce 0=low/1=med/2=high/3=very high (default)
+</pre></div></div>
+
+{anchor:AnchorQSHADERMETAL}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>q_ShaderMetal</b><br/>
+<pre>
+Defines the shader quality of Metal
+Usage: q_ShaderMetal 0=low/1=med/2=high/3=very high (default)
+</pre></div></div>
+
+{anchor:AnchorQSHADERPOSTPROCESS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>q_ShaderPostProcess</b><br/>
+<pre>
+Defines the shader quality of PostProcess
+Usage: q_ShaderPostProcess 0=low/1=med/2=high/3=very high (default)
+</pre></div></div>
+
+{anchor:AnchorQSHADERSHADOW}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>q_ShaderShadow</b><br/>
+<pre>
+Defines the shader quality of Shadow
+Usage: q_ShaderShadow 0=low/1=med/2=high/3=very high (default)
+</pre></div></div>
+
+{anchor:AnchorQSHADERTERRAIN}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>q_ShaderTerrain</b><br/>
+<pre>
+Defines the shader quality of Terrain
+Usage: q_ShaderTerrain 0=low/1=med/2=high/3=very high (default)
+</pre></div></div>
+
+{anchor:AnchorQSHADERVEGETATION}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>q_ShaderVegetation</b><br/>
+<pre>
+Defines the shader quality of Vegetation
+Usage: q_ShaderVegetation 0=low/1=med/2=high/3=very high (default)
+</pre></div></div>
+
+{anchor:AnchorQSHADERWATER}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>q_ShaderWater</b><br/>
+<pre>
+Defines the shader quality of Water
+Usage: q_ShaderWater 0=low/1=med/2=high/3=very high (default)
+</pre></div></div>
+

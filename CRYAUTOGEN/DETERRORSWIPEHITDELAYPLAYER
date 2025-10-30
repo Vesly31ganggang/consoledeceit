@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>de_terrorSwipe_hitDelay_player</b><br/>
+<pre>
+The delay between the swipe animation starting and the hit being applied (hitting player)
+</pre></div></div>
+

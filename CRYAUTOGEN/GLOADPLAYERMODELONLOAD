@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>g_loadPlayerModelOnLoad</b><br/>
+<pre>
+Sets if the client player's model should be loaded on level load
+</pre></div></div>
+

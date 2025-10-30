@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>g_VTOLPathingLookAheadDistance</b><br/>
+<pre>
+How far ahead the vehicle starts looking at when looking for the next node to ravel to
+</pre></div></div>
+

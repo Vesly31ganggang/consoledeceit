@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>p_num_startup_overload_checks</b><br/>
+<pre>
+For this many frames after loading a level, check if the physics gets overloaded and freezes non-player physicalized objects that are slow enough
+</pre></div></div>
+

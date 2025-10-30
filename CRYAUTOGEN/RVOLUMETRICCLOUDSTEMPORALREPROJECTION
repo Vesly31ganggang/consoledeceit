@@ -1,0 +1,9 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_VolumetricCloudsTemporalReprojection</b><br/>
+<pre>
+Set temporal reprojection mode for procedural volumetric clouds.
+0 - faster but prone to flickering artifacts.
+1 - a bit slower but less flickering artifacts.
+
+</pre></div></div>
+

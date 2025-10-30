@@ -1,0 +1,9 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>es_profileComponentUpdates</b><br/>
+<pre>
+Enables profiling of components that are updated per frame.
+Default: 0 (off)
+1 - Simple profiling, shows cost of all components per frame
+2 - Component type cost breakdown, shows cost of each component type per frame
+</pre></div></div>
+

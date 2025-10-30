@@ -1,0 +1,9 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>s_OcclusionMediumDistance</b><br/>
+<pre>
+Between end of high and this distance occlusion calculation uses a medium amount of sample points for medium granularity.
+Usage: s_OcclusionMediumDistance [0/...]
+Default: 80 m
+
+</pre></div></div>
+

@@ -1,0 +1,13 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ai_DebugDrawCoverSampler</b><br/>
+<pre>
+Displays cover sampler debug rendering.
+Usage: ai_DebugDrawCoverSampler [0/1/2/3]
+Default is 0 (off)
+0 - off
+1 - display floor sampling
+2 - display surface sampling
+3 - display both
+
+</pre></div></div>
+

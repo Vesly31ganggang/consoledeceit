@@ -1,0 +1,7 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_MaxDrawCalls</b><br/>
+<pre>
+Will not render CGFs past the given amount of drawcalls
+(<=0 off (default), >0 draw calls limit)
+</pre></div></div>
+

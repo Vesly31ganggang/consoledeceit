@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>cl_tpvCameraCollisionOffset</b><br/>
+<pre>
+offset that is used to move the 3rd person camera out of collisions
+</pre></div></div>
+

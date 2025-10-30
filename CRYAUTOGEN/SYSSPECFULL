@@ -1,0 +1,21 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_spec_full</b><br/>
+<pre>
+Console variable group to apply settings to multiple variables
+
+sys_spec_full [1/2/3/4/5/6/7/8/default] [current]:
+ ... sys_spec_GameEffects = 1/2/3/4/5/6/7/8/3 [2]
+ ... sys_spec_ObjectDetail = 1/2/3/4/5/6/7/8/3 [2]
+ ... sys_spec_Particles = 1/2/3/4/5/6/7/8/3 [2]
+ ... sys_spec_Physics = 1/2/3/4/5/6/7/8/3 [2]
+ ... sys_spec_PostProcessing = 1/2/3/4/5/6/7/8/3 [2]
+ ... sys_spec_Shading = 1/2/3/4/5/6/7/8/3 [2]
+ ... sys_spec_Shadows = 1/2/3/4/5/6/7/8/3 [2]
+ ... sys_spec_Sound = 1/2/3/4/5/6/7/8/3 [2]
+ ... sys_spec_Texture = 1/2/3/4/5/6/7/8/3 [2]
+ ... sys_spec_VolumetricEffects = 1/2/3/4/5/6/7/8/3 [2]
+ ... sys_spec_Water = 1/2/3/4/5/6/7/8/3 [2]
+ ... sys_spec_light = 1/2/3/4/5/6/7/8/3 [2]
+
+</pre></div></div>
+

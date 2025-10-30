@@ -1,0 +1,9 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_GraphicsPipeline</b><br/>
+<pre>
+Toggles new optimized graphics pipeline
+  0: Use legacy graphics pipeline
+  1: Use new graphics pipeline with objects compiled on the fly
+  2: Use new graphics pipeline with permanent render objects
+</pre></div></div>
+

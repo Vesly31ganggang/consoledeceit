@@ -1,0 +1,8 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>p_group_damping</b><br/>
+<pre>
+Toggles damping for object groups.
+Usage: p_group_damping [0/1]
+Default is 1 (on). Used for internal tweaking only.
+</pre></div></div>
+

@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>de_endGameBufferTime</b><br/>
+<pre>
+Time in seconds for how long to wait before transitioning players to end round
+</pre></div></div>
+

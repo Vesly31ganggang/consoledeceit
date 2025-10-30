@@ -1,0 +1,10 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_FogShadowsMode</b><br/>
+<pre>
+Ray-casting mode for shadowed fog
+Usage: r_FogShadowsMode [0/1]
+  0: brute force shadowmap sampling
+  1: optimized shadowmap sampling
+
+</pre></div></div>
+

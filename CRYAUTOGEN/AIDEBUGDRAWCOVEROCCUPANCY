@@ -1,0 +1,11 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ai_DebugDrawCoverOccupancy</b><br/>
+<pre>
+Renders red balls at the location of occupied cover.
+Usage: ai_DebugDrawCoverOccupancy [0/1]
+Default is 0 (off)
+0 - off
+1 - render red balls at the location of occupied cover
+
+</pre></div></div>
+

@@ -1,0 +1,7 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>v_invertPitchControl</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Invert the pitch control for driving some vehicles, including the helicopter and the vtol
+</pre></div></div>
+

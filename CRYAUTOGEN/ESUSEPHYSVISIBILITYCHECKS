@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>es_UsePhysVisibilityChecks</b><br/>
+<pre>
+Activates physics quality degradation and forceful sleeping for invisible and faraway entities
+</pre></div></div>
+

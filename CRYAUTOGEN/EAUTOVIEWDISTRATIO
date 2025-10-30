@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_AutoViewDistRatio</b><br/>
+<pre>
+If  - will be skip auto calculating the ViewDistRatio for a selected object
+</pre></div></div>
+

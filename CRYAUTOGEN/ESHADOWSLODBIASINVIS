@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_ShadowsLodBiasInvis</b><br/>
+<pre>
+Simplifies mesh for shadow map generation by X LOD levels, if object is not visible in main frame
+</pre></div></div>
+

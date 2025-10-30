@@ -1,0 +1,9 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>s_OcclusionListenerPlaneSize</b><br/>
+<pre>
+Sets the size of the plane at listener position against which occlusion is calculated.
+Usage: s_OcclusionListenerPlaneSize [0/...]
+Default: 1.0 (100 cm)
+
+</pre></div></div>
+

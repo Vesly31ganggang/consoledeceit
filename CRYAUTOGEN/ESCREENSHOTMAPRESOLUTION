@@ -1,0 +1,7 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_ScreenShotMapResolution</b><br/>
+<pre>
+used for mini map screenshots to define the
+resolution of the destination image, 512 default [1-4096]
+</pre></div></div>
+

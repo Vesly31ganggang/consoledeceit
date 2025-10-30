@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>g_spectacularKill.maxHeightBetweenActors</b><br/>
+<pre>
+Maximum height distance between killer and target for the spectacular kill to be allowed
+</pre></div></div>
+

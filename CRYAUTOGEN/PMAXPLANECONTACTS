@@ -1,0 +1,7 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>p_max_plane_contacts</b><br/>
+<pre>
+Maximum number of contacts lying in one plane between two rigid bodies
+(the system tries to remove the least important contacts to get to this value)
+</pre></div></div>
+

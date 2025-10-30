@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>osm_fbMinScale</b><br/>
+<pre>
+The minimum scale factor the overload scene manager will drop to
+</pre></div></div>
+

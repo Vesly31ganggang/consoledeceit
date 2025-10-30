@@ -1,0 +1,13 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_D3D12AsynchronousCompute</b><br/>
+<pre>
+Enables asynchronous compute for different sub-systems.
+Setting this to a non-zero value also enables concurrent UAV access.
+0=Off,
++1=GPU-Skinning (default off),
++2=GPU-Particles (default off),
++4=Tiled-Shading (default off),
++8=Volumetric-Clouds (default off)
+Usage: r_D3D12SubmissionThread [0-15]
+</pre></div></div>
+

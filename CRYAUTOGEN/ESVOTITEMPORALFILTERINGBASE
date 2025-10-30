@@ -1,0 +1,7 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoTI_TemporalFilteringBase</b><br/>
+<pre>
+Controls amount of temporal smoothing
+0 = less noise and aliasing, 1 = less ghosting
+</pre></div></div>
+

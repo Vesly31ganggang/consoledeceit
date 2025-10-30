@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>g_restartWhenPrematchFinishes</b><br/>
+<pre>
+0: Disables level restart when the PC Prematch finishes; 1: Full restart; 2: Only respawn players
+</pre></div></div>
+

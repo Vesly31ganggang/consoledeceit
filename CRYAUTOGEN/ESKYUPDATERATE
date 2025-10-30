@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_SkyUpdateRate</b><br/>
+<pre>
+Percentage of a full dynamic sky update calculated per frame (0..100].
+</pre></div></div>
+

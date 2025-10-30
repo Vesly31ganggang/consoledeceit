@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>aim_assistStrength</b><br/>
+<pre>
+A multiplier to the additional rotation added based upon controller input
+</pre></div></div>
+

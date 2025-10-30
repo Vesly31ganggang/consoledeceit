@@ -1,0 +1,10 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_VolumetricFogSample</b><br/>
+<pre>
+Adjust number of sample points.
+0: 1 sample point in a voxel
+1: 2 sample points in a voxel
+2: 4 sample points in a voxel
+
+</pre></div></div>
+

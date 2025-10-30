@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>g_enableActorLuaCache</b><br/>
+<pre>
+Enable the caching of actor properties from Lua to avoid Lua access at run-time
+</pre></div></div>
+

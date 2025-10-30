@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>capture_folder</b><br/>
+<pre>
+Specifies sub folder to write captured frames.
+</pre></div></div>
+

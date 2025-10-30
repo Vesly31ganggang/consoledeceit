@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_MouseCursorSoftwareOffsetX</b><br/>
+<pre>
+X offset for the mouse cursor to render at (Software cursor only)
+</pre></div></div>
+

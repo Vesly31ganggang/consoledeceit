@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>g_defaultItemRespawnTimer</b><br/>
+<pre>
+Default amount of time to respawn an item - used if the actual timer length is lost in a host migration
+</pre></div></div>
+

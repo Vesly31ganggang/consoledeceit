@@ -1,0 +1,13 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ai_AgentStatsDist</b><br/>
+<pre>
+Sets agent statistics draw distance, such as current goalpipe, command and target.
+Only information on enabled AI objects will be displayed.
+To display more information on particular AI agent, use ai_StatsTarget.
+Yellow line represents direction where AI is trying to move;
+Red line represents direction where AI is trying to look;
+Blue line represents forward dir (entity forward);
+Usage: ai_AgentStatsDist [view distance]
+Default is 20 meters. Works with ai_DebugDraw enabled.
+</pre></div></div>
+

@@ -1,0 +1,8 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ai_SOMMovementModifierCombat</b><br/>
+<pre>
+Modifier applied to time before the AI will see the enemy based on the enemy's movement speed while alarmed.
+Usage: ai_SOMMovementModifierCombat 1.0
+Default is 1.0. A lower value will cause the AI to see the enemy sooner relative to how fast the enemy is moving - the faster, the sooner.
+</pre></div></div>
+

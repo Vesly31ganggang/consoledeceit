@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_UseIMG_AIM</b><br/>
+<pre>
+if 1, then we use the IMG file. In development mode it is suppose to be off
+</pre></div></div>
+

@@ -1,0 +1,8 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_WaterCausticsDistance</b><br/>
+<pre>
+Toggles under water caustics max distance.
+Usage: r_WaterCausticsDistance
+Default is 100.0 meters
+</pre></div></div>
+

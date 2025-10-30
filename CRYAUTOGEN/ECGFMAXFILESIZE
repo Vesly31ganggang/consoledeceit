@@ -1,0 +1,7 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_CGFMaxFileSize</b><br/>
+<pre>
+will refuse to load any cgf larger than the given filesize (in kb)
+-1 - 1024 (<0 off (default), >0 filesize limit)
+</pre></div></div>
+

@@ -1,0 +1,569 @@
+h1. Console Commands and Variables with Prefix I_
+
+
+| *Possible Flags:* | READONLY, DEPRECATED, DUMPTODISK, REQUIRE_LEVEL_RELOAD, REQUIRE_APP_RESTART, RESTRICTEDMODE |
+
+h3. Alphabetically Sorted
+* [i_bufferedkeys|#AnchorIBUFFEREDKEYS]
+* [i_debug|#AnchorIDEBUG]
+* [i_debug_itemparams_memusage|#AnchorIDEBUGITEMPARAMSMEMUSAGE]
+* [i_debug_mp_flowgraph|#AnchorIDEBUGMPFLOWGRAPH]
+* [i_debug_projectiles|#AnchorIDEBUGPROJECTILES]
+* [i_debug_recoil|#AnchorIDEBUGRECOIL]
+* [i_debug_sounds|#AnchorIDEBUGSOUNDS]
+* [i_debug_spread|#AnchorIDEBUGSPREAD]
+* [i_debug_weaponparams_memusage|#AnchorIDEBUGWEAPONPARAMSMEMUSAGE]
+* [i_debug_zoom_mods|#AnchorIDEBUGZOOMMODS]
+* [i_debugDigitalButtons|#AnchorIDEBUGDIGITALBUTTONS]
+* [i_debuggun_1|#AnchorIDEBUGGUN1]
+* [i_debuggun_2|#AnchorIDEBUGGUN2]
+* [i_dropitem|#AnchorIDROPITEM]
+* [i_dump_ammo_pool_stats|#AnchorIDUMPAMMOPOOLSTATS]
+* [i_failedDetonation_lifetime|#AnchorIFAILEDDETONATIONLIFETIME]
+* [i_failedDetonation_speedMultiplier|#AnchorIFAILEDDETONATIONSPEEDMULTIPLIER]
+* [i_fastSelectMultiplier|#AnchorIFASTSELECTMULTIPLIER]
+* [i_flashlight_has_fog_volume|#AnchorIFLASHLIGHTHASFOGVOLUME]
+* [i_flashlight_has_shadows|#AnchorIFLASHLIGHTHASSHADOWS]
+* [i_forcefeedback|#AnchorIFORCEFEEDBACK]
+* [i_giveallitems|#AnchorIGIVEALLITEMS]
+* [i_giveammo|#AnchorIGIVEAMMO]
+* [i_givedebugitems|#AnchorIGIVEDEBUGITEMS]
+* [i_giveitem|#AnchorIGIVEITEM]
+* [i_grenade_showTrajectory|#AnchorIGRENADESHOWTRAJECTORY]
+* [i_grenade_trajectory_dashes|#AnchorIGRENADETRAJECTORYDASHES]
+* [i_grenade_trajectory_gaps|#AnchorIGRENADETRAJECTORYGAPS]
+* [i_grenade_trajectory_resolution|#AnchorIGRENADETRAJECTORYRESOLUTION]
+* [i_grenade_trajectory_useGeometry|#AnchorIGRENADETRAJECTORYUSEGEOMETRY]
+* [i_highlight_dropped_weapons|#AnchorIHIGHLIGHTDROPPEDWEAPONS]
+* [i_hmg_detachWeaponAnimFraction|#AnchorIHMGDETACHWEAPONANIMFRACTION]
+* [i_hmg_impulseLocalDirection_x|#AnchorIHMGIMPULSELOCALDIRECTIONX]
+* [i_hmg_impulseLocalDirection_y|#AnchorIHMGIMPULSELOCALDIRECTIONY]
+* [i_hmg_impulseLocalDirection_z|#AnchorIHMGIMPULSELOCALDIRECTIONZ]
+* [i_inventory_capacity|#AnchorIINVENTORYCAPACITY]
+* [i_ironsight_falling_unzoom_minAirTime|#AnchorIIRONSIGHTFALLINGUNZOOMMINAIRTIME]
+* [i_ironsight_while_falling_mp|#AnchorIIRONSIGHTWHILEFALLINGMP]
+* [i_ironsight_while_jumping_mp|#AnchorIIRONSIGHTWHILEJUMPINGMP]
+* [i_itemSystemDebugMemStats|#AnchorIITEMSYSTEMDEBUGMEMSTATS]
+* [i_kinectDebug|#AnchorIKINECTDEBUG]
+* [i_kinectXboxConnect|#AnchorIKINECTXBOXCONNECT]
+* [i_kinectXboxConnectIP|#AnchorIKINECTXBOXCONNECTIP]
+* [i_kinectXboxConnectPort|#AnchorIKINECTXBOXCONNECTPORT]
+* [i_kinGlobalExpCorrectionFactor|#AnchorIKINGLOBALEXPCORRECTIONFACTOR]
+* [i_kinGlobalExpDeviationRadius|#AnchorIKINGLOBALEXPDEVIATIONRADIUS]
+* [i_kinGlobalExpJitterRadius|#AnchorIKINGLOBALEXPJITTERRADIUS]
+* [i_kinGlobalExpPredictionFactor|#AnchorIKINGLOBALEXPPREDICTIONFACTOR]
+* [i_kinGlobalExpSmoothFactor|#AnchorIKINGLOBALEXPSMOOTHFACTOR]
+* [i_kinSkeletonMovedDistance|#AnchorIKINSKELETONMOVEDDISTANCE]
+* [i_kinSkeletonSmoothType|#AnchorIKINSKELETONSMOOTHTYPE]
+* [i_laser_hitPosOffset|#AnchorILASERHITPOSOFFSET]
+* [i_lighteffects|#AnchorILIGHTEFFECTS]
+* [i_listitems|#AnchorILISTITEMS]
+* [i_lying_item_limit_mp|#AnchorILYINGITEMLIMITMP]
+* [i_lying_item_limit_sp|#AnchorILYINGITEMLIMITSP]
+* [i_mouse_accel|#AnchorIMOUSEACCEL]
+* [i_mouse_accel_max|#AnchorIMOUSEACCELMAX]
+* [i_mouse_buffered|#AnchorIMOUSEBUFFERED]
+* [i_mouse_inertia|#AnchorIMOUSEINERTIA]
+* [i_mouse_scroll_coordinate_origin|#AnchorIMOUSESCROLLCOORDINATEORIGIN]
+* [i_mouse_sensitivity|#AnchorIMOUSESENSITIVITY]
+* [i_mouse_smooth|#AnchorIMOUSESMOOTH]
+* [i_particleeffects|#AnchorIPARTICLEEFFECTS]
+* [i_precache|#AnchorIPRECACHE]
+* [i_rejecteffects|#AnchorIREJECTEFFECTS]
+* [i_reload|#AnchorIRELOAD]
+* [i_saveweaponposition|#AnchorISAVEWEAPONPOSITION]
+* [i_seatedTracking|#AnchorISEATEDTRACKING]
+* [i_useKinect|#AnchorIUSEKINECT]
+* [i_weapon_customisation_transition_time|#AnchorIWEAPONCUSTOMISATIONTRANSITIONTIME]
+* [i_xinput|#AnchorIXINPUT]
+* [i_xinput_deadzone_handling|#AnchorIXINPUTDEADZONEHANDLING]
+* [i_xinput_poll_time|#AnchorIXINPUTPOLLTIME]
+
+h3. Console Variables and Commands
+{anchor:AnchorIBUFFEREDKEYS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>i_bufferedkeys</b><br/>
+<pre>
+Toggles key buffering.
+Usage: i_bufferedkeys [0/1]
+Default is 0 (off). Set to 1 to process buffered key strokes.
+</pre></div></div>
+
+{anchor:AnchorIDEBUG}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>i_debug</b><br/>
+<pre>
+Toggles input event debugging.
+Usage: i_debug [0/1]
+Default is 0 (off). Set to 1 to spam console with key events (only press and release).
+</pre></div></div>
+
+{anchor:AnchorIDEBUGITEMPARAMSMEMUSAGE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>i_debug_itemparams_memusage</b><br/>
+<pre>
+Displays info about the item params memory usage
+</pre></div></div>
+
+{anchor:AnchorIDEBUGMPFLOWGRAPH}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>i_debug_mp_flowgraph</b><br/>
+<pre>
+Displays info on the MP flowgraph node
+</pre></div></div>
+
+{anchor:AnchorIDEBUGPROJECTILES}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>i_debug_projectiles</b><br/>
+<pre>
+Displays info about projectile status, where available.
+</pre></div></div>
+
+{anchor:AnchorIDEBUGRECOIL}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>i_debug_recoil</b><br/>
+<pre>
+Displays info about current recoil
+</pre></div></div>
+
+{anchor:AnchorIDEBUGSOUNDS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>i_debug_sounds</b><br/>
+<pre>
+Enable item sound debugging
+</pre></div></div>
+
+{anchor:AnchorIDEBUGSPREAD}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>i_debug_spread</b><br/>
+<pre>
+Displays info about current spread
+</pre></div></div>
+
+{anchor:AnchorIDEBUGWEAPONPARAMSMEMUSAGE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>i_debug_weaponparams_memusage</b><br/>
+<pre>
+Displays info about the weapon params memory usage
+</pre></div></div>
+
+{anchor:AnchorIDEBUGZOOMMODS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>i_debug_zoom_mods</b><br/>
+<pre>
+Use zoom mode spread/recoil mods
+</pre></div></div>
+
+{anchor:AnchorIDEBUGDIGITALBUTTONS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>i_debugDigitalButtons</b><br/>
+<pre>
+render controller's digital button pressed info
+Usage: 0 (off), 1(on)Default is 0. Value must be >=0
+</pre></div></div>
+
+{anchor:AnchorIDEBUGGUN1}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>i_debuggun_1</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Command to execute on primary DebugGun fire
+</pre></div></div>
+
+{anchor:AnchorIDEBUGGUN2}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>i_debuggun_2</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Command to execute on secondary DebugGun fire
+</pre></div></div>
+
+{anchor:AnchorIDROPITEM}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>i_dropitem</b><br/>
+<pre>
+Drops the current selected item!
+</pre></div></div>
+
+{anchor:AnchorIDUMPAMMOPOOLSTATS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>i_dump_ammo_pool_stats</b><br/>
+<pre>
+Dumps statistics related to the weapon ammo pool.
+</pre></div></div>
+
+{anchor:AnchorIFAILEDDETONATIONLIFETIME}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>i_failedDetonation_lifetime</b><br/>
+<pre>
+Length of time from failed detonation until deletion
+</pre></div></div>
+
+{anchor:AnchorIFAILEDDETONATIONSPEEDMULTIPLIER}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>i_failedDetonation_speedMultiplier</b><br/>
+<pre>
+Multiplier to current velocity upon a failed detonation
+</pre></div></div>
+
+{anchor:AnchorIFASTSELECTMULTIPLIER}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>i_fastSelectMultiplier</b><br/>
+<pre>
+Multiplier to use for deselecting prev weapon when switching to a fast select
+</pre></div></div>
+
+{anchor:AnchorIFLASHLIGHTHASFOGVOLUME}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>i_flashlight_has_fog_volume</b><br/>
+<pre>
+Enables a fog volume on flashlight attachments
+</pre></div></div>
+
+{anchor:AnchorIFLASHLIGHTHASSHADOWS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>i_flashlight_has_shadows</b><br/>
+<pre>
+Enables shadows on flashlight attachments
+</pre></div></div>
+
+{anchor:AnchorIFORCEFEEDBACK}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>i_forcefeedback</b><br/>
+<pre>
+Enable/Disable force feedback output.
+</pre></div></div>
+
+{anchor:AnchorIGIVEALLITEMS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>i_giveallitems</b><br/>
+<pre>
+Gives all available items to the player!
+</pre></div></div>
+
+{anchor:AnchorIGIVEAMMO}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>i_giveammo</b><br/>
+<pre>
+Sets specified ammo to the specified amount in the player's inventory.
+Usage: i_giveammo PistolBullet 999
+</pre></div></div>
+
+{anchor:AnchorIGIVEDEBUGITEMS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>i_givedebugitems</b><br/>
+<pre>
+Gives special debug items to the player!
+</pre></div></div>
+
+{anchor:AnchorIGIVEITEM}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>i_giveitem</b><br/>
+<pre>
+Gives specified item to the player!
+</pre></div></div>
+
+{anchor:AnchorIGRENADESHOWTRAJECTORY}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>i_grenade_showTrajectory</b><br/>
+<pre>
+Switches on trajectory display
+</pre></div></div>
+
+{anchor:AnchorIGRENADETRAJECTORYDASHES}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>i_grenade_trajectory_dashes</b><br/>
+<pre>
+Trajectory display dashes length
+</pre></div></div>
+
+{anchor:AnchorIGRENADETRAJECTORYGAPS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>i_grenade_trajectory_gaps</b><br/>
+<pre>
+Trajectory gaps length
+</pre></div></div>
+
+{anchor:AnchorIGRENADETRAJECTORYRESOLUTION}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>i_grenade_trajectory_resolution</b><br/>
+<pre>
+Trajectory display resolution
+</pre></div></div>
+
+{anchor:AnchorIGRENADETRAJECTORYUSEGEOMETRY}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>i_grenade_trajectory_useGeometry</b><br/>
+<pre>
+Use real geometry instead of AuxGeom to render the trajectory
+</pre></div></div>
+
+{anchor:AnchorIHIGHLIGHTDROPPEDWEAPONS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>i_highlight_dropped_weapons</b><br/>
+<pre>
+Weapons on the ground should be highlighted. 0 = Off, 1 = Heavy weapons only, 2 = All weapons
+</pre></div></div>
+
+{anchor:AnchorIHMGDETACHWEAPONANIMFRACTION}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>i_hmg_detachWeaponAnimFraction</b><br/>
+<pre>
+Fraction of time through deslection animation to physicalize and detach weapon
+</pre></div></div>
+
+{anchor:AnchorIHMGIMPULSELOCALDIRECTIONX}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>i_hmg_impulseLocalDirection_x</b><br/>
+<pre>
+x value for local impulse direction
+</pre></div></div>
+
+{anchor:AnchorIHMGIMPULSELOCALDIRECTIONY}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>i_hmg_impulseLocalDirection_y</b><br/>
+<pre>
+y value for local impulse direction
+</pre></div></div>
+
+{anchor:AnchorIHMGIMPULSELOCALDIRECTIONZ}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>i_hmg_impulseLocalDirection_z</b><br/>
+<pre>
+z value for local impulse direction
+</pre></div></div>
+
+{anchor:AnchorIINVENTORYCAPACITY}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>i_inventory_capacity</b><br/>
+<pre>
+Players inventory capacity
+</pre></div></div>
+
+{anchor:AnchorIIRONSIGHTFALLINGUNZOOMMINAIRTIME}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>i_ironsight_falling_unzoom_minAirTime</b><br/>
+<pre>
+If no zooming is allowed whilst falling then unzoom after you've fallen for this amount of time
+</pre></div></div>
+
+{anchor:AnchorIIRONSIGHTWHILEFALLINGMP}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>i_ironsight_while_falling_mp</b><br/>
+<pre>
+Whether players can use weapon ironsights whilst falling (Only if whilst jumping is disabled)
+</pre></div></div>
+
+{anchor:AnchorIIRONSIGHTWHILEJUMPINGMP}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>i_ironsight_while_jumping_mp</b><br/>
+<pre>
+Whether players can use weapon ironsights whilst jumping
+</pre></div></div>
+
+{anchor:AnchorIITEMSYSTEMDEBUGMEMSTATS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>i_itemSystemDebugMemStats</b><br/>
+<pre>
+Display item memory stats on screen
+</pre></div></div>
+
+{anchor:AnchorIKINECTDEBUG}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>i_kinectDebug</b><br/>
+<pre>
+1 = Draws skeleton on screen 
+2 = Draws colour + depth buffers on screen 
+3 = Draws both skeleton and buffers
+</pre></div></div>
+
+{anchor:AnchorIKINECTXBOXCONNECT}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>i_kinectXboxConnect</b><br/>
+<pre>
+Allow connection to Xbox for Kinect input.
+Usage: 0 = disabled, 1 = allow connection, 2 = force connection (don't try local Kinect on system) 
+Default is 1
+</pre></div></div>
+
+{anchor:AnchorIKINECTXBOXCONNECTIP}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>i_kinectXboxConnectIP</b><br/>
+<pre>
+Usage: force set a specific Xbox Game IP to connect to for Kinect input (use default xbox from neighbourhood when empty) 
+Default is empty 
+</pre></div></div>
+
+{anchor:AnchorIKINECTXBOXCONNECTPORT}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>i_kinectXboxConnectPort</b><br/>
+<pre>
+Port used to connect to Xbox for Kinect input.
+Default is 62455 (random value different than remote compiler)
+</pre></div></div>
+
+{anchor:AnchorIKINGLOBALEXPCORRECTIONFACTOR}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>i_kinGlobalExpCorrectionFactor</b><br/>
+<pre>
+Trend correction factor for double exponential smoothing.
+</pre></div></div>
+
+{anchor:AnchorIKINGLOBALEXPDEVIATIONRADIUS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>i_kinGlobalExpDeviationRadius</b><br/>
+<pre>
+Maximum deviation radius from prediction for double exponential smoothing.
+</pre></div></div>
+
+{anchor:AnchorIKINGLOBALEXPJITTERRADIUS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>i_kinGlobalExpJitterRadius</b><br/>
+<pre>
+Radius to determine jitter correction for double exponential smoothing.
+</pre></div></div>
+
+{anchor:AnchorIKINGLOBALEXPPREDICTIONFACTOR}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>i_kinGlobalExpPredictionFactor</b><br/>
+<pre>
+Prediction factor for double exponential smoothing.
+</pre></div></div>
+
+{anchor:AnchorIKINGLOBALEXPSMOOTHFACTOR}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>i_kinGlobalExpSmoothFactor</b><br/>
+<pre>
+Smoothing factor for double exponential smoothing.
+</pre></div></div>
+
+{anchor:AnchorIKINSKELETONMOVEDDISTANCE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>i_kinSkeletonMovedDistance</b><br/>
+<pre>
+Distance used to determine if kinect skeleton has moved in the play space.
+</pre></div></div>
+
+{anchor:AnchorIKINSKELETONSMOOTHTYPE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>i_kinSkeletonSmoothType</b><br/>
+<pre>
+Kinect skeleton tracking smooth type: 0 = not smoothed, 1 = using Double Exponential Smoothing
+</pre></div></div>
+
+{anchor:AnchorILASERHITPOSOFFSET}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>i_laser_hitPosOffset</b><br/>
+<pre>
+Distance from hit to position the aim dot
+</pre></div></div>
+
+{anchor:AnchorILIGHTEFFECTS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>i_lighteffects</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Enable/Disable lights spawned during item effects.
+</pre></div></div>
+
+{anchor:AnchorILISTITEMS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>i_listitems</b><br/>
+<pre>
+List all item names matching the string provided as parameter.
+</pre></div></div>
+
+{anchor:AnchorILYINGITEMLIMITMP}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>i_lying_item_limit_mp</b><br/>
+<pre>
+Max number of items lying around in a level (<= 0 means no limit). Only works in multiplayer.
+</pre></div></div>
+
+{anchor:AnchorILYINGITEMLIMITSP}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>i_lying_item_limit_sp</b><br/>
+<pre>
+Max number of items lying around in a level (<= 0 means no limit). Only works in singleplayer.
+</pre></div></div>
+
+{anchor:AnchorIMOUSEACCEL}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>i_mouse_accel</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Set mouse acceleration, 0.0 means no acceleration.
+Usage: i_mouse_accel [float number] (usually a small number, 0.1 is a good one)
+Default is 0.0 (off)
+</pre></div></div>
+
+{anchor:AnchorIMOUSEACCELMAX}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>i_mouse_accel_max</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Set mouse max mouse delta when using acceleration.
+Usage: i_mouse_accel_max [float number]
+Default is 100.0
+</pre></div></div>
+
+{anchor:AnchorIMOUSEBUFFERED}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>i_mouse_buffered</b><br/>
+<pre>
+Toggles mouse input buffering.
+Usage: i_mouse_buffered [0/1]
+Default is 0 (off). Set to 1 to process buffered mouse input.
+</pre></div></div>
+
+{anchor:AnchorIMOUSEINERTIA}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>i_mouse_inertia</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Set mouse inertia. It is disabled (0.0) by default.
+Usage: i_mouse_inertia [float number]
+Default is 0.0
+</pre></div></div>
+
+{anchor:AnchorIMOUSESCROLLCOORDINATEORIGIN}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>i_mouse_scroll_coordinate_origin</b><br/>
+<pre>
+Controls the origin of mouse coordinates sent for mouse wheel scrolling events.
+0 = Top-left of screen space (Windows default behavior), 1 = Top-left of client area, 2 = Top-left of client area, clamped to client area
+</pre></div></div>
+
+{anchor:AnchorIMOUSESENSITIVITY}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>i_mouse_sensitivity</b><br/>
+<pre>
+Changes mouse sensitivity.
+Usage: i_mouse_sensitivity [float number]
+Default is 1 (raw movement), Set to 0 for no movement, [0/1] for slower movement and [1/n] for faster movement
+</pre></div></div>
+
+{anchor:AnchorIMOUSESMOOTH}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>i_mouse_smooth</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Set mouse smoothing value, also if 0 (disabled) there will be a simple average
+between the old and the actual input.
+Usage: i_mouse_smooth [float number]
+(1.0 = very very smooth, 30 = almost instant)
+Default is 0.0
+</pre></div></div>
+
+{anchor:AnchorIPARTICLEEFFECTS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>i_particleeffects</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Enable/Disable particles spawned during item effects.
+</pre></div></div>
+
+{anchor:AnchorIPRECACHE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>i_precache</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Enables precaching of items during level loading.
+</pre></div></div>
+
+{anchor:AnchorIREJECTEFFECTS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>i_rejecteffects</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Enable/Disable ammo reject effects during weapon firing.
+</pre></div></div>
+
+{anchor:AnchorIRELOAD}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>i_reload</b><br/>
+<pre>
+Reloads item scripts.
+</pre></div></div>
+
+{anchor:AnchorISAVEWEAPONPOSITION}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>i_saveweaponposition</b><br/>
+<pre>
+Saves weapon offset
+</pre></div></div>
+
+{anchor:AnchorISEATEDTRACKING}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>i_seatedTracking</b><br/>
+<pre>
+1 = Enable seated skeleton tracking
+</pre></div></div>
+
+{anchor:AnchorIUSEKINECT}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>i_useKinect</b><br/>
+<pre>
+Use Kinect
+</pre></div></div>
+
+{anchor:AnchorIWEAPONCUSTOMISATIONTRANSITIONTIME}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>i_weapon_customisation_transition_time</b><br/>
+<pre>
+The time taken to enter/exit the in fiction customization menu
+</pre></div></div>
+
+{anchor:AnchorIXINPUT}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>i_xinput</b><br/>
+<pre>
+Number of XInput controllers to process
+Usage: i_xinput [0/1/2/3/4]
+Default is 1.
+</pre></div></div>
+
+{anchor:AnchorIXINPUTDEADZONEHANDLING}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>i_xinput_deadzone_handling</b><br/>
+<pre>
+deadzonehandling
+Usage: i_xinput_deadzone_handling 0/1 (0 - old deadzone/ 1 - new deadzone)
+Default is 1. Value must be >=0.
+</pre></div></div>
+
+{anchor:AnchorIXINPUTPOLLTIME}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>i_xinput_poll_time</b><br/>
+<pre>
+Number of ms between device polls in polling thread
+Usage: i_xinput_poll_time 500
+Default is 1000ms. Value must be >=0.
+</pre></div></div>
+

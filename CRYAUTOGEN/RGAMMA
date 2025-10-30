@@ -1,0 +1,9 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_Gamma</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Adjusts the graphics card gamma correction (fast, needs hardware support, affects also HUD and desktop)
+Usage: r_Gamma 1.0
+1 off (default)
+</pre></div></div>
+

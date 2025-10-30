@@ -1,0 +1,8 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>profileStreaming</b><br/>
+<pre>
+Profiles streaming of different assets.
+Usage: profileStreaming [0/1/2]
+	1: Graph displayed as points.	2: Graph displayed as lines.Default is 0 (off).
+</pre></div></div>
+

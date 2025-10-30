@@ -1,0 +1,10 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_HeightMapAO</b><br/>
+<pre>
+Large Scale Ambient Occlusion based on height map approximation of the scene
+0=off
+1=quarter resolution
+2=half resolution
+3=full resolution
+</pre></div></div>
+

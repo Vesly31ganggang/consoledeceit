@@ -1,0 +1,8 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ThermalVisionViewCloakFrequencyPrimary</b><br/>
+<pre>
+Sets thermal vision cloaked-object flicker primary frequency.
+Usage: r_ThermalVisionViewCloakFrequencyPrimary [1+]
+When looking at a refracting (cloaked) object sets the inverse frequency of the primary sine wave for the objects heat. Higher = slower
+</pre></div></div>
+

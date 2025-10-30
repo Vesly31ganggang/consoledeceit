@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>gl_findGameNumJoinRetries</b><br/>
+<pre>
+Number of times to retry joining before creating our own game
+</pre></div></div>
+

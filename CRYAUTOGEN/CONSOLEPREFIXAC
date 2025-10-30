@@ -1,0 +1,177 @@
+h1. Console Commands and Variables with Prefix AC_
+Better name would be 'Character Movement'.
+Bridges game controlled movement and animation controlled movement.
+
+| *Possible Flags:* | READONLY, DEPRECATED, DUMPTODISK, REQUIRE_LEVEL_RELOAD, REQUIRE_APP_RESTART, RESTRICTEDMODE |
+
+h3. Alphabetically Sorted
+* [ac_ColliderModeAI|#AnchorACCOLLIDERMODEAI]
+* [ac_ColliderModePlayer|#AnchorACCOLLIDERMODEPLAYER]
+* [ac_debugAnimEffects|#AnchorACDEBUGANIMEFFECTS]
+* [ac_debugAnimTarget|#AnchorACDEBUGANIMTARGET]
+* [ac_debugColliderMode|#AnchorACDEBUGCOLLIDERMODE]
+* [ac_debugEntityParams|#AnchorACDEBUGENTITYPARAMS]
+* [ac_DebugFilter|#AnchorACDEBUGFILTER]
+* [ac_debugLocations|#AnchorACDEBUGLOCATIONS]
+* [ac_debugLocationsGraphs|#AnchorACDEBUGLOCATIONSGRAPHS]
+* [ac_debugMotionParams|#AnchorACDEBUGMOTIONPARAMS]
+* [ac_debugMovementControlMethods|#AnchorACDEBUGMOVEMENTCONTROLMETHODS]
+* [ac_debugText|#AnchorACDEBUGTEXT]
+* [ac_debugXXXValues|#AnchorACDEBUGXXXVALUES]
+* [ac_disableSlidingContactEvents|#AnchorACDISABLESLIDINGCONTACTEVENTS]
+* [ac_enableExtraSolidCollider|#AnchorACENABLEEXTRASOLIDCOLLIDER]
+* [ac_entityAnimClamp|#AnchorACENTITYANIMCLAMP]
+* [ac_forceSimpleMovement|#AnchorACFORCESIMPLEMOVEMENT]
+* [ac_frametime|#AnchorACFRAMETIME]
+* [ac_movementControlMethodFilter|#AnchorACMOVEMENTCONTROLMETHODFILTER]
+* [ac_movementControlMethodHor|#AnchorACMOVEMENTCONTROLMETHODHOR]
+* [ac_movementControlMethodVer|#AnchorACMOVEMENTCONTROLMETHODVER]
+* [ac_templateMCMs|#AnchorACTEMPLATEMCMS]
+* [ac_useMovementPrediction|#AnchorACUSEMOVEMENTPREDICTION]
+* [ac_useQueuedRotation|#AnchorACUSEQUEUEDROTATION]
+
+h3. Console Variables and Commands
+{anchor:AnchorACCOLLIDERMODEAI}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ac_ColliderModeAI</b><br/>
+<pre>
+Force override collider mode for all AI.
+</pre></div></div>
+
+{anchor:AnchorACCOLLIDERMODEPLAYER}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ac_ColliderModePlayer</b><br/>
+<pre>
+Force override collider mode for all players.
+</pre></div></div>
+
+{anchor:AnchorACDEBUGANIMEFFECTS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ac_debugAnimEffects</b><br/>
+<pre>
+Print log messages when anim events spawn effects.
+</pre></div></div>
+
+{anchor:AnchorACDEBUGANIMTARGET}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ac_debugAnimTarget</b><br/>
+<pre>
+Display debug history graphs of anim target correction.
+</pre></div></div>
+
+{anchor:AnchorACDEBUGCOLLIDERMODE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ac_debugColliderMode</b><br/>
+<pre>
+Display filtered and requested collider modes.
+</pre></div></div>
+
+{anchor:AnchorACDEBUGENTITYPARAMS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ac_debugEntityParams</b><br/>
+<pre>
+Display entity params graphs
+</pre></div></div>
+
+{anchor:AnchorACDEBUGFILTER}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ac_DebugFilter</b><br/>
+<pre>
+Debug specified entity name only.
+</pre></div></div>
+
+{anchor:AnchorACDEBUGLOCATIONS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ac_debugLocations</b><br/>
+<pre>
+Debug render entity location.
+</pre></div></div>
+
+{anchor:AnchorACDEBUGLOCATIONSGRAPHS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ac_debugLocationsGraphs</b><br/>
+<pre>
+Display debug history graphs of entity locations and movement.
+</pre></div></div>
+
+{anchor:AnchorACDEBUGMOTIONPARAMS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ac_debugMotionParams</b><br/>
+<pre>
+Display graph of motion parameters.
+</pre></div></div>
+
+{anchor:AnchorACDEBUGMOVEMENTCONTROLMETHODS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ac_debugMovementControlMethods</b><br/>
+<pre>
+Display movement control methods.
+</pre></div></div>
+
+{anchor:AnchorACDEBUGTEXT}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ac_debugText</b><br/>
+<pre>
+Display entity/animation location/movement values, etc.
+</pre></div></div>
+
+{anchor:AnchorACDEBUGXXXVALUES}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ac_debugXXXValues</b><br/>
+<pre>
+Display some values temporarily hooked into temp history graphs.
+</pre></div></div>
+
+{anchor:AnchorACDISABLESLIDINGCONTACTEVENTS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ac_disableSlidingContactEvents</b><br/>
+<pre>
+Force disable sliding contact events.
+</pre></div></div>
+
+{anchor:AnchorACENABLEEXTRASOLIDCOLLIDER}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ac_enableExtraSolidCollider</b><br/>
+<pre>
+Enable extra solid collider (for non-pushable characters).
+</pre></div></div>
+
+{anchor:AnchorACENTITYANIMCLAMP}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ac_entityAnimClamp</b><br/>
+<pre>
+Forces the entity movement to be limited by animation.
+</pre></div></div>
+
+{anchor:AnchorACFORCESIMPLEMOVEMENT}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ac_forceSimpleMovement</b><br/>
+<pre>
+Force enable simplified movement (not visible, dedicated server, etc).
+</pre></div></div>
+
+{anchor:AnchorACFRAMETIME}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ac_frametime</b><br/>
+<pre>
+Display a graph of the frametime.
+</pre></div></div>
+
+{anchor:AnchorACMOVEMENTCONTROLMETHODFILTER}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ac_movementControlMethodFilter</b><br/>
+<pre>
+Force reinterprets Decoupled/CatchUp MCM specified by AG as Entity MCM (H/V overrides override this).
+</pre></div></div>
+
+{anchor:AnchorACMOVEMENTCONTROLMETHODHOR}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ac_movementControlMethodHor</b><br/>
+<pre>
+Overrides the horizontal movement control method specified by AG (overrides filter).
+</pre></div></div>
+
+{anchor:AnchorACMOVEMENTCONTROLMETHODVER}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ac_movementControlMethodVer</b><br/>
+<pre>
+Overrides the vertical movement control method specified by AG (overrides filter).
+</pre></div></div>
+
+{anchor:AnchorACTEMPLATEMCMS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ac_templateMCMs</b><br/>
+<pre>
+Use MCMs from AG state templates instead of AG state headers.
+</pre></div></div>
+
+{anchor:AnchorACUSEMOVEMENTPREDICTION}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ac_useMovementPrediction</b><br/>
+<pre>
+When using animation driven motion sample animation for the root one frame ahead to take into account 1 frame of physics delay
+</pre></div></div>
+
+{anchor:AnchorACUSEQUEUEDROTATION}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ac_useQueuedRotation</b><br/>
+<pre>
+Instead of applying rotation directly, queue it until the beginning of the next frame (synchronizes rotation with translation coming from asynchronous physics)
+</pre></div></div>
+

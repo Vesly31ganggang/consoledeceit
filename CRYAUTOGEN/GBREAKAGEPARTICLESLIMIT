@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>g_breakage_particles_limit</b><br/>
+<pre>
+Imposes a limit on particles generated during 2d surfaces breaking
+</pre></div></div>
+

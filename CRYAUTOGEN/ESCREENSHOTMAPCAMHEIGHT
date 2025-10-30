@@ -1,0 +1,9 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_ScreenShotMapCamHeight</b><br/>
+<pre>
+param for top-down-view screenshot creation, defining the camera height for screenshots,
+see e_ScreenShotMap defines the y position of the bottom right corner of the
+screenshot-area on the terrain,
+0.0 - 1.0 (1.0 is default)
+</pre></div></div>
+

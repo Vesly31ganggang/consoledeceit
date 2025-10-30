@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>g_vaultMinAnimationSpeed</b><br/>
+<pre>
+When vaulting at slow speeds the resulting animation speed will never go beneath this value
+</pre></div></div>
+

@@ -1,0 +1,9 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ai_MNMPathfinderPositionInTrianglePredictionType</b><br/>
+<pre>
+Defines which type of prediction for the point inside each triangle used by the pathfinder heuristic to search for the path with minimal cost.
+0 - Triangle center.
+1 - Advanced prediction.
+
+</pre></div></div>
+

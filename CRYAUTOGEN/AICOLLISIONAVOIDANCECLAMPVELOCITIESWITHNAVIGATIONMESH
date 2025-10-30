@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ai_CollisionAvoidanceClampVelocitiesWithNavigationMesh</b><br/>
+<pre>
+Enable/Disable the clamping of the speed resulting from ORCA with the navigation mesh
+</pre></div></div>
+

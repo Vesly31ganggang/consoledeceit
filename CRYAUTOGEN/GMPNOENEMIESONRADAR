@@ -1,0 +1,7 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>g_mpNoEnemiesOnRadar</b><br/>
+<font color="#808080">READONLY</font></p>
+<pre>
+Player will not see any enemies on radar (for Attackers when Defenders are at high alert level in Assault mode).
+</pre></div></div>
+

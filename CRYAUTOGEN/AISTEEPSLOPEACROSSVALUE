@@ -1,0 +1,8 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ai_SteepSlopeAcrossValue</b><br/>
+<pre>
+Indicates slope value that is borderline-walkable across.
+Usage: ai_SteepSlopeAcrossValue 0.8
+Default is 0.6 Zero means flat. Infinity means vertical. Set it greater than ai_SteepSlopeUpValue
+</pre></div></div>
+

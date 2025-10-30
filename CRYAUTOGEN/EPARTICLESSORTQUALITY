@@ -1,0 +1,7 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_ParticlesSortQuality</b><br/>
+<pre>
+Minimum sort quality for new particle insertion:
+  0 = basic, 1 = better, 2 = best
+</pre></div></div>
+

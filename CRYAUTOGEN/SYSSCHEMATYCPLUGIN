@@ -1,0 +1,10 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_SchematycPlugin</b><br/>
+<font color="#808080">REQUIRE_APP_RESTART</font></p>
+<pre>
+Set whether default Schematyc and/or experimental plugin is loaded
+0 = Both plugins
+1 = Loads default Schematyc plugin only
+2 = Loads experimental Schematyc plugin only
+</pre></div></div>
+

@@ -1,0 +1,9 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_MultiGPU</b><br/>
+<pre>
+Toggles MGPU support. Should usually be set before startup.
+  0: force off
+  1: automatic detection (reliable with SLI, does not respect driver app profiles with Crossfire)
+
+</pre></div></div>
+

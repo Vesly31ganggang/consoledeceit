@@ -1,0 +1,7 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_localization_pak_suffix</b><br/>
+<pre>
+Suffix added to the language name to form the filename of the localization pak.
+Default is _xml
+</pre></div></div>
+

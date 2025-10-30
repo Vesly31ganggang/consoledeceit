@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>gl_ignoreBadServers</b><br/>
+<pre>
+Don't ignore bad servers (ones we have failed to connect to before)
+</pre></div></div>
+

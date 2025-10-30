@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_CoverageBufferTerrainExpand</b><br/>
+<pre>
+expanding the AABB Z axis of terrain to avoid flat terrain flickering
+</pre></div></div>
+

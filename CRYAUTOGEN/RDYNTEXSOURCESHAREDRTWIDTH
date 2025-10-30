@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_DynTexSourceSharedRTWidth</b><br/>
+<pre>
+Width override for shared RT for dynamic texture sources. Takes effect when bigger than 0.
+</pre></div></div>
+

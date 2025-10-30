@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_ApplyJointVelocitiesMode</b><br/>
+<pre>
+Joint velocity preservation code mode: 0=Disabled, 1=Physics-driven, 2=Animation-driven
+</pre></div></div>
+

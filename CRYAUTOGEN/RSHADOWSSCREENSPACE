@@ -1,0 +1,7 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ShadowsScreenSpace</b><br/>
+<pre>
+Include screen space tracing into shadow computations
+Helps reducing artifacts caused by limited shadow map resolution and biasing
+</pre></div></div>
+

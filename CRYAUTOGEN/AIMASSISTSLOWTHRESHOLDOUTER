@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>aim_assistSlowThresholdOuter</b><br/>
+<pre>
+The distance in meters from the line the player is aiming along at which a target starts to slow the player's aim.
+</pre></div></div>
+

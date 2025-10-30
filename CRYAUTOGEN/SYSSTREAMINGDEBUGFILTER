@@ -1,0 +1,14 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_streaming_debug_filter</b><br/>
+<pre>
+Set streaming debug information filter.
+0=all
+1=Texture
+2=Geometry
+3=Terrain
+4=Animation
+7=Sound
+8=Shader
+
+</pre></div></div>
+

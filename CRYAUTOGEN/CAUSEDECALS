@@ -1,0 +1,7 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_UseDecals</b><br/>
+<pre>
+if set to 0, effectively disables creation of decals on characters
+2 - alternative method of calculating/building the decals
+</pre></div></div>
+

@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoVoxDistRatio</b><br/>
+<pre>
+Limits the distance where real-time GPU voxelization used
+</pre></div></div>
+

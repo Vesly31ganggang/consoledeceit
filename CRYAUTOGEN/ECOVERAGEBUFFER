@@ -1,0 +1,8 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_CoverageBuffer</b><br/>
+<pre>
+Activates usage of software coverage buffer.
+1 - camera culling only
+2 - camera culling and light-to-object check
+</pre></div></div>
+

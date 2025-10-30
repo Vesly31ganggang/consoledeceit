@@ -1,0 +1,9 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_D3D12HardwareComputeQueue</b><br/>
+<pre>
+Selects the hardware queue on which compute tasks run.
+0=Direct Queue,
+1=Compute Queue
+Usage: r_D3D12HardwareComputeQueue [0-1]
+</pre></div></div>
+

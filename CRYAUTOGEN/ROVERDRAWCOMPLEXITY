@@ -1,0 +1,15 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_OverdrawComplexity</b><br/>
+<pre>
+Enables visualization of depth- and quad-overdraw complexity.
+Making the mode negative results in all evaluations taking ZPrePass into account.Usage: r_OverdrawComplexity [0/1/2/3/4]
+0: no overdraw shown (default)
+1: overdraw without any culling
+2: overdraw with depth culling (z-test)
+3: rejection rate with depth culling (z-test)
+4: overdraw without any culling, including quad-overdraw (dead lanes)
+5: overdraw with depth culling (z-test), including quad-overdraw (dead lanes)
+6: rejection rate with depth culling (z-test), including quad-overdraw (dead lanes)
+
+</pre></div></div>
+

@@ -1,0 +1,12 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>es_LayerDebugInfo</b><br/>
+<pre>
+Render debug info on active layers: 
+0 - inactive 
+1 - active brush layers 
+2 - all layers 
+3 - all layers and memory info 
+4 - all layers without folders
+5 - layer activation info
+</pre></div></div>
+

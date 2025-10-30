@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_velocityInterpAlwaysSnap</b><br/>
+<pre>
+Set to true to continually snap the remote player to the desired position, for debug usage only
+</pre></div></div>
+

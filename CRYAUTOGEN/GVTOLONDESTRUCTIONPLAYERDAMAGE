@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>g_VTOLOnDestructionPlayerDamage</b><br/>
+<pre>
+When the VTOL is destroyed any players inside will receive this much damage
+</pre></div></div>
+

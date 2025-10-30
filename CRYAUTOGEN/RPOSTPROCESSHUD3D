@@ -1,0 +1,8 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_PostProcessHUD3D</b><br/>
+<pre>
+Toggles 3d hud post processing.
+Usage: r_PostProcessHUD3D [0/1]
+Default is 1 (post process hud enabled). 0 Disabled
+</pre></div></div>
+

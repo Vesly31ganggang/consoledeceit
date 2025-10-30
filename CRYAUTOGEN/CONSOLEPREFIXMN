@@ -1,0 +1,42 @@
+h1. Console Commands and Variables with Prefix MN_
+
+
+| *Possible Flags:* | READONLY, DEPRECATED, DUMPTODISK, REQUIRE_LEVEL_RELOAD, REQUIRE_APP_RESTART, RESTRICTEDMODE |
+
+h3. Alphabetically Sorted
+* [mn_allowEditableDatabasesInPureGame|#AnchorMNALLOWEDITABLEDATABASESINPUREGAME]
+* [mn_DebugAI|#AnchorMNDEBUGAI]
+* [mn_listAssets|#AnchorMNLISTASSETS]
+* [mn_LogToFile|#AnchorMNLOGTOFILE]
+* [mn_reload|#AnchorMNRELOAD]
+
+h3. Console Variables and Commands
+{anchor:AnchorMNALLOWEDITABLEDATABASESINPUREGAME}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>mn_allowEditableDatabasesInPureGame</b><br/>
+<pre>
+Do not store editable databases
+</pre></div></div>
+
+{anchor:AnchorMNDEBUGAI}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>mn_DebugAI</b><br/>
+{warning}TODO{warning}
+</div></div>
+
+{anchor:AnchorMNLISTASSETS}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>mn_listAssets</b><br/>
+<pre>
+Lists all the currently referenced animation assets
+</pre></div></div>
+
+{anchor:AnchorMNLOGTOFILE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>mn_LogToFile</b><br/>
+<pre>
+Dumps all mann event logging to the file
+</pre></div></div>
+
+{anchor:AnchorMNRELOAD}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>mn_reload</b><br/>
+<pre>
+Reloads animation databases
+</pre></div></div>
+

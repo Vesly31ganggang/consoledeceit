@@ -1,0 +1,10 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_RefractionPartialResolveMode</b><br/>
+<pre>
+Specifies mode of operation of partial screen resolves before refraction
+Usage: r_RefractionPartialResolveMode [0/1/2]
+0: Static approach: Single resolve pass before transparent forward pass.
+1: Simple iterative approach: Resolve pass before every refractive render items that requires resolve.
+2: Topological sorting of overlaping resolve regions (default)
+</pre></div></div>
+

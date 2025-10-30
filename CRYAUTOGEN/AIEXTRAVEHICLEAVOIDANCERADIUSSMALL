@@ -1,0 +1,7 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ai_ExtraVehicleAvoidanceRadiusSmall</b><br/>
+<pre>
+Value in meters to be added to a big obstacle's own size while computing obstacle
+size for purposes of vehicle steering. See also ai_ObstacleSizeThreshold.
+</pre></div></div>
+

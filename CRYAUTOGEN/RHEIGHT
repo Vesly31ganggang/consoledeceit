@@ -1,0 +1,7 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_Height</b><br/>
+<pre>
+Sets the display height, in pixels.
+Usage: r_Height [600/768/..]
+</pre></div></div>
+

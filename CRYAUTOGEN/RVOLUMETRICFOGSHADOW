@@ -1,0 +1,11 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_VolumetricFogShadow</b><br/>
+<pre>
+Adjust shadow sample count per sample point.
+0: 1 shadow sample per sample point
+1: 2 shadow samples per sample point 
+2: 3 shadow samples per sample point
+3: 4 shadow samples per sample point
+
+</pre></div></div>
+

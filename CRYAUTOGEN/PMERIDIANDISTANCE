@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>p_meridian_distance</b><br/>
+<pre>
+Maximum distance at which meridians/parallels are drawn on physics helpers for primitives with round parts
+</pre></div></div>
+

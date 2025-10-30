@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>g_mpLoaderScreenMaxTime</b><br/>
+<pre>
+Max time mp loader screen is allowed to wait before timing out and aborting MP
+</pre></div></div>
+

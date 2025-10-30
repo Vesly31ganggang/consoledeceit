@@ -1,0 +1,1585 @@
+<h1>Console Commands and Variables with Prefix SYS_</h1>
+<blockquote></blockquote><br>
+<br>
+<b>Possible Flags:</b> READONLY, DEPRECATED, DUMPTODISK, REQUIRE_LEVEL_RELOAD, REQUIRE_APP_RESTART, RESTRICTEDMODE<br>
+<h3>Alphabetically Sorted</h3><ul>
+<li><a href="#AnchorSYSAI">sys_AI</a></li>
+<li><a href="#AnchorSYSARCHIVEHOSTXMLVERSION">sys_archive_host_xml_version</a></li>
+<li><a href="#AnchorSYSAUDIODISABLE">sys_audio_disable</a></li>
+<li><a href="#AnchorSYSBUDGETFRAMETIME">sys_budget_frametime</a></li>
+<li><a href="#AnchorSYSBUDGETNUMDRAWCALLS">sys_budget_numdrawcalls</a></li>
+<li><a href="#AnchorSYSBUDGETNUMPOLYS">sys_budget_numpolys</a></li>
+<li><a href="#AnchorSYSBUDGETSOUNDCHANNELS">sys_budget_soundchannels</a></li>
+<li><a href="#AnchorSYSBUDGETSOUNDCPU">sys_budget_soundCPU</a></li>
+<li><a href="#AnchorSYSBUDGETSOUNDMEM">sys_budget_soundmem</a></li>
+<li><a href="#AnchorSYSBUDGETSTREAMINGTHROUGHPUT">sys_budget_streamingthroughput</a></li>
+<li><a href="#AnchorSYSBUDGETSYSMEM">sys_budget_sysmem</a></li>
+<li><a href="#AnchorSYSBUDGETVIDEOMEM">sys_budget_videomem</a></li>
+<li><a href="#AnchorSYSBUILDFOLDER">sys_build_folder</a></li>
+<li><a href="#AnchorSYSCRASHRPT">sys_crashrpt</a></li>
+<li><a href="#AnchorSYSCRASHRPTAPPNAME">sys_crashrpt_appname</a></li>
+<li><a href="#AnchorSYSCRASHRPTAPPVERSION">sys_crashrpt_appversion</a></li>
+<li><a href="#AnchorSYSCRASHRPTEMAIL">sys_crashrpt_email</a></li>
+<li><a href="#AnchorSYSCRASHRPTGENERATE">sys_crashrpt_generate</a></li>
+<li><a href="#AnchorSYSCRASHRPTPRIVACYPOLICY">sys_crashrpt_privacypolicy</a></li>
+<li><a href="#AnchorSYSCRASHRPTSERVER">sys_crashrpt_server</a></li>
+<li><a href="#AnchorSYSCRASHTEST">sys_crashtest</a></li>
+<li><a href="#AnchorSYSCRASHTESTTHREAD">sys_crashtest_thread</a></li>
+<li><a href="#AnchorSYSCVARLOGGING">sys_cvar_logging</a></li>
+<li><a href="#AnchorSYSDEACTIVATECONSOLE">sys_DeactivateConsole</a></li>
+<li><a href="#AnchorSYSDEBUGGERADJUSTMENTS">sys_debugger_adjustments</a></li>
+<li><a href="#AnchorSYSDISPLAYTHREADS">sys_display_threads</a></li>
+<li><a href="#AnchorSYSDLLAI">sys_dll_ai</a></li>
+<li><a href="#AnchorSYSDLLGAME">sys_dll_game</a></li>
+<li><a href="#AnchorSYSDLLRESPONSESYSTEM">sys_dll_response_system</a></li>
+<li><a href="#AnchorSYSDUMPAUXTHREADS">sys_dump_aux_threads</a></li>
+<li><a href="#AnchorSYSDUMPCVARS">sys_dump_cvars</a></li>
+<li><a href="#AnchorSYSDUMPTYPE">sys_dump_type</a></li>
+<li><a href="#AnchorSYSENABLEBUDGETMONITORING">sys_enable_budgetmonitoring</a></li>
+<li><a href="#AnchorSYSENABLECRASHHANDLER">sys_enable_crash_handler</a></li>
+<li><a href="#AnchorSYSENTITIES">sys_entities</a></li>
+<li><a href="#AnchorSYSERRORDEBUGBREAK">sys_error_debugbreak</a></li>
+<li><a href="#AnchorSYSFILESYSTEMCASESENSITIVITY">sys_filesystemCaseSensitivity</a></li>
+<li><a href="#AnchorSYSFIRSTLAUNCH">sys_firstlaunch</a></li>
+<li><a href="#AnchorSYSFLASH">sys_flash</a></li>
+<li><a href="#AnchorSYSFLASHADDRESSSPACE">sys_flash_address_space</a></li>
+<li><a href="#AnchorSYSFLASHALLOWRESETMESHCACHE">sys_flash_allow_reset_mesh_cache</a></li>
+<li><a href="#AnchorSYSFLASHCHECKFILEMODTIME">sys_flash_check_filemodtime</a></li>
+<li><a href="#AnchorSYSFLASHCURVETESSERROR">sys_flash_curve_tess_error</a></li>
+<li><a href="#AnchorSYSFLASHDEBUGDRAW">sys_flash_debugdraw</a></li>
+<li><a href="#AnchorSYSFLASHDEBUGLOG">sys_flash_debuglog</a></li>
+<li><a href="#AnchorSYSFLASHEDGEAA">sys_flash_edgeaa</a></li>
+<li><a href="#AnchorSYSFLASHLOGOPTIONS">sys_flash_log_options</a></li>
+<li><a href="#AnchorSYSFLASHMIPMAPS">sys_flash_mipmaps</a></li>
+<li><a href="#AnchorSYSFLASHRESETMESHCACHE">sys_flash_reset_mesh_cache</a></li>
+<li><a href="#AnchorSYSFLASHSTATICPOOLSIZE">sys_flash_static_pool_size</a></li>
+<li><a href="#AnchorSYSFLASHSTEREOMAXPARALLAX">sys_flash_stereo_maxparallax</a></li>
+<li><a href="#AnchorSYSFLASHUSEARENAS">sys_flash_use_arenas</a></li>
+<li><a href="#AnchorSYSFLASHVIDEOSOUNDVOLUME">sys_flash_video_soundvolume</a></li>
+<li><a href="#AnchorSYSFLASHVIDEOSUBAUDIOVOLUME">sys_flash_video_subaudiovolume</a></li>
+<li><a href="#AnchorSYSFLASHWARNINGLEVEL">sys_flash_warning_level</a></li>
+<li><a href="#AnchorSYSFORCEINSTALLTOHDDMODE">sys_force_installtohdd_mode</a></li>
+<li><a href="#AnchorSYSGAMEFOLDER">sys_game_folder</a></li>
+<li><a href="#AnchorSYSGAMENAME">sys_game_name</a></li>
+<li><a href="#AnchorSYSHIGHRESTIMER">sys_highrestimer</a></li>
+<li><a href="#AnchorSYSIME">sys_ime</a></li>
+<li><a href="#AnchorSYSINITPRELOADPACKS">sys_initpreloadpacks</a></li>
+<li><a href="#AnchorSYSINTROMOVIESDURINGINIT">sys_intromoviesduringinit</a></li>
+<li><a href="#AnchorSYSJOBSYSTEMDUMPJOBLIST">sys_job_system_dump_job_list</a></li>
+<li><a href="#AnchorSYSJOBSYSTEMENABLE">sys_job_system_enable</a></li>
+<li><a href="#AnchorSYSJOBSYSTEMFILTER">sys_job_system_filter</a></li>
+<li><a href="#AnchorSYSJOBSYSTEMMAXWORKER">sys_job_system_max_worker</a></li>
+<li><a href="#AnchorSYSJOBSYSTEMPROFILER">sys_job_system_profiler</a></li>
+<li><a href="#AnchorSYSJOBSYSTEMWORKERBOOSTENABLED">sys_job_system_worker_boost_enabled</a></li>
+<li><a href="#AnchorSYSKEYBOARD">sys_keyboard</a></li>
+<li><a href="#AnchorSYSKEYBOARDBREAK">sys_keyboard_break</a></li>
+<li><a href="#AnchorSYSLIMITPHYSTHREADCOUNT">sys_limit_phys_thread_count</a></li>
+<li><a href="#AnchorSYSLIVECREATE">sys_livecreate</a></li>
+<li><a href="#AnchorSYSLOADFRONTENDSHADERCACHE">sys_LoadFrontendShaderCache</a></li>
+<li><a href="#AnchorSYSLOCALIZATIONFOLDER">sys_localization_folder</a></li>
+<li><a href="#AnchorSYSLOCALIZATIONPAKSUFFIX">sys_localization_pak_suffix</a></li>
+<li><a href="#AnchorSYSLOGALLOCATIONS">sys_logallocations</a></li>
+<li><a href="#AnchorSYSLVLRESFINALSTEP">sys_LvlRes_finalstep</a></li>
+<li><a href="#AnchorSYSLVLRESFINDUNUSED">sys_LvlRes_findunused</a></li>
+<li><a href="#AnchorSYSMAXSTEP">sys_max_step</a></li>
+<li><a href="#AnchorSYSMAXFPS">sys_MaxFPS</a></li>
+<li><a href="#AnchorSYSMAXTIMESTEPFORMOVIESYSTEM">sys_maxTimeStepForMovieSystem</a></li>
+<li><a href="#AnchorSYSMEMORYDEBUG">sys_memory_debug</a></li>
+<li><a href="#AnchorSYSMEMORYDEADLISTSIZE">sys_MemoryDeadListSize</a></li>
+<li><a href="#AnchorSYSMENUPRELOADPACKS">sys_menupreloadpacks</a></li>
+<li><a href="#AnchorSYSMINSTEP">sys_min_step</a></li>
+<li><a href="#AnchorSYSNOCRASHDIALOG">sys_no_crash_dialog</a></li>
+<li><a href="#AnchorSYSNOMOUSE">sys_NoMouse</a></li>
+<li><a href="#AnchorSYSNOUPDATE">sys_noupdate</a></li>
+<li><a href="#AnchorSYSPAKDISABLENONLEVELRELATEDPAKS">sys_PakDisableNonLevelRelatedPaks</a></li>
+<li><a href="#AnchorSYSPAKINMEMORYSIZELIMIT">sys_PakInMemorySizeLimit</a></li>
+<li><a href="#AnchorSYSPAKLOADCACHE">sys_PakLoadCache</a></li>
+<li><a href="#AnchorSYSPAKLOADMODEPAKS">sys_PakLoadModePaks</a></li>
+<li><a href="#AnchorSYSPAKLOGINVALIDFILEACCESS">sys_PakLogInvalidFileAccess</a></li>
+<li><a href="#AnchorSYSPAKLOGMISSINGFILES">sys_PakLogMissingFiles</a></li>
+<li><a href="#AnchorSYSPAKMESSAGEINVALIDFILEACCESS">sys_PakMessageInvalidFileAccess</a></li>
+<li><a href="#AnchorSYSPAKPRIORITY">sys_PakPriority</a></li>
+<li><a href="#AnchorSYSPAKREADSLICE">sys_PakReadSlice</a></li>
+<li><a href="#AnchorSYSPAKSAVEFASTLOADRESOURCELIST">sys_PakSaveFastLoadResourceList</a></li>
+<li><a href="#AnchorSYSPAKSAVELEVELRESOURCELIST">sys_PakSaveLevelResourceList</a></li>
+<li><a href="#AnchorSYSPAKSAVEMENUCOMMONRESOURCELIST">sys_PakSaveMenuCommonResourceList</a></li>
+<li><a href="#AnchorSYSPAKSAVETOTALRESOURCELIST">sys_PakSaveTotalResourceList</a></li>
+<li><a href="#AnchorSYSPAKSTREAMCACHE">sys_PakStreamCache</a></li>
+<li><a href="#AnchorSYSPAKTOTALINMEMORYSIZELIMIT">sys_PakTotalInMemorySizeLimit</a></li>
+<li><a href="#AnchorSYSPAKVALIDATEFILEHASH">sys_PakValidateFileHash</a></li>
+<li><a href="#AnchorSYSPHYSICS">sys_physics</a></li>
+<li><a href="#AnchorSYSPHYSICSENABLEMT">sys_physics_enable_MT</a></li>
+<li><a href="#AnchorSYSPROJECT">sys_project</a></li>
+<li><a href="#AnchorSYSRESTORESPEC">sys_RestoreSpec</a></li>
+<li><a href="#AnchorSYSROOT">sys_root</a></li>
+<li><a href="#AnchorSYSSCALE3DMOUSETRANSLATION">sys_scale3DMouseTranslation</a></li>
+<li><a href="#AnchorSYSSCALE3DMOUSEYPR">sys_Scale3DMouseYPR</a></li>
+<li><a href="#AnchorSYSSCHEMATYCPLUGIN">sys_SchematycPlugin</a></li>
+<li><a href="#AnchorSYSSCREENSAVERALLOWED">sys_screensaver_allowed</a></li>
+<li><a href="#AnchorSYSSIMULATETASK">sys_SimulateTask</a></li>
+<li><a href="#AnchorSYSSPEC">sys_spec</a></li>
+<li><a href="#AnchorSYSSPECFULL">sys_spec_full</a></li>
+<li><a href="#AnchorSYSSPECGAMEEFFECTS">sys_spec_gameeffects</a></li>
+<li><a href="#AnchorSYSSPECLIGHT">sys_spec_light</a></li>
+<li><a href="#AnchorSYSSPECOBJECTDETAIL">sys_spec_objectdetail</a></li>
+<li><a href="#AnchorSYSSPECPARTICLES">sys_spec_particles</a></li>
+<li><a href="#AnchorSYSSPECPHYSICS">sys_spec_physics</a></li>
+<li><a href="#AnchorSYSSPECPOSTPROCESSING">sys_spec_postprocessing</a></li>
+<li><a href="#AnchorSYSSPECQUALITY">sys_spec_quality</a></li>
+<li><a href="#AnchorSYSSPECSHADING">sys_spec_shading</a></li>
+<li><a href="#AnchorSYSSPECSHADOWS">sys_spec_shadows</a></li>
+<li><a href="#AnchorSYSSPECSOUND">sys_spec_sound</a></li>
+<li><a href="#AnchorSYSSPECTEXTURE">sys_spec_texture</a></li>
+<li><a href="#AnchorSYSSPECTEXTURERESOLUTION">sys_spec_textureresolution</a></li>
+<li><a href="#AnchorSYSSPECVOLUMETRICEFFECTS">sys_spec_volumetriceffects</a></li>
+<li><a href="#AnchorSYSSPECWATER">sys_spec_water</a></li>
+<li><a href="#AnchorSYSSPLASHSCREEN">sys_splashscreen</a></li>
+<li><a href="#AnchorSYSSSINFO">sys_SSInfo</a></li>
+<li><a href="#AnchorSYSSTREAMINGDEBUG">sys_streaming_debug</a></li>
+<li><a href="#AnchorSYSSTREAMINGDEBUGFILTER">sys_streaming_debug_filter</a></li>
+<li><a href="#AnchorSYSSTREAMINGDEBUGFILTERFILENAME">sys_streaming_debug_filter_file_name</a></li>
+<li><a href="#AnchorSYSSTREAMINGDEBUGFILTERMINTIME">sys_streaming_debug_filter_min_time</a></li>
+<li><a href="#AnchorSYSSTREAMINGINBLOCKS">sys_streaming_in_blocks</a></li>
+<li><a href="#AnchorSYSSTREAMINGMAXBANDWIDTH">sys_streaming_max_bandwidth</a></li>
+<li><a href="#AnchorSYSSTREAMINGMAXFINALIZEPERFRAME">sys_streaming_max_finalize_per_frame</a></li>
+<li><a href="#AnchorSYSSTREAMINGMEMORYBUDGET">sys_streaming_memory_budget</a></li>
+<li><a href="#AnchorSYSSTREAMINGREQUESTSGROUPINGTIMEPERIOD">sys_streaming_requests_grouping_time_period</a></li>
+<li><a href="#AnchorSYSSTREAMINGRESETSTATS">sys_streaming_resetstats</a></li>
+<li><a href="#AnchorSYSSTREAMINGUSEOPTICALDRIVETHREAD">sys_streaming_use_optical_drive_thread</a></li>
+<li><a href="#AnchorSYSSYSTEMTIMERRESOLUTION">sys_system_timer_resolution</a></li>
+<li><a href="#AnchorSYSTHREADSDUMPTHREADCONFIGLIST">sys_threads_dump_thread_config_list</a></li>
+<li><a href="#AnchorSYSTRACKVIEW">sys_trackview</a></li>
+<li><a href="#AnchorSYSUNCACHEDSTREAMREADS">sys_UncachedStreamReads</a></li>
+<li><a href="#AnchorSYSUPDATEPROFILETIME">sys_update_profile_time</a></li>
+<li><a href="#AnchorSYSUSEMONO">sys_use_mono</a></li>
+<li><a href="#AnchorSYSUSEPLATFORMSAVINGAPI">sys_usePlatformSavingAPI</a></li>
+<li><a href="#AnchorSYSUSERFOLDER">sys_user_folder</a></li>
+<li><a href="#AnchorSYSVRSUPPORT">sys_vr_support</a></li>
+<li><a href="#AnchorSYSWARNINGS">sys_warnings</a></li>
+<li><a href="#AnchorSYSWER">sys_WER</a></li>
+</ul>
+<h3>Console Variables and Commands</h3><ul>
+<a name="AnchorSYSAI"></a>
+<h3>sys_AI</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enables AI Update
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSARCHIVEHOSTXMLVERSION"></a>
+<h3>sys_archive_host_xml_version</h3><ul>
+<blockquote><pre><verbatim><tt>
+Selects default CryXmlVersion
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSAUDIODISABLE"></a>
+<h3>sys_audio_disable</h3><ul>
+REQUIRE_APP_RESTART<br>
+<blockquote><pre><verbatim><tt>
+Specifies whether to use the NULLAudioSystem in place of the regular AudioSystem
+Usage: sys_audio_disable [0/1]
+0: use regular AudioSystem.
+1: use NullAudioSystem (disable all audio functionality).
+Default: 0 (enable audio functionality)
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSBUDGETFRAMETIME"></a>
+<h3>sys_budget_frametime</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+Sets the upper limit for frame time (in ms) when monitoring budget.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSBUDGETNUMDRAWCALLS"></a>
+<h3>sys_budget_numdrawcalls</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+Sets the upper limit for number of draw calls per frame.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSBUDGETNUMPOLYS"></a>
+<h3>sys_budget_numpolys</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+Sets the upper limit for number of polygons per frame.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSBUDGETSOUNDCHANNELS"></a>
+<h3>sys_budget_soundchannels</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+Sets the upper limit for sound channels playing when monitoring budget.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSBUDGETSOUNDCPU"></a>
+<h3>sys_budget_soundCPU</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+Sets the upper limit for sound CPU (in Percent) when monitoring budget.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSBUDGETSOUNDMEM"></a>
+<h3>sys_budget_soundmem</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+Sets the upper limit for sound memory (in MB) when monitoring budget.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSBUDGETSTREAMINGTHROUGHPUT"></a>
+<h3>sys_budget_streamingthroughput</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+Sets the upper limit for streaming throughput(KB/s).
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSBUDGETSYSMEM"></a>
+<h3>sys_budget_sysmem</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+Sets the upper limit for system memory (in MB) when monitoring budget.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSBUDGETVIDEOMEM"></a>
+<h3>sys_budget_videomem</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+Sets the upper limit for video memory (in MB) when monitoring budget.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSBUILDFOLDER"></a>
+<h3>sys_build_folder</h3><ul>
+<blockquote><pre><verbatim><tt>
+Optionally specifies external full path to the build folder to read pak files from. Can be a full path to an external folder or a relative path to a folder inside of the local build.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSCRASHRPT"></a>
+<h3>sys_crashrpt</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enable CrashRpt crash reporting library.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSCRASHRPTAPPNAME"></a>
+<h3>sys_crashrpt_appname</h3><ul>
+<blockquote><pre><verbatim><tt>
+CrashRpt application name (ex: CRYENGINE)
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSCRASHRPTAPPVERSION"></a>
+<h3>sys_crashrpt_appversion</h3><ul>
+<blockquote><pre><verbatim><tt>
+CrashRpt optional application version
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSCRASHRPTEMAIL"></a>
+<h3>sys_crashrpt_email</h3><ul>
+<blockquote><pre><verbatim><tt>
+CrashRpt default submission e-mail
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSCRASHRPTGENERATE"></a>
+<h3>sys_crashrpt_generate</h3><ul>
+<blockquote><pre><verbatim><tt>
+Forces CrashRpt report to be generated
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSCRASHRPTPRIVACYPOLICY"></a>
+<h3>sys_crashrpt_privacypolicy</h3><ul>
+<blockquote><pre><verbatim><tt>
+CrashRpt privacy policy description url
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSCRASHRPTSERVER"></a>
+<h3>sys_crashrpt_server</h3><ul>
+<blockquote><pre><verbatim><tt>
+CrashRpt server url address for crash submission
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSCRASHTEST"></a>
+<h3>sys_crashtest</h3><ul>
+<blockquote><pre><verbatim><tt>
+Make the game crash
+ 0=off
+ 1=null pointer exception
+ 2=floating point exception
+ 3=memory allocation exception
+ 4=cry fatal error is called
+ 5=memory allocation for small blocks
+ 6=assert
+ 7=debugbreak
+ 8=10min sleep
+ 9=invalid argument passed
+10=pure virtual function call
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSCRASHTESTTHREAD"></a>
+<h3>sys_crashtest_thread</h3><ul>
+<blockquote><pre><verbatim><tt>
+Make the game crash on a thread
+ 0=off
+ 1=null pointer exception
+ 2=floating point exception
+ 3=memory allocation exception
+ 4=cry fatal error is called
+ 5=memory allocation for small blocks
+ 6=assert
+ 7=debugbreak
+ 8=10min sleep
+ 9=invalid argument passed
+10=pure virtual function call
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSCVARLOGGING"></a>
+<h3>sys_cvar_logging</h3><ul>
+<blockquote><pre><verbatim><tt>
+0: Disable CVar logging
+1: Log attempts to set CVars to forbidden/out-of-range values
+2: Log all CVar changes
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSDEACTIVATECONSOLE"></a>
+<h3>sys_DeactivateConsole</h3><ul>
+READONLY<br>
+<blockquote><pre><verbatim><tt>
+0: normal console behavior
+1: hide the console
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSDEBUGGERADJUSTMENTS"></a>
+<h3>sys_debugger_adjustments</h3><ul>
+<blockquote><pre><verbatim><tt>
+Adjust behavior to help with debugger breakpoints
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSDISPLAYTHREADS"></a>
+<h3>sys_display_threads</h3><ul>
+<blockquote><pre><verbatim><tt>
+Displays Thread info
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSDLLAI"></a>
+<h3>sys_dll_ai</h3><ul>
+<blockquote><pre><verbatim><tt>
+Specifies the DLL to load for the AI system
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSDLLGAME"></a>
+<h3>sys_dll_game</h3><ul>
+REQUIRE_APP_RESTART<br>
+<blockquote><pre><verbatim><tt>
+Specifies the game DLL to load
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSDLLRESPONSESYSTEM"></a>
+<h3>sys_dll_response_system</h3><ul>
+<blockquote><pre><verbatim><tt>
+Specifies the DLL to load for the dynamic response system
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSDUMPAUXTHREADS"></a>
+<h3>sys_dump_aux_threads</h3><ul>
+<blockquote><pre><verbatim><tt>
+Dumps callstacks of other threads in case of a crash
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSDUMPCVARS"></a>
+<h3>sys_dump_cvars</h3><ul>
+<blockquote><pre><verbatim><tt>
+Dump all cvars to file
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSDUMPTYPE"></a>
+<h3>sys_dump_type</h3><ul>
+<blockquote><pre><verbatim><tt>
+Specifies type of crash dump to create - see MINIDUMP_TYPE in dbghelp.h for full list of values
+0: Do not create a minidump (not valid if using CrashRpt)
+1: Create a small minidump (stacktrace)
+2: Create a medium minidump (+ some variables)
+3: Create a full minidump (+ all memory)
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSENABLEBUDGETMONITORING"></a>
+<h3>sys_enable_budgetmonitoring</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enables budget monitoring. Use #System.SetBudget( sysMemLimitInMB, videoMemLimitInMB,
+frameTimeLimitInMS, soundChannelsPlaying ) or sys_budget_sysmem, sys_budget_videomem
+or sys_budget_fps to set budget limits.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSENABLECRASHHANDLER"></a>
+<h3>sys_enable_crash_handler</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enable/Disable crash handler (PC only)
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSENTITIES"></a>
+<h3>sys_entities</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enables Entities Update
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSERRORDEBUGBREAK"></a>
+<h3>sys_error_debugbreak</h3><ul>
+<blockquote><pre><verbatim><tt>
+__debugbreak() if a VALIDATOR_ERROR_DBGBREAK message is hit
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSFILESYSTEMCASESENSITIVITY"></a>
+<h3>sys_filesystemCaseSensitivity</h3><ul>
+<blockquote><pre><verbatim><tt>
+0 = Ignore letter casing mismatches, 1 = Show warning on mismatch, 2 = Show error on mismatch
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSFIRSTLAUNCH"></a>
+<h3>sys_firstlaunch</h3><ul>
+<blockquote><pre><verbatim><tt>
+Indicates that the game was run for the first time.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSFLASH"></a>
+<h3>sys_flash</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enables/disables execution of flash files.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSFLASHADDRESSSPACE"></a>
+<h3>sys_flash_address_space</h3><ul>
+REQUIRE_APP_RESTART<br>
+<blockquote><pre><verbatim><tt>
+Specifies the size (in kilo bytes) of the address space used for flash objects.
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSFLASHALLOWRESETMESHCACHE"></a>
+<h3>sys_flash_allow_reset_mesh_cache</h3><ul>
+<blockquote><pre><verbatim><tt>
+Allow programmatic mesh cache resets.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSFLASHCHECKFILEMODTIME"></a>
+<h3>sys_flash_check_filemodtime</h3><ul>
+<blockquote><pre><verbatim><tt>
+Respect file modification time for Flash internal resource sharing.
+Cached resources with same filepath but different file modification time are treated as unique entities.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSFLASHCURVETESSERROR"></a>
+<h3>sys_flash_curve_tess_error</h3><ul>
+<blockquote><pre><verbatim><tt>
+Controls curve tessellation. Larger values result in coarser, more angular curves.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSFLASHDEBUGDRAW"></a>
+<h3>sys_flash_debugdraw</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enables debug drawing of Flash assets (1). Canvas area is drawn in bright green.
+Also draw masks (2).
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSFLASHDEBUGLOG"></a>
+<h3>sys_flash_debuglog</h3><ul>
+<blockquote></b>*TODO*</b></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSFLASHEDGEAA"></a>
+<h3>sys_flash_edgeaa</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enables/disables edge anti-aliased rendering of flash files.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSFLASHLOGOPTIONS"></a>
+<h3>sys_flash_log_options</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enables logging of several flash related aspects (add them to combine logging)...
+1) Flash loading                                                       : 1
+2) Flash actions script execution                                      : 2
+3) Flash related high-level calls inspected by the profiler (flash.log): 4
+   Please note that for (3) the following cvars apply:
+   * sys_flash_info
+   * sys_flash_info_peak_exclude
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSFLASHMIPMAPS"></a>
+<h3>sys_flash_mipmaps</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enables/disables mipmap support for flash ui icons
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSFLASHRESETMESHCACHE"></a>
+<h3>sys_flash_reset_mesh_cache</h3><ul>
+<blockquote><pre><verbatim><tt>
+Reset mesh cache through console (once).
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSFLASHSTATICPOOLSIZE"></a>
+<h3>sys_flash_static_pool_size</h3><ul>
+REQUIRE_APP_RESTART<br>
+<blockquote><pre><verbatim><tt>
+Specifies the size (in kb) of the static memory pool for flash objects.
+Set to zero to turn it off and use a dynamic pool instead.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSFLASHSTEREOMAXPARALLAX"></a>
+<h3>sys_flash_stereo_maxparallax</h3><ul>
+<blockquote><pre><verbatim><tt>
+Maximum parallax when viewing Flash content in stereo 3D
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSFLASHUSEARENAS"></a>
+<h3>sys_flash_use_arenas</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enables creation of Flash asset instances through designated memory arenas.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSFLASHVIDEOSOUNDVOLUME"></a>
+<h3>sys_flash_video_soundvolume</h3><ul>
+<blockquote><pre><verbatim><tt>
+Sets volume of video's main sound track(0..1). Has no effect if video support is not compiled in.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSFLASHVIDEOSUBAUDIOVOLUME"></a>
+<h3>sys_flash_video_subaudiovolume</h3><ul>
+<blockquote><pre><verbatim><tt>
+Sets volume of video's sub audio sound track (0..1). Has no effect if video support is not compiled in.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSFLASHWARNINGLEVEL"></a>
+<h3>sys_flash_warning_level</h3><ul>
+<blockquote><pre><verbatim><tt>
+Sets verbosity level for CryEngine related warnings...
+0) Omit warning
+1) Log warning
+2) Log warning and display message box
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSFORCEINSTALLTOHDDMODE"></a>
+<h3>sys_force_installtohdd_mode</h3><ul>
+<blockquote><pre><verbatim><tt>
+Forces install to HDD mode even when doing DVD emulation
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSGAMEFOLDER"></a>
+<h3>sys_game_folder</h3><ul>
+REQUIRE_APP_RESTART<br>
+<blockquote><pre><verbatim><tt>
+Specifies the game folder to read all data from. Can be fully pathed for external folders or relative path for folders inside the root.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSGAMENAME"></a>
+<h3>sys_game_name</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+Specifies the name to be displayed in the Launcher window title bar
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSHIGHRESTIMER"></a>
+<h3>sys_highrestimer</h3><ul>
+REQUIRE_APP_RESTART<br>
+<blockquote><pre><verbatim><tt>
+Enables high resolution system timer.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSIME"></a>
+<h3>sys_ime</h3><ul>
+REQUIRE_APP_RESTART<br>
+<blockquote><pre><verbatim><tt>
+0 = IME disabled, 1 = IME enabled (if supported)
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSINITPRELOADPACKS"></a>
+<h3>sys_initpreloadpacks</h3><ul>
+<blockquote><pre><verbatim><tt>
+Specifies the paks for an engine initialization
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSINTROMOVIESDURINGINIT"></a>
+<h3>sys_intromoviesduringinit</h3><ul>
+<blockquote><pre><verbatim><tt>
+Render the intro movies during game initialization
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSJOBSYSTEMDUMPJOBLIST"></a>
+<h3>sys_job_system_dump_job_list</h3><ul>
+<blockquote><pre><verbatim><tt>
+Show a list of all registered job in the console
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSJOBSYSTEMENABLE"></a>
+<h3>sys_job_system_enable</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enable the JobSystem.
+Usage: sys_job_system_enable 0/1
+0: The Jobsystem is disabled, each job is executed in its invoking thread.
+1: The JobSystem is enabled, each job is invoked in one of the worker threads.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSJOBSYSTEMFILTER"></a>
+<h3>sys_job_system_filter</h3><ul>
+<blockquote><pre><verbatim><tt>
+Filters a Job.
+Usage: sys_job_system_filter name1,name2,..
+Where 'name' refers to the exact name of the job, 0 disables it
+More than one job can be specified by using a comma separated list
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSJOBSYSTEMMAXWORKER"></a>
+<h3>sys_job_system_max_worker</h3><ul>
+<blockquote><pre><verbatim><tt>
+Sets the number of threads to use for the job systemDefaults to 4 on consoles and 8 threads an PCSet to 0 to create as many threads as cores are available
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSJOBSYSTEMPROFILER"></a>
+<h3>sys_job_system_profiler</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enable the job system profiler.
+Usage: sys_job_system_profiler <value>
+0: Disable the profiler
+1: Show the full profiler
+2: Show only the execution graph
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSJOBSYSTEMWORKERBOOSTENABLED"></a>
+<h3>sys_job_system_worker_boost_enabled</h3><ul>
+<blockquote><pre><verbatim><tt>
+Kicks off anadditional worker thread when the Main/Render-Thread have to wait on a job state
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSKEYBOARD"></a>
+<h3>sys_keyboard</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enables keyboard.
+Usage: sys_keyboard [0/1]
+Default is 1 (on).
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSKEYBOARDBREAK"></a>
+<h3>sys_keyboard_break</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enables keyboard break handler
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSLIMITPHYSTHREADCOUNT"></a>
+<h3>sys_limit_phys_thread_count</h3><ul>
+<blockquote><pre><verbatim><tt>
+Limits p_num_threads to physical CPU count - 1
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSLIVECREATE"></a>
+<h3>sys_livecreate</h3><ul>
+REQUIRE_APP_RESTART<br>
+<blockquote><pre><verbatim><tt>
+Enable/disable LiveCreate. Values: 0-disabled, use Null implementation, 1-fully enabled, 2-disabled (but initialized)
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSLOADFRONTENDSHADERCACHE"></a>
+<h3>sys_LoadFrontendShaderCache</h3><ul>
+<blockquote><pre><verbatim><tt>
+Load frontend shader cache (on/off)
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSLOCALIZATIONFOLDER"></a>
+<h3>sys_localization_folder</h3><ul>
+<blockquote><pre><verbatim><tt>
+Sets the folder where to look for localized data.
+This cvar allows for backwards compatibility so localized data under the game folder can still be found.
+Usage: sys_localization_folder <folder name>
+Default: Localization
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSLOCALIZATIONPAKSUFFIX"></a>
+<h3>sys_localization_pak_suffix</h3><ul>
+<blockquote><pre><verbatim><tt>
+Suffix added to the language name to form the filename of the localization pak.
+Default is _xml
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSLOGALLOCATIONS"></a>
+<h3>sys_logallocations</h3><ul>
+DUMPTODISK<br>
+<blockquote><pre><verbatim><tt>
+Save allocation call stack
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSLVLRESFINALSTEP"></a>
+<h3>sys_LvlRes_finalstep</h3><ul>
+<blockquote><pre><verbatim><tt>
+to combine all recorded level resources and create final stripped build (pass directory name as parameter)
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSLVLRESFINDUNUSED"></a>
+<h3>sys_LvlRes_findunused</h3><ul>
+<blockquote><pre><verbatim><tt>
+find unused level resources
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSMAXSTEP"></a>
+<h3>sys_max_step</h3><ul>
+<blockquote><pre><verbatim><tt>
+Specifies the maximum physics step in a separate thread
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSMAXFPS"></a>
+<h3>sys_MaxFPS</h3><ul>
+<blockquote><pre><verbatim><tt>
+Limits the frame rate to specified number n (if n>0 and if vsync is disabled).
+ 0 = on PC if vsync is off auto throttles fps while in menu or game is paused (default)
+-1 = off
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSMAXTIMESTEPFORMOVIESYSTEM"></a>
+<h3>sys_maxTimeStepForMovieSystem</h3><ul>
+<blockquote><pre><verbatim><tt>
+Caps the time step for the movie system so that a cut-scene won't be jumped in the case of an extreme stall.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSMEMORYDEBUG"></a>
+<h3>sys_memory_debug</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enables to activate low memory situation is specific places in the code (argument defines which place), 0=off
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSMEMORYDEADLISTSIZE"></a>
+<h3>sys_MemoryDeadListSize</h3><ul>
+REQUIRE_APP_RESTART<br>
+<blockquote><pre><verbatim><tt>
+Keep upto size bytes in a "deadlist" of allocations to assist in capturing tramples
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSMENUPRELOADPACKS"></a>
+<h3>sys_menupreloadpacks</h3><ul>
+<blockquote><pre><verbatim><tt>
+Specifies the paks for a main menu loading
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSMINSTEP"></a>
+<h3>sys_min_step</h3><ul>
+<blockquote><pre><verbatim><tt>
+Specifies the minimum physics step in a separate thread
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSNOCRASHDIALOG"></a>
+<h3>sys_no_crash_dialog</h3><ul>
+<blockquote></b>*TODO*</b></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSNOMOUSE"></a>
+<h3>sys_NoMouse</h3><ul>
+DUMPTODISK, REQUIRE_APP_RESTART<br>
+<blockquote><pre><verbatim><tt>
+Disable the mouse (in-game, not applicable to menus) and do not confine the mouse to the window (in fullscreen)Usage: sys_MouseConfined [0/1] 0=mouse is enabled in-game and confined  1=mouse is disabled in-game and not confined
+Default is 0 [off]
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSNOUPDATE"></a>
+<h3>sys_noupdate</h3><ul>
+<blockquote><pre><verbatim><tt>
+Toggles updating of system with sys_script_debugger.
+Usage: sys_noupdate [0/1]
+Default is 0 (system updates during debug).
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSPAKDISABLENONLEVELRELATEDPAKS"></a>
+<h3>sys_PakDisableNonLevelRelatedPaks</h3><ul>
+<blockquote><pre><verbatim><tt>
+Disables all paks that are not required by specific level; This is used with per level splitted assets.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSPAKINMEMORYSIZELIMIT"></a>
+<h3>sys_PakInMemorySizeLimit</h3><ul>
+<blockquote><pre><verbatim><tt>
+Individual pak size limit for being loaded into memory (MB)
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSPAKLOADCACHE"></a>
+<h3>sys_PakLoadCache</h3><ul>
+<blockquote><pre><verbatim><tt>
+Load in memory paks from _LoadCache folder
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSPAKLOADMODEPAKS"></a>
+<h3>sys_PakLoadModePaks</h3><ul>
+<blockquote><pre><verbatim><tt>
+Load mode switching paks from modes folder
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSPAKLOGINVALIDFILEACCESS"></a>
+<h3>sys_PakLogInvalidFileAccess</h3><ul>
+<blockquote><pre><verbatim><tt>
+Log synchronous file access when in game
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSPAKLOGMISSINGFILES"></a>
+<h3>sys_PakLogMissingFiles</h3><ul>
+<blockquote><pre><verbatim><tt>
+If non-0, missing file names go to mastercd/MissingFilesX.log.
+1) only resulting report
+2) run-time report is ON, one entry per file
+3) full run-time report
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSPAKMESSAGEINVALIDFILEACCESS"></a>
+<h3>sys_PakMessageInvalidFileAccess</h3><ul>
+<blockquote><pre><verbatim><tt>
+Message Box synchronous file access when in game
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSPAKPRIORITY"></a>
+<h3>sys_PakPriority</h3><ul>
+READONLY<br>
+<blockquote><pre><verbatim><tt>
+If set to 1, tells CryPak to try to open the file in pak first, then go to file system
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSPAKREADSLICE"></a>
+<h3>sys_PakReadSlice</h3><ul>
+<blockquote><pre><verbatim><tt>
+If non-0, means number of kilobytes to use to read files in portions. Should only be used on Win9x kernels
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSPAKSAVEFASTLOADRESOURCELIST"></a>
+<h3>sys_PakSaveFastLoadResourceList</h3><ul>
+<blockquote><pre><verbatim><tt>
+Save resource list during initial loading
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSPAKSAVELEVELRESOURCELIST"></a>
+<h3>sys_PakSaveLevelResourceList</h3><ul>
+<blockquote><pre><verbatim><tt>
+Save resource list when loading level
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSPAKSAVEMENUCOMMONRESOURCELIST"></a>
+<h3>sys_PakSaveMenuCommonResourceList</h3><ul>
+<blockquote><pre><verbatim><tt>
+Save resource list during front end menu flow
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSPAKSAVETOTALRESOURCELIST"></a>
+<h3>sys_PakSaveTotalResourceList</h3><ul>
+<blockquote><pre><verbatim><tt>
+Save resource list
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSPAKSTREAMCACHE"></a>
+<h3>sys_PakStreamCache</h3><ul>
+<blockquote><pre><verbatim><tt>
+Load in memory paks for faster streaming (cgf_cache.pak,dds_cache.pak)
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSPAKTOTALINMEMORYSIZELIMIT"></a>
+<h3>sys_PakTotalInMemorySizeLimit</h3><ul>
+<blockquote><pre><verbatim><tt>
+Total limit (in MB) for all in memory paks
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSPAKVALIDATEFILEHASH"></a>
+<h3>sys_PakValidateFileHash</h3><ul>
+<blockquote><pre><verbatim><tt>
+Validate file hashes in pak files for collisions
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSPHYSICS"></a>
+<h3>sys_physics</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enables Physics Update
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSPHYSICSENABLEMT"></a>
+<h3>sys_physics_enable_MT</h3><ul>
+<blockquote><pre><verbatim><tt>
+Specifies if the physics thread should run in parallel to the main thread
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSPROJECT"></a>
+<h3>sys_project</h3><ul>
+<blockquote><pre><verbatim><tt>
+Specifies which project to load.
+Loads from the engine root if relative path, otherwise full paths are allowed to allow out-of-engine projects
+Has no effect if -project switch is used!
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSRESTORESPEC"></a>
+<h3>sys_RestoreSpec</h3><ul>
+<blockquote><pre><verbatim><tt>
+Restore or test the cvar settings of game specific spec settings,
+'test*' and 'info' log to the log file only
+Usage: sys_RestoreSpec [test|test*|apply|info]
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSROOT"></a>
+<h3>sys_root</h3><ul>
+READONLY<br>
+<blockquote></b>*TODO*</b></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSSCALE3DMOUSETRANSLATION"></a>
+<h3>sys_scale3DMouseTranslation</h3><ul>
+<blockquote><pre><verbatim><tt>
+Scales translation speed of supported 3DMouse devices.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSSCALE3DMOUSEYPR"></a>
+<h3>sys_Scale3DMouseYPR</h3><ul>
+<blockquote><pre><verbatim><tt>
+Scales rotation speed of supported 3DMouse devices.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSSCHEMATYCPLUGIN"></a>
+<h3>sys_SchematycPlugin</h3><ul>
+REQUIRE_APP_RESTART<br>
+<blockquote><pre><verbatim><tt>
+Set whether default Schematyc and/or experimental plugin is loaded
+0 = Both plugins
+1 = Loads default Schematyc plugin only
+2 = Loads experimental Schematyc plugin only
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSSCREENSAVERALLOWED"></a>
+<h3>sys_screensaver_allowed</h3><ul>
+<blockquote><pre><verbatim><tt>
+Specifies if screen saver is allowed to start up while the game is running.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSSIMULATETASK"></a>
+<h3>sys_SimulateTask</h3><ul>
+<blockquote><pre><verbatim><tt>
+Simulate a task in System:Update which takes X ms
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSSPEC"></a>
+<h3>sys_spec</h3><ul>
+<blockquote><pre><verbatim><tt>
+Tells the system cfg spec. (0=custom, 1=low, 2=med, 3=high, 4=very high, 5=Xbox One, 6=Xbox One X, 7=PS4)
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSSPECFULL"></a>
+<h3>sys_spec_full</h3><ul>
+<blockquote><pre><verbatim><tt>
+Console variable group to apply settings to multiple variables
+
+sys_spec_full [1/2/3/4/5/6/7/8/default] [current]:
+ ... sys_spec_GameEffects = 1/2/3/4/5/6/7/8/3 [2]
+ ... sys_spec_ObjectDetail = 1/2/3/4/5/6/7/8/3 [2]
+ ... sys_spec_Particles = 1/2/3/4/5/6/7/8/3 [2]
+ ... sys_spec_Physics = 1/2/3/4/5/6/7/8/3 [2]
+ ... sys_spec_PostProcessing = 1/2/3/4/5/6/7/8/3 [2]
+ ... sys_spec_Shading = 1/2/3/4/5/6/7/8/3 [2]
+ ... sys_spec_Shadows = 1/2/3/4/5/6/7/8/3 [2]
+ ... sys_spec_Sound = 1/2/3/4/5/6/7/8/3 [2]
+ ... sys_spec_Texture = 1/2/3/4/5/6/7/8/3 [2]
+ ... sys_spec_VolumetricEffects = 1/2/3/4/5/6/7/8/3 [2]
+ ... sys_spec_Water = 1/2/3/4/5/6/7/8/3 [2]
+ ... sys_spec_light = 1/2/3/4/5/6/7/8/3 [2]
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSSPECGAMEEFFECTS"></a>
+<h3>sys_spec_gameeffects</h3><ul>
+<blockquote><pre><verbatim><tt>
+Console variable group to apply settings to multiple variables
+
+sys_spec_gameeffects [3/default] [current]:
+ ... mfx_Timeout = 0.01/0.01 [0.01]
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSSPECLIGHT"></a>
+<h3>sys_spec_light</h3><ul>
+<blockquote><pre><verbatim><tt>
+Console variable group to apply settings to multiple variables
+
+sys_spec_light [3/default] [current]:
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSSPECOBJECTDETAIL"></a>
+<h3>sys_spec_objectdetail</h3><ul>
+<blockquote><pre><verbatim><tt>
+Console variable group to apply settings to multiple variables
+
+sys_spec_objectdetail [1/2/3/4/5/6/7/8/default] [current]:
+ ... ca_AttachmentCullingRation = 400/1500/1500/1500/300/1500/300/1500/1500 [1500]
+ ... e_DecalsLifeTimeScale = 1/2/2/2/2/2/2/2/2 [2]
+ ... e_DecalsOverlapping = 1/1/1/1/1/1/1/1/1 [1]
+ ... e_LodMin = 0/0/0/0/0/0/0/0/0 [0]
+ ... e_LodRatio = 10/15/20/40/15/20/15/20/20 [15]
+ ... e_MaxViewDistSpecLerp = 0.5/1/1/1/1/1/1/1/1 [1]
+ ... e_MergedMeshesInstanceDist = 1.0/1.0/1.0/2.0/1.0/1.0/8.0/8.0/1.0 [1]
+ ... e_MergedMeshesPool = 8192/8192/8192/16384/8192/8192/8192/8192/8192 [8192]
+ ... e_ObjQuality = 1/2/3/4/2/3/2/3/3 [2]
+ ... e_OcclusionCullingViewDistRatio = 1/1/1/1/1/1/1/1/1 [1]
+ ... e_TerrainOcclusionCullingMaxDist = 130/200/200/200/200/200/200/200/200 [200]
+ ... e_Tessellation = 0/0/0/1/0/0/0/0/0 [0]
+ ... e_VegetationMinSize = 0.5/0/0/0/0/0/0/0/0 [0]
+ ... e_ViewDistMin = 10/10/10/10/10/10/10/10/10 [10]
+ ... e_ViewDistRatio = 50/75/100/125/75/100/75/100/100 [75]
+ ... e_ViewDistRatioCustom = 60/100/100/125/100/100/100/100/100 [100]
+ ... e_ViewDistRatioDetail = 25/35/100/125/35/100/35/100/100 [35]
+ ... e_ViewDistRatioLights = 25/50/50/75/50/50/50/50/50 [50]
+ ... e_ViewDistRatioVegetation = 50/75/100/125/75/100/75/100/100 [75]
+ ... es_DebrisLifetimeScale = 0.6/0.8/1/1/0.8/1/0.8/1/1 [0.8]
+ ... r_DisplayInfoTargetDrawCalls = 2000/2000/2000/2000/2000/2000/2000/2000/2000 [2000]
+ ... r_DisplayInfoTargetPolygons = 1500000/1500000/1500000/1500000/1500000/1500000/1500000/1500000/1500000 [1500000]
+ ... r_DrawNearZRange = 0.12/0.12/0.12/0.08/0.12/0.12/0.12/0.12/0.12 [0.12]
+ ... r_FlaresTessellationRatio = 0.25/1/1/1/1/1/1/1/1 [1]
+ ... r_SilhouettePOM = 0/0/0/1/0/0/0/0/0 [0]
+ ... sys_flash_curve_tess_error = 4/2/2/2/2/2/2/2/2 [2]
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSSPECPARTICLES"></a>
+<h3>sys_spec_particles</h3><ul>
+<blockquote><pre><verbatim><tt>
+Console variable group to apply settings to multiple variables
+
+sys_spec_particles [1/2/3/4/5/6/7/8/default] [current]:
+ ... e_ParticlesCollisions = 2/3/3/3/3/3/3/3/3 [3]
+ ... e_ParticlesMaxScreenFill = 32/64/128/160/32/32/32/32/128 [64]
+ ... e_ParticlesMinDrawPixels = 1.5/1/1/1/1.5/1.5/1.5/1.5/1 [1]
+ ... e_ParticlesQuality = 2/3/4/4/1/1/7/7/4 [3]
+ ... r_ParticlesHalfRes = 1/0/0/0/0/0/0/0/0 [0]
+ ... r_ParticlesTessellation = 0/1/1/1/1/1/0/0/1 [1]
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSSPECPHYSICS"></a>
+<h3>sys_spec_physics</h3><ul>
+<blockquote><pre><verbatim><tt>
+Console variable group to apply settings to multiple variables
+
+sys_spec_physics [1/3/5/6/7/8/default] [current]:
+ ... e_CullVegActivation = 30/50/30/30/30/30/50 [50]
+ ... e_FoliageWindActivationDist = 10/25/10/10/10/10/25 [25]
+ ... e_PhysOceanCell = 1/0.5/1/1/1/1/0.5 [0.5]
+ ... e_PhysProxyTriLimit = 10000/10000/10000/10000/10000/10000/10000 [10000]
+ ... es_MaxPhysDist = 50/100/50/50/50/50/100 [100]
+ ... es_MaxPhysDistInvisible = 15/25/15/15/15/15/25 [25]
+ ... g_breakage_particles_limit = 80/160/80/80/80/80/160 [160]
+ ... g_tree_cut_reuse_dist = 0.35/0/0.35/0.35/0.35/0.35/0 [0]
+ ... p_max_MC_iters = 4000/6000/4000/4000/4000/4000/6000 [6000]
+ ... p_max_object_splashes = 3/3/3/3/3/3/3 [3]
+ ... p_max_substeps = 2/5/2/2/2/2/5 [5]
+ ... p_max_substeps_large_group = 5/5/5/5/5/5/5 [5]
+ ... p_num_bodies_large_group = 100/100/100/100/100/100/100 [100]
+ ... p_splash_dist0 = 7/7/7/7/7/7/7 [7]
+ ... p_splash_dist1 = 30/30/30/30/30/30/30 [30]
+ ... p_splash_force0 = 10/10/10/10/10/10/10 [10]
+ ... p_splash_force1 = 100/100/100/100/100/100/100 [100]
+ ... p_splash_vel0 = 4.5/4.5/4.5/4.5/4.5/4.5/4.5 [0.5]
+ ... p_splash_vel1 = 10/10/10/10/10/10/10 [10]
+ ... v_vehicle_quality = 4/4/4/4/4/4/4 [4]
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSSPECPOSTPROCESSING"></a>
+<h3>sys_spec_postprocessing</h3><ul>
+<blockquote><pre><verbatim><tt>
+Console variable group to apply settings to multiple variables
+
+sys_spec_postprocessing [1/2/3/4/5/6/7/8/default] [current]:
+ ... q_ShaderHDR = 1/1/2/3/1/1/1/1/2 [1]
+ ... q_ShaderPostProcess = 1/1/2/3/1/1/1/1/2 [1]
+ ... r_ChromaticAberration = 0/0/0/0/0/0/0/0/0 [0]
+ ... r_ColorGrading = 2/2/2/2/2/2/2/2/2 [2]
+ ... r_ColorGradingChartsCache = 4/0/0/0/4/4/4/4/0 [0]
+ ... r_DepthOfField = 1/2/2/2/0/2/2/2/2 [2]
+ ... r_DepthOfFieldDilation = 0/0/0/0/0/0/0/0/0 [0]
+ ... r_Flares = 0/0/1/1/1/1/1/1/1 [0]
+ ... r_HDRBrightLevel = 1.0/1.0/1.0/1.0/1.0/1.0/1.0/1.0/1.0
+ ... r_HDRRendering = 1/1/1/1/1/1/1/1/1
+ ... r_MotionBlurMaxViewDist = 16/32/32/32/16/16/16/16/32 [32]
+ ... r_MotionBlurQuality = 0/1/1/2/0/0/0/0/1 [1]
+ ... r_MotionBlurShutterSpeed = 125/125/125/125/125/125/125/125/125 [125]
+ ... r_PostProcessHUD3DCache = 2/2/0/0/2/2/2/2/0 [2]
+ ... r_RainMaxViewDist_Deferred = 40/100/150/150/40/40/40/40/150 [100]
+ ... r_Sharpening = 0/0/0/0/0/0/0/0/0 [0]
+ ... r_SunShafts = 2/2/2/2/2/2/2/2/2 [0]
+ ... r_TranspDepthFixup = 0/1/1/1/1/1/1/1/1 [1]
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSSPECQUALITY"></a>
+<h3>sys_spec_quality</h3><ul>
+<blockquote><pre><verbatim><tt>
+Console variable group to apply settings to multiple variables
+
+sys_spec_quality [1/2/3/4/5/6/7/8/default] [current]:
+ ... q_Renderer = 1/1/2/3/1/1/1/1/2 [1]
+ ... q_ShaderFX = 1/1/2/3/1/1/1/1/2 [1]
+ ... q_ShaderGeneral = 1/1/2/3/1/1/1/1/2 [1]
+ ... q_ShaderGlass = 1/1/2/3/1/1/1/1/2 [1]
+ ... q_ShaderIce = 1/1/2/3/1/1/1/1/2 [1]
+ ... q_ShaderMetal = 1/1/2/3/1/1/1/1/2 [1]
+ ... q_ShaderShadow = 1/1/2/3/1/1/1/3/2 [1]
+ ... q_ShaderSky = 1/1/2/3/1/1/1/1/2
+ ... q_ShaderTerrain = 1/1/2/3/1/1/1/1/2 [1]
+ ... q_ShaderVegetation = 1/1/2/3/1/1/1/1/2 [1]
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSSPECSHADING"></a>
+<h3>sys_spec_shading</h3><ul>
+<blockquote><pre><verbatim><tt>
+Console variable group to apply settings to multiple variables
+
+sys_spec_shading [1/2/3/4/5/6/7/8/default] [current]:
+ ... e_DynamicLightsMaxEntityLights = 7/11/16/16/7/7/7/7/16 [11]
+ ... e_LightVolumes = 1/1/1/1/1/1/1/1/1 [1]
+ ... e_SkyUpdateRate = 0.5/1/1/1/1/1/1/1/1 [1]
+ ... e_Sun = 0/0/0/0/0/0/0/0/0 [0]
+ ... e_VegetationUseTerrainColor = 1/1/1/1/1/1/1/1/1 [1]
+ ... e_svoTI_PointLightsMaxDistance = 60/60/60/60/60/60/60/60/60 [60]
+ ... e_svoTI_RsmConeMaxLength = 4/6/8/12/2/2/2/2/8 [6]
+ ... e_svoTI_RsmUseColors = 0/1/1/1/0/0/0/0/1 [1]
+ ... e_svoti_LowSpecMode = 6/4/3/2/5/5/5/5/3 [4]
+ ... r_DeferredShadingSSS = 0/1/1/1/0/0/0/0/1 [1]
+ ... r_DeferredShadingTiledHairQuality = 0/1/1/2/1/1/1/1/1 [1]
+ ... r_DetailDistance = 4/8/8/8/4/4/4/4/8 [8]
+ ... r_EnvTexUpdateInterval = 0.075/0.05/0.05/0.05/0.05/0.05/0.05/0.05/0.05 [0.05]
+ ... r_HDREyeAdaptationSpeed = 3.5/3.5/3.5/3.5/3.5/3.5/3.5/3.5/3.5 [100]
+ ... r_Refraction = 1/1/1/1/1/1/1/1/1 [1]
+ ... r_SSReflHalfRes = 1/1/1/0/1/1/1/1/1 [1]
+ ... r_SSReflections = 0/0/0/0/0/0/0/0/0 [0]
+ ... r_SunShafts = 0/0/0/0/0/0/0/0/0 [0]
+ ... r_deferredShadingFilterGBuffer = 0/0/0/0/0/0/0/0/0 [0]
+ ... r_ssdo = 0/1/1/1/1/1/1/1/1 [1]
+ ... r_ssdoAmountAmbient = 1/1/1/1/1/1/1/1/1 [1]
+ ... r_ssdoAmountDirect = 1/1/1/1/1/1/1/1/1 [1]
+ ... r_ssdoHalfRes = 2/2/2/2/2/2/2/2/2 [2]
+ ... r_ssdoRadius = 3/3/3/3/3/3/3/3/3 [3]
+ ... r_ssdoRadiusMax = 0.5/0.5/0.5/0.5/0.5/0.5/0.5/0.5/0.5 [0.5]
+ ... r_ssdoRadiusMin = 0.03/0.03/0.03/0.03/0.03/0.03/0.03/0.03/0.03 [0.03]
+ ... sys_flash_edgeaa = 1/1/1/1/1/1/1/1/1 [1]
+ ... sys_spec_Quality = 1/2/3/4/3/3/3/3/3 [2]
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSSPECSHADOWS"></a>
+<h3>sys_spec_shadows</h3><ul>
+<blockquote><pre><verbatim><tt>
+Console variable group to apply settings to multiple variables
+
+sys_spec_shadows [1/2/3/4/5/6/7/8/default] [current]:
+ ... e_GsmLodsNum = 4/5/5/5/3/3/3/3/5 [5]
+ ... e_GsmRange = 3/3/3/3/3/3/3/3/3 [3]
+ ... e_ObjShadowCastSpec = 1/2/3/4/5/6/1/1/3 [2]
+ ... e_ParticlesShadows = 0/1/1/1/1/1/1/1/1 [1]
+ ... e_Shadows = 0/1/1/1/1/1/1/1/1 [1]
+ ... e_ShadowsBlendCascades = 0/1/1/1/1/1/1/1/1 [1]
+ ... e_ShadowsCastViewDistRatio = 0.8/1/1/1/0.8/0.8/0.8/0.8/1 [1]
+ ... e_ShadowsLodBiasFixed = 1/0/0/0/1/1/1/1/0 [0]
+ ... e_ShadowsMaxTexRes = 512/1024/1024/1024/512/1024/512/1024/1024 [1024]
+ ... e_ShadowsPoolSize = 4096/4096/4096/4096/1024/2048/1024/2048/4096 [4096]
+ ... e_ShadowsResScale = 4/4/4/4/4/4/4/4/4 [4]
+ ... e_ShadowsTessellateCascades = 1/1/1/1/1/1/1/1/1 [1]
+ ... e_ShadowsTessellateDLights = 0/0/0/0/0/0/0/0/0 [0]
+ ... e_ShadowsUpdateViewDistRatio = 256/256/256/256/256/256/256/256/256 [256]
+ ... r_DrawNearShadows = 1/1/1/1/1/1/1/1/1 [1]
+ ... r_FogShadows = 0/2/2/1/2/2/2/2/2 [2]
+ ... r_FogShadowsWater = 0/0/0/1/0/0/0/0/0 [0]
+ ... r_ShadowJittering = 1/1/2.5/2.5/1/1/1/1/2.5 [1]
+ ... r_ShadowPoolMaxFrames = 30/30/30/30/30/30/30/30/30 [30]
+ ... r_ShadowPoolMaxTimeslicedUpdatesPerFrame = 100/100/100/100/100/100/100/100/100 [100]
+ ... r_ShadowsCache = 4/4/4/5/4/4/4/4/4 [4]
+ ... r_ShadowsCacheResolutions = 3162,2107,1405,936,312/6324,4214,2810,1872,624/6324,4214,2810,1872,624/4214,2810,1872,624/3162,2107,1405,936,312/3162,2107,1405,936,312/3162,2107,1405,936,312/3162,2107,1405,936,312/6324,4214,2810,1872,624 [6324,4214,2810,1872,624]
+ ... r_ShadowsPCFiltering = 1/1/1/1/1/1/1/1/1 [1]
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSSPECSOUND"></a>
+<h3>sys_spec_sound</h3><ul>
+<blockquote><pre><verbatim><tt>
+Console variable group to apply settings to multiple variables
+
+sys_spec_sound [3/default] [current]:
+ ... s_ObstructionMaxValue = 0/0
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSSPECTEXTURE"></a>
+<h3>sys_spec_texture</h3><ul>
+<blockquote><pre><verbatim><tt>
+Console variable group to apply settings to multiple variables
+
+sys_spec_texture [1/2/3/4/5/6/7/8/default] [current]:
+ ... r_DynTexAtlasCloudsMaxSize = 24/24/32/32/24/24/24/24/32
+ ... r_DynTexAtlasSpritesMaxSize = 16/16/32/32/16/16/16/16/32
+ ... r_DynTexMaxSize = 128/128/128/128/50/50/50/50/128 [128]
+ ... r_EnvCMResolution = 0/1/2/2/0/0/0/0/2 [1]
+ ... r_EnvTexResolution = 1/2/3/3/1/1/1/1/3 [2]
+ ... r_EnvTexUpdateInterval = 0.075/0.05/0.05/0.05/0.075/0.075/0.075/0.075/0.05 [0.05]
+ ... r_TexAtlasSize = 512/2048/2048/2048/512/512/512/512/2048
+ ... r_TexMaxAnisotropy = 2/8/4/16/4/4/4/4/4 [8]
+ ... r_TexMinAnisotropy = 1/4/2/8/2/2/2/2/2 [4]
+ ... r_TexNoAnisoAlphaTest = 1/0/0/0/0/0/0/0/0 [0]
+ ... r_TexturesStreamingMipBias = -1/-2/-3/-4/2/0/2/0/-3 [-2]
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSSPECTEXTURERESOLUTION"></a>
+<h3>sys_spec_textureresolution</h3><ul>
+<blockquote><pre><verbatim><tt>
+Console variable group to apply settings to multiple variables
+
+sys_spec_textureresolution [0/1/2/3/4/5/6/7/default] [current]:
+ ... r_TexturesStreamPoolSize = 256/256/512/640/1536/2536/4536/6536/256 [2536]
+ ... r_TexturesStreamingSkipMips = 2/2/1/0/0/0/0/0/2 [0]
+ ... r_TexturesstreamingMinUsableMips = 8/8/8/8/8/8/8/8/8 [8]
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSSPECVOLUMETRICEFFECTS"></a>
+<h3>sys_spec_volumetriceffects</h3><ul>
+<blockquote><pre><verbatim><tt>
+Console variable group to apply settings to multiple variables
+
+sys_spec_volumetriceffects [1/2/3/4/default] [current]:
+ ... e_Clouds = 1/1/1/1/1 [1]
+ ... e_VolumetricFog = 1/1/1/1/1 [1]
+ ... r_Beams = 0/0/1/1/1
+ ... r_VolumetricFogTexScale = 20/10/10/10/10 [10]
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSSPECWATER"></a>
+<h3>sys_spec_water</h3><ul>
+<blockquote><pre><verbatim><tt>
+Console variable group to apply settings to multiple variables
+
+sys_spec_water [1/2/3/4/5/6/7/8/default] [current]:
+ ... e_WaterOceanFFT = 1/1/1/1/1/1/1/1/1 [1]
+ ... e_WaterTessellationAmount = 1/10/10/10/1/1/1/1/10 [10]
+ ... e_WaterTessellationAmountX = 10/10/10/85/10/10/10/10/10 [10]
+ ... e_WaterTessellationAmountY = 10/10/10/85/10/10/10/10/10 [10]
+ ... e_WaterTessellationSwathWidth = 10/10/10/10/10/10/10/10/10 [10]
+ ... q_ShaderWater = 1/2/2/2/1/2/1/2/2 [2]
+ ... r_WaterReflectionsMinVisiblePixelsUpdate = 0.05/0.05/0.05/0.05/0.05/0.05/0.05/0.05/0.05 [0.05]
+ ... r_WaterTessellationHW = 0/0/0/1/0/0/0/0/0 [0]
+ ... r_WaterUpdateDistance = 1/1/0.2/0.2/1/1/1/1/0.2 [1]
+ ... r_WaterUpdateFactor = 0.1/0.05/0.0/0.0/0.1/0.1/0.1/0.1/0.0 [0.05]
+ ... r_WaterVolumeCaustics = 0/0/0/1/0/0/0/0/0 [0]
+ ... r_WaterVolumeCausticsDensity = 64/128/256/256/64/64/64/64/256 [128]
+ ... r_WaterVolumeCausticsMaxDist = 20/25/35/35/20/20/20/20/35 [25]
+ ... r_WaterVolumeCausticsRes = 384/512/1024/1024/384/384/384/384/1024
+ ... r_WaterVolumeCausticsSnapFactor = 1/1/1/1/1/1/1/1/1 [1]
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSSPLASHSCREEN"></a>
+<h3>sys_splashscreen</h3><ul>
+<blockquote><pre><verbatim><tt>
+Specifies the path to the splashscreen texture to render at startup
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSSSINFO"></a>
+<h3>sys_SSInfo</h3><ul>
+<blockquote><pre><verbatim><tt>
+Show SourceSafe information (Name,Comment,Date) for file errors.Usage: sys_SSInfo [0/1]
+Default is 0 (off)
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSSTREAMINGDEBUG"></a>
+<h3>sys_streaming_debug</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enable streaming debug information
+0=off
+1=Streaming Stats
+2=File IO
+3=Request Order
+4=Write to Log
+5=Stats per extension
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSSTREAMINGDEBUGFILTER"></a>
+<h3>sys_streaming_debug_filter</h3><ul>
+<blockquote><pre><verbatim><tt>
+Set streaming debug information filter.
+0=all
+1=Texture
+2=Geometry
+3=Terrain
+4=Animation
+7=Sound
+8=Shader
+
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSSTREAMINGDEBUGFILTERFILENAME"></a>
+<h3>sys_streaming_debug_filter_file_name</h3><ul>
+<blockquote><pre><verbatim><tt>
+Set streaming debug information filter
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSSTREAMINGDEBUGFILTERMINTIME"></a>
+<h3>sys_streaming_debug_filter_min_time</h3><ul>
+<blockquote><pre><verbatim><tt>
+Show only slow items.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSSTREAMINGINBLOCKS"></a>
+<h3>sys_streaming_in_blocks</h3><ul>
+<blockquote><pre><verbatim><tt>
+Streaming of large files happens in blocks
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSSTREAMINGMAXBANDWIDTH"></a>
+<h3>sys_streaming_max_bandwidth</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enables capping of max streaming bandwidth in MB/s
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSSTREAMINGMAXFINALIZEPERFRAME"></a>
+<h3>sys_streaming_max_finalize_per_frame</h3><ul>
+<blockquote><pre><verbatim><tt>
+Maximum stream finalizing calls per frame to reduce the CPU impact on main thread (0 to disable)
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSSTREAMINGMEMORYBUDGET"></a>
+<h3>sys_streaming_memory_budget</h3><ul>
+<blockquote><pre><verbatim><tt>
+Temp memory streaming system can use in KB
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSSTREAMINGREQUESTSGROUPINGTIMEPERIOD"></a>
+<h3>sys_streaming_requests_grouping_time_period</h3><ul>
+<blockquote><pre><verbatim><tt>
+Streaming requests are grouped by request time and then sorted by disk offset
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSSTREAMINGRESETSTATS"></a>
+<h3>sys_streaming_resetstats</h3><ul>
+<blockquote><pre><verbatim><tt>
+Reset all the streaming stats
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSSTREAMINGUSEOPTICALDRIVETHREAD"></a>
+<h3>sys_streaming_use_optical_drive_thread</h3><ul>
+<blockquote><pre><verbatim><tt>
+Allow usage of an extra optical drive thread for faster streaming from 2 medias
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSSYSTEMTIMERRESOLUTION"></a>
+<h3>sys_system_timer_resolution</h3><ul>
+<blockquote><pre><verbatim><tt>
+(Windows only) Value of the system timer resolution in milliseconds (ms)
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSTHREADSDUMPTHREADCONFIGLIST"></a>
+<h3>sys_threads_dump_thread_config_list</h3><ul>
+<blockquote><pre><verbatim><tt>
+Show a list of thread "startup" configurations loaded for this platform.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSTRACKVIEW"></a>
+<h3>sys_trackview</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enables TrackView Update
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSUNCACHEDSTREAMREADS"></a>
+<h3>sys_UncachedStreamReads</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enable stream reads via an uncached file handle
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSUPDATEPROFILETIME"></a>
+<h3>sys_update_profile_time</h3><ul>
+<blockquote><pre><verbatim><tt>
+Time to keep updates timings history for.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSUSEMONO"></a>
+<h3>sys_use_mono</h3><ul>
+<blockquote><pre><verbatim><tt>
+Use Mono Framework
+0 = off
+1 = on
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSUSEPLATFORMSAVINGAPI"></a>
+<h3>sys_usePlatformSavingAPI</h3><ul>
+REQUIRE_APP_RESTART<br>
+<blockquote><pre><verbatim><tt>
+Use the platform APIs for saving and loading (complies with TRCs, but allocates lots of memory)
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSUSERFOLDER"></a>
+<h3>sys_user_folder</h3><ul>
+<blockquote><pre><verbatim><tt>
+Specifies the name of the user folder inside the 'Users/<username>/Saved Games/' folder, otherwise if left blank the User folder will be stored inside the root.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSVRSUPPORT"></a>
+<h3>sys_vr_support</h3><ul>
+<blockquote><pre><verbatim><tt>
+Specifies if virtual reality (VR) devices should be enabled.
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSWARNINGS"></a>
+<h3>sys_warnings</h3><ul>
+<blockquote><pre><verbatim><tt>
+Toggles printing system warnings.
+Usage: sys_warnings [0/1]
+Default is 0 (off).
+</tt></verbatim></pre></blockquote>
+</ul>
+<hr>
+<a name="AnchorSYSWER"></a>
+<h3>sys_WER</h3><ul>
+<blockquote><pre><verbatim><tt>
+Enables Windows Error Reporting
+</tt></verbatim></pre></blockquote>
+</ul>
+</ul>
+<br>

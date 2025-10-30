@@ -1,0 +1,8 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_OverrideBlendWeightSimulatedSockets</b><br/>
+<pre>
+Override helper joint value for blending between socket simulation and animation pose
+ 0.0 - full animation
+ 1.0 - full simulation (override disabled)
+</pre></div></div>
+

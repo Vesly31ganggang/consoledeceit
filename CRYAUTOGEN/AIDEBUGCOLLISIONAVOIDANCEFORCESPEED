@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ai_DebugCollisionAvoidanceForceSpeed</b><br/>
+<pre>
+Force agents velocity to it's current direction times the specified value.
+</pre></div></div>
+

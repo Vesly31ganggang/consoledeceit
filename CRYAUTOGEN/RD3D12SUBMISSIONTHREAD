@@ -1,0 +1,12 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_D3D12SubmissionThread</b><br/>
+<pre>
+Run DX12 command queue submission tasks from dedicated thread(s).
+0=Off,
++1=Direct (default off),
++2=Bundle (default off),
++4=Compute (default off),
++8=Copy (default on)
+Usage: r_D3D12SubmissionThread [0-15]
+</pre></div></div>
+

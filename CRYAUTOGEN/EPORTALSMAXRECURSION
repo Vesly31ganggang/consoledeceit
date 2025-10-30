@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_PortalsMaxRecursion</b><br/>
+<pre>
+Maximum number of visareas and portals to traverse for indoor rendering
+</pre></div></div>
+

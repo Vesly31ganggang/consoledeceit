@@ -1,0 +1,7 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoTI_PortalsDeform</b><br/>
+<pre>
+Adjusts the sky light tracing kernel so that more rays are cast in direction of portals
+This helps getting more detailed sky light indoor but may cause distortion of all other indirect lighting
+</pre></div></div>
+

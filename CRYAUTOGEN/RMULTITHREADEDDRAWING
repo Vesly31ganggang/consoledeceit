@@ -1,0 +1,9 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_MultiThreadedDrawing</b><br/>
+<pre>
+Enables submission of render items in dedicated jobs.
+  0: disabled
+  N: use specified number of concurrent draw recording jobs
+ -1: automatically choose optimal number of recording jobs
+</pre></div></div>
+

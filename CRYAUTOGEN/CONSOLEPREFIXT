@@ -1,0 +1,46 @@
+h1. Console Commands and Variables with Prefix T_
+
+
+| *Possible Flags:* | READONLY, DEPRECATED, DUMPTODISK, REQUIRE_LEVEL_RELOAD, REQUIRE_APP_RESTART, RESTRICTEDMODE |
+
+h3. Alphabetically Sorted
+* [t_Debug|#AnchorTDEBUG]
+* [t_FixedStep|#AnchorTFIXEDSTEP]
+* [t_MaxStep|#AnchorTMAXSTEP]
+* [t_Scale|#AnchorTSCALE]
+* [t_Smoothing|#AnchorTSMOOTHING]
+
+h3. Console Variables and Commands
+{anchor:AnchorTDEBUG}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>t_Debug</b><br/>
+<pre>
+Timer debug: 0 = off, 1 = events, 2 = verbose
+</pre></div></div>
+
+{anchor:AnchorTFIXEDSTEP}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>t_FixedStep</b><br/>
+<pre>
+Game updated with this fixed frame time
+0=off, number specifies the frame time in seconds
+e.g. 0.033333(30 fps), 0.1(10 fps), 0.01(100 fps)
+</pre></div></div>
+
+{anchor:AnchorTMAXSTEP}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>t_MaxStep</b><br/>
+<pre>
+Game systems clamped to this frame time
+</pre></div></div>
+
+{anchor:AnchorTSCALE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>t_Scale</b><br/>
+<pre>
+Game time scaled by this - for variable slow motion
+</pre></div></div>
+
+{anchor:AnchorTSMOOTHING}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>t_Smoothing</b><br/>
+<pre>
+time smoothing
+0=off, 1=on
+</pre></div></div>
+

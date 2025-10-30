@@ -1,0 +1,7 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_FlashMatTexResQuality</b><br/>
+<pre>
+Texture resolution quality of flash materials.
+Only used if flash asset is tagged CE_HQR!
+</pre></div></div>
+

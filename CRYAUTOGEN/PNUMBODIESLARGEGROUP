@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>p_num_bodies_large_group</b><br/>
+<pre>
+Group size to be used with p_max_substeps_large_group, in bodies
+</pre></div></div>
+

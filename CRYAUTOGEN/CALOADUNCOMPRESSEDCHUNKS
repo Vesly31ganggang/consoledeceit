@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_LoadUncompressedChunks</b><br/>
+<pre>
+If this 1, then uncompressed chunks prefer compressed while loading
+</pre></div></div>
+

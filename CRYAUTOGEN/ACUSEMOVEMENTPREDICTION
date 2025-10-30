@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ac_useMovementPrediction</b><br/>
+<pre>
+When using animation driven motion sample animation for the root one frame ahead to take into account 1 frame of physics delay
+</pre></div></div>
+

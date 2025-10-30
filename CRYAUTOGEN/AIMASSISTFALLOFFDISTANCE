@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>aim_assistFalloffDistance</b><br/>
+<pre>
+The range at which follow autoaim starts to fall off. Set this as the same value as aim_assistMinDistance for the old behaviour
+</pre></div></div>
+

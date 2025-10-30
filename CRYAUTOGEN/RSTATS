@@ -1,0 +1,16 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_Stats</b><br/>
+<pre>
+Toggles render statistics.
+0=disabled,
+1=global render stats,
+2=print shaders for selected object,
+3=CPU times of render passes and video memory usage,
+4=CPU times of render passes,
+5=Occlusion query calls (calls to mfDraw/mfReadResult_Now/mfReadResult_Try),
+6=display per-instance drawcall count,
+8=Info about instanced DIPs,
+13=print info about cleared RT's,
+Usage: r_Stats [0/1/n]
+</pre></div></div>
+

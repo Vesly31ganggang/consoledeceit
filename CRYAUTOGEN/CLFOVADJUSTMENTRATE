@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>cl_fovAdjustmentRate</b><br/>
+<pre>
+The rate per second that the FOV adjusts
+</pre></div></div>
+

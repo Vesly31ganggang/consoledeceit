@@ -1,0 +1,12 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>s_OcclusionInitialRayCastMode</b><br/>
+<pre>
+Sets the ray cast mode of the initial occlusion check when a trigger gets executed.
+Usage: s_OcclusionInitialRayCastMode [0/...]
+Default: 1
+0: No initial occlusion check.
+1: Initial occlusion check uses 1 ray from the center of the listener occlusion plane.
+2: Initial occlusion check uses 5 rays. The center ray and one at each corner of the listener occlusion plane.
+
+</pre></div></div>
+

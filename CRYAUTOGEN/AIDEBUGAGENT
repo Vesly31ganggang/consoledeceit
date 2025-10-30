@@ -1,0 +1,12 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ai_DebugAgent</b><br/>
+<pre>
+Start debugging an agent more in-depth. Pick by name, closest or in center of view.
+Example: ai_DebugAgent closest
+Example: ai_DebugAgent centerview
+Example: ai_DebugAgent name
+Call without parameters to stop the in-depth debugging.
+Example: ai_DebugAgent
+
+</pre></div></div>
+

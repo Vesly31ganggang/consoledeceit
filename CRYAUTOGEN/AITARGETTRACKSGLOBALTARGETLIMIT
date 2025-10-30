@@ -1,0 +1,7 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ai_TargetTracks_GlobalTargetLimit</b><br/>
+<pre>
+Global override to control the number of agents that can actively target another agent (unless there is no other choice)
+A value of 0 means no global limit is applied. If the global target limit is less than the agent's target limit, the global limit is used.
+</pre></div></div>
+

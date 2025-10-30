@@ -1,0 +1,37 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_spec_shading</b><br/>
+<pre>
+Console variable group to apply settings to multiple variables
+
+sys_spec_shading [1/2/3/4/5/6/7/8/default] [current]:
+ ... e_DynamicLightsMaxEntityLights = 7/11/16/16/7/7/7/7/16 [11]
+ ... e_LightVolumes = 1/1/1/1/1/1/1/1/1 [1]
+ ... e_SkyUpdateRate = 0.5/1/1/1/1/1/1/1/1 [1]
+ ... e_Sun = 0/0/0/0/0/0/0/0/0 [0]
+ ... e_VegetationUseTerrainColor = 1/1/1/1/1/1/1/1/1 [1]
+ ... e_svoTI_PointLightsMaxDistance = 60/60/60/60/60/60/60/60/60 [60]
+ ... e_svoTI_RsmConeMaxLength = 4/6/8/12/2/2/2/2/8 [6]
+ ... e_svoTI_RsmUseColors = 0/1/1/1/0/0/0/0/1 [1]
+ ... e_svoti_LowSpecMode = 6/4/3/2/5/5/5/5/3 [4]
+ ... r_DeferredShadingSSS = 0/1/1/1/0/0/0/0/1 [1]
+ ... r_DeferredShadingTiledHairQuality = 0/1/1/2/1/1/1/1/1 [1]
+ ... r_DetailDistance = 4/8/8/8/4/4/4/4/8 [8]
+ ... r_EnvTexUpdateInterval = 0.075/0.05/0.05/0.05/0.05/0.05/0.05/0.05/0.05 [0.05]
+ ... r_HDREyeAdaptationSpeed = 3.5/3.5/3.5/3.5/3.5/3.5/3.5/3.5/3.5 [100]
+ ... r_Refraction = 1/1/1/1/1/1/1/1/1 [1]
+ ... r_SSReflHalfRes = 1/1/1/0/1/1/1/1/1 [1]
+ ... r_SSReflections = 0/0/0/0/0/0/0/0/0 [0]
+ ... r_SunShafts = 0/0/0/0/0/0/0/0/0 [0]
+ ... r_deferredShadingFilterGBuffer = 0/0/0/0/0/0/0/0/0 [0]
+ ... r_ssdo = 0/1/1/1/1/1/1/1/1 [1]
+ ... r_ssdoAmountAmbient = 1/1/1/1/1/1/1/1/1 [1]
+ ... r_ssdoAmountDirect = 1/1/1/1/1/1/1/1/1 [1]
+ ... r_ssdoHalfRes = 2/2/2/2/2/2/2/2/2 [2]
+ ... r_ssdoRadius = 3/3/3/3/3/3/3/3/3 [3]
+ ... r_ssdoRadiusMax = 0.5/0.5/0.5/0.5/0.5/0.5/0.5/0.5/0.5 [0.5]
+ ... r_ssdoRadiusMin = 0.03/0.03/0.03/0.03/0.03/0.03/0.03/0.03/0.03 [0.03]
+ ... sys_flash_edgeaa = 1/1/1/1/1/1/1/1/1 [1]
+ ... sys_spec_Quality = 1/2/3/4/3/3/3/3/3 [2]
+
+</pre></div></div>
+

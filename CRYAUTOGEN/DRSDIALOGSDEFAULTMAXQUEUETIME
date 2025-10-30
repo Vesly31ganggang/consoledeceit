@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>drs_dialogsDefaultMaxQueueTime</b><br/>
+<pre>
+If a new line is queued (because of a already running line with higher priority) it will wait for this amount of seconds before simply being skipped.
+</pre></div></div>
+

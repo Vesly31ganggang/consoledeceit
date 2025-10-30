@@ -1,0 +1,8 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ssdoColorBleeding</b><br/>
+<pre>
+Enables AO color bleeding to avoid overly dark occlusion on bright surfaces (requires tiled deferred shading)
+Usage: r_ssdoColorBleeding [0/1]
+
+</pre></div></div>
+

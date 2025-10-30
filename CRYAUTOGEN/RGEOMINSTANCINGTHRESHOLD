@@ -1,0 +1,8 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_GeomInstancingThreshold</b><br/>
+<pre>
+If the instance count gets bigger than the specified value the instancing feature is used.
+Usage: r_GeomInstancingThreshold [Num]
+Default is -1 (automatic depending on hardware, used value can be found in the log)
+</pre></div></div>
+

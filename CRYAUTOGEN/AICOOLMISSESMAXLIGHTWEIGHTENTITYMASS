@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ai_CoolMissesMaxLightweightEntityMass</b><br/>
+<pre>
+Maximum mass of a non-destroyable, non-deformable, non-breakable rigid body entity to be considered.
+</pre></div></div>
+

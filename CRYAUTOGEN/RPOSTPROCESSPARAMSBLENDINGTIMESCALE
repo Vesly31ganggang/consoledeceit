@@ -1,0 +1,8 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_PostprocessParamsBlendingTimeScale</b><br/>
+<pre>
+Sets post processing effects parameters smooth blending time scale
+Usage: r_PostprocessParamsBlendingTimeScale [scale]
+Default is 12.0f.
+</pre></div></div>
+

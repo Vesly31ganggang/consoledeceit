@@ -1,0 +1,7 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>p_min_separation_speed</b><br/>
+<pre>
+Used a threshold in some places (namely, to determine when a particle
+goes to rest, and a sliding condition in microcontact solver)
+</pre></div></div>
+

@@ -1,0 +1,7 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ai_DrawAgentStatsGroupFilter</b><br/>
+<pre>
+Filters Debug Draw Agent Stats displays to the specified groupIDs separated by spaces
+usage: ai_DrawAgentStatsGroupFilter 1011 1012
+</pre></div></div>
+

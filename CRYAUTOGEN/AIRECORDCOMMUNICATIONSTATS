@@ -1,0 +1,8 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ai_RecordCommunicationStats</b><br/>
+<pre>
+Turns on/off recording of communication stats to a log.
+Usage: ai_RecordCommunicationStats [0/1]
+
+</pre></div></div>
+

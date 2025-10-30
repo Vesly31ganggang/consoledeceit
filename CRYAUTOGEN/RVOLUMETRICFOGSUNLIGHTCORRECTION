@@ -1,0 +1,9 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_VolumetricFogSunLightCorrection</b><br/>
+<pre>
+Enables the correction of sun light luminance. Volumetric fog gets brighter but it's consistent with other lighting.
+0: Disabled.
+1: Enabled.
+
+</pre></div></div>
+

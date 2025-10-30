@@ -1,0 +1,8 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_PostProcessHUD3DDebugView</b><br/>
+<pre>
+Debug views for 3d hud post processing.
+Usage: CV_r_PostProcessHUD3DDebugView [0/1/2/3]
+Default is 0 (disabled). 1 Solid fill. 2 Wire frame. 3 Unwrap mesh onto flash texture
+</pre></div></div>
+

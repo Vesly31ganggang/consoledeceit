@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>pl_autoPickupMinTimeBetweenPickups</b><br/>
+<pre>
+After auto-picking an item the system will be disabled for this many seconds
+</pre></div></div>
+

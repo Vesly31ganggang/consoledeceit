@@ -1,0 +1,8 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_AntialiasingSMAAThreshold</b><br/>
+<pre>
+Specifies threshold (in normalized brightness) when SMAA considers edge-detection. Default 0.1
+Bigger values requires larger brightness differences to trigger edge-detection, which is faster but antialiases less.
+Smaller value allows smaller brightness differences to trigger edge-detection, which is slower but antialiases more.
+</pre></div></div>
+

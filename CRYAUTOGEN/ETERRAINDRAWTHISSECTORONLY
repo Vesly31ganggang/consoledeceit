@@ -1,0 +1,7 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_TerrainDrawThisSectorOnly</b><br/>
+<pre>
+1 - render only sector where camera is and objects registered in sector 00
+2 - render only sector where camera is
+</pre></div></div>
+

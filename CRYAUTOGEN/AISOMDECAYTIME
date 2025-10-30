@@ -1,0 +1,8 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ai_SOMDecayTime</b><br/>
+<pre>
+How long it takes to decay one bar when visual sighting is lost on the target
+Usage: ai_SOMDecayTime 1
+Default is 1 second. A higher value means the AI will take longer to go aggressive if they see the target again
+</pre></div></div>
+

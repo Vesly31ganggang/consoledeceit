@@ -1,0 +1,8 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_TexturesStreamingMaxRequestedMB</b><br/>
+<pre>
+Maximum amount of texture data requested from streaming system per frame in MB.
+Usage: r_TexturesStreamingMaxRequestedMB [size]
+Default is 2.0(MB)
+</pre></div></div>
+

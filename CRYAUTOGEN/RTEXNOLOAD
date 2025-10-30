@@ -1,0 +1,8 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_TexNoLoad</b><br/>
+<pre>
+Disables loading of textures.
+Usage:	r_TexNoLoad [0/1]
+When 1 texture loading is disabled.
+</pre></div></div>
+

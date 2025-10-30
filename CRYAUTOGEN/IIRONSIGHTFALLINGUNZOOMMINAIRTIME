@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>i_ironsight_falling_unzoom_minAirTime</b><br/>
+<pre>
+If no zooming is allowed whilst falling then unzoom after you've fallen for this amount of time
+</pre></div></div>
+

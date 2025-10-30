@@ -1,0 +1,8 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_TexturesStreamingLowestPrefetchBias</b><br/>
+<pre>
+Clamping texture prefetch to at most fetch this many more mips than requested if there's free pool memory.
+Usage: r_TexturesStreamingLowestPrefetchBias [-0...-inf]
+Default is 0 (don't prefetch).
+</pre></div></div>
+

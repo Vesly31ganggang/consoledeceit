@@ -1,0 +1,9 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_ParticlesUseLevelSpecificLibs</b><br/>
+<pre>
+Allows searching for level-specific version of effects files
+0 = Off
+1 = Enabled
+
+</pre></div></div>
+

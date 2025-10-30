@@ -1,0 +1,16 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>RecordClip</b><br/>
+<pre>
+Records a video clip of the game
+Usage: RecordClipCmd <exec/config> <time before> <time after> <local backup (backup/no_backup)> <annotation text>
+e.g. RecordClipCmd config 10 5 backup My Test Video
+     Configures the recording parameters
+e.g. RecordClipCmd config
+     Shows the current parameters
+e.g. RecordClipCmd
+     Records a video clip using the stored parameters
+e.g. RecordClipCmd exec 3 6 no_backup Other Test Video
+     Records a video clip using the given recording parameters and updates the configuration
+
+</pre></div></div>
+

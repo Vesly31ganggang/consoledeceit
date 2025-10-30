@@ -1,0 +1,8 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ai_commTestStop</b><br/>
+<pre>
+Stop currently playing communication for the specified AI actor.
+Usage: ai_commTestStop <actorName>
+
+</pre></div></div>
+

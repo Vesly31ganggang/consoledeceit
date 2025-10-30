@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>g_showUpdateState</b><br/>
+<pre>
+Show the game object update state of any activated entities; 3-4 -- AI objects only
+</pre></div></div>
+

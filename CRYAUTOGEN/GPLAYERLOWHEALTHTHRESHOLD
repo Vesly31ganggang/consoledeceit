@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>g_playerLowHealthThreshold</b><br/>
+<pre>
+The player health threshold when the low health effect kicks in.
+</pre></div></div>
+

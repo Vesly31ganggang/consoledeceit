@@ -1,0 +1,7 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoTI_UpdateLighting</b><br/>
+<pre>
+When switched from OFF to ON - forces single full update of cached lighting
+If stays enabled - automatically updates lighting if some light source was modified
+</pre></div></div>
+

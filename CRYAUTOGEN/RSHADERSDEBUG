@@ -1,0 +1,13 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_ShadersDebug</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Enable special logging when shaders become compiled
+Usage: r_ShadersDebug [0/1/2/3/4]
+ 1 = assembly into directory Main/{Game}/shaders/cache/d3d9
+ 2 = compiler input into directory Main/{Game}/testcg
+ 3 = compiler input with debug information (useful for PIX etc./{Game}/testcg_1pass
+ 4 = compiler input with debug information, but optimized shaders
+Default is 0 (off)
+</pre></div></div>
+

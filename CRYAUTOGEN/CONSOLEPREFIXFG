@@ -1,0 +1,101 @@
+h1. Console Commands and Variables with Prefix FG_
+hyper graph: game logic
+
+| *Possible Flags:* | READONLY, DEPRECATED, DUMPTODISK, REQUIRE_LEVEL_RELOAD, REQUIRE_APP_RESTART, RESTRICTEDMODE |
+
+h3. Alphabetically Sorted
+* [fg_abortOnLoadError|#AnchorFGABORTONLOADERROR]
+* [fg_debugmodules|#AnchorFGDEBUGMODULES]
+* [fg_debugmodules_filter|#AnchorFGDEBUGMODULESFILTER]
+* [fg_iDebugNextStep|#AnchorFGIDEBUGNEXTSTEP]
+* [fg_iEnableFlowgraphNodeDebugging|#AnchorFGIENABLEFLOWGRAPHNODEDEBUGGING]
+* [fg_InspectAction|#AnchorFGINSPECTACTION]
+* [fg_InspectEntity|#AnchorFGINSPECTENTITY]
+* [fg_Inspector|#AnchorFGINSPECTOR]
+* [fg_inspectorLog|#AnchorFGINSPECTORLOG]
+* [fg_noDebugText|#AnchorFGNODEBUGTEXT]
+* [fg_profile|#AnchorFGPROFILE]
+* [fg_SystemEnable|#AnchorFGSYSTEMENABLE]
+
+h3. Console Variables and Commands
+{anchor:AnchorFGABORTONLOADERROR}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>fg_abortOnLoadError</b><br/>
+<pre>
+Abort on load error of flowgraphs
+2:abort, 1:dialog, 0:log only
+</pre></div></div>
+
+{anchor:AnchorFGDEBUGMODULES}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>fg_debugmodules</b><br/>
+<pre>
+Display Flowgraph Modules debug information.
+0=Disabled1=Modules only2=Modules + Module Instances
+</pre></div></div>
+
+{anchor:AnchorFGDEBUGMODULESFILTER}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>fg_debugmodules_filter</b><br/>
+<pre>
+List of module names to display with the CVar 'fg_debugmodules'. Partial names can be supplied, but not regular expressions.
+</pre></div></div>
+
+{anchor:AnchorFGIDEBUGNEXTSTEP}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>fg_iDebugNextStep</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Update flowgraph debug by one step.
+</pre></div></div>
+
+{anchor:AnchorFGIENABLEFLOWGRAPHNODEDEBUGGING}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>fg_iEnableFlowgraphNodeDebugging</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Toggles visual flowgraph debugging.
+</pre></div></div>
+
+{anchor:AnchorFGINSPECTACTION}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>fg_InspectAction</b><br/>
+<pre>
+Inspects the specified AIAction graph
+</pre></div></div>
+
+{anchor:AnchorFGINSPECTENTITY}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>fg_InspectEntity</b><br/>
+<pre>
+Inspects the specified Entity graph
+</pre></div></div>
+
+{anchor:AnchorFGINSPECTOR}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>fg_Inspector</b><br/>
+<pre>
+Toggles FlowGraph System DefaultInspector.
+Usage: fg_Inspector [0/1]
+Default is 0 (off).
+</pre></div></div>
+
+{anchor:AnchorFGINSPECTORLOG}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>fg_inspectorLog</b><br/>
+<pre>
+Log inspector on console.
+</pre></div></div>
+
+{anchor:AnchorFGNODEBUGTEXT}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>fg_noDebugText</b><br/>
+<pre>
+Don't show debug text [0/1]
+Default is 0 (show debug text).
+</pre></div></div>
+
+{anchor:AnchorFGPROFILE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>fg_profile</b><br/>
+<pre>
+Flow graph profiling enable/disable
+</pre></div></div>
+
+{anchor:AnchorFGSYSTEMENABLE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>fg_SystemEnable</b><br/>
+<pre>
+Toggles FlowGraph System Updates.
+Usage: fg_SystemEnable [0/1]
+Default is 1 (on).
+</pre></div></div>
+

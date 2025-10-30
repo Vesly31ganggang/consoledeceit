@@ -1,0 +1,8 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_project</b><br/>
+<pre>
+Specifies which project to load.
+Loads from the engine root if relative path, otherwise full paths are allowed to allow out-of-engine projects
+Has no effect if -project switch is used!
+</pre></div></div>
+

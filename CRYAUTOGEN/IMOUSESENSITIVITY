@@ -1,0 +1,8 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>i_mouse_sensitivity</b><br/>
+<pre>
+Changes mouse sensitivity.
+Usage: i_mouse_sensitivity [float number]
+Default is 1 (raw movement), Set to 0 for no movement, [0/1] for slower movement and [1/n] for faster movement
+</pre></div></div>
+

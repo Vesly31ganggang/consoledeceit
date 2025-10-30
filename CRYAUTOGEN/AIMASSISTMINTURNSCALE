@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>aim_assistMinTurnScale</b><br/>
+<pre>
+The minimum turn speed as a fraction when aimed right at a target.
+</pre></div></div>
+

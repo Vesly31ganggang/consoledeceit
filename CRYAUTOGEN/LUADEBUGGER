@@ -1,0 +1,9 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>lua_debugger</b><br/>
+<pre>
+Enables the script debugger.
+1 to trigger on breakpoints and errors
+2 to only trigger on errors
+Usage: lua_debugger [0/1/2]
+</pre></div></div>
+

@@ -1,0 +1,11 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_dump_type</b><br/>
+<pre>
+Specifies type of crash dump to create - see MINIDUMP_TYPE in dbghelp.h for full list of values
+0: Do not create a minidump (not valid if using CrashRpt)
+1: Create a small minidump (stacktrace)
+2: Create a medium minidump (+ some variables)
+3: Create a full minidump (+ all memory)
+
+</pre></div></div>
+

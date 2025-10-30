@@ -1,0 +1,8 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>i_xinput_deadzone_handling</b><br/>
+<pre>
+deadzonehandling
+Usage: i_xinput_deadzone_handling 0/1 (0 - old deadzone/ 1 - new deadzone)
+Default is 1. Value must be >=0.
+</pre></div></div>
+

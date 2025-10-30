@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>g_forcedReviveTime</b><br/>
+<pre>
+Time from death till the player is forced to revive by the server, without any client request being received
+</pre></div></div>
+

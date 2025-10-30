@@ -1,0 +1,8 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ca_ForceAnimationLod</b><br/>
+<pre>
+Forces a specific LOD to be used for animation updates.
+-1    - don't force any lod, use the lod system (default)
+ 0..n - animation lod level
+</pre></div></div>
+

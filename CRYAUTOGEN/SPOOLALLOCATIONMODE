@@ -1,0 +1,13 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>s_PoolAllocationMode</b><br/>
+<font color="#808080">REQUIRE_APP_RESTART</font></p>
+<pre>
+Defines how pool sizes for audio controls are accumulated. The pool sizes are determined by the amount of controls that exist in a context.
+Usage: s_PoolAllocationMode [0/...]
+Default: 0
+0: Accumulate pool sizes of all contexts.
+1: Accumulate pool sizes of the global context and the largest pool size for each control in any other context.
+This option may be used if maximum one other context besides the global context will be active at any time.
+
+</pre></div></div>
+

@@ -1,0 +1,12 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_TexturesStreaming</b><br/>
+<font color="#808080">REQUIRE_APP_RESTART</font></p>
+<pre>
+Enables direct streaming of textures from disk during game.
+Usage: r_TexturesStreaming [0/1/2]
+Default is 0 (off). All textures save in native format with mips in a
+cache file. Textures are then loaded into texture memory from the cache.
+1 - stream only mesh/material textures on-demand
+2 - stream also cube textures on-demand
+</pre></div></div>
+

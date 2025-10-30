@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ai_DebugDrawVegetationCollisionDist</b><br/>
+<pre>
+Enables drawing vegetation collision closer than a distance projected onto the terrain.
+</pre></div></div>
+

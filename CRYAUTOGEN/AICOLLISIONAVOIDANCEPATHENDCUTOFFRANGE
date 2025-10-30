@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ai_CollisionAvoidancePathEndCutoffRange</b><br/>
+<pre>
+Distance from it's current path end for an agent to stop avoiding obstacles. Other actors will still avoid the agent.
+</pre></div></div>
+

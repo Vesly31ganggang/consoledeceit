@@ -1,0 +1,7 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_PermanentRenderObjects</b><br/>
+<pre>
+Activates usage of permanent render objects
+2 = skip level objects where permanent render objects are used
+</pre></div></div>
+

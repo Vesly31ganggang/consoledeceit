@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>g_droppedItemVanishTimer</b><br/>
+<pre>
+Number of seconds before dropped items vanish
+</pre></div></div>
+

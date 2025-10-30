@@ -1,0 +1,7 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_ForceDetailLevelForScreenRes</b><br/>
+<font color="#808080">DEPRECATED</font></p>
+<pre>
+[DEPRECATED] Force sprite distance and other values used for some specific screen resolution, 0 means current
+</pre></div></div>
+

@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>hud_Crosshair_laser_fadeOutTime</b><br/>
+<pre>
+When the laser is turned off, this is the time it will take for the crosshair to go away
+</pre></div></div>
+

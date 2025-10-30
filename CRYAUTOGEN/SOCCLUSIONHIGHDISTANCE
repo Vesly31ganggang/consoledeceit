@@ -1,0 +1,9 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>s_OcclusionHighDistance</b><br/>
+<pre>
+Within this distance occlusion calculation uses the most sample points for highest granularity.
+Usage: s_OcclusionHighDistance [0/...]
+Default: 10 m
+
+</pre></div></div>
+

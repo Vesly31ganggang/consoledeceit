@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_RNTmpDataPoolMaxFrames</b><br/>
+<pre>
+Cache RNTmpData at least for X framres
+</pre></div></div>
+

@@ -1,0 +1,7 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sc_RunUnitTests</b><br/>
+<font color="#808080">READONLY</font></p>
+<pre>
+CrySchematyc - Enable/disable unit tests on startup
+</pre></div></div>
+

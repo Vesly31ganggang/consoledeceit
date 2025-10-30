@@ -1,0 +1,7 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_OverscanBorderScaleX</b><br/>
+<pre>
+Sets the overscan border width scale
+Usage: r_OverscanBorderScaleX [0.0->0.25]
+</pre></div></div>
+

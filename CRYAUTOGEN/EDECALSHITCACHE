@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_DecalsHitCache</b><br/>
+<pre>
+Use smart hit caching for bullet hits (may cause no decals in some cases)
+</pre></div></div>
+

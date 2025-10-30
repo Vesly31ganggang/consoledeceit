@@ -1,0 +1,9 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>i_mouse_accel</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Set mouse acceleration, 0.0 means no acceleration.
+Usage: i_mouse_accel [float number] (usually a small number, 0.1 is a good one)
+Default is 0.0 (off)
+</pre></div></div>
+

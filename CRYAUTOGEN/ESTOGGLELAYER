@@ -1,0 +1,8 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>es_togglelayer</b><br/>
+<pre>
+Toggles a layer (on/off)
+ Usage: es_togglelayer LAYER_NAME
+Please bear in mind that layer names are case-sensitive
+</pre></div></div>
+

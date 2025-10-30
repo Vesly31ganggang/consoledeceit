@@ -1,0 +1,8 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_OverdrawComplexityCompression</b><br/>
+<pre>
+Amount of compression applied after logarithmic mapping (linear divisor).
+Usage: r_OverdrawComplexityCompression [n]
+
+</pre></div></div>
+

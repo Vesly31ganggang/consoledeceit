@@ -1,0 +1,11 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_VrProjectionPreset</b><br/>
+<pre>
+Selects the quality preset for the modified projection
+Usage: r_VrProjectionPreset [0..8]
+0: full-resolution preset, can be used for quality testing
+1,2: desktop high and low quality presets
+3..5: Oculus Rift high..low quality presets
+6..8: HTC Vive high..low quality presets
+</pre></div></div>
+

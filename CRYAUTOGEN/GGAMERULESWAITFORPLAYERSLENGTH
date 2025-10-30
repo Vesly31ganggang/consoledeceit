@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>g_gameRules_waitForPlayersLength</b><br/>
+<pre>
+The amount of time to wait for players to load in (while they're in the loading screen) before cancelling the game
+</pre></div></div>
+

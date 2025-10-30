@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>g_telemetry_onlyInGame</b><br/>
+<pre>
+Only capture performance & bandwidth telemetry when in a real in game state
+</pre></div></div>
+

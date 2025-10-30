@@ -1,0 +1,8 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_svoTI_DiffuseConeWidth</b><br/>
+<pre>
+Controls wideness of diffuse cones
+Wider cones work faster but may cause over-occlusion and more light leaking
+Narrow cones are slower and may bring more noise
+</pre></div></div>
+

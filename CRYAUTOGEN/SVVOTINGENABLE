@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sv_votingEnable</b><br/>
+<pre>
+Enable voting system. Vote kicking is for dedicated servers only
+</pre></div></div>
+

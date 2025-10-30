@@ -1,0 +1,9 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ai_ModularBehaviorTreeDebugExecutionStacks</b><br/>
+<pre>
+[0-2] Enable/Disable logging of the execution stacks of modular behavior trees to individual files in the MBT_Logs directory.
+0 - Off
+1 - Log execution stacks of only the currently selected agent
+2 - Log execution stacks of all currently active agents
+</pre></div></div>
+

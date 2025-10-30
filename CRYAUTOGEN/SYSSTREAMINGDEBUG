@@ -1,0 +1,13 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_streaming_debug</b><br/>
+<pre>
+Enable streaming debug information
+0=off
+1=Streaming Stats
+2=File IO
+3=Request Order
+4=Write to Log
+5=Stats per extension
+
+</pre></div></div>
+

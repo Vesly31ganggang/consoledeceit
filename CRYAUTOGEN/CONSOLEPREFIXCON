@@ -1,0 +1,48 @@
+h1. Console Commands and Variables with Prefix CON_
+
+
+| *Possible Flags:* | READONLY, DEPRECATED, DUMPTODISK, REQUIRE_LEVEL_RELOAD, REQUIRE_APP_RESTART, RESTRICTEDMODE |
+
+h3. Alphabetically Sorted
+* [con_debug|#AnchorCONDEBUG]
+* [con_display_last_messages|#AnchorCONDISPLAYLASTMESSAGES]
+* [con_font_size|#AnchorCONFONTSIZE]
+* [con_line_buffer_size|#AnchorCONLINEBUFFERSIZE]
+* [con_restricted|#AnchorCONRESTRICTED]
+* [con_showonload|#AnchorCONSHOWONLOAD]
+
+h3. Console Variables and Commands
+{anchor:AnchorCONDEBUG}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>con_debug</b><br/>
+<pre>
+Log call stack on every GetCVar call
+</pre></div></div>
+
+{anchor:AnchorCONDISPLAYLASTMESSAGES}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>con_display_last_messages</b><br/>
+{warning}TODO{warning}
+</div></div>
+
+{anchor:AnchorCONFONTSIZE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>con_font_size</b><br/>
+{warning}TODO{warning}
+</div></div>
+
+{anchor:AnchorCONLINEBUFFERSIZE}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>con_line_buffer_size</b><br/>
+{warning}TODO{warning}
+</div></div>
+
+{anchor:AnchorCONRESTRICTED}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>con_restricted</b><br/>
+<font color="#808080">RESTRICTEDMODE</font></p>
+<pre>
+0=normal mode / 1=restricted access to the console
+</pre></div></div>
+
+{anchor:AnchorCONSHOWONLOAD}
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>con_showonload</b><br/>
+<pre>
+Show console on level loading
+</pre></div></div>
+

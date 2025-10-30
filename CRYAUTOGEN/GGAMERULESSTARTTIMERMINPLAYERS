@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>g_gameRules_startTimerMinPlayers</b><br/>
+<pre>
+Min number of players to trigger countdown (deathmatch mode)
+</pre></div></div>
+

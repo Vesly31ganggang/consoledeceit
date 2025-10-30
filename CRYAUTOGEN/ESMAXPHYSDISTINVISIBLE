@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>es_MaxPhysDistInvisible</b><br/>
+<pre>
+Invisible physical entities farther from the camera than this are forcefully deactivated
+</pre></div></div>
+

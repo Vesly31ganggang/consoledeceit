@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>p_proxy_highlight_threshold</b><br/>
+<pre>
+Physics proxies with triangle counts large than this will be highlighted
+</pre></div></div>
+

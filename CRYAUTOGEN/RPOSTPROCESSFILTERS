@@ -1,0 +1,8 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_PostProcessFilters</b><br/>
+<pre>
+Enables post processing special effects filters.
+Usage: r_PostProcessEffectsFilters [0/1]
+Default is 1 (enabled). 0 disabled
+</pre></div></div>
+

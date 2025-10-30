@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_TessellationMaxDistance</b><br/>
+<pre>
+Maximum distance from camera in meters to allow tessellation, also affects distance-based displacement fadeout
+</pre></div></div>
+

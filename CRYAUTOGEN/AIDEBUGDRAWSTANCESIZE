@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ai_DebugDrawStanceSize</b><br/>
+<pre>
+Draws the game logic representation of the stance size of the AI agents.
+</pre></div></div>
+

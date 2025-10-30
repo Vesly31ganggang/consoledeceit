@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>de_voteFloorLimits</b><br/>
+<pre>
+The number of votes allowed to be started each floor (-1 to disable)
+</pre></div></div>
+

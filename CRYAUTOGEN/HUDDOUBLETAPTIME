@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>hud_double_taptime</b><br/>
+<pre>
+Time between switch weapon button to register a double tap
+</pre></div></div>
+

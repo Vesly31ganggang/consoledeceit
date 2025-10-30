@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_ShadowsCacheExtendLastCascade</b><br/>
+<pre>
+Always render full extent of last cached shadow cascade. 0=disabled, 1=enabled
+</pre></div></div>
+

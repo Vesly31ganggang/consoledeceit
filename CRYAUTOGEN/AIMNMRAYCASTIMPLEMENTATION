@@ -1,0 +1,9 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ai_MNMRaycastImplementation</b><br/>
+<pre>
+Defines which type of raycast implementation to use on the MNM meshes.0 - Version 1. This version will be deprecated as it sometimes does not handle correctly the cases where the ray coincides with triangle egdes, which has been fixed in the new version.
+1 - Version 2. This version also fails in some cases when the ray goes exactly through triangle corners and then hitting the wall. 
+2 - Version 3. The newest version that should be working in all special cases. This version is around 40% faster then the previous one. 
+Any other value is used for the biggest version.
+</pre></div></div>
+

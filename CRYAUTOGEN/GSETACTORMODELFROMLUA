@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>g_setActorModelFromLua</b><br/>
+<pre>
+Toggle if the actor model should be set from Lua or internally
+</pre></div></div>
+

@@ -1,0 +1,9 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_EnvTexUpdateInterval</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Sets the interval between environmental 2d texture updates.
+Usage: r_EnvTexUpdateInterval 0.001
+Default is 0.001.
+</pre></div></div>
+

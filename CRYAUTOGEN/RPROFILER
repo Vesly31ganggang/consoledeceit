@@ -1,0 +1,10 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_profiler</b><br/>
+<pre>
+Display render pipeline profiler.
+  0: Disabled
+  1: Basic overview
+  2: Detailed pass stats
+
+</pre></div></div>
+

@@ -1,0 +1,8 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>wait_seconds</b><br/>
+<pre>
+Forces the console to wait for a given number of seconds before the next deferred command is processed
+Works only in deferred command mode. See the 'then' command.
+The current value is replaced, use 'then wait_seconds X' for successive waits.
+</pre></div></div>
+

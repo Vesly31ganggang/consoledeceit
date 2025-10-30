@@ -1,0 +1,11 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ai_DebugDrawCommunication</b><br/>
+<pre>
+Displays communication debug information.
+Usage: ai_DebugDrawCommunication [0/1/2]
+ 0 - disabled. (default).
+ 1 - draw playing and queued comms.
+ 2 - draw debug history for each entity.
+ 5 - extended debugging (to log) 6 - outputs info about each line played
+</pre></div></div>
+

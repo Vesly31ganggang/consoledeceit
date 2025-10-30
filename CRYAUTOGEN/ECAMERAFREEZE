@@ -1,0 +1,9 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>e_CameraFreeze</b><br/>
+<pre>
+Freeze 3dengine camera (good to debug object culling and LOD).
+The view frustum is drawn in write frame.
+ 0 = off
+ 1 = activated
+</pre></div></div>
+

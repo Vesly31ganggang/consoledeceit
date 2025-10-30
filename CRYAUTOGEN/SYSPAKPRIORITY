@@ -1,0 +1,7 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_PakPriority</b><br/>
+<font color="#808080">READONLY</font></p>
+<pre>
+If set to 1, tells CryPak to try to open the file in pak first, then go to file system
+</pre></div></div>
+

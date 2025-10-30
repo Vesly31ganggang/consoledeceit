@@ -1,0 +1,7 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>sys_SSInfo</b><br/>
+<pre>
+Show SourceSafe information (Name,Comment,Date) for file errors.Usage: sys_SSInfo [0/1]
+Default is 0 (off)
+</pre></div></div>
+

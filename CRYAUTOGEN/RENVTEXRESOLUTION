@@ -1,0 +1,14 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_EnvTexResolution</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Sets resolution for 2d target environment texture, in pixels.
+Usage: r_EnvTexResolution #
+where # represents:
+	0: 64
+	1: 128
+	2: 256
+	3: 512
+Default is 3 (512 by 512 pixels).
+</pre></div></div>
+

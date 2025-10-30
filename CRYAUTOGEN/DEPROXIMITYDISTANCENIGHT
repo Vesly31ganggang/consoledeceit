@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>de_proximityDistanceNight</b><br/>
+<pre>
+Distance in meters proximity chat is active during night. -1 = global, 0 = muted, >0 = distance
+</pre></div></div>
+

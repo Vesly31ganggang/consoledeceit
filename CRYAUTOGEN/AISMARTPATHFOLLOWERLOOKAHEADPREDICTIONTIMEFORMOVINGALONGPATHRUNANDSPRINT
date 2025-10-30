@@ -1,0 +1,7 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ai_SmartPathFollower_LookAheadPredictionTimeForMovingAlongPathRunAndSprint</b><br/>
+<pre>
+Defines the time frame the AI is allowed to look ahead while moving strictly along a path to decide whether to cut towards the next point. (Run and Sprint only)
+
+</pre></div></div>
+

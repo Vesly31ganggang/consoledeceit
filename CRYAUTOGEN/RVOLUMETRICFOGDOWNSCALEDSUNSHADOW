@@ -1,0 +1,10 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_VolumetricFogDownscaledSunShadow</b><br/>
+<pre>
+Enable replacing sun shadow maps with downscaled shadow maps or static shadow map if possible.
+0: disabled
+1: replace first and second cascades with downscaled shadow maps. the others are replaced with static shadow map if possible.
+2: replace first, second, and third cascades with downscaled shadow maps. the others are replaced with static shadow map if possible.
+
+</pre></div></div>
+

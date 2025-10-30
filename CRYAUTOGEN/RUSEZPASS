@@ -1,0 +1,13 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>r_UseZPass</b><br/>
+<font color="#808080">DUMPTODISK</font></p>
+<pre>
+Toggles g-buffer pass.
+Usage: r_UseZPass [0/1/2/3]
+0: Disable Z-pass (not recommended, this disables any g-buffer rendering)
+1: Enable Z-pass (g-buffer only)
+2: Enable Z-pass (g-buffer and additional Z-prepass)
+3: Enable Z-pass (g-buffer and additional Z-prepass with alpha-tested/dissolved objects)
+4: Enable Z-pass (g-buffer and additional Z-prepass containing all objects and producing an early depth-buffer)
+</pre></div></div>
+

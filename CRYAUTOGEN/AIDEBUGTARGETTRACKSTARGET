@@ -1,0 +1,8 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>ai_DebugTargetTracksTarget</b><br/>
+<pre>
+Draws lines to illustrate where each agent's target is
+Usage: ai_DebugTargetTracking 0/1/2
+0 = Off. 1 = Show best target. 2 = Show all possible targets.
+</pre></div></div>
+

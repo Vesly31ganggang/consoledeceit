@@ -1,0 +1,6 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>lua_reload_script</b><br/>
+<pre>
+Reloads given script files and their dependencies
+</pre></div></div>
+

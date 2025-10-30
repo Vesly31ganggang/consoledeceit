@@ -1,0 +1,7 @@
+
+<div class="panel" style="border-style: none;border-width: 1px;"><div class="panelContent"><p><b>v_serverControlled</b><br/>
+<font color="#808080">REQUIRE_LEVEL_RELOAD</font></p>
+<pre>
+Makes the vehicles server authoritative, clients only send inputs to the server who then drives the vehicles
+</pre></div></div>
+
